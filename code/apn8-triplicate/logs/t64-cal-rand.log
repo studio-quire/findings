@@ -1,0 +1,35 @@
+
+# command: runs/bin/t64_calib.exe random 400000000 1 runs/t64/n4-odds.txt
+
+
+random: candidates 400000000, APN 8632576; outside the 28: 0
+  class  1 a016ec8bdd957ac3 0
+  class  2 ba8f30c4fc5b7419 34511
+  class  3 37fefa463130ea03 0
+  class  4 ada106575f879fdd 0
+  class  5 736ced61c4570761 0
+  class  6 23de91f8f19c60a0 0
+  class  7 b32dbe35d295b5ab 0
+  class  8 1209cac9152e06b3 35400
+  class  9 d3ec5a10caf21895 0
+  class 10 6319245fd1337631 0
+  class 11 8abb7b69fceb6821 90
+  class 12 5876fce8d319a08d 40463
+  class 13 e86997e394a8521a 0
+  class 14 9dc175724c81f89a 110
+  class 15 d2bbb0debb6bda70 39315
+  class 16 368a7cb5c2ef4d3d 33593
+  class 17 22c205bcf6b88539 33183
+  class 18 0ddc15b4333fe884 89
+  class 19 221a01a089d90006 119208
+  class 20 24f972d108cc87fc 0
+  class 21 fed69206e321f5e8 118640
+  class 22 fe9f88cfbe672538 96
+  class 23 0607e14e9bd405a6 40105
+  class 24 dd66c449f7ece986 41056
+  class 25 e8fa96110d501bf3 37329
+  class 26 5cf120732b4df065 38573
+  class 27 b58c814d41155bc9 4008958
+  class 28 b54dce490a086e66 4011857
+classes found: 18 of 28
+

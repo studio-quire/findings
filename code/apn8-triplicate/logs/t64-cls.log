@@ -1,0 +1,7 @@
+
+# command: runs/bin/classify8.exe --min4 0 runs/t64/n4-cls.txt runs/t64/n4-basis.txt
+1048576 read
+1500240 functions read, 0 not quadratic APN-shaped
+  ranks 8:170 6:85 4:0 2:0: 1500240 functions, 28 distinct invariants; in{0}:28
+  file 0 = runs/t64/n4-basis.txt
+

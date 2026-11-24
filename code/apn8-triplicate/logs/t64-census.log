@@ -1,0 +1,10 @@
+
+# command: runs/bin/t64_census.exe runs/t64/db-census.txt runs/bgp-scan/src1.txt runs/bgp-scan/src2.txt runs/bgp-scan/src3.txt runs/bgp-scan/src4.txt runs/bgp-scan/src5.txt runs/bgp-scan/src6.txt runs/bgp-scan/src7.txt
+runs/bgp-scan/src1.txt: 8179 functions, 18 with a fixed-point-free order-3 (A, I)
+runs/bgp-scan/src2.txt: 5412 functions, 0 with a fixed-point-free order-3 (A, I)
+runs/bgp-scan/src3.txt: 12923 functions, 0 with a fixed-point-free order-3 (A, I)
+runs/bgp-scan/src4.txt: 6368 functions, 0 with a fixed-point-free order-3 (A, I)
+runs/bgp-scan/src5.txt: 10 functions, 10 with a fixed-point-free order-3 (A, I)
+runs/bgp-scan/src6.txt: 3775599 functions, 0 with a fixed-point-free order-3 (A, I)
+runs/bgp-scan/src7.txt: 3833 functions, 0 with a fixed-point-free order-3 (A, I)
+

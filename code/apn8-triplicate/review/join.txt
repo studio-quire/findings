@@ -1,0 +1,1 @@
+28 spectra equal; for each, spaces containing I x aut_size/256 = 26438400 ; total 125902080

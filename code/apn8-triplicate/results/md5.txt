@@ -1,0 +1,2 @@
+2b73b5f3ddf3fe95c50626cac7c6f718 *n4-S.txt
+d897ae81f9243ea6842e0332277ce7f8 *n4-basis.txt

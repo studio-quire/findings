@@ -1,0 +1,35 @@
+
+# command: runs/bin/t64_calib.exe sparse 3 2 1 15 runs/t64/n4-odds.txt
+
+
+sparse b=3 F_4 t=1..15: candidates 1073741823, APN 4718591; outside the 28: 0
+  class  1 a016ec8bdd957ac3 0
+  class  2 ba8f30c4fc5b7419 393216
+  class  3 37fefa463130ea03 0
+  class  4 ada106575f879fdd 0
+  class  5 736ced61c4570761 0
+  class  6 23de91f8f19c60a0 0
+  class  7 b32dbe35d295b5ab 0
+  class  8 1209cac9152e06b3 393216
+  class  9 d3ec5a10caf21895 0
+  class 10 6319245fd1337631 0
+  class 11 8abb7b69fceb6821 0
+  class 12 5876fce8d319a08d 393216
+  class 13 e86997e394a8521a 0
+  class 14 9dc175724c81f89a 0
+  class 15 d2bbb0debb6bda70 397312
+  class 16 368a7cb5c2ef4d3d 393216
+  class 17 22c205bcf6b88539 393216
+  class 18 0ddc15b4333fe884 0
+  class 19 221a01a089d90006 196608
+  class 20 24f972d108cc87fc 0
+  class 21 fed69206e321f5e8 198656
+  class 22 fe9f88cfbe672538 0
+  class 23 0607e14e9bd405a6 393216
+  class 24 dd66c449f7ece986 393216
+  class 25 e8fa96110d501bf3 393216
+  class 26 5cf120732b4df065 393216
+  class 27 b58c814d41155bc9 196607
+  class 28 b54dce490a086e66 190464
+classes found: 14 of 28
+

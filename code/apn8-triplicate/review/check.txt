@@ -1,0 +1,50 @@
+== 1. database functions with an (A, I) (rv_census) ==
+ccz  0 source 5 aut    768 = 256 x    3 lin 32 | 0^38871 2^20982 4^4662 6^726 8^39 | BIK: -
+ccz  1 source 5 aut    768 = 256 x    3 lin 32 | 0^38439 2^21678 4^4560 6^573 8^27 10^3 | BIK: -
+ccz  2 source 5 aut    768 = 256 x    3 lin 32 | 0^38307 2^21867 4^4578 6^498 8^27 10^3 | BIK: -
+ccz  3 source 5 aut    768 = 256 x    3 lin 32 | 0^38268 2^21972 4^4503 6^492 8^39 10^6 | BIK: -
+ccz  4 source 5 aut    768 = 256 x    3 lin 32 | 0^38739 2^21102 4^4824 6^570 8^45 | BIK: -
+ccz  5 source 5 aut    768 = 256 x    3 lin 32 | 0^38640 2^21255 4^4815 6^525 8^45 | BIK: -
+ccz  6 source 5 aut    768 = 256 x    3 lin 32 | 0^38364 2^21777 4^4581 6^531 8^27 | BIK: -
+ccz  7 source 5 aut    768 = 256 x    3 lin 32 | 0^38481 2^21558 4^4680 6^522 8^39 | BIK: -
+ccz  8 source 5 aut   3072 = 256 x   12 lin 32 | 0^38196 2^22008 4^4608 6^456 8^12 | BIK: ao 9
+ccz  9 source 5 aut  46080 = 256 x  180 lin 32 | 0^36420 2^25080 4^3780 | BIK: C10,C12,C14
+ccz 10 source 1 aut 522240 = 256 x 2040 lin 32 | 0^39780 2^21930 6^3570 | BIK: Gold x^3
+ccz 11 source 1 aut 522240 = 256 x 2040 lin 32 | 0^35700 2^26520 4^3060 | BIK: Gold x^9
+ccz 12 source 1 aut  46080 = 256 x  180 lin 32 | 0^39600 2^19680 4^5220 6^600 8^180 | BIK: C3, C10
+ccz 13 source 1 aut   6144 = 256 x   24 lin 32 | 0^38004 2^22614 4^4008 6^630 10^24 | BIK: C4 x^3+Tr(x^9)
+ccz 14 source 1 aut   6144 = 256 x   24 lin 32 | 0^37980 2^22272 4^4716 6^312 | BIK: sc 4
+ccz 15 source 1 aut   3072 = 256 x   12 lin 32 | 0^38592 2^21426 4^4590 6^654 8^18 | BIK: C4 x^3+a^-1 Tr(a^3 x^9)
+ccz 16 source 1 aut   3072 = 256 x   12 lin 32 | 0^38160 2^22164 4^4428 6^492 8^36 | BIK: sc 6
+ccz 17 source 1 aut   3072 = 256 x   12 lin 32 | 0^37872 2^22788 4^4068 6^492 8^60 | BIK: sc 19 (first row so labelled)
+ccz 21 source 1 aut   1536 = 256 x    6 lin 32 | 0^38076 2^22311 4^4374 6^495 8^24 | BIK: sc 13
+ccz 23 source 1 aut   1536 = 256 x    6 lin 32 | 0^38457 2^21552 4^4743 6^510 8^18 | BIK: sc 15
+ccz 24 source 1 aut   3072 = 256 x   12 lin 32 | 0^38184 2^22179 4^4338 6^531 8^48 | BIK: sc 16
+ccz 25 source 1 aut   1536 = 256 x    6 lin 32 | 0^38439 2^21618 4^4671 6^528 8^24 | BIK: sc 17
+ccz 26 source 1 aut   3072 = 256 x   12 lin 32 | 0^38040 2^22461 4^4218 6^513 8^36 10^12 | BIK: sc 18
+ccz 27 source 1 aut   3072 = 256 x   12 lin 32 | 0^38256 2^22116 4^4230 6^648 8^30 | BIK: sc 19 (second)
+ccz 28 source 1 aut   1536 = 256 x    6 lin 32 | 0^38388 2^21723 4^4626 6^507 8^36 | BIK: sc 20
+ccz 29 source 1 aut    768 = 256 x    3 lin 32 | 0^38442 2^21603 4^4686 6^534 8^12 10^3 | BIK: sc 21
+ccz 30 source 1 aut   3072 = 256 x   12 lin 32 | 0^38160 2^22104 4^4536 6^456 8^24 | BIK: sc 22
+ccz 31 source 1 aut    768 = 256 x    3 lin 32 | 0^38439 2^21717 4^4506 6^564 8^51 10^3 | BIK: sc 23
+28 functions, 28 distinct ODS; BIK rows matched: 20 of 20
+BIK rows with no match: []
+sources: {5: 10, 1: 18}
+== 2, 3. Rowen's representative spaces and their duals ==
+28 spaces: APN, 3-to-1, ranks 85 x 3 + 170 x 4; ODS = the 28 database ODS, one each
+duals: all 28 are spaces of the same kind; the map on ODS is an involution without fixed points
+duality preserves membership in BIK Table 3 (20 in, 8 out); pairs (ccz, aut/256):
+  ccz  0 <->  4  stab    3   - <-> -
+  ccz 30 <-> 27  stab   12   sc 22 <-> sc 19 (second)
+  ccz  3 <->  1  stab    3   - <-> -
+  ccz  2 <->  6  stab    3   - <-> -
+  ccz 31 <-> 29  stab    3   sc 23 <-> sc 21
+  ccz  7 <->  5  stab    3   - <-> -
+  ccz 28 <-> 21  stab    6   sc 20 <-> sc 13
+  ccz  8 <-> 17  stab   12   ao 9 <-> sc 19 (first row so labelled)
+  ccz 16 <-> 15  stab   12   sc 6 <-> C4 x^3+a^-1 Tr(a^3 x^9)
+  ccz 24 <-> 26  stab   12   sc 16 <-> sc 18
+  ccz 25 <-> 23  stab    6   sc 17 <-> sc 15
+  ccz 13 <-> 14  stab   24   C4 x^3+Tr(x^9) <-> sc 4
+  ccz  9 <-> 12  stab  180   C10,C12,C14 <-> C3, C10
+  ccz 10 <-> 11  stab 2040   Gold x^3 <-> Gold x^9
