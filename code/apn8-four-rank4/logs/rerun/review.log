@@ -1,0 +1,110 @@
+# Re-run 2026-11-25 for this folder, from its own files (python unpack.py DIR, then from DIR): rv_r4, the reviewer's build of review/rv_r4.cpp (e1ce98f), and the reviewer's scripts. rv_audit.py's mtimes are the unpacked files', not the run's.
+$ rv_r4 tuples 0 orbits_c00.txt
+cfg 0 T 125a |Gamma| 288 (configs.txt 288)
+T with T, T+1 invertible: 5824; 24*20160*sum(1/|Gamma|) over configs.txt = 5824.0
+tuples 614656: admissible 398560; by dimension of the span 2:0 3:0 4:614656; admissible by dimension 3:0 4:398560
+orbits 2517, sizes sum 614656, tuples whose flags differ from their representative's 0
+(exit 0)
+  orbits_c00.txt identical to the bundle's review/orbits_c00.txt
+$ rv_r4 tuples 1 orbits_c01.txt
+cfg 1 T 125b |Gamma| 120 (configs.txt 120)
+T with T, T+1 invertible: 5824; 24*20160*sum(1/|Gamma|) over configs.txt = 5824.0
+tuples 614656: admissible 394006; by dimension of the span 2:0 3:0 4:614656; admissible by dimension 3:0 4:394006
+orbits 5477, sizes sum 614656, tuples whose flags differ from their representative's 0
+(exit 0)
+  orbits_c01.txt identical to the bundle's review/orbits_c01.txt
+$ rv_r4 tuples 2 orbits_c02.txt
+cfg 2 T 1269 |Gamma| 4320 (configs.txt 4320)
+T with T, T+1 invertible: 5824; 24*20160*sum(1/|Gamma|) over configs.txt = 5824.0
+tuples 614656: admissible 434827; by dimension of the span 2:0 3:3 4:614653; admissible by dimension 3:3 4:434824
+orbits 326, sizes sum 614656, tuples whose flags differ from their representative's 0
+(exit 0)
+  orbits_c02.txt identical to the bundle's review/orbits_c02.txt
+$ rv_r4 canon 1 found_c01_full.txt > canon_found_c1.txt
+(4 lines written; exit 0)
+  canon_found_c1.txt identical to the bundle's review/canon_found_c1.txt
+$ rv_r4 canon 2 found_c02_full.txt > canon_found_c2.txt
+(179 lines written; exit 0)
+  canon_found_c2.txt identical to the bundle's review/canon_found_c2.txt
+$ rv_r4 canon 1 known4.txt > canon_known_c1.txt
+(29 lines written; exit 0)
+  canon_known_c1.txt identical to the bundle's review/canon_known_c1.txt
+$ rv_r4 canon 2 known4.txt > canon_known_c2.txt
+(29 lines written; exit 0)
+  canon_known_c2.txt identical to the bundle's review/canon_known_c2.txt
+$ rv_r4 canon 1 bl_n4.txt > canon_bl_c1.txt
+(29 lines written; exit 0)
+  canon_bl_c1.txt identical to the bundle's review/canon_bl_c1.txt
+$ rv_r4 canon 2 bl_n4.txt > canon_bl_c2.txt
+(29 lines written; exit 0)
+  canon_bl_c2.txt identical to the bundle's review/canon_bl_c2.txt
+$ python review/rv_audit.py
+class 0: reps 2517 files 2517 extra [] missing []
+   {'processed': 1642, 'S8': 0, 'nodes0': 152518838, 'nodes1': 21425931051, 'nodes2': 6408571, 'nodes3': 0, 'f0': 1262043554, 'f1': 960205958, 'inadmissible': 875} hours 1047.5 mtime 11-25 17:29 to 11-25 17:29
+class 1: reps 5477 files 5477 extra [] missing []
+   {'processed': 3566, 'S8': 1, 'nodes0': 326845895, 'nodes1': 46241960362, 'nodes2': 12818455, 'nodes3': 42, 'f0': 2733497095, 'f1': 2075186852, 'inadmissible': 1911} hours 2036.0 mtime 11-25 17:29 to 11-25 17:29
+class 2: reps 326 files 326 extra [] missing []
+  skippedK3 at l_r4_c02_000325.txt tuple 5 21 12 21 processed 0
+   {'processed': 228, 'S8': 176, 'nodes0': 20657593, 'nodes1': 2948977903, 'nodes2': 3686899, 'nodes3': 7835, 'f0': 178246993, 'f1': 135674954, 'inadmissible': 97, 'skippedK3': 1} hours 184.2 mtime 11-25 17:29 to 11-25 17:29
+(exit 0)
+$ python review/rv_k4_compare.py runs/review-r4/k4
+class 0 rep 2: survivors 651836 / f1 651836; S8 spans 0 / 0; same
+class 0 rep 7: survivors 555796 / f1 555796; S8 spans 0 / 0; same
+class 0 rep 8: survivors 850721 / f1 850721; S8 spans 0 / 0; same
+class 0 rep 135: survivors 687763 / f1 687763; S8 spans 0 / 0; same
+class 0 rep 306: survivors 696660 / f1 696660; S8 spans 0 / 0; same
+class 0 rep 522: survivors 796886 / f1 796886; S8 spans 0 / 0; same
+class 0 rep 595: survivors 605395 / f1 605395; S8 spans 0 / 0; same
+class 0 rep 620: survivors 537935 / f1 537935; S8 spans 0 / 0; same
+class 0 rep 827: survivors 612233 / f1 612233; S8 spans 0 / 0; same
+class 0 rep 1433: survivors 539882 / f1 539882; S8 spans 0 / 0; same
+class 0 rep 1466: survivors 688011 / f1 688011; S8 spans 0 / 0; same
+class 0 rep 1554: survivors 497860 / f1 497860; S8 spans 0 / 0; same
+class 0 rep 1609: survivors 694667 / f1 694667; S8 spans 0 / 0; same
+class 0 rep 1614: survivors 841872 / f1 841872; S8 spans 0 / 0; same
+class 0 rep 1788: survivors 686870 / f1 686870; S8 spans 0 / 0; same
+class 0 rep 1811: survivors 530709 / f1 530709; S8 spans 0 / 0; same
+class 0 rep 1854: survivors 612331 / f1 612331; S8 spans 0 / 0; same
+class 0 rep 1948: survivors 606269 / f1 606269; S8 spans 0 / 0; same
+class 0 rep 2123: survivors 608005 / f1 608005; S8 spans 0 / 0; same
+class 0 rep 2130: survivors 541612 / f1 541612; S8 spans 0 / 0; same
+class 0 rep 2183: survivors 613733 / f1 613733; S8 spans 0 / 0; same
+class 0 rep 2295: survivors 606299 / f1 606299; S8 spans 0 / 0; same
+class 0 rep 2382: survivors 615149 / f1 615149; S8 spans 0 / 0; same
+class 0 rep 2432: survivors 613186 / f1 613186; S8 spans 0 / 0; same
+class 0 rep 2501: survivors 609380 / f1 609380; S8 spans 0 / 0; same
+class 0 rep 2506: survivors 669975 / f1 669975; S8 spans 0 / 0; same
+class 1 rep 0: survivors 884061 / f1 884061; S8 spans 0 / 0; same
+class 1 rep 4: survivors 268624 / f1 268624; S8 spans 0 / 0; same
+class 1 rep 138: survivors 603462 / f1 603462; S8 spans 0 / 0; same
+class 1 rep 325: survivors 473821 / f1 473821; S8 spans 0 / 0; same
+class 1 rep 891: survivors 530988 / f1 530988; S8 spans 0 / 0; same
+class 1 rep 1831: survivors 600630 / f1 600630; S8 spans 0 / 0; same
+class 1 rep 2170: survivors 538170 / f1 538170; S8 spans 0 / 0; same
+class 1 rep 2675: survivors 608439 / f1 608439; S8 spans 0 / 0; same
+class 1 rep 3504: survivors 521941 / f1 521941; S8 spans 0 / 0; same
+class 1 rep 3825: survivors 554352 / f1 554352; S8 spans 0 / 0; same
+class 1 rep 4118: survivors 609000 / f1 609000; S8 spans 0 / 0; same
+class 1 rep 4514: survivors 675604 / f1 675604; S8 spans 0 / 0; same
+class 1 rep 4824: survivors 623015 / f1 623015; S8 spans 0 / 0; same
+class 1 rep 5067: survivors 526434 / f1 526434; S8 spans 0 / 0; same
+class 1 rep 5203: survivors 489396 / f1 489396; S8 spans 1 / 1; same
+class 2 rep 0: survivors 749712 / f1 749712; S8 spans 0 / 0; same
+class 2 rep 2: survivors 782956 / f1 782956; S8 spans 48 / 48; same
+class 2 rep 4: survivors 911094 / f1 911094; S8 spans 48 / 48; same
+class 2 rep 21: survivors 545501 / f1 545501; S8 spans 0 / 0; same
+class 2 rep 22: survivors 628810 / f1 628810; S8 spans 0 / 0; same
+class 2 rep 83: survivors 473997 / f1 473997; S8 spans 0 / 0; same
+class 2 rep 85: survivors 607403 / f1 607403; S8 spans 0 / 0; same
+class 2 rep 176: survivors 621760 / f1 621760; S8 spans 20 / 20; same
+class 2 rep 208: survivors 689849 / f1 689849; S8 spans 24 / 24; same
+class 0: 26 representatives, 16571035 survivors, 0 S8s
+class 1: 15 representatives, 8507937 survivors, 1 S8s
+class 2: 9 representatives, 6011082 survivors, 140 S8s
+50 representatives compared, 0 different
+(exit 0)
+# runs/known/apn_8bit.txt: Beierle and Leander's list (Zenodo 4738942), not in this folder
+$ python review/rv_scan_bl.py
+tables 12921 quadratic (sampled test) 12921 with >= 4 rank-4 components 26 ['12631 4', '12632 4', '12633 4', '12634 4', '12635 4', '12636 4', '12637 4', '12638 4', '12639 4', '12640 4', '12641 4', '12642 4', '12643 4', '12644 4', '12645 4', '12646 4', '12647 4', '12648 4', '12649 4', '12650 4', '12651 4', '12652 4', '12653 4', '12654 4', '12655 4', '12733 4']
+(exit 0)
+  runs/review-r4/bl_n4.txt identical to the bundle's review/bl_n4.txt

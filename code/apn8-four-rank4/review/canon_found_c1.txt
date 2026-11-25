@@ -1,0 +1,4 @@
+cfg 1 T 125b |Gamma| 120 (configs.txt 120)
+T with T, T+1 invertible: 5824; 24*20160*sum(1/|Gamma|) over configs.txt = 5824.0
+line 1 APN rad0 186 rad2 65 rad4 4 rad6 0 maps 120 class 0 id 000000000102050a 012f572c507264e0 0217044e167adc40 04051c2420f30444 08071b2eb45b7464 101309cb32015976 201d906956490854 40be494264485122
+1 lines, 1 classes

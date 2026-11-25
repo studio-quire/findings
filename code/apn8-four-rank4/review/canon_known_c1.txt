@@ -1,0 +1,29 @@
+cfg 1 T 125b |Gamma| 120 (configs.txt 120)
+T with T, T+1 invertible: 5824; 24*20160*sum(1/|Gamma|) over configs.txt = 5824.0
+line 1 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 2 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 3 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 4 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 5 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 6 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 7 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 8 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 9 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 10 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 11 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 12 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 13 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 14 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 15 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 16 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 17 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 18 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 19 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 20 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 21 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 22 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 23 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 24 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 25 APN rad0 186 rad2 65 rad4 4 rad6 0 : not this class of solids
+line 26 APN rad0 186 rad2 65 rad4 4 rad6 0 maps 120 class 0 id 000000000102050a 012f572c507264e0 0217044e167adc40 04051c2420f30444 08071b2eb45b7464 101309cb32015976 201d906956490854 40be494264485122
+26 lines, 1 classes

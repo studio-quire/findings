@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\k3b_scan.exe runs\k3b\known-rare.txt runs\known\apn_8bit.txt runs\known\blp22_8bit.txt runs\known\yuperrin_qam.txt runs\known\yuwangli_qam.txt runs\known\new_apns.txt > runs\k3b\scan-known.txt"
+

@@ -1,0 +1,11 @@
+# k3b_b real slices 1 slice 0 threads 2 uncov 0 sample 2 orbitof ffffffffffffffff all 0 keepkey 0 ref 0
+# base dim 3, covered 60, uncovered 195, valid cosets 7381632 (1.4s)
+# |Stab(base)| = 1440
+# Stab(base) closed under composition: yes
+# general_stab == make_stab (k3b_config.h): yes
+# group action vs covers: 288756 images checked, 0 inconsistent
+# orbits of valid cosets: 5946 (sizes sum 7381632 = 7381632; orbit-stabiliser/invariance failures 0); by cover size: 0:85 3:429 6:1142 9:1752 12:1455 15:758 18:233 21:71 24:14 30:1 33:4 36:1 45:1 (10.2s)
+# level-1 nodes: 5946
+R 3001 coset 010fb07 cover 9 orbit 4058 cand1 345958 nodes 1 10108 413792 0 0 early 0 0 0 0 sols 0 ms 21738
+R 3000 coset 010fb6b cover 9 orbit 4061 cand1 344550 nodes 1 10374 413873 0 0 early 0 0 0 0 sols 0 ms 29319
+# this run: 2 level-1 nodes; nodes by level 2 20482 827665 0 0; early deaths 0 0 0 0; solutions 0; 39.5s

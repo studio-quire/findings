@@ -1,0 +1,7 @@
+# Re-run 2026-11-25 for this folder, from its own files (python unpack.py DIR, then from DIR): search B's tally of its two slices.
+$ python src/k3b/k3b_tally.py 5946 runs/k3b/real-2-0.txt runs/k3b/real-2-1.txt
+files 2, DONE in 2; level-1 node count in headers [5946]
+indices seen 5946 of 5946; missing 0 []; out of range 0
+nodes by level [5946, 58328705, 5110351415, 383, 0]; solutions 0; SOL lines 0
+COMPLETE
+(exit 0)

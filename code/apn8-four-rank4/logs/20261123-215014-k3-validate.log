@@ -1,0 +1,1513 @@
+
+# command: cmd /c runs\check5\k3\validate.cmd
+k 4 e 4: S's radicals cover 72 points, 183 to cover; cosets 2^24, survivors 489396 (0.7 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  S element 8: radical dim 4
+  S element 9: radical dim 0
+  S element 10: radical dim 0
+  S element 11: radical dim 2
+  S element 12: radical dim 0
+  S element 13: radical dim 2
+  S element 14: radical dim 2
+  S element 15: radical dim 0
+  weights: 3:2181 9:50036 15:193229 21:185346 27:52968 33:5382 39:238 45:12 51:4
+  cosets covering a point: min 41973 max 59448 mean 48444.5
+first=point: point 38, 41973 cosets cover it; |H| 1; branches 41973
+  100 branches, 0 s
+  200 branches, 0 s
+  300 branches, 0 s
+  400 branches, 0 s
+  500 branches, 0 s
+  600 branches, 0 s
+  700 branches, 0 s
+  800 branches, 0 s
+  900 branches, 0 s
+  1000 branches, 1 s
+  1100 branches, 1 s
+  1200 branches, 1 s
+  1300 branches, 1 s
+  1400 branches, 1 s
+  1500 branches, 1 s
+  1600 branches, 1 s
+  1700 branches, 1 s
+  1800 branches, 1 s
+  1900 branches, 1 s
+  2000 branches, 1 s
+  2100 branches, 1 s
+  2200 branches, 1 s
+  2300 branches, 1 s
+  2400 branches, 1 s
+  2500 branches, 1 s
+  2600 branches, 1 s
+  2700 branches, 1 s
+  2800 branches, 1 s
+  2900 branches, 2 s
+  3000 branches, 2 s
+  3100 branches, 2 s
+  3200 branches, 2 s
+  3300 branches, 2 s
+  3400 branches, 2 s
+  3500 branches, 2 s
+  3600 branches, 2 s
+  3700 branches, 2 s
+  3800 branches, 2 s
+  3900 branches, 2 s
+  4000 branches, 2 s
+  4100 branches, 2 s
+  4200 branches, 2 s
+  4300 branches, 2 s
+  4400 branches, 2 s
+  4500 branches, 2 s
+  4600 branches, 2 s
+  4700 branches, 2 s
+  4800 branches, 2 s
+  4900 branches, 2 s
+  5000 branches, 3 s
+  5100 branches, 3 s
+  5200 branches, 3 s
+  5300 branches, 3 s
+  5400 branches, 3 s
+  5500 branches, 3 s
+  5600 branches, 3 s
+  5700 branches, 3 s
+  5800 branches, 3 s
+  5900 branches, 3 s
+  6000 branches, 3 s
+  6100 branches, 3 s
+  6200 branches, 3 s
+  6300 branches, 3 s
+  6400 branches, 3 s
+  6500 branches, 3 s
+  6600 branches, 3 s
+  6700 branches, 3 s
+  6800 branches, 3 s
+  6900 branches, 3 s
+  7000 branches, 3 s
+  7100 branches, 3 s
+  7200 branches, 4 s
+  7300 branches, 4 s
+  7400 branches, 4 s
+  7500 branches, 4 s
+  7600 branches, 4 s
+  7700 branches, 4 s
+  7800 branches, 4 s
+  7900 branches, 4 s
+  8000 branches, 4 s
+  8100 branches, 4 s
+  8200 branches, 4 s
+  8300 branches, 4 s
+  8400 branches, 4 s
+  8500 branches, 4 s
+  8600 branches, 4 s
+  8700 branches, 4 s
+  8800 branches, 4 s
+  8900 branches, 4 s
+  9000 branches, 4 s
+  9100 branches, 4 s
+  9200 branches, 4 s
+  9300 branches, 5 s
+  9400 branches, 5 s
+  9500 branches, 5 s
+  9600 branches, 5 s
+  9700 branches, 5 s
+  9800 branches, 5 s
+  9900 branches, 5 s
+  10000 branches, 5 s
+  10100 branches, 5 s
+  10200 branches, 5 s
+  10300 branches, 5 s
+  10400 branches, 5 s
+  10500 branches, 5 s
+  10600 branches, 5 s
+  10700 branches, 5 s
+  10800 branches, 5 s
+  10900 branches, 5 s
+  11000 branches, 5 s
+  11100 branches, 5 s
+  11200 branches, 6 s
+  11300 branches, 6 s
+  11400 branches, 6 s
+  11500 branches, 6 s
+  11600 branches, 6 s
+  11700 branches, 6 s
+  11800 branches, 6 s
+  11900 branches, 6 s
+  12000 branches, 6 s
+  12100 branches, 6 s
+  12200 branches, 6 s
+  12300 branches, 6 s
+  12400 branches, 6 s
+  12500 branches, 6 s
+  12600 branches, 6 s
+  12700 branches, 6 s
+  12800 branches, 6 s
+  12900 branches, 6 s
+  13000 branches, 6 s
+  13100 branches, 6 s
+  13200 branches, 6 s
+  13300 branches, 7 s
+  13400 branches, 7 s
+  13500 branches, 7 s
+  13600 branches, 7 s
+  13700 branches, 7 s
+  13800 branches, 7 s
+  13900 branches, 7 s
+  14000 branches, 7 s
+  14100 branches, 7 s
+  14200 branches, 7 s
+  14300 branches, 7 s
+  14400 branches, 7 s
+  14500 branches, 7 s
+  14600 branches, 7 s
+  14700 branches, 7 s
+  14800 branches, 7 s
+  14900 branches, 7 s
+  15000 branches, 7 s
+  15100 branches, 7 s
+  15200 branches, 7 s
+  15300 branches, 8 s
+  15400 branches, 8 s
+  15500 branches, 8 s
+  15600 branches, 8 s
+  15700 branches, 8 s
+  15800 branches, 8 s
+  15900 branches, 8 s
+  16000 branches, 8 s
+  16100 branches, 8 s
+  16200 branches, 8 s
+  16300 branches, 8 s
+  16400 branches, 8 s
+  16500 branches, 8 s
+  16600 branches, 8 s
+  16700 branches, 8 s
+  16800 branches, 8 s
+  16900 branches, 8 s
+  17000 branches, 8 s
+  17100 branches, 8 s
+  17200 branches, 8 s
+  17300 branches, 9 s
+  17400 branches, 9 s
+  17500 branches, 9 s
+  17600 branches, 9 s
+  17700 branches, 9 s
+  17800 branches, 9 s
+  17900 branches, 9 s
+  18000 branches, 9 s
+  18100 branches, 9 s
+  18200 branches, 9 s
+  18300 branches, 9 s
+  18400 branches, 9 s
+  18500 branches, 9 s
+  18600 branches, 9 s
+  18700 branches, 9 s
+  18800 branches, 9 s
+  18900 branches, 9 s
+  19000 branches, 9 s
+  19100 branches, 9 s
+  19200 branches, 9 s
+  19300 branches, 9 s
+  19400 branches, 10 s
+  19500 branches, 10 s
+  19600 branches, 10 s
+  19700 branches, 10 s
+  19800 branches, 10 s
+  19900 branches, 10 s
+  20000 branches, 10 s
+  20100 branches, 10 s
+  20200 branches, 10 s
+  20300 branches, 10 s
+  20400 branches, 10 s
+  20500 branches, 10 s
+  20600 branches, 10 s
+  20700 branches, 10 s
+  20800 branches, 10 s
+  20900 branches, 10 s
+  21000 branches, 10 s
+  21100 branches, 10 s
+  21200 branches, 10 s
+  21300 branches, 10 s
+  21400 branches, 11 s
+  21500 branches, 11 s
+  21600 branches, 11 s
+  21700 branches, 11 s
+  21800 branches, 11 s
+  21900 branches, 11 s
+  22000 branches, 11 s
+  22100 branches, 11 s
+  22200 branches, 11 s
+  22300 branches, 11 s
+  22400 branches, 11 s
+  22500 branches, 11 s
+  22600 branches, 11 s
+  22700 branches, 11 s
+  22800 branches, 11 s
+  22900 branches, 11 s
+  23000 branches, 11 s
+  23100 branches, 11 s
+  23200 branches, 11 s
+  23300 branches, 11 s
+  23400 branches, 11 s
+  23500 branches, 12 s
+  23600 branches, 12 s
+  23700 branches, 12 s
+  23800 branches, 12 s
+  23900 branches, 12 s
+  24000 branches, 12 s
+  24100 branches, 12 s
+  24200 branches, 12 s
+  24300 branches, 12 s
+  24400 branches, 12 s
+  24500 branches, 12 s
+  24600 branches, 12 s
+  24700 branches, 12 s
+  24800 branches, 12 s
+  24900 branches, 12 s
+  25000 branches, 12 s
+  25100 branches, 12 s
+  25200 branches, 12 s
+  25300 branches, 12 s
+  25400 branches, 12 s
+  25500 branches, 13 s
+  25600 branches, 13 s
+  25700 branches, 13 s
+  25800 branches, 13 s
+  25900 branches, 13 s
+  26000 branches, 13 s
+  26100 branches, 13 s
+  26200 branches, 13 s
+  26300 branches, 13 s
+  26400 branches, 13 s
+  26500 branches, 13 s
+  26600 branches, 13 s
+  26700 branches, 13 s
+  26800 branches, 13 s
+  26900 branches, 13 s
+  27000 branches, 13 s
+  27100 branches, 13 s
+  27200 branches, 13 s
+  27300 branches, 13 s
+  27400 branches, 13 s
+  27500 branches, 14 s
+  27600 branches, 14 s
+  27700 branches, 14 s
+  27800 branches, 14 s
+  27900 branches, 14 s
+  28000 branches, 14 s
+  28100 branches, 14 s
+  28200 branches, 14 s
+  28300 branches, 14 s
+  28400 branches, 14 s
+  28500 branches, 14 s
+  28600 branches, 14 s
+  28700 branches, 14 s
+  28800 branches, 14 s
+  28900 branches, 14 s
+  29000 branches, 14 s
+  29100 branches, 14 s
+  29200 branches, 14 s
+  29300 branches, 14 s
+  29400 branches, 14 s
+  29500 branches, 15 s
+  29600 branches, 15 s
+  29700 branches, 15 s
+  29800 branches, 15 s
+  29900 branches, 15 s
+  30000 branches, 15 s
+  30100 branches, 15 s
+  30200 branches, 15 s
+  30300 branches, 15 s
+  30400 branches, 15 s
+  30500 branches, 15 s
+  30600 branches, 15 s
+  30700 branches, 15 s
+  30800 branches, 15 s
+  30900 branches, 15 s
+  31000 branches, 15 s
+  31100 branches, 15 s
+  31200 branches, 15 s
+  31300 branches, 15 s
+  31400 branches, 15 s
+  31500 branches, 16 s
+  31600 branches, 16 s
+  31700 branches, 16 s
+  31800 branches, 16 s
+  31900 branches, 16 s
+  32000 branches, 16 s
+  32100 branches, 16 s
+  32200 branches, 16 s
+  32300 branches, 16 s
+  32400 branches, 16 s
+  32500 branches, 16 s
+  32600 branches, 16 s
+  32700 branches, 16 s
+  32800 branches, 16 s
+  32900 branches, 16 s
+  33000 branches, 16 s
+  33100 branches, 16 s
+  33200 branches, 16 s
+  33300 branches, 16 s
+  33400 branches, 16 s
+  33500 branches, 17 s
+  33600 branches, 17 s
+  33700 branches, 17 s
+  33800 branches, 17 s
+  33900 branches, 17 s
+  34000 branches, 17 s
+  34100 branches, 17 s
+  34200 branches, 17 s
+  34300 branches, 17 s
+  34400 branches, 17 s
+  34500 branches, 17 s
+  34600 branches, 17 s
+  34700 branches, 17 s
+  34800 branches, 17 s
+  34900 branches, 17 s
+  35000 branches, 17 s
+  35100 branches, 17 s
+  35200 branches, 17 s
+  35300 branches, 17 s
+  35400 branches, 18 s
+  35500 branches, 18 s
+  35600 branches, 18 s
+  35700 branches, 18 s
+  35800 branches, 18 s
+  35900 branches, 18 s
+  36000 branches, 18 s
+  36100 branches, 18 s
+  36200 branches, 18 s
+  36300 branches, 18 s
+  36400 branches, 18 s
+  36500 branches, 18 s
+  36600 branches, 18 s
+  36700 branches, 18 s
+  36800 branches, 18 s
+  36900 branches, 18 s
+  37000 branches, 18 s
+  37100 branches, 18 s
+  37200 branches, 18 s
+  37300 branches, 18 s
+  37400 branches, 19 s
+  37500 branches, 19 s
+  37600 branches, 19 s
+  37700 branches, 19 s
+  37800 branches, 19 s
+  37900 branches, 19 s
+  38000 branches, 19 s
+  38100 branches, 19 s
+  38200 branches, 19 s
+  38300 branches, 19 s
+  38400 branches, 19 s
+  38500 branches, 19 s
+  38600 branches, 19 s
+  38700 branches, 19 s
+  38800 branches, 19 s
+  38900 branches, 19 s
+  39000 branches, 19 s
+  39100 branches, 19 s
+  39200 branches, 19 s
+  39300 branches, 19 s
+  39400 branches, 20 s
+  39500 branches, 20 s
+  39600 branches, 20 s
+  39700 branches, 20 s
+  39800 branches, 20 s
+  39900 branches, 20 s
+  40000 branches, 20 s
+  40100 branches, 20 s
+  40200 branches, 20 s
+  40300 branches, 20 s
+  40400 branches, 20 s
+  40500 branches, 20 s
+  40600 branches, 20 s
+  40700 branches, 20 s
+  40800 branches, 20 s
+  40900 branches, 20 s
+  41000 branches, 20 s
+  41100 branches, 20 s
+  41200 branches, 20 s
+  41300 branches, 21 s
+  41400 branches, 21 s
+  41500 branches, 21 s
+  41600 branches, 21 s
+  41700 branches, 21 s
+  41800 branches, 21 s
+  41900 branches, 21 s
+branches run 41973 in 20.9 s; found 1 (distinct S8 1); nodes 41973 9180436 4 1; candidates 133812132 104132 8 0
+ALLDONE
+k 4 e 4: S's radicals cover 90 points, 165 to cover; cosets 2^24, survivors 268624 (0.6 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  S element 8: radical dim 4
+  S element 9: radical dim 0
+  S element 10: radical dim 0
+  S element 11: radical dim 0
+  S element 12: radical dim 0
+  S element 13: radical dim 4
+  S element 14: radical dim 4
+  S element 15: radical dim 0
+  weights: 3:5820 9:51290 15:115920 21:77445 27:16210 33:1640 39:265 45:29 57:5
+  cosets covering a point: min 25060 max 27776 mean 26351.1
+first=point: point 37, 25060 cosets cover it; |H| 1; branches 25060
+  100 branches, 0 s
+  200 branches, 0 s
+  300 branches, 0 s
+  400 branches, 0 s
+  500 branches, 0 s
+  600 branches, 0 s
+  700 branches, 0 s
+  800 branches, 0 s
+  900 branches, 0 s
+  1000 branches, 0 s
+  1100 branches, 0 s
+  1200 branches, 0 s
+  1300 branches, 0 s
+  1400 branches, 0 s
+  1500 branches, 0 s
+  1600 branches, 0 s
+  1700 branches, 0 s
+  1800 branches, 0 s
+  1900 branches, 0 s
+  2000 branches, 0 s
+  2100 branches, 0 s
+  2200 branches, 0 s
+  2300 branches, 0 s
+  2400 branches, 1 s
+  2500 branches, 1 s
+  2600 branches, 1 s
+  2700 branches, 1 s
+  2800 branches, 1 s
+  2900 branches, 1 s
+  3000 branches, 1 s
+  3100 branches, 1 s
+  3200 branches, 1 s
+  3300 branches, 1 s
+  3400 branches, 1 s
+  3500 branches, 1 s
+  3600 branches, 1 s
+  3700 branches, 1 s
+  3800 branches, 1 s
+  3900 branches, 1 s
+  4000 branches, 1 s
+  4100 branches, 1 s
+  4200 branches, 1 s
+  4300 branches, 1 s
+  4400 branches, 1 s
+  4500 branches, 1 s
+  4600 branches, 1 s
+  4700 branches, 1 s
+  4800 branches, 1 s
+  4900 branches, 1 s
+  5000 branches, 1 s
+  5100 branches, 1 s
+  5200 branches, 1 s
+  5300 branches, 1 s
+  5400 branches, 1 s
+  5500 branches, 1 s
+  5600 branches, 1 s
+  5700 branches, 1 s
+  5800 branches, 1 s
+  5900 branches, 1 s
+  6000 branches, 1 s
+  6100 branches, 1 s
+  6200 branches, 1 s
+  6300 branches, 1 s
+  6400 branches, 1 s
+  6500 branches, 1 s
+  6600 branches, 1 s
+  6700 branches, 1 s
+  6800 branches, 1 s
+  6900 branches, 1 s
+  7000 branches, 1 s
+  7100 branches, 1 s
+  7200 branches, 1 s
+  7300 branches, 1 s
+  7400 branches, 1 s
+  7500 branches, 1 s
+  7600 branches, 1 s
+  7700 branches, 2 s
+  7800 branches, 2 s
+  7900 branches, 2 s
+  8000 branches, 2 s
+  8100 branches, 2 s
+  8200 branches, 2 s
+  8300 branches, 2 s
+  8400 branches, 2 s
+  8500 branches, 2 s
+  8600 branches, 2 s
+  8700 branches, 2 s
+  8800 branches, 2 s
+  8900 branches, 2 s
+  9000 branches, 2 s
+  9100 branches, 2 s
+  9200 branches, 2 s
+  9300 branches, 2 s
+  9400 branches, 2 s
+  9500 branches, 2 s
+  9600 branches, 2 s
+  9700 branches, 2 s
+  9800 branches, 2 s
+  9900 branches, 2 s
+  10000 branches, 2 s
+  10100 branches, 2 s
+  10200 branches, 2 s
+  10300 branches, 2 s
+  10400 branches, 2 s
+  10500 branches, 2 s
+  10600 branches, 2 s
+  10700 branches, 2 s
+  10800 branches, 2 s
+  10900 branches, 2 s
+  11000 branches, 2 s
+  11100 branches, 2 s
+  11200 branches, 2 s
+  11300 branches, 2 s
+  11400 branches, 2 s
+  11500 branches, 2 s
+  11600 branches, 2 s
+  11700 branches, 2 s
+  11800 branches, 2 s
+  11900 branches, 2 s
+  12000 branches, 2 s
+  12100 branches, 2 s
+  12200 branches, 2 s
+  12300 branches, 2 s
+  12400 branches, 2 s
+  12500 branches, 2 s
+  12600 branches, 2 s
+  12700 branches, 2 s
+  12800 branches, 2 s
+  12900 branches, 3 s
+  13000 branches, 3 s
+  13100 branches, 3 s
+  13200 branches, 3 s
+  13300 branches, 3 s
+  13400 branches, 3 s
+  13500 branches, 3 s
+  13600 branches, 3 s
+  13700 branches, 3 s
+  13800 branches, 3 s
+  13900 branches, 3 s
+  14000 branches, 3 s
+  14100 branches, 3 s
+  14200 branches, 3 s
+  14300 branches, 3 s
+  14400 branches, 3 s
+  14500 branches, 3 s
+  14600 branches, 3 s
+  14700 branches, 3 s
+  14800 branches, 3 s
+  14900 branches, 3 s
+  15000 branches, 3 s
+  15100 branches, 3 s
+  15200 branches, 3 s
+  15300 branches, 3 s
+  15400 branches, 3 s
+  15500 branches, 3 s
+  15600 branches, 3 s
+  15700 branches, 3 s
+  15800 branches, 3 s
+  15900 branches, 3 s
+  16000 branches, 3 s
+  16100 branches, 3 s
+  16200 branches, 3 s
+  16300 branches, 3 s
+  16400 branches, 3 s
+  16500 branches, 3 s
+  16600 branches, 3 s
+  16700 branches, 3 s
+  16800 branches, 3 s
+  16900 branches, 3 s
+  17000 branches, 3 s
+  17100 branches, 3 s
+  17200 branches, 3 s
+  17300 branches, 3 s
+  17400 branches, 3 s
+  17500 branches, 3 s
+  17600 branches, 3 s
+  17700 branches, 3 s
+  17800 branches, 3 s
+  17900 branches, 3 s
+  18000 branches, 3 s
+  18100 branches, 4 s
+  18200 branches, 4 s
+  18300 branches, 4 s
+  18400 branches, 4 s
+  18500 branches, 4 s
+  18600 branches, 4 s
+  18700 branches, 4 s
+  18800 branches, 4 s
+  18900 branches, 4 s
+  19000 branches, 4 s
+  19100 branches, 4 s
+  19200 branches, 4 s
+  19300 branches, 4 s
+  19400 branches, 4 s
+  19500 branches, 4 s
+  19600 branches, 4 s
+  19700 branches, 4 s
+  19800 branches, 4 s
+  19900 branches, 4 s
+  20000 branches, 4 s
+  20100 branches, 4 s
+  20200 branches, 4 s
+  20300 branches, 4 s
+  20400 branches, 4 s
+  20500 branches, 4 s
+  20600 branches, 4 s
+  20700 branches, 4 s
+  20800 branches, 4 s
+  20900 branches, 4 s
+  21000 branches, 4 s
+  21100 branches, 4 s
+  21200 branches, 4 s
+  21300 branches, 4 s
+  21400 branches, 4 s
+  21500 branches, 4 s
+  21600 branches, 4 s
+  21700 branches, 4 s
+  21800 branches, 4 s
+  21900 branches, 4 s
+  22000 branches, 4 s
+  22100 branches, 4 s
+  22200 branches, 4 s
+  22300 branches, 4 s
+  22400 branches, 4 s
+  22500 branches, 4 s
+  22600 branches, 4 s
+  22700 branches, 4 s
+  22800 branches, 4 s
+  22900 branches, 4 s
+  23000 branches, 4 s
+  23100 branches, 4 s
+  23200 branches, 4 s
+  23300 branches, 5 s
+  23400 branches, 5 s
+  23500 branches, 5 s
+  23600 branches, 5 s
+  23700 branches, 5 s
+  23800 branches, 5 s
+  23900 branches, 5 s
+  24000 branches, 5 s
+  24100 branches, 5 s
+  24200 branches, 5 s
+  24300 branches, 5 s
+  24400 branches, 5 s
+  24500 branches, 5 s
+  24600 branches, 5 s
+  24700 branches, 5 s
+  24800 branches, 5 s
+  24900 branches, 5 s
+  25000 branches, 5 s
+branches run 25060 in 4.9 s; found 0 (distinct S8 0); nodes 25060 1892730 978 0; candidates 29195110 233496 0 0
+ALLDONE
+k 4 e 4: S's radicals cover 81 points, 174 to cover; cosets 2^24, survivors 344436 (0.6 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  S element 8: radical dim 4
+  S element 9: radical dim 0
+  S element 10: radical dim 0
+  S element 11: radical dim 2
+  S element 12: radical dim 0
+  S element 13: radical dim 2
+  S element 14: radical dim 4
+  S element 15: radical dim 0
+  weights: 0:236 6:15320 12:107096 18:154521 24:59654 30:7291 36:295 42:21 48:2
+  cosets covering a point: min 26198 max 37124 mean 33451.0
+first=point: point 79, 26198 cosets cover it; |H| 1; branches 26198
+  100 branches, 0 s
+  200 branches, 0 s
+  300 branches, 0 s
+  400 branches, 0 s
+  500 branches, 0 s
+  600 branches, 0 s
+  700 branches, 0 s
+  800 branches, 0 s
+  900 branches, 0 s
+  1000 branches, 0 s
+  1100 branches, 0 s
+  1200 branches, 0 s
+  1300 branches, 0 s
+  1400 branches, 0 s
+  1500 branches, 0 s
+  1600 branches, 0 s
+  1700 branches, 1 s
+  1800 branches, 1 s
+  1900 branches, 1 s
+  2000 branches, 1 s
+  2100 branches, 1 s
+  2200 branches, 1 s
+  2300 branches, 1 s
+  2400 branches, 1 s
+  2500 branches, 1 s
+  2600 branches, 1 s
+  2700 branches, 1 s
+  2800 branches, 1 s
+  2900 branches, 1 s
+  3000 branches, 1 s
+  3100 branches, 1 s
+  3200 branches, 1 s
+  3300 branches, 1 s
+  3400 branches, 1 s
+  3500 branches, 1 s
+  3600 branches, 1 s
+  3700 branches, 1 s
+  3800 branches, 1 s
+  3900 branches, 1 s
+  4000 branches, 1 s
+  4100 branches, 1 s
+  4200 branches, 1 s
+  4300 branches, 1 s
+  4400 branches, 1 s
+  4500 branches, 1 s
+  4600 branches, 1 s
+  4700 branches, 1 s
+  4800 branches, 1 s
+  4900 branches, 1 s
+  5000 branches, 1 s
+  5100 branches, 1 s
+  5200 branches, 2 s
+  5300 branches, 2 s
+  5400 branches, 2 s
+  5500 branches, 2 s
+  5600 branches, 2 s
+  5700 branches, 2 s
+  5800 branches, 2 s
+  5900 branches, 2 s
+  6000 branches, 2 s
+  6100 branches, 2 s
+  6200 branches, 2 s
+  6300 branches, 2 s
+  6400 branches, 2 s
+  6500 branches, 2 s
+  6600 branches, 2 s
+  6700 branches, 2 s
+  6800 branches, 2 s
+  6900 branches, 2 s
+  7000 branches, 2 s
+  7100 branches, 2 s
+  7200 branches, 2 s
+  7300 branches, 2 s
+  7400 branches, 2 s
+  7500 branches, 2 s
+  7600 branches, 2 s
+  7700 branches, 2 s
+  7800 branches, 2 s
+  7900 branches, 2 s
+  8000 branches, 2 s
+  8100 branches, 2 s
+  8200 branches, 2 s
+  8300 branches, 2 s
+  8400 branches, 2 s
+  8500 branches, 2 s
+  8600 branches, 3 s
+  8700 branches, 3 s
+  8800 branches, 3 s
+  8900 branches, 3 s
+  9000 branches, 3 s
+  9100 branches, 3 s
+  9200 branches, 3 s
+  9300 branches, 3 s
+  9400 branches, 3 s
+  9500 branches, 3 s
+  9600 branches, 3 s
+  9700 branches, 3 s
+  9800 branches, 3 s
+  9900 branches, 3 s
+  10000 branches, 3 s
+  10100 branches, 3 s
+  10200 branches, 3 s
+  10300 branches, 3 s
+  10400 branches, 3 s
+  10500 branches, 3 s
+  10600 branches, 3 s
+  10700 branches, 3 s
+  10800 branches, 3 s
+  10900 branches, 3 s
+  11000 branches, 3 s
+  11100 branches, 3 s
+  11200 branches, 3 s
+  11300 branches, 3 s
+  11400 branches, 3 s
+  11500 branches, 3 s
+  11600 branches, 3 s
+  11700 branches, 3 s
+  11800 branches, 3 s
+  11900 branches, 3 s
+  12000 branches, 4 s
+  12100 branches, 4 s
+  12200 branches, 4 s
+  12300 branches, 4 s
+  12400 branches, 4 s
+  12500 branches, 4 s
+  12600 branches, 4 s
+  12700 branches, 4 s
+  12800 branches, 4 s
+  12900 branches, 4 s
+  13000 branches, 4 s
+  13100 branches, 4 s
+  13200 branches, 4 s
+  13300 branches, 4 s
+  13400 branches, 4 s
+  13500 branches, 4 s
+  13600 branches, 4 s
+  13700 branches, 4 s
+  13800 branches, 4 s
+  13900 branches, 4 s
+  14000 branches, 4 s
+  14100 branches, 4 s
+  14200 branches, 4 s
+  14300 branches, 4 s
+  14400 branches, 4 s
+  14500 branches, 4 s
+  14600 branches, 4 s
+  14700 branches, 4 s
+  14800 branches, 4 s
+  14900 branches, 4 s
+  15000 branches, 4 s
+  15100 branches, 4 s
+  15200 branches, 4 s
+  15300 branches, 4 s
+  15400 branches, 5 s
+  15500 branches, 5 s
+  15600 branches, 5 s
+  15700 branches, 5 s
+  15800 branches, 5 s
+  15900 branches, 5 s
+  16000 branches, 5 s
+  16100 branches, 5 s
+  16200 branches, 5 s
+  16300 branches, 5 s
+  16400 branches, 5 s
+  16500 branches, 5 s
+  16600 branches, 5 s
+  16700 branches, 5 s
+  16800 branches, 5 s
+  16900 branches, 5 s
+  17000 branches, 5 s
+  17100 branches, 5 s
+  17200 branches, 5 s
+  17300 branches, 5 s
+  17400 branches, 5 s
+  17500 branches, 5 s
+  17600 branches, 5 s
+  17700 branches, 5 s
+  17800 branches, 5 s
+  17900 branches, 5 s
+  18000 branches, 5 s
+  18100 branches, 5 s
+  18200 branches, 5 s
+  18300 branches, 5 s
+  18400 branches, 5 s
+  18500 branches, 5 s
+  18600 branches, 5 s
+  18700 branches, 6 s
+  18800 branches, 6 s
+  18900 branches, 6 s
+  19000 branches, 6 s
+  19100 branches, 6 s
+  19200 branches, 6 s
+  19300 branches, 6 s
+  19400 branches, 6 s
+  19500 branches, 6 s
+  19600 branches, 6 s
+  19700 branches, 6 s
+  19800 branches, 6 s
+  19900 branches, 6 s
+  20000 branches, 6 s
+  20100 branches, 6 s
+  20200 branches, 6 s
+  20300 branches, 6 s
+  20400 branches, 6 s
+  20500 branches, 6 s
+  20600 branches, 6 s
+  20700 branches, 6 s
+  20800 branches, 6 s
+  20900 branches, 6 s
+  21000 branches, 6 s
+  21100 branches, 6 s
+  21200 branches, 6 s
+  21300 branches, 6 s
+  21400 branches, 6 s
+  21500 branches, 6 s
+  21600 branches, 6 s
+  21700 branches, 6 s
+  21800 branches, 6 s
+  21900 branches, 6 s
+  22000 branches, 6 s
+  22100 branches, 7 s
+  22200 branches, 7 s
+  22300 branches, 7 s
+  22400 branches, 7 s
+  22500 branches, 7 s
+  22600 branches, 7 s
+  22700 branches, 7 s
+  22800 branches, 7 s
+  22900 branches, 7 s
+  23000 branches, 7 s
+  23100 branches, 7 s
+  23200 branches, 7 s
+  23300 branches, 7 s
+  23400 branches, 7 s
+  23500 branches, 7 s
+  23600 branches, 7 s
+  23700 branches, 7 s
+  23800 branches, 7 s
+  23900 branches, 7 s
+  24000 branches, 7 s
+  24100 branches, 7 s
+  24200 branches, 7 s
+  24300 branches, 7 s
+  24400 branches, 7 s
+  24500 branches, 7 s
+  24600 branches, 7 s
+  24700 branches, 7 s
+  24800 branches, 7 s
+  24900 branches, 7 s
+  25000 branches, 7 s
+  25100 branches, 7 s
+  25200 branches, 7 s
+  25300 branches, 7 s
+  25400 branches, 7 s
+  25500 branches, 8 s
+  25600 branches, 8 s
+  25700 branches, 8 s
+  25800 branches, 8 s
+  25900 branches, 8 s
+  26000 branches, 8 s
+  26100 branches, 8 s
+branches run 26198 in 7.7 s; found 0 (distinct S8 0); nodes 26198 3345164 0 0; candidates 49744012 17756 0 0
+ALLDONE
+k 4 e 4: S's radicals cover 72 points, 183 to cover; cosets 2^24, survivors 513255 (0.7 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  S element 8: radical dim 4
+  S element 9: radical dim 0
+  S element 10: radical dim 0
+  S element 11: radical dim 2
+  S element 12: radical dim 0
+  S element 13: radical dim 2
+  S element 14: radical dim 0
+  S element 15: radical dim 2
+  weights: 3:2608 9:51235 15:193530 21:197714 27:61000 33:6777 39:357 45:25 51:9
+  cosets covering a point: min 43160 max 57037 mean 51420.9
+first=point: point 38, 43160 cosets cover it; |H| 1; branches 43160
+  100 branches, 0 s
+  200 branches, 0 s
+  300 branches, 0 s
+  400 branches, 0 s
+  500 branches, 0 s
+  600 branches, 0 s
+  700 branches, 0 s
+  800 branches, 1 s
+  900 branches, 1 s
+  1000 branches, 1 s
+  1100 branches, 1 s
+  1200 branches, 1 s
+  1300 branches, 1 s
+  1400 branches, 1 s
+  1500 branches, 1 s
+  1600 branches, 1 s
+  1700 branches, 1 s
+  1800 branches, 1 s
+  1900 branches, 1 s
+  2000 branches, 1 s
+  2100 branches, 1 s
+  2200 branches, 1 s
+  2300 branches, 1 s
+  2400 branches, 2 s
+  2500 branches, 2 s
+  2600 branches, 2 s
+  2700 branches, 2 s
+  2800 branches, 2 s
+  2900 branches, 2 s
+  3000 branches, 2 s
+  3100 branches, 2 s
+  3200 branches, 2 s
+  3300 branches, 2 s
+  3400 branches, 2 s
+  3500 branches, 2 s
+  3600 branches, 2 s
+  3700 branches, 2 s
+  3800 branches, 2 s
+  3900 branches, 2 s
+  4000 branches, 2 s
+  4100 branches, 2 s
+  4200 branches, 3 s
+  4300 branches, 3 s
+  4400 branches, 3 s
+  4500 branches, 3 s
+  4600 branches, 3 s
+  4700 branches, 3 s
+  4800 branches, 3 s
+  4900 branches, 3 s
+  5000 branches, 3 s
+  5100 branches, 3 s
+  5200 branches, 3 s
+  5300 branches, 3 s
+  5400 branches, 3 s
+  5500 branches, 3 s
+  5600 branches, 3 s
+  5700 branches, 3 s
+  5800 branches, 3 s
+  5900 branches, 4 s
+  6000 branches, 4 s
+  6100 branches, 4 s
+  6200 branches, 4 s
+  6300 branches, 4 s
+  6400 branches, 4 s
+  6500 branches, 4 s
+  6600 branches, 4 s
+  6700 branches, 4 s
+  6800 branches, 4 s
+  6900 branches, 4 s
+  7000 branches, 4 s
+  7100 branches, 4 s
+  7200 branches, 4 s
+  7300 branches, 4 s
+  7400 branches, 4 s
+  7500 branches, 4 s
+  7600 branches, 4 s
+  7700 branches, 4 s
+  7800 branches, 5 s
+  7900 branches, 5 s
+  8000 branches, 5 s
+  8100 branches, 5 s
+  8200 branches, 5 s
+  8300 branches, 5 s
+  8400 branches, 5 s
+  8500 branches, 5 s
+  8600 branches, 5 s
+  8700 branches, 5 s
+  8800 branches, 5 s
+  8900 branches, 5 s
+  9000 branches, 5 s
+  9100 branches, 5 s
+  9200 branches, 5 s
+  9300 branches, 5 s
+  9400 branches, 5 s
+  9500 branches, 5 s
+  9600 branches, 6 s
+  9700 branches, 6 s
+  9800 branches, 6 s
+  9900 branches, 6 s
+  10000 branches, 6 s
+  10100 branches, 6 s
+  10200 branches, 6 s
+  10300 branches, 6 s
+  10400 branches, 6 s
+  10500 branches, 6 s
+  10600 branches, 6 s
+  10700 branches, 6 s
+  10800 branches, 6 s
+  10900 branches, 6 s
+  11000 branches, 6 s
+  11100 branches, 6 s
+  11200 branches, 6 s
+  11300 branches, 6 s
+  11400 branches, 7 s
+  11500 branches, 7 s
+  11600 branches, 7 s
+  11700 branches, 7 s
+  11800 branches, 7 s
+  11900 branches, 7 s
+  12000 branches, 7 s
+  12100 branches, 7 s
+  12200 branches, 7 s
+  12300 branches, 7 s
+  12400 branches, 7 s
+  12500 branches, 7 s
+  12600 branches, 7 s
+  12700 branches, 7 s
+  12800 branches, 7 s
+  12900 branches, 7 s
+  13000 branches, 7 s
+  13100 branches, 8 s
+  13200 branches, 8 s
+  13300 branches, 8 s
+  13400 branches, 8 s
+  13500 branches, 8 s
+  13600 branches, 8 s
+  13700 branches, 8 s
+  13800 branches, 8 s
+  13900 branches, 8 s
+  14000 branches, 8 s
+  14100 branches, 8 s
+  14200 branches, 8 s
+  14300 branches, 8 s
+  14400 branches, 8 s
+  14500 branches, 8 s
+  14600 branches, 8 s
+  14700 branches, 8 s
+  14800 branches, 8 s
+  14900 branches, 9 s
+  15000 branches, 9 s
+  15100 branches, 9 s
+  15200 branches, 9 s
+  15300 branches, 9 s
+  15400 branches, 9 s
+  15500 branches, 9 s
+  15600 branches, 9 s
+  15700 branches, 9 s
+  15800 branches, 9 s
+  15900 branches, 9 s
+  16000 branches, 9 s
+  16100 branches, 9 s
+  16200 branches, 9 s
+  16300 branches, 9 s
+  16400 branches, 9 s
+  16500 branches, 9 s
+  16600 branches, 10 s
+  16700 branches, 10 s
+  16800 branches, 10 s
+  16900 branches, 10 s
+  17000 branches, 10 s
+  17100 branches, 10 s
+  17200 branches, 10 s
+  17300 branches, 10 s
+  17400 branches, 10 s
+  17500 branches, 10 s
+  17600 branches, 10 s
+  17700 branches, 10 s
+  17800 branches, 10 s
+  17900 branches, 10 s
+  18000 branches, 10 s
+  18100 branches, 10 s
+  18200 branches, 10 s
+  18300 branches, 10 s
+  18400 branches, 11 s
+  18500 branches, 11 s
+  18600 branches, 11 s
+  18700 branches, 11 s
+  18800 branches, 11 s
+  18900 branches, 11 s
+  19000 branches, 11 s
+  19100 branches, 11 s
+  19200 branches, 11 s
+  19300 branches, 11 s
+  19400 branches, 11 s
+  19500 branches, 11 s
+  19600 branches, 11 s
+  19700 branches, 11 s
+  19800 branches, 11 s
+  19900 branches, 11 s
+  20000 branches, 11 s
+  20100 branches, 11 s
+  20200 branches, 12 s
+  20300 branches, 12 s
+  20400 branches, 12 s
+  20500 branches, 12 s
+  20600 branches, 12 s
+  20700 branches, 12 s
+  20800 branches, 12 s
+  20900 branches, 12 s
+  21000 branches, 12 s
+  21100 branches, 12 s
+  21200 branches, 12 s
+  21300 branches, 12 s
+  21400 branches, 12 s
+  21500 branches, 12 s
+  21600 branches, 12 s
+  21700 branches, 12 s
+  21800 branches, 12 s
+  21900 branches, 12 s
+  22000 branches, 13 s
+  22100 branches, 13 s
+  22200 branches, 13 s
+  22300 branches, 13 s
+  22400 branches, 13 s
+  22500 branches, 13 s
+  22600 branches, 13 s
+  22700 branches, 13 s
+  22800 branches, 13 s
+  22900 branches, 13 s
+  23000 branches, 13 s
+  23100 branches, 13 s
+  23200 branches, 13 s
+  23300 branches, 13 s
+  23400 branches, 13 s
+  23500 branches, 13 s
+  23600 branches, 13 s
+  23700 branches, 13 s
+  23800 branches, 14 s
+  23900 branches, 14 s
+  24000 branches, 14 s
+  24100 branches, 14 s
+  24200 branches, 14 s
+  24300 branches, 14 s
+  24400 branches, 14 s
+  24500 branches, 14 s
+  24600 branches, 14 s
+  24700 branches, 14 s
+  24800 branches, 14 s
+  24900 branches, 14 s
+  25000 branches, 14 s
+  25100 branches, 14 s
+  25200 branches, 14 s
+  25300 branches, 14 s
+  25400 branches, 15 s
+  25500 branches, 15 s
+  25600 branches, 15 s
+  25700 branches, 15 s
+  25800 branches, 15 s
+  25900 branches, 15 s
+  26000 branches, 15 s
+  26100 branches, 15 s
+  26200 branches, 15 s
+  26300 branches, 15 s
+  26400 branches, 15 s
+  26500 branches, 15 s
+  26600 branches, 15 s
+  26700 branches, 15 s
+  26800 branches, 15 s
+  26900 branches, 15 s
+  27000 branches, 15 s
+  27100 branches, 16 s
+  27200 branches, 16 s
+  27300 branches, 16 s
+  27400 branches, 16 s
+  27500 branches, 16 s
+  27600 branches, 16 s
+  27700 branches, 16 s
+  27800 branches, 16 s
+  27900 branches, 16 s
+  28000 branches, 16 s
+  28100 branches, 16 s
+  28200 branches, 16 s
+  28300 branches, 16 s
+  28400 branches, 16 s
+  28500 branches, 16 s
+  28600 branches, 16 s
+  28700 branches, 16 s
+  28800 branches, 16 s
+  28900 branches, 17 s
+  29000 branches, 17 s
+  29100 branches, 17 s
+  29200 branches, 17 s
+  29300 branches, 17 s
+  29400 branches, 17 s
+  29500 branches, 17 s
+  29600 branches, 17 s
+  29700 branches, 17 s
+  29800 branches, 17 s
+  29900 branches, 17 s
+  30000 branches, 17 s
+  30100 branches, 17 s
+  30200 branches, 17 s
+  30300 branches, 17 s
+  30400 branches, 17 s
+  30500 branches, 17 s
+  30600 branches, 17 s
+  30700 branches, 18 s
+  30800 branches, 18 s
+  30900 branches, 18 s
+  31000 branches, 18 s
+  31100 branches, 18 s
+  31200 branches, 18 s
+  31300 branches, 18 s
+  31400 branches, 18 s
+  31500 branches, 18 s
+  31600 branches, 18 s
+  31700 branches, 18 s
+  31800 branches, 18 s
+  31900 branches, 18 s
+  32000 branches, 18 s
+  32100 branches, 18 s
+  32200 branches, 18 s
+  32300 branches, 18 s
+  32400 branches, 18 s
+  32500 branches, 19 s
+  32600 branches, 19 s
+  32700 branches, 19 s
+  32800 branches, 19 s
+  32900 branches, 19 s
+  33000 branches, 19 s
+  33100 branches, 19 s
+  33200 branches, 19 s
+  33300 branches, 19 s
+  33400 branches, 19 s
+  33500 branches, 19 s
+  33600 branches, 19 s
+  33700 branches, 19 s
+  33800 branches, 19 s
+  33900 branches, 19 s
+  34000 branches, 19 s
+  34100 branches, 19 s
+  34200 branches, 20 s
+  34300 branches, 20 s
+  34400 branches, 20 s
+  34500 branches, 20 s
+  34600 branches, 20 s
+  34700 branches, 20 s
+  34800 branches, 20 s
+  34900 branches, 20 s
+  35000 branches, 20 s
+  35100 branches, 20 s
+  35200 branches, 20 s
+  35300 branches, 20 s
+  35400 branches, 20 s
+  35500 branches, 20 s
+  35600 branches, 20 s
+  35700 branches, 20 s
+  35800 branches, 20 s
+  35900 branches, 20 s
+  36000 branches, 20 s
+  36100 branches, 21 s
+  36200 branches, 21 s
+  36300 branches, 21 s
+  36400 branches, 21 s
+  36500 branches, 21 s
+  36600 branches, 21 s
+  36700 branches, 21 s
+  36800 branches, 21 s
+  36900 branches, 21 s
+  37000 branches, 21 s
+  37100 branches, 21 s
+  37200 branches, 21 s
+  37300 branches, 21 s
+  37400 branches, 21 s
+  37500 branches, 21 s
+  37600 branches, 21 s
+  37700 branches, 21 s
+  37800 branches, 22 s
+  37900 branches, 22 s
+  38000 branches, 22 s
+  38100 branches, 22 s
+  38200 branches, 22 s
+  38300 branches, 22 s
+  38400 branches, 22 s
+  38500 branches, 22 s
+  38600 branches, 22 s
+  38700 branches, 22 s
+  38800 branches, 22 s
+  38900 branches, 22 s
+  39000 branches, 22 s
+  39100 branches, 22 s
+  39200 branches, 22 s
+  39300 branches, 22 s
+  39400 branches, 22 s
+  39500 branches, 22 s
+  39600 branches, 23 s
+  39700 branches, 23 s
+  39800 branches, 23 s
+  39900 branches, 23 s
+  40000 branches, 23 s
+  40100 branches, 23 s
+  40200 branches, 23 s
+  40300 branches, 23 s
+  40400 branches, 23 s
+  40500 branches, 23 s
+  40600 branches, 23 s
+  40700 branches, 23 s
+  40800 branches, 23 s
+  40900 branches, 23 s
+  41000 branches, 23 s
+  41100 branches, 23 s
+  41200 branches, 23 s
+  41300 branches, 23 s
+  41400 branches, 23 s
+  41500 branches, 24 s
+  41600 branches, 24 s
+  41700 branches, 24 s
+  41800 branches, 24 s
+  41900 branches, 24 s
+  42000 branches, 24 s
+  42100 branches, 24 s
+  42200 branches, 24 s
+  42300 branches, 24 s
+  42400 branches, 24 s
+  42500 branches, 24 s
+  42600 branches, 24 s
+  42700 branches, 24 s
+  42800 branches, 24 s
+  42900 branches, 24 s
+  43000 branches, 24 s
+  43100 branches, 24 s
+branches run 43160 in 24.4 s; found 36 (distinct S8 36); nodes 43160 10408941 5587 36; candidates 149519628 716244 288 0
+ALLDONE
+k 3 e 5: S's radicals cover 48 points, 207 to cover; cosets 2^25, survivors 9498228 (2.5 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  weights: 0:53056 3:452320 6:1539388 9:2694748 12:2639770 15:1485876 18:491342 21:112404 24:25720 27:2640 30:220 33:516 36:222 45:4 48:2
+  cosets covering a point: min 443846 max 508116 mean 486649.7
+planted T: 31 cosets, all survivors
+first=light: 2044764 cosets of weight <= 6, 2044764 orbits (no symmetry); tasks by weight:; orbit sizes: 1:2044764
+
+
+
+
+branches run 1 in 4648.4 s; found 1 (distinct S8 1); nodes 1 104378 124696083 10 1; candidates 2610030 3559696080 26899224 16 0
+planted S8 FOUND
+ALLDONE
+k 3 e 5: S's radicals cover 48 points, 207 to cover; cosets 2^25, survivors 9498228 (6.0 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  weights: 0:53056 3:452320 6:1539388 9:2694748 12:2639770 15:1485876 18:491342 21:112404 24:25720 27:2640 30:220 33:516 36:222 45:4 48:2
+  cosets covering a point: min 443846 max 508116 mean 486649.7
+planted T: 31 cosets, all survivors
+first=point: point 21, 443846 cosets cover it; |H| 1; branches 1
+branches run 1 in 2085.9 s; found 1 (distinct S8 1); nodes 1 68340 43124947 1 1; candidates 1758048 1240377216 3915600 16 0
+planted S8 FOUND
+ALLDONE
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10528928 (6.5 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:65088 3:431040 6:1529760 9:2775600 12:2897160 15:1839072 18:724560 21:188160 24:54840 27:19200 30:2144 33:720 36:1440 45:144
+  cosets covering a point: min 554198 max 558608 mean 556088.0
+planted T: 31 cosets, all survivors
+first=light: 2025888 cosets of weight <= 6, 2025888 orbits (no symmetry); tasks by weight:; orbit sizes: 1:2025888
+branches run 1 in 5034.3 s; found 566 (distinct S8 566); nodes 1 133659 215035360 108851 566; candidates 3261390 6194720844 87193856 9056 0
+planted S8 FOUND
+ALLDONE
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10528928 (3.0 s)
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:65088 3:431040 6:1529760 9:2775600 12:2897160 15:1839072 18:724560 21:188160 24:54840 27:19200 30:2144 33:720 36:1440 45:144
+  cosets covering a point: min 554198 max 558608 mean 556088.0
+planted T: 31 cosets, all survivors
+first=point: point 24, 554198 cosets cover it; |H| 1; branches 1
+branches run 1 in 627.4 s; found 48 (distinct S8 48); nodes 1 74149 33552435 10358 48; candidates 1565912 936968584 4057872 768 0
+planted S8 FOUND
+ALLDONE
+VALDONE
+

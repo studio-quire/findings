@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\k3b_b2.exe real --from 3000 --sample 2 --threads 2 --noearly --out runs\k3b\noearly-3000.txt"
+

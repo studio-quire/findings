@@ -1,0 +1,120 @@
+# Re-run 2026-11-25 for this folder, in a fresh folder holding only runs/check5/configs.txt (= data/configs.txt): fivecheck_configs, the build of src/fivecheck_configs.cpp (61b1348) that wrote data/configs.txt, and fivecheck_classes_b, the build of src/fivecheck_classes.cpp (adbbe14) that regenerated the lists on 2026-11-24.
+$ fivecheck_configs configs-rerun.txt
+|GL4| = 20160
+generated subgroup order 20160
+|X| = 5824  (T with T, T+I invertible)
+r=4: 5 ordered orbits, 3 unordered classes
+  rep T=125a  |Omega|=1680  |Gamma|=288
+  rep T=125b  |Omega|=4032  |Gamma|=120
+  rep T=1269  |Omega|=112  |Gamma|=4320
+  sum 1/|Gamma| = 0.0120370370
+|Omega5| = 9167872
+r=5: 557 ordered orbits, 22 unordered classes
+  rep T=125a T'=239e  |Omega|=302400  |Gamma|=8
+  rep T=125a T'=239f  |Omega|=2419200  |Gamma|=1
+  rep T=125a T'=23ad  |Omega|=100800  |Gamma|=24
+  rep T=125a T'=23af  |Omega|=201600  |Gamma|=12
+  rep T=125a T'=23d7  |Omega|=1209600  |Gamma|=2
+  rep T=125a T'=25ac  |Omega|=403200  |Gamma|=6
+  rep T=125a T'=25bf  |Omega|=806400  |Gamma|=3
+  rep T=125a T'=27c4  |Omega|=403200  |Gamma|=6
+  rep T=125a T'=37fe  |Omega|=134400  |Gamma|=18
+  rep T=125a T'=3c4d  |Omega|=201600  |Gamma|=12
+  rep T=125a T'=5a48  |Omega|=8400  |Gamma|=288
+  rep T=125a T'=5a7b  |Omega|=25200  |Gamma|=96
+  rep T=125b T'=239f  |Omega|=100800  |Gamma|=24
+  rep T=125b T'=23ad  |Omega|=67200  |Gamma|=36
+  rep T=125b T'=23e5  |Omega|=40320  |Gamma|=60
+  rep T=125b T'=25c3  |Omega|=604800  |Gamma|=4
+  rep T=125b T'=25d6  |Omega|=1209600  |Gamma|=2
+  rep T=125b T'=25fe  |Omega|=604800  |Gamma|=4
+  rep T=125b T'=2a76  |Omega|=302400  |Gamma|=8
+  rep T=125b T'=6fd7  |Omega|=20160  |Gamma|=120
+  rep T=1269 T'=23ad  |Omega|=1680  |Gamma|=1440
+  rep T=1269 T'=9648  |Omega|=112  |Gamma|=21600
+by stabiliser order: 1:1 2:2 3:1 4:2 6:2 8:2 12:2 18:1 24:2 36:1 60:1 96:1 120:1 288:1 1440:1 21600:1
+  sum 1/|Gamma| = 3.7896296296
+  Langevin-Hou total/|GL8| = 3.7896064815
+(exit 0)
+  configs-rerun.txt identical to the bundle's data/configs.txt
+$ fivecheck_classes_b gamma 4
+cfg 0 |Gamma| = 288
+cfg 1 |Gamma| = 120
+cfg 2 |Gamma| = 4320
+(exit 0)
+$ fivecheck_classes_b reps 4 0
+cfg 0: |Gamma| 288, tuples 614656, orbits 2517, sum of orbit sizes 614656, Burnside 724896/288 = 2517.000000
+  size 3: 2
+  size 12: 4
+  size 16: 4
+  size 18: 3
+  size 24: 5
+  size 32: 3
+  size 36: 13
+  size 48: 66
+  size 72: 33
+  size 96: 114
+  size 144: 392
+  size 288: 1878
+(exit 0)
+$ fivecheck_classes_b replist 4 0
+2517 reps
+(exit 0)
+  runs/check5/reps_r4_c00.txt identical to the bundle's data/reps_r4_c00.txt
+$ fivecheck_classes_b reps 4 1
+cfg 1: |Gamma| 120, tuples 614656, orbits 5477, sum of orbit sizes 614656, Burnside 657240/120 = 5477.000000
+  size 3: 1
+  size 5: 2
+  size 6: 1
+  size 10: 5
+  size 12: 4
+  size 15: 1
+  size 20: 29
+  size 24: 1
+  size 30: 10
+  size 40: 234
+  size 60: 307
+  size 120: 4882
+(exit 0)
+$ fivecheck_classes_b replist 4 1
+5477 reps
+(exit 0)
+  runs/check5/reps_r4_c01.txt identical to the bundle's data/reps_r4_c01.txt
+$ fivecheck_classes_b reps 4 2
+cfg 2: |Gamma| 4320, tuples 614656, orbits 326, sum of orbit sizes 614656, Burnside 1408320/4320 = 326.000000
+  size 3: 1
+  size 10: 1
+  size 15: 1
+  size 18: 1
+  size 24: 1
+  size 36: 1
+  size 60: 4
+  size 90: 3
+  size 120: 8
+  size 180: 13
+  size 240: 7
+  size 360: 23
+  size 480: 1
+  size 540: 3
+  size 720: 48
+  size 1080: 21
+  size 1440: 40
+  size 2160: 74
+  size 4320: 75
+(exit 0)
+$ fivecheck_classes_b replist 4 2
+326 reps
+(exit 0)
+  runs/check5/reps_r4_c02.txt identical to the bundle's data/reps_r4_c02.txt
+$ fivecheck_classes_b where found_c01_full.txt 1 > found_c01_where.txt
+(2 lines written; exit 0)
+  found_c01_where.txt identical to the bundle's outputs/fivecheck/found_c01_where.txt
+$ fivecheck_classes_b where found_c02_full.txt 2 > found_c02_where.txt
+(177 lines written; exit 0)
+  found_c02_where.txt identical to the bundle's outputs/fivecheck/found_c02_where.txt
+$ fivecheck_classes_b where known4.txt 2 > known_where.txt
+(27 lines written; exit 0)
+  known_where.txt identical to the bundle's outputs/fivecheck/known_where.txt
+$ fivecheck_classes_b where known4.txt 1 > known_where1.txt
+(27 lines written; exit 0)
+  known_where1.txt identical to the bundle's outputs/fivecheck/known_where1.txt

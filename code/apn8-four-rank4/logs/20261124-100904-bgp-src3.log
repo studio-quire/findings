@@ -1,0 +1,12 @@
+
+# command: runs/bin/classify8.exe --min4 0 runs/bgp-scan/cls-src3.txt runs/known/apn_8bit.txt runs/bgp-scan/src3.txt
+25844 functions read, 0 not quadratic APN-shaped
+  ranks 8:170 6:85 4:0 2:0: 18652 functions, 9327 distinct invariants; in{1}:2 in{01}:9325
+  ranks 8:174 6:80 4:1 2:0: 6224 functions, 3112 distinct invariants; in{01}:3112
+  ranks 8:178 6:75 4:2 2:0: 616 functions, 308 distinct invariants; in{01}:308
+  ranks 8:182 6:70 4:3 2:0: 292 functions, 146 distinct invariants; in{01}:146
+  ranks 8:186 6:65 4:4 2:0: 52 functions, 26 distinct invariants; in{01}:26
+  ranks 8:190 6:64 4:0 2:1: 8 functions, 4 distinct invariants; in{01}:4
+  file 0 = runs/known/apn_8bit.txt
+  file 1 = runs/bgp-scan/src3.txt
+

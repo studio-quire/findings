@@ -1,0 +1,61 @@
+# Each binary that ran, against a rebuild of the committed source named, with build.cmd's compiler line
+#   cl /nologo /O2 /openmp /EHsc /std:c++17 /arch:AVX2 <file>.cpp
+# (MSVC 19.44, Visual Studio 2022 Build Tools), from the source's own folder in the working repository: the
+# names MSVC gives lambdas hash the source's path and text, so a build from another folder differs from the
+# run's binary in a few dozen bytes of type names. 2026-11-25.
+
+fivecheck_ctl.exe  sha256 7a066bba6cc6ef81d541f2492e41242dc8310340e47b974a6f7a3125bda6f3d3  (the first search, every list run)
+  rebuilt from src/fivecheck_sieve_bff5505.cpp (bff5505): 8 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+fivecheck_classes.exe  sha256 f98c3250f4ef08cba84563305ee7cf12dad7d85917c888763832a033f2ccde98  (the orbit lists of classes 1 and 0, every where file, class 0's slevel (class 2's list came from an earlier build, not kept))
+  rebuilt from fivecheck_classes.cpp at 3f8c590 (src/fivecheck_classes.cpp, adbbe14, adds 9 lines to k4list) with src/fivecheck_sieve.cpp (a238b03): 8 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+fivecheck_classes_b.exe  sha256 41104793fb65c0da4bcd96937542d246c80a1d9926f5a7e4c71059a688fbfe46  (the same lists and files again (logs/rerun/classes.log))
+  rebuilt from src/fivecheck_classes.cpp (adbbe14) with src/fivecheck_sieve.cpp (a238b03): 8 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+fivecheck_configs.exe  sha256 c2363d9e28d4ad17a317e6fb6675f9b4f15b0c02a23e7a26fbfcbf03ede2ac82  (data/configs.txt)
+  rebuilt from src/fivecheck_configs.cpp (61b1348): 8 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+r4k3_v1.exe  sha256 570b437c702c3ce61611c303b17cfbb29ab665306e0c2019b44fdea1560a14bc  (search A on the dependent orbit, its k = 4 comparisons, the review's sample and the second search)
+  rebuilt from src/r4k3.cpp (a80a1f0) with src/fivecheck_sieve.cpp (a238b03): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_run.exe  sha256 0a23b372f382ac3c497cc85dc56dc6477403bcd1c9c135b8a825c16a29d74973  (search B's run and its five checks of 2026-11-24 08:23)
+  rebuilt from src/k3b/k3b_b.cpp (2418025) with the k3b headers (70a14d7): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_b2.exe  sha256 35082b895229817007ba0ae9572741db62649aedd83fbedfe72807bd34c45040  (search B's --noearly runs on 6, 3000, 3001, 4200, 4201, --ref on 6, control C3 on table 459, the no-reduction control)
+  rebuilt from the same: 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_b.exe  sha256 a4bfc52899272aa266a8acb4a48371470ed323693b867718f4d8624ebd53c7fd  (search B's controls C4 and C3 on table 444 and the cmp2 comparisons (nodes 2000, 2001, 3000, 3001, 4200, 4201))
+  rebuilt from src/k3b/k3b_b_70a14d7.cpp (70a14d7) with the same headers: 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_config.exe  sha256 1dd7f059fca7fb56134e5444489322c6bd6a19a6524d1c097496608f0b056dd9  (outputs/search-b/config.txt)
+  rebuilt from src/k3b/k3b_config.cpp (70a14d7): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_explore.exe  sha256 327855c5bb446a1241b32cc396479fafb0286dd28732dc9abebe197049d0e1ef  (outputs/search-b/explore.txt)
+  rebuilt from src/k3b/k3b_explore.cpp (70a14d7): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_known.exe  sha256 0d7e0ae966077bfc18b78c3318deca5ab1c3b9bb9830b4a78ddccf676ded6ca0  (outputs/search-b/known-rare.txt)
+  rebuilt from src/k3b/k3b_known.cpp (70a14d7): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+k3b_scan.exe  sha256 7d42f7e66237c1a51800dfb44a458f5f99291ceedc8004398429b61210bd33d2  (outputs/search-b/scan-known.txt)
+  rebuilt from src/k3b/k3b_scan.cpp (e348ab5): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+rv_r4.exe  sha256 62546037f2bbf264d2aae69d939eb6ca38c22d0b6a0fffa812b4c8b5691d1096  (the review's orbit lists and canonical forms)
+  rebuilt from review/rv_r4.cpp (e1ce98f): 6 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+classify8.exe  sha256 2c5ee566b28c36b779d663a2e3398b90eae9c65c69a80b5699538cb5f354c7b5  (the outside check)
+  rebuilt from src/classify8.cpp (533d810): 8 bytes differ, all in timestamp fields (COFF header TimeDateStamp; debug directory entry 0 (type 13) TimeDateStamp)
+
+r4k3.exe, which ran the validation job (logs/20261123-215014-k3-validate.log), was built at 21:50:07 from a state of
+r4k3.cpp that was never committed. Its object file (kept) against the objects of a80a1f0's build, function by
+function (dumpbin /disasm, addresses and raw bytes dropped, hashed lambda names normalised):
+  r4k3 (the validation build) against a80a1f0: 2466 / 2479 functions; differing: describe, Search::rec, main; 12 std::vector<Task> members and 28 unwind funclets of main
+  r4k3d (built 49 s later, for the planning run) against a80a1f0: 2479 / 2479 functions; differing: describe
+  r4k3 against r4k3d: 2466 / 2479 functions; differing: Search::rec, main; 12 std::vector<Task> members and 28 unwind funclets of main
+  r4k3_v1 (the run's build) against a80a1f0: 2479 / 2479 functions; differing: none
+So the validation build differs from src/r4k3.cpp in main and Search::rec, where a80a1f0 has the planning options
+(FC_DRY's early return in rec at level 1, sample= and its task list in main), and in describe, which prints the
+problem's numbers before a run. Its four k = 4 comparisons give the same lines as the run's build gives (times aside,
+in another order: outputs/search-a/k4-compare.txt and validate/k4-compare.txt are their non-task lines).
+
+This folder's own build.cmd (its files, with LF line endings, in its layout) against the object files kept from
+the builds that ran (the same dumpbin comparison; k3b_b.exe of 03:54 has no kept object, a later build having
+overwritten it, and fivecheck_classes.exe's is of 3f8c590, nine lines from this folder's source):
+  fivecheck_ctl_.obj, kept from the build that ran: 1108 functions, each identical to those of fivecheck_ctl built here
+  fivecheck_classes_b_.obj, kept from the build that ran: 2505 functions, each identical to those of fivecheck_classes built here
+  fivecheck_configs_.obj, kept from the build that ran: 686 functions, each identical to those of fivecheck_configs built here
+  r4k3_v1_.obj, kept from the build that ran: 2479 functions, each identical to those of r4k3 built here
+  k3b_run_.obj, kept from the build that ran: 2110 functions, each identical to those of k3b_b built here
+  k3b_config_.obj, kept from the build that ran: 1342 functions, each identical to those of k3b_config built here
+  k3b_explore_.obj, kept from the build that ran: 183 functions, each identical to those of k3b_explore built here
+  k3b_known_.obj, kept from the build that ran: 1090 functions, each identical to those of k3b_known built here
+  k3b_scan_.obj, kept from the build that ran: 1174 functions, each identical to those of k3b_scan built here
+  rv_r4_.obj, kept from the build that ran: 862 functions, each identical to those of rv_r4 built here
+  classify8_.obj, kept from the build that ran: 1088 functions, each identical to those of classify8 built here

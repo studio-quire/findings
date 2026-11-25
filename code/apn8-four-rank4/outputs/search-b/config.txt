@@ -1,0 +1,26 @@
+﻿nondegenerate alternating 4x4: 28 (expect 28)
+1. sums of two rank-4 forms with complementary radicals (X,Y), (X,diag), (Y,diag): 2352 checked, 0 not rank 8
+2. triples (a,b,c) in ND4^3: D rank 4 for 336, of which 0 have rad D meeting X, Y or diag; valid 336 (expect 336)
+   ordered pairs (alpha,beta) of ND4 with alpha+beta in ND4: 336 (expect 336)
+|GL(4,2)| = 20160
+3. orbit of triple 0 under diag(g,g): 336, stabiliser 60 (expect 336, 60); Burnside orbits = 20160/20160 = 1.0000
+4. config: A 8400000 B 0002102 C 4c85333 D c887231; ranks 4 4 4 4
+   S element 1: rank 4
+   S element 2: rank 4
+   S element 3: rank 8
+   S element 4: rank 4
+   S element 5: rank 8
+   S element 6: rank 8
+   S element 7: rank 4
+   |Stab(S)| found: 1440 (expect 1440)
+   permutations of (A,B,C,D) realised: 24, each by 60..60 elements (expect 24, 60)
+   closure: 0 products outside (expect 0)
+   Stab(S) orbits on nonzero points: sizes 60 180 15
+5. N in GL(4,2) with N+I invertible: 5824 (expect 5824); by min poly: 0x7:112 0x13:1344 0x15:1680 0x19:1344 0x1f:1344
+   unordered classes (sets of min polys over the 24 orderings): 3 (Kurz Table 9.3, r=4: 3 point sets)
+   class { 0x7 }: 112 of the 5824 N; lines in union 200, planes in union 60; outside points by secant lines through them: 64:15 67:180
+   class { 0x13 0x19 0x1f }: 4032 of the 5824 N; lines in union 200, planes in union 60; outside points by secant lines through them: 66:60 67:135
+   class { 0x15 }: 1680 of the 5824 N; lines in union 200, planes in union 60; outside points by secant lines through them: 64:3 66:48 67:144
+   our radicals: N = a^-1 b has min poly 0x7 (x^2+x+1 = 0x7)
+   valid triples with the same N (ordered radicals fixed): 3 (expect 336/112 = 3)
+ALL CHECKS PASSED (0 failures)

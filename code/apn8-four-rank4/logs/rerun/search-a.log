@@ -1,0 +1,25 @@
+# Re-run 2026-11-25 for this folder, from its own files (python unpack.py DIR, then from DIR): search A's four k = 4 comparisons with fivecheck, as the orbit job ran them (v1, the run's build) and as the validation job did (val, the earlier build).
+$ python src/r4k3_compare.py runs/check5/k3/v1/c1_5203.txt runs/check5/c4c01/l_r4_c01_005203.txt
+1 spans in runs/check5/k3/v1/c1_5203.txt, 1 in the others; common 1, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/v1/c1_0004.txt runs/check5/c4c01/l_r4_c01_000004.txt
+0 spans in runs/check5/k3/v1/c1_0004.txt, 0 in the others; common 0, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/v1/c1_0551.txt runs/check5/c4c01/l_r4_c01_000551.txt
+0 spans in runs/check5/k3/v1/c1_0551.txt, 0 in the others; common 0, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/v1/c2_0230.txt runs/check5/c4c02/l_r4_c02_000230.txt
+36 spans in runs/check5/k3/v1/c2_0230.txt, 36 in the others; common 36, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/val/c1_5203.txt runs/check5/c4c01/l_r4_c01_005203.txt
+1 spans in runs/check5/k3/val/c1_5203.txt, 1 in the others; common 1, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/val/c1_0004.txt runs/check5/c4c01/l_r4_c01_000004.txt
+0 spans in runs/check5/k3/val/c1_0004.txt, 0 in the others; common 0, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/val/c1_0551.txt runs/check5/c4c01/l_r4_c01_000551.txt
+0 spans in runs/check5/k3/val/c1_0551.txt, 0 in the others; common 0, only first 0, only others 0
+(exit 0)
+$ python src/r4k3_compare.py runs/check5/k3/val/c2_0230.txt runs/check5/c4c02/l_r4_c02_000230.txt
+36 spans in runs/check5/k3/val/c2_0230.txt, 36 in the others; common 36, only first 0, only others 0
+(exit 0)

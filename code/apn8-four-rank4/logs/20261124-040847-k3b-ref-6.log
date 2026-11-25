@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\k3b_b2.exe real --from 6 --sample 1 --threads 1 --ref --out runs\k3b\ref-6.txt"
+

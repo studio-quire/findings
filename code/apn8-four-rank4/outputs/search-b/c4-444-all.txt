@@ -1,0 +1,33 @@
+# k3b_b lut runs\a\seeds-known-rare.txt 444 0,1,2,3 slices 1 slice 0 threads 4 uncov 0 sample -1 orbitof 879de5 all 1 keepkey 0 ref 0
+# base dim 4, covered 63, uncovered 192, valid cosets 782956 (0.2s)
+# |Stab(base)| = 36
+# Stab(base) closed under composition: yes
+# group action vs covers: 786 images checked, 0 inconsistent
+# orbits of valid cosets: 23568 (sizes sum 782956 = 782956; orbit-stabiliser/invariance failures 0); by cover size: 0:50 6:427 12:3959 18:9150 24:7439 30:2139 36:338 42:45 48:16 54:4 60:1 (1.6s)
+# level-1 nodes: 12
+R 0 coset 005e4e9 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 10
+SOL 0 005e4e9 0d88fa6 0297ff4 0434d5e | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 1 coset 01a24bb cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 10
+SOL 1 01a24bb 0c6277c 045b8da 006f584 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 2 coset 05f9d4f cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 9
+SOL 2 05f9d4f 0b27bc7 02db852 0056984 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 3 coset 05fd72e cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 13
+SOL 3 05fd72e 0a97d95 02aa9f4 0023243 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 4 coset 0827888 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 10
+SOL 4 0827888 05d6acb 01f8b7c 001ace9 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 5 coset 085e50c cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 9
+SOL 5 085e50c 02f891d 007d6cb 058c584 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 6 coset 0879de5 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 10
+SOL 6 0879de5 06d6ae9 0340243 01a25f4 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 7 coset 0aa257c cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 8
+SOL 7 0aa257c 01b053f 02c99b7 040d011 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 8 coset 0adf2f8 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 10
+SOL 8 0adf2f8 07626da 02f8b3f 01ae0bb | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 9 coset 0b7d7c7 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 9
+SOL 9 0b7d7c7 04626f8 035e5e5 0056ba6 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 10 coset 0da79c7 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 9
+SOL 10 0da79c7 000490c 0478bd6 0308e43 | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+R 11 coset 0f5f3d6 cover 24 orbit 7878 cand1 4198 nodes 1 199 1 1 early 180 0 0 sols 1 ms 11
+SOL 11 0f5f3d6 034c52e 000c76d 0434eda | APN-by-LUT yes (du 2), ranks 8:186 6:65 4:4 2:0 inv D 0:39813 2:19647 4:4815 6:846 8:90 10:9 14:60 W 0:6501 4:12740 8:11277 12:9591 16:8012 20:6069 24:4287 28:3080 32:1760 36:969 40:510 44:257 48:129 52:54 56:19 64:7 68:2 76:3 80:6 88:2 92:1 104:1 112:1 116:2 | known S8 up to Stab(base): YES
+# this run: 12 level-1 nodes; nodes by level 12 2388 12 12; early deaths 2160 0 0; solutions 12; 1.6s
+DONE slice 0 of 1

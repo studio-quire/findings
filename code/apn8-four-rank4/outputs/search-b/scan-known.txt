@@ -1,0 +1,37 @@
+reference invariants (four rank-4): 26
+runs\known\apn_8bit.txt: 12921 tables (0 unparsable), 0 not quadratic; quadratic by number of rank-4 components: 0:9329 1:3112 2:308 3:146 4:26
+  four or more: 26 tables, 26 invariants, dependent 0, not APN 0
+  class x1: seed table 457
+  class x1: seed table 464
+  class x1: seed table 452
+  class x1: seed table 468
+  class x1: seed table 451
+  class x1: seed table 465
+  class x1: seed table 445
+  class x1: seed table 459
+  class x1: seed table 455
+  class x1: seed table 462
+  class x1: seed table 446
+  class x1: seed table 466
+  class x1: seed table 444
+  class x1: seed table 475
+  class x1: seed table 456
+  class x1: seed table 454
+  class x1: seed table 450
+  class x1: seed table 463
+  class x1: seed table 449
+  class x1: seed table 460
+  class x1: seed table 453
+  class x1: seed table 458
+  class x1: seed table 447
+  class x1: seed table 461
+  class x1: seed table 448
+  class x1: seed table 467
+runs\known\blp22_8bit.txt: 6368 tables (0 unparsable), 0 not quadratic; quadratic by number of rank-4 components: 0:5341 1:990 2:37
+  four or more: 0 tables, 0 invariants, dependent 0, not APN 0
+runs\known\yuperrin_qam.txt: 5412 tables (0 unparsable), 0 not quadratic; quadratic by number of rank-4 components: 0:5084 1:324 2:4
+  four or more: 0 tables, 0 invariants, dependent 0, not APN 0
+runs\known\yuwangli_qam.txt: 8180 tables (0 unparsable), 1 not quadratic; quadratic by number of rank-4 components: 0:7680 1:487 2:12
+  four or more: 0 tables, 0 invariants, dependent 0, not APN 0
+runs\known\new_apns.txt: 3775599 tables (0 unparsable), 0 not quadratic; quadratic by number of rank-4 components: 0:3454490 1:313910 2:7136 3:63
+  four or more: 0 tables, 0 invariants, dependent 0, not APN 0

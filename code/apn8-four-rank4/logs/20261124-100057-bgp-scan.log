@@ -1,0 +1,21 @@
+
+# command: runs/bin/classify8.exe --min4 3 runs/bgp-scan/cls-all.txt runs/a/seeds-known-rare.txt runs/bgp-scan/src1.txt runs/bgp-scan/src2.txt runs/bgp-scan/src3.txt runs/bgp-scan/src4.txt runs/bgp-scan/src5.txt runs/bgp-scan/src6.txt runs/bgp-scan/src7.txt
+1048576 read
+2097152 read
+3145728 read
+3812845 functions read, 0 not quadratic APN-shaped
+  ranks 8:170 6:85 4:0 2:0: 3485625 functions
+  ranks 8:174 6:80 4:1 2:0: 318963 functions
+  ranks 8:178 6:75 4:2 2:0: 7842 functions
+  ranks 8:182 6:70 4:3 2:0: 355 functions, 209 distinct invariants; in{03}:146 in{6}:63
+  ranks 8:186 6:65 4:4 2:0: 52 functions, 26 distinct invariants; in{03}:26
+  ranks 8:190 6:64 4:0 2:1: 8 functions, 4 distinct invariants; in{03}:4
+  file 0 = runs/a/seeds-known-rare.txt
+  file 1 = runs/bgp-scan/src1.txt
+  file 2 = runs/bgp-scan/src2.txt
+  file 3 = runs/bgp-scan/src3.txt
+  file 4 = runs/bgp-scan/src4.txt
+  file 5 = runs/bgp-scan/src5.txt
+  file 6 = runs/bgp-scan/src6.txt
+  file 7 = runs/bgp-scan/src7.txt
+

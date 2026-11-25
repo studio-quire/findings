@@ -1,0 +1,19 @@
+﻿covered points: 60
+valid cosets of S: 7381632 of 33554431
+  rank6 0 rank4 0: 69440
+  rank6 0 rank4 1: 5920
+  rank6 0 rank4 2: 72
+  rank6 0 rank4 3: 60
+  rank6 1 rank4 0: 496480
+  rank6 1 rank4 1: 16080
+  rank6 1 rank4 2: 540
+  rank6 2 rank4 0: 1471080
+  rank6 2 rank4 1: 17460
+  rank6 2 rank4 2: 120
+  rank6 3 rank4 0: 2250420
+  rank6 3 rank4 1: 5040
+  rank6 4 rank4 0: 1891080
+  rank6 5 rank4 0: 894000
+  rank6 6 rank4 0: 225480
+  rank6 7 rank4 0: 34340
+  rank6 8 rank4 0: 4020

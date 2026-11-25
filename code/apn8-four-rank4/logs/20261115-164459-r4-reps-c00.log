@@ -1,0 +1,17 @@
+
+# command: cmd /c runs\check5\r4class\reps_c00.cmd
+cfg 0: |Gamma| 288, tuples 614656, orbits 2517, sum of orbit sizes 614656, Burnside 724896/288 = 2517.000000
+  size 3: 2
+  size 12: 4
+  size 16: 4
+  size 18: 3
+  size 24: 5
+  size 32: 3
+  size 36: 13
+  size 48: 66
+  size 72: 33
+  size 96: 114
+  size 144: 392
+  size 288: 1878
+2517 reps
+

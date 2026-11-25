@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\k3b_b2.exe lut runs\a\seeds-known-rare.txt 459 0,1,2 --orbitof 075c0b0 --findknown --threads 2 --out runs\k3b\c3-459-known.txt"
+

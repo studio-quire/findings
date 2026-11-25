@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\k3b_b2.exe real --orbitof 0012478 --all --threads 2 --out runs\k3b\real-all-0012478.txt"
+

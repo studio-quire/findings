@@ -1,0 +1,6 @@
+cfg 0 k 4: sieve 772665 flat 772665 same
+cfg 0 k 4: sieve 796030 flat 796030 same
+cfg 0 k 4: sieve 756006 flat 756006 same
+cfg 0 k 4: sieve 742287 flat 742287 same
+cfg 0 k 4: sieve 763285 flat 763285 same
+cfg 0 k 4: sieve 763280 flat 763280 same

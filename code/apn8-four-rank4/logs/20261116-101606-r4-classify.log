@@ -1,0 +1,44 @@
+
+# command: cmd /c apn\r4_classify.cmd
+326 tuples
+LISTDONE
+CLASS2DONE
+2517 tuples
+tuple 654: k4 f1 474211 nodes 51242 10292760 421 0 found 0 APN 0, 1503.6 s
+tuple 657: k4 f1 480384 nodes 51105 10128560 450 0 found 0 APN 0, 1583.2 s
+tuple 661: k5 f1 0 nodes 0 0 0 0 found 0 APN 0, 0.0 s
+tuple 658: k4 f1 478517 nodes 51072 10212156 518 0 found 0 APN 0, 1586.0 s
+tuple 659: k4 f1 536981 nodes 134865 14881051 1065 0 found 0 APN 0, 1865.8 s
+tuple 664: k5 f1 0 nodes 0 0 0 0 found 0 APN 0, 0.0 s
+tuple 650: k4 f1 538343 nodes 134915 14931484 1081 0 found 0 APN 0, 1896.6 s
+tuple 639: k4 f1 535832 nodes 135278 15057495 1160 0 found 0 APN 0, 1914.4 s
+tuple 649: k4 f1 541005 nodes 133962 14637797 1138 0 found 0 APN 0, 1921.0 s
+tuple 651: k4 f1 602082 nodes 49553 10928682 2828 0 found 0 APN 0, 1953.1 s
+tuple 641: k4 f1 616854 nodes 49677 10823195 3021 0 found 0 APN 0, 2006.3 s
+tuple 655: k4 f1 530044 nodes 135425 15060689 1128 0 found 0 APN 0, 2608.4 s
+tuple 644: k4 f1 535733 nodes 135216 14996886 1163 0 found 0 APN 0, 2682.0 s
+tuple 660: k4 f1 475801 nodes 51053 10226364 479 0 found 0 APN 0, 1181.1 s
+tuple 662: k4 f1 471024 nodes 50601 10047061 391 0 found 0 APN 0, 1145.7 s
+tuple 666: k4 f1 477543 nodes 51383 10340388 389 0 found 0 APN 0, 890.0 s
+tuple 638: k4 f1 550059 nodes 134207 14744712 1187 0 found 0 APN 0, 2819.7 s
+tuple 676: k5 f1 0 nodes 0 0 0 0 found 0 APN 0, 0.0 s
+tuple 668: k4 f1 483175 nodes 51342 10285400 510 0 found 0 APN 0, 905.7 s
+tuple 648: k4 f1 612269 nodes 49811 10930794 3125 0 found 0 APN 0, 2834.0 s
+tuple 665: k4 f1 603596 nodes 49530 10880776 2821 0 found 0 APN 0, 1763.3 s
+tuple 667: k4 f1 534618 nodes 134505 14783813 1051 0 found 0 APN 0, 1724.4 s
+tuple 669: k4 f1 535828 nodes 134417 14743215 1051 0 found 0 APN 0, 1786.2 s
+tuple 682: k5 f1 0 nodes 0 0 0 0 found 0 APN 0, 0.0 s
+tuple 683: k5 f1 0 nodes 0 0 0 0 found 0 APN 0, 0.0 s
+tuple 670: k4 f1 604020 nodes 50011 11069957 2812 0 found 0 APN 0, 1869.7 s
+tuple 673: k4 f1 470548 nodes 51501 10404335 408 0 found 0 APN 0, 1699.8 s
+tuple 663: k4 f1 547211 nodes 134578 14838321 1213 0 found 0 APN 0, 2898.7 s
+
+
+tuple 675: k4 f1 539318 nodes 135178 14982536 1140 0 found 0 APN 0, 2333.3 s
+tuple 678: k4 f1 601733 nodes 49428 10794155 2725 0 found 0 APN 0, 2356.1 s
+tuple 671: k4 f1 523246 nodes 135366 15006733 927 0 found 0 APN 0, 3003.8 s
+tuple 626: k4 f1 699451 nodes 139380 16425720 7591 0 found 0 APN 0, 5749.5 s
+tuple 674: k4 f1 533176 nodes 134295 14688834 1050 0 found 0 APN 0, 3130.7 s
+
+
+
