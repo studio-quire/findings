@@ -1,0 +1,1 @@
+{"name": "e1-phi4mini-p0", "model": "microsoft_Phi-4-mini-instruct-Q4_K_M.gguf", "objects_seed": 7, "k": 8, "ns": [2, 4, 8, 16, 32], "reps": 40, "rounds": 30, "H": 5, "prompt": "p0", "temperature": 0.8, "slots": 32, "ctx": 1024, "active": 10}

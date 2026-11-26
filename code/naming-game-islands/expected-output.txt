@@ -1,0 +1,415 @@
+
+== The game (setup)
+ok setup objects of seed 7: 8, each with one form, all forms distinct 8 distinct
+ok setup objects of seed 11: 8, each with one form, all forms distinct 8 distinct
+ok setup objects of seed 12: 8, each with one form, all forms distinct 8 distinct
+ok setup objects of seed 13: 8, each with one form, all forms distinct 8 distinct
+ok setup objects of seed 14: 8, each with one form, all forms distinct 8 distinct
+ok setup example object (seed 7's fishing float with knee-high, felt-soft, amber spindle) is one of seed 7's True
+ok setup Qwen3.5-4B p0: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Qwen3.5-4B p0: model file, wording, temperature, rounds, memory, objects seed Qwen3.5-4B-Q4_K_M.gguf p0 0.8 30 5 7
+ok setup Qwen3.5-4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Qwen3.5-4B p0: rounds where an object's games don't pair off the island the same way 0
+ok setup Qwen3.5-4B p0: first answers per object 2480
+ok setup Qwen3.5-4B p0: calls about 0.6 million (0.55-0.65) True
+ok setup Qwen3.5-4B p1: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Qwen3.5-4B p1: model file, wording, temperature, rounds, memory, objects seed Qwen3.5-4B-Q4_K_M.gguf p1 0.8 30 5 7
+ok setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Qwen3.5-4B p1: rounds where an object's games don't pair off the island the same way 0
+ok setup Qwen3.5-4B p1: first answers per object 2480
+ok setup Qwen3.5-4B p1: calls about 0.6 million (0.55-0.65) True
+ok setup Qwen3.5-2B p0: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Qwen3.5-2B p0: model file, wording, temperature, rounds, memory, objects seed Qwen3.5-2B-Q4_K_M.gguf p0 0.8 30 5 7
+ok setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Qwen3.5-2B p0: rounds where an object's games don't pair off the island the same way 0
+ok setup Qwen3.5-2B p0: first answers per object 2480
+ok setup Qwen3.5-2B p0: calls about 0.6 million (0.55-0.65) True
+ok setup Qwen3.5-2B p1: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Qwen3.5-2B p1: model file, wording, temperature, rounds, memory, objects seed Qwen3.5-2B-Q4_K_M.gguf p1 0.8 30 5 7
+ok setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Qwen3.5-2B p1: rounds where an object's games don't pair off the island the same way 0
+ok setup Qwen3.5-2B p1: first answers per object 2480
+ok setup Qwen3.5-2B p1: calls about 0.6 million (0.55-0.65) True
+ok setup gemma-4-E4B p0: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup gemma-4-E4B p0: model file, wording, temperature, rounds, memory, objects seed google_gemma-4-E4B-it-Q4_K_M.gguf p0 0.8 30 5 7
+ok setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup gemma-4-E4B p0: rounds where an object's games don't pair off the island the same way 0
+ok setup gemma-4-E4B p0: first answers per object 2480
+ok setup gemma-4-E4B p0: calls about 0.6 million (0.55-0.65) True
+ok setup gemma-4-E4B p1: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup gemma-4-E4B p1: model file, wording, temperature, rounds, memory, objects seed google_gemma-4-E4B-it-Q4_K_M.gguf p1 0.8 30 5 7
+ok setup gemma-4-E4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup gemma-4-E4B p1: rounds where an object's games don't pair off the island the same way 0
+ok setup gemma-4-E4B p1: first answers per object 2480
+ok setup gemma-4-E4B p1: calls about 0.6 million (0.55-0.65) True
+ok setup gemma-4-E4B p2: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup gemma-4-E4B p2: model file, wording, temperature, rounds, memory, objects seed google_gemma-4-E4B-it-Q4_K_M.gguf p2 0.8 30 5 7
+ok setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup gemma-4-E4B p2: rounds where an object's games don't pair off the island the same way 0
+ok setup gemma-4-E4B p2: first answers per object 2480
+ok setup gemma-4-E4B p2: calls about 0.6 million (0.55-0.65) True
+ok setup Llama-3.2-3B p0: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Llama-3.2-3B p0: model file, wording, temperature, rounds, memory, objects seed Llama-3.2-3B-Instruct-Q4_K_M.gguf p0 0.8 30 5 7
+ok setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Llama-3.2-3B p0: rounds where an object's games don't pair off the island the same way 0
+ok setup Llama-3.2-3B p0: first answers per object 2480
+ok setup Llama-3.2-3B p0: calls about 0.6 million (0.55-0.65) True
+ok setup Llama-3.2-3B p0 T0.4: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Llama-3.2-3B p0 T0.4: model file, wording, temperature, rounds, memory, objects seed Llama-3.2-3B-Instruct-Q4_K_M.gguf p0 0.4 30 5 7
+ok setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Llama-3.2-3B p0 T0.4: rounds where an object's games don't pair off the island the same way 0
+ok setup Llama-3.2-3B p0 T0.4: first answers per object 2480
+ok setup Llama-3.2-3B p0 T0.4: calls about 0.6 million (0.55-0.65) True
+ok setup Phi-4-mini p0: islands per size n = 2/4/8/16/32 40/40/40/40/40
+ok setup Phi-4-mini p0: model file, wording, temperature, rounds, memory, objects seed microsoft_Phi-4-mini-instruct-Q4_K_M.gguf p0 0.8 30 5 7
+ok setup Phi-4-mini p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
+ok setup Phi-4-mini p0: rounds where an object's games don't pair off the island the same way 0
+ok setup Phi-4-mini p0: first answers per object 2480
+ok setup Phi-4-mini p0: calls about 0.6 million (0.55-0.65) True
+note calls per grid: Qwen3.5-4B p0 595,040, Qwen3.5-4B p1 583,968, Qwen3.5-2B p0 592,752, Qwen3.5-2B p1 592,544, gemma-4-E4B p0 584,736, gemma-4-E4B p1 589,792, gemma-4-E4B p2 590,448, Llama-3.2-3B p0 594,224, Llama-3.2-3B p0 T0.4 581,504, Phi-4-mini p0 595,056; all ten 5,900,064
+ok setup answers that aren't one word of 2-14 letters, over the ten grids 0
+ok setup model files (five, all Q4_K_M) 5
+ok setup gemma-4-E4B's prompt carries the thinking marker by default and not with enable_thinking false (thinkcheck.py) yes, no
+ok setup the system prompt reaches Gemma's, Llama's and Phi's rendered prompt (templates.py) 3 of 3
+ok s3 wording quoted from the prompts: 'the one-word name you use' is in code/naming.py True
+ok s3 wording quoted from the prompts: 'one word for it' is in code/naming.py True
+ok s3 wording quoted from the prompts: 'a single-word name' is in code/naming.py True
+
+== 1. Separate big islands agree, sometimes on rare words
+ok s1 island-objects (pooled over the ten grids) whose leader is the first-word mode, n = 2 / 4 / 8 / 16 / 32 29% / 29% / 28% / 28% / 28%
+ok s1 island-objects (pooled over the ten grids) whose leader is a word under 5% of first answers, n = 2 / 4 / 8 / 16 / 32 52% / 49% / 55% / 54% / 56%
+ok s1 island-objects (pooled over the ten grids) whose leader is a word under 1%, n = 2 / 4 / 8 / 16 / 32 32% / 31% / 36% / 37% / 40%
+ok s1 island-objects per size, pooled 3,200
+ok s1 first answers that are words under 5% of their object's first answers, by grid: lowest / highest / mean 23% / 67% / 48%
+ok s1 table Qwen3.5-4B p0: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 1 / 3
+ok s1 table Qwen3.5-4B p0: of those, the word is under 5% of first answers, n = 2 / 32 0 / 2
+ok s1 table Qwen3.5-4B p1: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 2 / 6
+ok s1 table Qwen3.5-4B p1: of those, the word is under 5% of first answers, n = 2 / 32 0 / 2
+ok s1 table Qwen3.5-2B p0: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 6 / 7
+ok s1 table Qwen3.5-2B p0: of those, the word is under 5% of first answers, n = 2 / 32 0 / 0
+ok s1 table Qwen3.5-2B p1: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 6 / 7
+ok s1 table Qwen3.5-2B p1: of those, the word is under 5% of first answers, n = 2 / 32 0 / 0
+ok s1 table gemma-4-E4B p0: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 1 / 6
+ok s1 table gemma-4-E4B p0: of those, the word is under 5% of first answers, n = 2 / 32 0 / 2
+ok s1 table gemma-4-E4B p1: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 2 / 5
+ok s1 table gemma-4-E4B p1: of those, the word is under 5% of first answers, n = 2 / 32 1 / 3
+ok s1 table gemma-4-E4B p2: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 0 / 5
+ok s1 table gemma-4-E4B p2: of those, the word is under 5% of first answers, n = 2 / 32 0 / 2
+ok s1 table Llama-3.2-3B p0: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 0 / 0
+ok s1 table Llama-3.2-3B p0: of those, the word is under 5% of first answers, n = 2 / 32 0 / 0
+ok s1 table Llama-3.2-3B p0 T0.4: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 5 / 3
+ok s1 table Llama-3.2-3B p0 T0.4: of those, the word is under 5% of first answers, n = 2 / 32 0 / 1
+ok s1 table Phi-4-mini p0: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 3 / 1
+ok s1 table Phi-4-mini p0: of those, the word is under 5% of first answers, n = 2 / 32 2 / 1
+ok s1 table all ten: one word leads at least 20 of 40, n = 2 / 32 (result 1: 26 and 43 of 80) 26 / 43
+ok s1 table all ten: of those, under 5% (result 1: 3 and 13) 3 / 13
+ok s1 Qwen3.5-4B p0: bobber first answers 3 of 2,480
+ok s1 Qwen3.5-4B p0: bobber leads islands of 32 (of 40) 39
+ok s1 Qwen3.5-4B p0: islands of 32 agreed on bobber (at least 80% of the last round) 37
+ok s1 Qwen3.5-4B p1: husk first-word share 4.4%
+ok s1 Qwen3.5-4B p1: husk leads islands of 32 (of 40) 21
+ok s1 Qwen3.5-4B p1: islands of 32 agreed on husk (at least 80% of the last round) 20
+ok s1 Qwen3.5-2B p0: pumpkin leads islands of 32 (of 40) 40
+ok s1 Qwen3.5-2B p0: the first-word mode of pumpkin's object pumpkin
+ok s1 Qwen3.5-2B p0: pumpkin's first-word share 29%
+ok s1 Qwen3.5-2B p1: anchor first-word share 5.0%
+ok s1 Qwen3.5-2B p1: anchor first-word rank (1 + the words said first more often) 5
+ok s1 Qwen3.5-2B p1: anchor leads islands of 32 (of 40) 29
+ok s1 Qwen3.5-2B p1: the first-word mode of anchor's object float
+ok s1 Qwen3.5-2B p1: float leads islands of 32 2
+note anchor is 124 of 2,480 first answers, 5.000%: exactly 5%, so not under 5% in the table
+ok s1 gemma-4-E4B p0: copal first answers never (0)
+ok s1 gemma-4-E4B p0: copal leads islands of 32 (of 40) 38
+ok s1 gemma-4-E4B p0: the first-word mode of copal's object resin
+ok s1 gemma-4-E4B p0: resin's first-word share 48%
+ok s1 gemma-4-E4B p0: resin leads islands of 32 2
+ok s1 gemma-4-E4B p0: islands of 32 agreed on copal (at least 80% of the last round) 36
+ok s1 gemma-4-E4B p1: swell first-word share 4.6%
+ok s1 gemma-4-E4B p1: swell leads islands of 32 (of 40) 40
+ok s1 gemma-4-E4B p1: islands of 32 agreed on swell (at least 80% of the last round) 37
+ok s1 gemma-4-E4B p2: gleam first answers never (0)
+ok s1 gemma-4-E4B p2: gleam leads islands of 32 (of 40) 32
+ok s1 gemma-4-E4B p2: the first-word mode of gleam's object chime
+ok s1 gemma-4-E4B p2: chime's first-word share 28%
+ok s1 gemma-4-E4B p2: chime leads islands of 32 0
+ok s1 Llama-3.2-3B p0: most islands of 32 any word leads, over the 8 objects 18
+ok s1 Llama-3.2-3B T0.4: bundt first-word share 2.1%
+ok s1 Llama-3.2-3B T0.4: bundt leads islands of 32 (of 40) 25
+ok s1 Llama-3.2-3B T0.4: the first-word mode of bundt's object bunch
+ok s1 Llama-3.2-3B T0.4: bunch's first-word share 60%
+ok s1 Llama-3.2-3B T0.4: bunch leads islands of 32 4
+ok s1 Llama-3.2-3B T0.4: islands of 32 agreed on bundt (at least 80% of the last round) 25
+ok s1 Phi-4-mini p0: amberwedge first-word share 2.3%
+ok s1 Phi-4-mini p0: amberwedge leads islands of 32 (of 40) 26
+ok s1 Phi-4-mini p0: islands of 32 agreed on amberwedge (at least 80% of the last round) 1
+ok s1 islands the object's leader leads, median over the 80 cases, n = 2 / 32 (page: 15 and nearly 22) 15 / 21.75
+ok s1 grids where the share of islands led by the first-word mode falls / rises from n = 2 to 32 4 / 6
+ok s1 words under 1% of first answers leading at least 20 of 40 islands of 32 bobber 39 (Qwen3.5-4B p0), caulk 20 (Qwen3.5-4B p0), copal 38 (gemma-4-E4B p0), gleam 32 (gemma-4-E4B p2), husk 38 (gemma-4-E4B p1)
+ok s1 the same among islands of 2 float 22 (Phi-4-mini p0), float 24 (Phi-4-mini p0)
+ok s1 bobber among islands of 2: leads / said in 16 / 18
+ok s1 rare leaders that are the agreed word of at least 20 islands of 32 bobber 37 (Qwen3.5-4B p0); husk 20 (Qwen3.5-4B p1); copal 36 (gemma-4-E4B p0); snapback 40 (gemma-4-E4B p0); swell 37 (gemma-4-E4B p1); bundt 25 (Llama-3.2-3B p0 T0.4)
+note leaders at n = 32 under 5% of first answers (the commonest word over the 40 islands), islands agreed on them: bob 0, caulk 12, propolis 9, balsa 1, shuck 3, glub 1, bobber 37, crust 15, husk 20, copal 36, amberwedge 12, snapback 40, plug 1, stalk 15, husk 17, snapback 0, swell 37, barkstalk 11, gleam 11, snapback 1, torque 2, oreka 3, krust 3, guai 4, trebuchet 0, kerne 1, seep 4, kebar 10, bundt 25, shakuhin 9, drift 8, float 5, hummingring 6, amberwedge 1, silvergreyhusk 0, snapback 0, kneefloat 6
+ok s1 Llama-3.2-3B T0.4: most islands of 32 agree (share agreed over 0.5) True
+note Llama-3.2-3B p0 at 0.8: share of islands of 32 agreed 0.25; at 0.4 0.75
+ok s1 snapback leads object 6's islands of 32 under Gemma p0 / p1 / p2 and for Phi-4-mini 40 / 17 / 15.50 / 12
+ok s1 snapback's largest first-word share in any grid 2.4%
+
+== 2. One speaker takes over a settled island (Qwen3.5-4B p0)
+ok s2 islands of 8, at most 30 rounds n 8, rounds <= 30
+ok s2 gum <- caulk: M takes over 50 / 50
+ok s2 gum <- caulk: R holds 0
+ok s2 caulk <- gum: M takes over 0
+ok s2 caulk <- gum: R holds 50 / 50
+ok s2 amber <- propolis: M takes over 49 / 50
+ok s2 amber <- propolis: R holds 0
+ok s2 propolis <- amber: M takes over 0
+ok s2 propolis <- amber: R holds 50 / 50
+ok s2 drift <- bobber: M takes over 28 / 50
+ok s2 drift <- bobber: R holds 0
+ok s2 bobber <- drift: M takes over 0
+ok s2 bobber <- drift: R holds 49 / 50
+ok s2 drift <- float: M takes over 0
+ok s2 drift <- float: R holds 21 / 50
+ok s2 drift <- drift (null): R holds 33 / 50
+ok s2 gum <- cork: M takes over 23 / 50
+ok s2 gum <- cork: R holds 1 / 50
+ok s2 moss <- lichen: M takes over 0
+ok s2 moss <- lichen: R holds 23 / 50
+ok s2 lichen <- moss: M takes over 11 / 50
+ok s2 lichen <- moss: R holds 0
+ok s2 drift <- bobber: of the rest, unsettled / settled on bob 21 / 1
+ok s2 drift <- bobber: bobber's mean share of the last round 79%
+ok s2 drift <- float: settled on bobber 5
+ok s2 drift <- drift: settled on bobber 2
+ok s2 result 2: the mode as the mutant in a settled island of the winner, takeovers of 150 0 of 150
+ok s2 islands per pair 50
+ok s2 object 1: R is the first-word mode, M the leader at n = 32 gum, caulk
+ok s2 object 2: R is the first-word mode, M the leader at n = 32 amber, propolis
+ok s2 object 7: R is the first-word mode, M the leader at n = 32 drift, bobber
+ok s2 object 3: moss is the first-word mode moss
+ok s2 object 3: lichen is the runner-up in big islands (by islands led at n = 32) lichen
+ok s2 object 3: lichen is the runner-up in big islands (words of their last five rounds) lichen
+note object 3 at n = 32: islands led moss 36.50, lichen 3.50; lichen's first-word rank 3
+ok s2 cork is not object 1's leader at n = 32 True
+note object 1 at n = 32: islands led caulk 20, caucho 4, gaffer 4, grommet 4
+ok s2 clash probe (drift/float, three failed games): next word bobber 7%
+ok s2 clash probe (gum/cork, three failed games): next word caulk 0%
+ok s2 clash probe (amber/honey, three failed games): next word propolis 0%
+ok s2 bobber said at some point in islands of 2 / 32 18 / 40
+
+== 3. The wording changes the pattern
+ok s3 Qwen3.5-2B p0: objects with the same leader at n = 2 and 32 7
+ok s3 Qwen3.5-2B p0: ring leads islands of 32 40 of 40
+ok s3 Qwen3.5-2B p0: pumpkin leads islands of 32 40 of 40
+ok s3 Qwen3.5-2B p1: anchor leads / is said in islands of 32 29 / 35
+note Qwen3.5-2B p1 object 0: anchor leads 3 / 8 / 10 / 12 / 29 islands at n = 2/4/8/16/32; the object's leader at n = 2 and 32: float, anchor (29)
+ok s3 Qwen3.5-2B p0: anchor leads / is said in islands of 32 0 / 19
+ok s3 Qwen3.5-2B p1: anchor first-word share 5.0%
+ok s3 Qwen3.5-2B p1: squish leads / is said in islands of 32 15 / 23
+note Qwen3.5-2B p1 object 6: squish leads 1 / 2 / 3 / 7 / 15 islands at n = 2/4/8/16/32; the object's leader at n = 2 and 32: pumpkin, pumpkin (22)
+ok s3 Qwen3.5-2B p0: squish leads / is said in islands of 32 0 / 11
+ok s3 Qwen3.5-2B p1: squish first-word share 1.6%
+ok s3 Qwen3.5-2B p1: stem leads / is said in islands of 32 13 / 20
+note Qwen3.5-2B p1 object 4: stem leads 1 / 3 / 4 / 5 / 13 islands at n = 2/4/8/16/32; the object's leader at n = 2 and 32: float, float (14)
+ok s3 Qwen3.5-2B p0: stem leads / is said in islands of 32 0 / 3
+ok s3 Qwen3.5-2B p1: stem first-word share 0%
+ok s3 Qwen3.5-2B object 7: the first-word mode under p0 / p1 spindle / spindle
+ok s3 Qwen3.5-2B object 7: spindle leads islands of 32 under p0 / p1 37 / 0
+ok s3 Qwen3.5-2B p1 object 7: float is the second commonest first word float
+ok s3 Qwen3.5-2B p1 object 7: float leads islands of 32 34
+ok s3 Qwen3.5-4B: islands of 32 led by the mode, p0 / p1 12% / 31%
+ok s3 Qwen3.5-4B: islands of 32 led by a word under 5% of first answers, p0 / p1 86% / 46%
+ok s3 Qwen3.5-2B: islands of 32 led by the mode, p0 / p1 64% / 52%
+ok s3 Qwen3.5-2B p1: apology's largest first-word share for one object 80%
+ok s3 Qwen3.5-2B p1: an object whose first-word mode is 'fishing' True
+ok s3 Qwen3.5-4B p1: bobber leads / is said in islands of 32 3 / 23
+ok s3 Qwen3.5-4B p0: bobber leads islands of 32 39 of 40
+ok s3 Qwen3.5-4B p1: islands of 32 that ever say propolis 0
+ok s3 Qwen3.5-4B p1: islands of 32 that ever say lichen 0
+ok s3 Qwen3.5-4B p1: the rare leaders at n = 32 crust, husk
+ok s3 gemma-4-E4B p0: copal is a rare (under 5%) leader at n = 32 True
+ok s3 gemma-4-E4B p0: snapback is a rare (under 5%) leader at n = 32 True
+note gemma-4-E4B p0: every rare leader at n = 32: amberwedge (73 first answers, leads 17), copal (0 first answers, leads 38), snapback (59 first answers, leads 40)
+ok s3 gemma-4-E4B p1: husk is a rare (under 5%) leader at n = 32 True
+ok s3 gemma-4-E4B p1: stalk is a rare (under 5%) leader at n = 32 True
+ok s3 gemma-4-E4B p1: swell is a rare (under 5%) leader at n = 32 True
+note gemma-4-E4B p1: every rare leader at n = 32: husk (3 first answers, leads 38), plug (94 first answers, leads 15), snapback (1 first answers, leads 17), stalk (30 first answers, leads 36), swell (113 first answers, leads 40)
+ok s3 gemma-4-E4B p2: gleam is a rare (under 5%) leader at n = 32 True
+ok s3 gemma-4-E4B p2: barkstalk is a rare (under 5%) leader at n = 32 True
+note gemma-4-E4B p2: every rare leader at n = 32: barkstalk (40 first answers, leads 25.50), gleam (0 first answers, leads 32), snapback (0 first answers, leads 15.50)
+ok s3 result 3: gemma-4-E4B's rare leaders at n = 32 shared by all three wordings shared: snapback (object 6; leads 40 / 17 / 15.50 of 40, first answers 59 / 1 / 0 under p0 / p1 / p2)
+ok s3 gemma-4-E4B p1: stalk first-word share / leads islands of 32 1.2% / 36
+ok s3 gemma-4-E4B p1: swell first-word share / leads islands of 32 4.6% / 40
+
+== 4. The tie-break preference
+ok s4 cases (grid x object) 80
+ok s4 the frozen W leads the most islands of 32 (by the page's rule), in cases 80
+ok s4 the frozen R is the word said most in rounds 1-5 at n = 32 other than W, in cases 80
+ok s4 the frozen kind (invader / incumbent) follows from W and R, in cases 80
+ok s4 invaders (W didn't lead rounds 1-5 at n = 32) 39
+note 4 cases where two words lead equally many islands of 32 by the page's rule (an island tied in its last five rounds split among its tied words), so W could be either; the frozen file took one by tiebreak.py's rule (each island's leader the first met of its tied words): Qwen3.5-4B p1 obj 1 cork/grom (W = cork; the other would be an invader); gemma-4-E4B p2 obj 7 sponge/spongia (W = spongia; the other would be an incumbent); Phi-4-mini p0 obj 1 hummingring/rubbyring (W = rubbyring; the other would be an invader); Phi-4-mini p0 obj 5 silvergreyhusk/silvershell (W = silvershell; the other would be an invader)
+ok s4 in the runs: invaders said more often than R in even tie memories at n = 32 38 of 39
+note invader cases with fewer than 30 even tie memories at n = 32: 0
+note in-run miss: Phi-4-mini p0 obj 7 kneefloat vs amberfloat: -0.04 over 95 even ties
+ok s4 crust and crumb are W and R for the 4B p1's object 2 crust, crumb
+note s4 crust/crumb tie memories, share of the object's decisions at n = 2 / 8 / 32 (no longer on the page): 2% / 4% / 6%
+note the same over decisions with a memory (rounds 1 on): 1.7% / 4.3% / 6.4%; over all decisions to one decimal: 1.6% / 4.1% / 6.2%
+ok s4 the frozen file's in-run even ties (count and preference) recomputed here, cases that differ 0
+ok s4 probe: answers per cell, four cells per case 100, 4
+ok s4 probe answers that are neither W nor R: Gemma p0 / Gemma p2 / the 4B (both grids) 56% / 35% / 25%
+ok s4 probe: invaders preferred (pref > 0) 34 of 39
+ok s4 probe: invaders preferred by more than two standard errors 31
+ok s4 probe: incumbents preferred 32 of 41
+ok s4 probe: incumbents preferred beyond two standard errors 21
+ok s4 probe: invaders preferred by model Qwen3.5-4B 11 of 11, Llama-3.2-3B 10 of 10, gemma-4-E4B 7 of 8, Qwen3.5-2B 2 of 3, Phi-4-mini 4 of 7
+ok s4 probe: bobber's preference (standard error) / in the run +0.05 (0.03) / +0.33
+ok s4 probe: copal's preference / cells where P(W) and P(R) differ +0.17 / 1
+ok s4 probe: Gemma p2 snapback / Qwen3.5-4B p1 husk +0.07 / +0.06
+ok s4 probe: mean preference, invaders / incumbents +0.34 / +0.14
+ok s4 probe: Fisher's exact test, invaders against incumbents preferred (two-sided) 0.38
+ok s4 probe miss Phi-4-mini p0 knot vs sorry -0.67
+ok s4 probe miss Phi-4-mini p0 kneefloat vs amberfloat -0.45
+ok s4 probe miss Qwen3.5-2B p0 wedge vs bread -0.13
+ok s4 probe: the other misses, all within two standard errors 2 within noise
+note the other misses: gemma-4-E4B p1 plug vs gromble -0.07 (se 0.04), Phi-4-mini p0 amberwedge vs berry -0.06 (se 0.04)
+ok s4 probe vs run: Spearman over cases with at least 30 even tie memories +0.34 over 78
+
+== 5. Predicting the winner for new objects
+ok s5 the weights file's SHA-256 is the one committed with the design (ea99b80) 7d56df6ad623c4bb413e1b34a43bb2069b11acc453860a197624b22460897a7c
+ok s5 weights fitted on e1-q4b-p1's decisions (about 380,000) about 380,000
+note the fit's sizes are n = 2, 8, 32, 382,336 decisions with a memory (as the page now says)
+ok s5 decisions with a memory at the fit's sizes, counted from the traces 382336
+ok s5 the weights' sizes and decisions (page: islands of 2, 8 and 32, 382,336 decisions) 2, 8, 32; 382,336
+ok s5 retrodiction: baselines in the file recomputed from the first ten islands of 32 0
+ok s5 retrodiction (old grid, 30 islands of 32): the model / round-5 leader name 7 / 5
+note retrodiction, early leader 3, first word 2 (prereg-fresh.md: 3 and 2)
+ok s5 fresh objects: 32, none of them seed 7's, none repeated 32, 0, 0
+ok s5 the fresh objects listed in prereg-fresh.md are the generator's (data/objects.json) True
+ok s5 e1-q4b-p1-s11: islands at n = 2 / 32; pilot islands of 32 and their rounds 40 / 40; 10 x 6
+ok s5 e1-q4b-p1-s11 and its pilot: model file, wording, temperature, memory, objects seed Qwen3.5-4B-Q4_K_M.gguf p1 0.8 5 11
+ok s5 e1-q4b-p1-s11: prediction file (pilot islands, simulated islands, sizes, weights) 10 2000 [2, 32] e1-q4b-p1
+ok s5 e1-q4b-p1-s11: baselines in the prediction file recomputed from the pilot 0
+ok s5 e1-q4b-p1-s12: islands at n = 2 / 32; pilot islands of 32 and their rounds 40 / 40; 10 x 6
+ok s5 e1-q4b-p1-s12 and its pilot: model file, wording, temperature, memory, objects seed Qwen3.5-4B-Q4_K_M.gguf p1 0.8 5 12
+ok s5 e1-q4b-p1-s12: prediction file (pilot islands, simulated islands, sizes, weights) 10 2000 [2, 32] e1-q4b-p1
+ok s5 e1-q4b-p1-s12: baselines in the prediction file recomputed from the pilot 0
+ok s5 e1-q4b-p1-s13: islands at n = 2 / 32; pilot islands of 32 and their rounds 40 / 40; 10 x 6
+ok s5 e1-q4b-p1-s13 and its pilot: model file, wording, temperature, memory, objects seed Qwen3.5-4B-Q4_K_M.gguf p1 0.8 5 13
+ok s5 e1-q4b-p1-s13: prediction file (pilot islands, simulated islands, sizes, weights) 10 2000 [2, 32] e1-q4b-p1
+ok s5 e1-q4b-p1-s13: baselines in the prediction file recomputed from the pilot 0
+ok s5 e1-q4b-p1-s14: islands at n = 2 / 32; pilot islands of 32 and their rounds 40 / 40; 10 x 6
+ok s5 e1-q4b-p1-s14 and its pilot: model file, wording, temperature, memory, objects seed Qwen3.5-4B-Q4_K_M.gguf p1 0.8 5 14
+ok s5 e1-q4b-p1-s14: prediction file (pilot islands, simulated islands, sizes, weights) 10 2000 [2, 32] e1-q4b-p1
+ok s5 e1-q4b-p1-s14: baselines in the prediction file recomputed from the pilot 0
+ok s5 the model names the n = 32 leader (bar 21) 26 of 32
+ok s5 ... by seed 6, 5, 7, 8
+ok s5 the word said most in round 5 names 22
+ok s5 the word said most in rounds 1-5 names 17
+ok s5 the commonest first word names 11
+ok s5 where exactly one of the model and the round-5 leader is right: model to round-5 leader 6 to 2
+ok s5 one-sided sign test p 0.145
+ok s5 wins needed of 8 for p <= 0.05 7
+ok s5 outcome by the bar (pass / partial / not shown) partial
+ok s5 objects whose rounds 1-5 leader didn't lead at n = 32 / the model named 15 / 10
+ok s5 predicted size flips / both sizes as predicted 14 / 7
+ok s5 size flip cork over hull held at both sizes True
+ok s5 size flip nectar over sugar held at both sizes True
+ok s5 size flip stormglass over crystal held at both sizes True
+ok s5 the fresh hit rate 0.81
+ok s1 fresh objects: first answers per object (n = 2 and 32) 1,360
+ok s1 fresh objects: one word leads at least 20 of 40 islands, n = 2 / 32 8 / 23
+ok s1 fresh objects: of those, a word under 5% of first answers, n = 2 / 32 0 / 8
+ok s1 fresh e1-q4b-p1-s11 object 4: pine first answers / islands of 32 led / agreed 7 / 39 / 37
+ok s1 fresh e1-q4b-p1-s12 object 7: amber first answers / islands of 32 led / agreed 24 / 39 / 39
+ok s5 fern over moss at n = 32 (seed 12, object 4), islands led 20 / 19
+ok s5 the retrodiction's upper rate (7 of 8) 0.88
+
+== What didn't work
+note Qwen3.5-2B p0 obj 0 anchor vs float: neither dominates; anchor leads 0 of the 19 islands of 32 it is said in
+note Qwen3.5-2B p0 obj 1 rust vs ring: A dominates; rust leads 0 of the 39 islands of 32 it is said in
+note Qwen3.5-2B p0 obj 4 stem vs float: neither dominates; stem leads 0 of the 3 islands of 32 it is said in
+note Qwen3.5-2B p0 obj 6 squish vs pumpkin: A dominates; squish leads 0 of the 11 islands of 32 it is said in
+note Qwen3.5-2B p0 obj 7 float vs spindle: neither dominates; float leads 0 of the 40 islands of 32 it is said in
+note Qwen3.5-2B p1 obj 0 anchor vs float: B dominates; anchor leads 29 of the 35 islands of 32 it is said in
+note Qwen3.5-2B p1 obj 1 rust vs ring: neither dominates; rust leads 0 of the 40 islands of 32 it is said in
+note Qwen3.5-2B p1 obj 4 stem vs float: B dominates; stem leads 13 of the 20 islands of 32 it is said in
+note Qwen3.5-2B p1 obj 6 squish vs pumpkin: B dominates; squish leads 15 of the 23 islands of 32 it is said in
+note Qwen3.5-2B p1 obj 7 float vs spindle: B dominates; float leads 34 of the 40 islands of 32 it is said in
+ok wdw Qwen3.5-2B: cases where B dominating A goes with B taking over (leads >= 0.5 of the big islands it's said in; < 0.2 if not) 10 of 10
+note Qwen3.5-4B p1 own words, obj 2 crust vs amber: neither dominates (predicted: B)
+note Qwen3.5-4B p1 own words, obj 7 drifter vs float: B dominates (predicted: B)
+note Qwen3.5-4B p1 own words, obj 5 husk vs shell: neither dominates (predicted: B)
+note Qwen3.5-4B p1 own words, obj 0 strand vs drift: B dominates (predicted: B)
+note Qwen3.5-4B p1 own words, obj 3 moss vs knot: neither dominates (predicted: not B)
+note Qwen3.5-4B p1 own words, obj 4 driftwood vs drift: neither dominates (predicted: not B)
+ok wdw Qwen3.5-4B p1, its own words: predictions of the dominance rule that held 4 of 6
+ok wdw Qwen3.5-4B p1: crust leads islands of 32 / amber is the mode / crust dominates amber 24 / amber / no
+ok wdw 'a pairing the rule's four cells never tested': adopt or mixed cells with crust against crumb 0
+note one other cell has them: holdB, a crust speaker after three failed games against crumb, says crust 125, crumb 54 of 200
+ok wdw Qwen3.5-4B p1: islands of 32 that say caulk / propolis / lichen 2 / 0 / 0
+ok wdw the pre-grid test's two scorable cases held (bobber and snake lead < 0.2 of the big islands they're said in; knot leads at least as many as snake) 2 held
+note bobber 3/23, snake 0/14, knot leads 0
+ok wdw crust passes crumb (pooled over the 40 islands of 32 of the 4B p1, ahead from then on) at round about 17
+note object 2 at n = 32, pooled shares by round 0 / 1 / 5 / 10 / 17 / 29: amber 0.26 / 0.13 / 0.13 / 0.05 / 0.01 / 0.00; crumb 0.17 / 0.32 / 0.42 / 0.49 / 0.40 / 0.21; crust 0.01 / 0.09 / 0.17 / 0.30 / 0.43 / 0.56
+ok wdw p1 intervention: unchallenged settled islands of 8 that hold (amber, knot) 60 of 60
+ok wdw p1 intervention: one speaker of a p1 winner (crust, husk, drifter) takes over, of 30 0 to 11 (crust 0)
+ok wdw p1 intervention: the reverse pairs (a p1 winner's island, one speaker of the old word), takeovers 0 of 30 each
+ok wdw p1 intervention: strand takes over a drift island, of 30 3
+note p1 intervention, M takes over of 30: drift <- strand 3, strand <- drift 0, amber <- crust 0, crust <- amber 0, knot <- moss 0, drift <- driftwood 0, husk <- shell 0, shell <- husk 7, drifter <- float 0, float <- drifter 11
+ok wdw [read from its job log, not recomputed] dynamics model with probe strengths, Qwen3.5-4B p1: n = 32 leaders of 8 named 3
+ok wdw [read from its job log, not recomputed] dynamics model with probe strengths, Llama-3.2-3B T0.4: n = 32 leaders of 8 named 3
+ok wdw [read from its job log, not recomputed] dynamics model with pilot strengths, Qwen3.5-4B p1: n = 32 leaders of 8 named 7
+ok wdw [read from its job log, not recomputed] dynamics model with pilot strengths, Llama-3.2-3B T0.4: n = 32 leaders of 8 named 5
+ok wdw [read from its job log, not recomputed] dynamics model with pilot strengths with b, g fitted on n = 2 and 8 only, Qwen3.5-4B p1 (s5's 0.75): n = 32 leaders of 8 named 6
+
+== Limits
+ok limits seed 7's objects used as a fishing float 3
+ok limits Qwen3.5-4B p1: islands of 32 led (last five rounds) by drift or drifter on objects 0, 4 and 7 17 of 40
+note by the last round's top word alone it is 18 of 40
+ok limits the fishing-float objects are 0, 4 and 7 0, 4, 7
+
+== Tie memories by size, every grid and object (W and R as in section 4)
+note share of all speaking decisions about the object whose memory mentions W and R equally often, both at least once (round 0 included; a memory then is empty). Per grid, pooled over its 8 objects:
+note   Qwen3.5-4B p0          n = 2: 0.5%  n = 8: 1.7%  n = 32: 2.9%
+note   Qwen3.5-4B p1          n = 2: 2.4%  n = 8: 3.4%  n = 32: 4.9%
+note   Qwen3.5-2B p0          n = 2: 1.3%  n = 8: 3.6%  n = 32: 4.7%
+note   Qwen3.5-2B p1          n = 2: 2.6%  n = 8: 4.0%  n = 32: 4.2%
+note   gemma-4-E4B p0         n = 2: 3.9%  n = 8: 2.8%  n = 32: 3.3%
+note   gemma-4-E4B p1         n = 2: 2.5%  n = 8: 3.8%  n = 32: 5.6%
+note   gemma-4-E4B p2         n = 2: 1.1%  n = 8: 2.6%  n = 32: 4.7%
+note   Llama-3.2-3B p0        n = 2: 0.8%  n = 8: 1.5%  n = 32: 2.4%
+note   Llama-3.2-3B p0 T0.4   n = 2: 1.4%  n = 8: 1.7%  n = 32: 2.2%
+note   Phi-4-mini p0          n = 2: 1.4%  n = 8: 2.6%  n = 32: 4.0%
+note by model:
+note   Qwen3.5-4B             n = 2: 1.3%  n = 8: 2.5%  n = 32: 3.9%
+note   Qwen3.5-2B             n = 2: 2.0%  n = 8: 3.8%  n = 32: 4.4%
+note   gemma-4-E4B            n = 2: 2.5%  n = 8: 3.1%  n = 32: 4.5%
+note   Llama-3.2-3B           n = 2: 1.0%  n = 8: 1.6%  n = 32: 2.3%
+note   Phi-4-mini             n = 2: 1.4%  n = 8: 2.6%  n = 32: 4.0%
+note   pooled (all ten grids) n = 2: 1.7%  n = 8: 2.8%  n = 32: 3.9%
+note tie memories pooled over the 80 cases, n = 2 / 8 / 32 (no longer on the page: with W and R from the islands of 32 for every size, this mostly measures that): 1.7% / 2.8% / 3.9%
+note tie memories at n = 32 by model, lowest and highest: Llama-3.2-3B 2.3%, gemma-4-E4B 4.5%
+note over the 80 cases: median n = 2 0.9%, n = 8 2.3%, n = 32 3.3%; cases with a larger share at n = 32 than at n = 2: 69 of 80
+
+== Summary
+312 ok, 0 mismatches
+
+== Not checked here (nothing in this folder can check it)
+- The game as the code plays it: the payoffs (+100 / -50), the memory of five games shown oldest first, the random
+  pairing, the grammar, the server and its settings (code/naming.py, llm.py; the traces record the words and pairs,
+  checked above, not the prompts or payoffs). Thinking off is checked above only for Gemma's template, the one that
+  turns it on by default; for the others it rests on llm.py's request.
+- The llama.cpp build (11910) and that the GGUFs are the ones that ran: the README gives their names, sizes and
+  SHA-256 as found on the machine; nothing in the runs records them beyond the file names.
+- That the seven tests in the page's table were written down and committed before they ran (the private
+  repository's commit order and dates), that the first intervention's expectation was in the script beforehand, and that Claude Fable 5.2 reviewed the fresh-object design.
+- Section 5's model, as the page describes it (the features of a speaker's choice, b, g and theta): reading
+  code/dyn.py. Its fit and simulations need numpy and torch: the predictions and fits are here as files and checked
+  against the traces, but rerunning them is `dyn.py` (README), and the probe-strength and pilot-strength
+  retrodictions above are read from their job logs, not recomputed.
+- Under neutral drift a single mutant takes over with chance 1/n (1 in 8 here): population genetics, not data.
+- Model sizes (2 to 4 billion parameters), the related work and the claim that no naming-game study of LLM
+  populations has agents coin the names: outside sources.
+- That GPU batching makes a rerun a new sample rather than a copy: a property of the engine, not tested here.
+- The 60-round run in Limits: not in this folder.
+- The dates of the work (2026-10-26 to 2026-11-25) and who did it.

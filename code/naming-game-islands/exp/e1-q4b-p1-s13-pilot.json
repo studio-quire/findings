@@ -1,0 +1,1 @@
+{"name": "e1-q4b-p1-s13-pilot", "model": "Qwen3.5-4B-Q4_K_M.gguf", "objects_seed": 13, "k": 8, "ns": [32], "reps": 10, "rounds": 6, "H": 5, "prompt": "p1", "temperature": 0.8, "slots": 32, "ctx": 1024, "active": 10}

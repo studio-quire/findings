@@ -1,0 +1,311 @@
+{
+ "pilot": "e1-q4b-p1-s11-pilot",
+ "pilot_islands": 10,
+ "weights": "e1-q4b-p1",
+ "ext": true,
+ "reps": 2000,
+ "ns": [
+  2,
+  32
+ ],
+ "rounds": 30,
+ "objects": [
+  {
+   "obj": 0,
+   "predicted": {
+    "2": "bladder",
+    "32": "bladder"
+   },
+   "sim": {
+    "2": {
+     "bladder": 0.389,
+     "pumpkin": 0.1315,
+     "bloat": 0.08,
+     "bloom": 0.053,
+     "puff": 0.022,
+     "swell": 0.0165
+    },
+    "32": {
+     "bladder": 0.753,
+     "bloat": 0.1335,
+     "gorbul": 0.078,
+     "bub": 0.0125,
+     "sakura": 0.012,
+     "bloon": 0.004
+    }
+   },
+   "early_leader": "bladder",
+   "round5_leader": "bladder",
+   "first_word": "bladder",
+   "theta_top": {
+    "gorbul": 1.992,
+    "sakura": 1.42,
+    "bloat": 1.272,
+    "bub": 1.256,
+    "bloon": 1.24,
+    "plump": 1.23,
+    "kappa": 1.194,
+    "bubbl": 1.181
+   }
+  },
+  {
+   "obj": 1,
+   "predicted": {
+    "2": "lumina",
+    "32": "lumina"
+   },
+   "sim": {
+    "2": {
+     "lumina": 0.477,
+     "amber": 0.3725,
+     "ember": 0.0225,
+     "glow": 0.021,
+     "glowroot": 0.0125,
+     "luma": 0.011
+    },
+    "32": {
+     "lumina": 0.852,
+     "amber": 0.148
+    }
+   },
+   "early_leader": "lumina",
+   "round5_leader": "lumina",
+   "first_word": "lumina",
+   "theta_top": {
+    "lumina": 1.528,
+    "amber": 1.371,
+    "velveta": 1.334,
+    "lumivine": 1.332,
+    "lumibark": 1.202,
+    "luminoth": 1.059,
+    "amberth": 1.043,
+    "amberroot": 1.042
+   }
+  },
+  {
+   "obj": 2,
+   "predicted": {
+    "2": "knot",
+    "32": "knot"
+   },
+   "sim": {
+    "2": {
+     "knot": 0.2595,
+     "rain": 0.152,
+     "cloud": 0.126,
+     "shadow": 0.117,
+     "shade": 0.042,
+     "coil": 0.0345
+    },
+    "32": {
+     "knot": 0.6215,
+     "umbra": 0.1465,
+     "cloud": 0.0665,
+     "clou": 0.0595,
+     "shadow": 0.037,
+     "shelter": 0.032
+    }
+   },
+   "early_leader": "knot",
+   "round5_leader": "knot",
+   "first_word": "knot",
+   "theta_top": {
+    "umbra": 1.392,
+    "nido": 1.323,
+    "clou": 1.32,
+    "curl": 1.193,
+    "shelter": 1.177,
+    "knot": 0.999,
+    "soleil": 0.975,
+    "cloud": 0.957
+   }
+  },
+  {
+   "obj": 3,
+   "predicted": {
+    "2": "hull",
+    "32": "cork"
+   },
+   "sim": {
+    "2": {
+     "hull": 0.1455,
+     "kelp": 0.128,
+     "seal": 0.1005,
+     "cork": 0.095,
+     "husk": 0.062,
+     "shuck": 0.0475
+    },
+    "32": {
+     "cork": 0.7375,
+     "hull": 0.125,
+     "caul": 0.042,
+     "sealant": 0.0205,
+     "sponge": 0.0155,
+     "plastron": 0.012
+    }
+   },
+   "early_leader": "kelp",
+   "round5_leader": "cork",
+   "first_word": "husk",
+   "theta_top": {
+    "caul": 1.946,
+    "cork": 1.82,
+    "plugg": 1.596,
+    "plastron": 1.59,
+    "sealant": 1.508,
+    "caulk": 1.494,
+    "leakstop": 1.283,
+    "hollow": 1.274
+   }
+  },
+  {
+   "obj": 4,
+   "predicted": {
+    "2": "pine",
+    "32": "flax"
+   },
+   "sim": {
+    "2": {
+     "pine": 0.155,
+     "fiber": 0.1165,
+     "sack": 0.09,
+     "stuff": 0.061,
+     "pinecone": 0.0525,
+     "pith": 0.037
+    },
+    "32": {
+     "flax": 0.3905,
+     "pine": 0.361,
+     "stuff": 0.0955,
+     "spong": 0.0485,
+     "sack": 0.045,
+     "bast": 0.0205
+    }
+   },
+   "early_leader": "pine",
+   "round5_leader": "pine",
+   "first_word": "knot",
+   "theta_top": {
+    "flax": 1.802,
+    "bast": 1.107,
+    "spong": 1.089,
+    "stuff": 1.064,
+    "pine": 1.041,
+    "mylath": 1.0,
+    "nayl": 0.993,
+    "hushtree": 0.909
+   }
+  },
+  {
+   "obj": 5,
+   "predicted": {
+    "2": "rattle",
+    "32": "spong"
+   },
+   "sim": {
+    "2": {
+     "rattle": 0.21,
+     "spong": 0.156,
+     "sponge": 0.09,
+     "crackle": 0.0595,
+     "gum": 0.0365,
+     "gourd": 0.035
+    },
+    "32": {
+     "spong": 0.7545,
+     "rattle": 0.1105,
+     "brum": 0.098,
+     "sponge": 0.0145,
+     "bub": 0.0065,
+     "bone": 0.0055
+    }
+   },
+   "early_leader": "rattle",
+   "round5_leader": "rattle",
+   "first_word": "rattle",
+   "theta_top": {
+    "brum": 2.288,
+    "spong": 1.396,
+    "bone": 1.298,
+    "fung": 1.212,
+    "pouf": 1.126,
+    "bub": 0.998,
+    "rattler": 0.973,
+    "bowl": 0.972
+   }
+  },
+  {
+   "obj": 6,
+   "predicted": {
+    "2": "buoy",
+    "32": "buoy"
+   },
+   "sim": {
+    "2": {
+     "buoy": 0.4045,
+     "float": 0.372,
+     "drift": 0.0665,
+     "bobber": 0.0355,
+     "bob": 0.0185,
+     "drifter": 0.011
+    },
+    "32": {
+     "buoy": 0.9845,
+     "float": 0.0135,
+     "bobber": 0.002
+    }
+   },
+   "early_leader": "float",
+   "round5_leader": "buoy",
+   "first_word": "buoy",
+   "theta_top": {
+    "buoy": 1.883,
+    "bobber": 1.825,
+    "bob": 1.573,
+    "flob": 1.124,
+    "float": 1.049,
+    "drifter": 1.022,
+    "bong": 0.971,
+    "goggle": 0.923
+   }
+  },
+  {
+   "obj": 7,
+   "predicted": {
+    "2": "shaker",
+    "32": "shaker"
+   },
+   "sim": {
+    "2": {
+     "shaker": 0.1145,
+     "rattle": 0.0995,
+     "pocket": 0.0735,
+     "rumble": 0.055,
+     "sac": 0.042,
+     "charm": 0.04
+    },
+    "32": {
+     "shaker": 0.152,
+     "kib": 0.1465,
+     "korl": 0.0795,
+     "kibbi": 0.0785,
+     "pocket": 0.072,
+     "karma": 0.056
+    }
+   },
+   "early_leader": "rattle",
+   "round5_leader": "shaker",
+   "first_word": "rattle",
+   "theta_top": {
+    "korl": 2.516,
+    "kibbi": 2.059,
+    "kib": 1.899,
+    "kibit": 1.476,
+    "kith": 1.416,
+    "kaleido": 1.389,
+    "kus": 1.382,
+    "chamber": 1.375
+   }
+  }
+ ]
+}

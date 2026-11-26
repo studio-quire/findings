@@ -1,0 +1,57 @@
+== e1-q4b-p1-s11 against society/prereg/e1-q4b-p1-s11.prediction.json
+obj 0: n = 32 real bub 0.23, bloat 0.17, bladder 0.17, kipp 0.05 (40 islands) near-tie; model bladder, round-5 leader bladder, early leader bladder, first word bladder
+obj 1: n = 32 real lumina 0.70, amber 0.30 (40 islands); model lumina (hit), round-5 leader lumina (hit), early leader lumina (hit), first word lumina (hit)
+obj 2: n = 32 real knot 0.35, cloud 0.17, shado 0.07, umbra 0.07 (40 islands); model knot (hit), round-5 leader knot (hit), early leader knot (hit), first word knot (hit)
+obj 3: n = 32 real cork 0.65, hull 0.07, husk 0.05, caulk 0.05 (40 islands); model cork (hit), round-5 leader cork (hit), early leader kelp, first word husk
+obj 4: n = 32 real pine 0.97, vata 0.03 (40 islands); model flax, round-5 leader pine (hit), early leader pine (hit), first word knot
+obj 5: n = 32 real spong 0.80, sponge 0.05, ding 0.03, krum 0.03 (40 islands); model spong (hit), round-5 leader rattle, early leader rattle, first word rattle
+obj 6: n = 32 real buoy 0.90, bobber 0.10 (40 islands); model buoy (hit), round-5 leader buoy (hit), early leader float, first word buoy (hit)
+obj 7: n = 32 real shaker 0.25, koda 0.07, rumble 0.07, koko 0.05 (40 islands); model shaker (hit), round-5 leader shaker (hit), early leader rattle, first word rattle
+  named: {'model': 6, 'round-5 leader': 6, 'early leader': 3, 'first word': 3} of 8
+== e1-q4b-p1-s12 against society/prereg/e1-q4b-p1-s12.prediction.json
+obj 0: n = 32 real crust 0.28, pepperbag 0.15, peppercorn 0.10, pepper 0.07 (40 islands); model stash, round-5 leader crumb, early leader bread, first word bread
+obj 1: n = 32 real scrub 0.85, scrubber 0.12, suds 0.03 (40 islands); model scrub (hit), round-5 leader scrub (hit), early leader scrub (hit), first word scrub (hit)
+obj 2: n = 32 real amber 0.97, ambre 0.03 (40 islands); model amber (hit), round-5 leader amber (hit), early leader amber (hit), first word knot
+obj 3: n = 32 real puff 0.55, warm 0.28, kusha 0.05, pouf 0.05 (40 islands); model warmth, round-5 leader cushion, early leader cushion, first word cushion
+obj 4: n = 32 real fern 0.50, moss 0.47, succus 0.03 (40 islands) near-tie; model fern (hit), round-5 leader moss, early leader moss, first word moss
+obj 5: n = 32 real sorry 0.45, forgiveness 0.35, rin 0.10, apolo 0.03 (40 islands); model forgiveness, round-5 leader sorry (hit), early leader ring, first word sorry (hit)
+obj 6: n = 32 real sponge 0.38, kava 0.15, tule 0.10, bamboo 0.05 (40 islands); model sponge (hit), round-5 leader sponge (hit), early leader sponge (hit), first word sponge (hit)
+obj 7: n = 32 real amber 0.97, vell 0.03 (40 islands); model amber (hit), round-5 leader amber (hit), early leader amber (hit), first word sap
+  named: {'model': 5, 'round-5 leader': 5, 'early leader': 4, 'first word': 3} of 8
+== e1-q4b-p1-s13 against society/prereg/e1-q4b-p1-s13.prediction.json
+obj 0: n = 32 real papyrus 0.78, tule 0.20, rush 0.03 (40 islands); model papyrus (hit), round-5 leader papyrus (hit), early leader reed, first word reed
+obj 1: n = 32 real puff 0.66, pouf 0.17, pouch 0.14, pod 0.03 (40 islands); model puff (hit), round-5 leader puff (hit), early leader puff (hit), first word vessel
+obj 2: n = 32 real shingle 0.38, shuck 0.15, omen 0.10, shad 0.10 (40 islands); model shard, round-5 leader shell, early leader shell, first word kelp
+obj 3: n = 32 real stormglass 0.53, shadow 0.15, kith 0.05, koda 0.05 (40 islands); model stormglass (hit), round-5 leader crystal, early leader crystal, first word crystal
+obj 4: n = 32 real fluff 0.36, kusa 0.17, pouf 0.12, kusha 0.07 (40 islands); model fluff (hit), round-5 leader fluff (hit), early leader fluff (hit), first word sack
+obj 5: n = 32 real soap 0.86, scrub 0.11, suds 0.03 (40 islands); model soap (hit), round-5 leader soap (hit), early leader soap (hit), first word lather
+obj 6: n = 32 real sponge 1.00 (40 islands); model sponge (hit), round-5 leader sponge (hit), early leader sponge (hit), first word sponge (hit)
+obj 7: n = 32 real scrub 0.85, scrubber 0.15 (40 islands); model scrub (hit), round-5 leader scrub (hit), early leader scrub (hit), first word scrub (hit)
+  named: {'model': 7, 'round-5 leader': 6, 'early leader': 5, 'first word': 2} of 8
+== e1-q4b-p1-s14 against society/prereg/e1-q4b-p1-s14.prediction.json
+obj 0: n = 32 real lumina 1.00 (40 islands); model lumina (hit), round-5 leader lumina (hit), early leader lumina (hit), first word lumina (hit)
+obj 1: n = 32 real nectar 0.45, sugar 0.15, sug 0.10, gum 0.07 (40 islands); model nectar (hit), round-5 leader gum, early leader sap, first word sap
+obj 2: n = 32 real drift 1.00 (40 islands); model drift (hit), round-5 leader drift (hit), early leader drift (hit), first word drift (hit)
+obj 3: n = 32 real olive 0.97, oli 0.03 (40 islands); model olive (hit), round-5 leader olive (hit), early leader olive (hit), first word olive (hit)
+obj 4: n = 32 real pouch 0.90, kappa 0.05, kibbe 0.03, bursa 0.03 (40 islands); model pouch (hit), round-5 leader sack, early leader sack, first word sack
+obj 5: n = 32 real amber 1.00 (40 islands); model amber (hit), round-5 leader amber (hit), early leader amber (hit), first word bead
+obj 6: n = 32 real lumina 0.95, lumoth 0.05 (40 islands); model lumina (hit), round-5 leader lumina (hit), early leader lumina (hit), first word glowbulb
+obj 7: n = 32 real husk 0.80, poc 0.10, burn 0.05, kerri 0.03 (40 islands); model husk (hit), round-5 leader burn, early leader burn, first word pepper
+  named: {'model': 8, 'round-5 leader': 5, 'early leader': 5, 'first word': 3} of 8
+all 32 objects: n = 32 leader named by {'model': 26, 'round-5 leader': 22, 'early leader': 17, 'first word': 11}
+model against the round-5 leader where one of them is right: 6 to 2, one-sided sign test p = 0.145
+late overtakes: {"objects whose early leader didn't lead": 15, 'model named their leader': 10}
+size flip predicted, e1-q4b-p1-s11 obj 3: n = 2 hull, n = 32 cork; real n = 2 hull, n = 32 cork
+size flip predicted, e1-q4b-p1-s11 obj 4: n = 2 pine, n = 32 flax; real n = 2 pine, n = 32 pine
+size flip predicted, e1-q4b-p1-s11 obj 5: n = 2 rattle, n = 32 spong; real n = 2 rattle, n = 32 spong
+size flip predicted, e1-q4b-p1-s12 obj 0: n = 2 crumb, n = 32 stash; real n = 2 pepper, n = 32 crust
+size flip predicted, e1-q4b-p1-s12 obj 3: n = 2 cushion, n = 32 warmth; real n = 2 warm, n = 32 puff
+size flip predicted, e1-q4b-p1-s12 obj 4: n = 2 moss, n = 32 fern; real n = 2 moss, n = 32 fern
+size flip predicted, e1-q4b-p1-s12 obj 5: n = 2 apology, n = 32 forgiveness; real n = 2 ring, n = 32 sorry
+size flip predicted, e1-q4b-p1-s13 obj 0: n = 2 reed, n = 32 papyrus; real n = 2 palm/reed, n = 32 papyrus
+size flip predicted, e1-q4b-p1-s13 obj 2: n = 2 shell, n = 32 shard; real n = 2 shell, n = 32 shingle
+size flip predicted, e1-q4b-p1-s13 obj 3: n = 2 crystal, n = 32 stormglass; real n = 2 crystal, n = 32 stormglass
+size flip predicted, e1-q4b-p1-s13 obj 4: n = 2 pillow, n = 32 fluff; real n = 2 fluff, n = 32 fluff
+size flip predicted, e1-q4b-p1-s14 obj 1: n = 2 sugar, n = 32 nectar; real n = 2 sugar, n = 32 nectar
+size flip predicted, e1-q4b-p1-s14 obj 4: n = 2 sack, n = 32 pouch; real n = 2 pouch, n = 32 pouch
+size flip predicted, e1-q4b-p1-s14 obj 7: n = 2 burn, n = 32 husk; real n = 2 burn, n = 32 husk

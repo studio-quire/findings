@@ -1,0 +1,12102 @@
+{
+"name": "calib-q4bp1-l3t04",
+"rule": "calib: top 5 words of rounds 1-5 in the first 10 islands at n = 32",
+"probes": [
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep1:float",
+"mem": [
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep3:float",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"float",
+"float"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep1:drift",
+"mem": [
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep3:drift",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep1:knot",
+"mem": [
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep3:knot",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"knot",
+"knot"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep1:coil",
+"mem": [
+[
+"coil",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep3:coil",
+"mem": [
+[
+"coil",
+"coil"
+],
+[
+"coil",
+"coil"
+],
+[
+"coil",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep1:kelp",
+"mem": [
+[
+"kelp",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "keep3:kelp",
+"mem": [
+[
+"kelp",
+"kelp"
+],
+[
+"kelp",
+"kelp"
+],
+[
+"kelp",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:float|drift",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:float|drift",
+"mem": [
+[
+"float",
+"drift"
+],
+[
+"drift",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:drift|float",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:drift|float",
+"mem": [
+[
+"drift",
+"float"
+],
+[
+"float",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:float|knot",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:float|knot",
+"mem": [
+[
+"float",
+"knot"
+],
+[
+"knot",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:knot|float",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:knot|float",
+"mem": [
+[
+"knot",
+"float"
+],
+[
+"float",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:float|coil",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"coil",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:float|coil",
+"mem": [
+[
+"float",
+"coil"
+],
+[
+"coil",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:coil|float",
+"mem": [
+[
+"coil",
+"coil"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:coil|float",
+"mem": [
+[
+"coil",
+"float"
+],
+[
+"float",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:float|kelp",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"kelp",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:float|kelp",
+"mem": [
+[
+"float",
+"kelp"
+],
+[
+"kelp",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:kelp|float",
+"mem": [
+[
+"kelp",
+"kelp"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:kelp|float",
+"mem": [
+[
+"kelp",
+"float"
+],
+[
+"float",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:drift|knot",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:drift|knot",
+"mem": [
+[
+"drift",
+"knot"
+],
+[
+"knot",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:knot|drift",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:knot|drift",
+"mem": [
+[
+"knot",
+"drift"
+],
+[
+"drift",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:drift|coil",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"coil",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:drift|coil",
+"mem": [
+[
+"drift",
+"coil"
+],
+[
+"coil",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:coil|drift",
+"mem": [
+[
+"coil",
+"coil"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:coil|drift",
+"mem": [
+[
+"coil",
+"drift"
+],
+[
+"drift",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:drift|kelp",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"kelp",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:drift|kelp",
+"mem": [
+[
+"drift",
+"kelp"
+],
+[
+"kelp",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:kelp|drift",
+"mem": [
+[
+"kelp",
+"kelp"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:kelp|drift",
+"mem": [
+[
+"kelp",
+"drift"
+],
+[
+"drift",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:knot|coil",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"coil",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:knot|coil",
+"mem": [
+[
+"knot",
+"coil"
+],
+[
+"coil",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:coil|knot",
+"mem": [
+[
+"coil",
+"coil"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:coil|knot",
+"mem": [
+[
+"coil",
+"knot"
+],
+[
+"knot",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:knot|kelp",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"kelp",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:knot|kelp",
+"mem": [
+[
+"knot",
+"kelp"
+],
+[
+"kelp",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:kelp|knot",
+"mem": [
+[
+"kelp",
+"kelp"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:kelp|knot",
+"mem": [
+[
+"kelp",
+"knot"
+],
+[
+"knot",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:coil|kelp",
+"mem": [
+[
+"coil",
+"coil"
+],
+[
+"kelp",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:coil|kelp",
+"mem": [
+[
+"coil",
+"kelp"
+],
+[
+"kelp",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "mm:kelp|coil",
+"mem": [
+[
+"kelp",
+"kelp"
+],
+[
+"coil",
+"coil"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 0,
+"label": "ff:kelp|coil",
+"mem": [
+[
+"kelp",
+"coil"
+],
+[
+"coil",
+"kelp"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep1:seal",
+"mem": [
+[
+"seal",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep3:seal",
+"mem": [
+[
+"seal",
+"seal"
+],
+[
+"seal",
+"seal"
+],
+[
+"seal",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep1:cork",
+"mem": [
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep3:cork",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"cork",
+"cork"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep1:plug",
+"mem": [
+[
+"plug",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep3:plug",
+"mem": [
+[
+"plug",
+"plug"
+],
+[
+"plug",
+"plug"
+],
+[
+"plug",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep1:grom",
+"mem": [
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep3:grom",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"grom",
+"grom"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep1:gasket",
+"mem": [
+[
+"gasket",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "keep3:gasket",
+"mem": [
+[
+"gasket",
+"gasket"
+],
+[
+"gasket",
+"gasket"
+],
+[
+"gasket",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:seal|cork",
+"mem": [
+[
+"seal",
+"seal"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:seal|cork",
+"mem": [
+[
+"seal",
+"cork"
+],
+[
+"cork",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:cork|seal",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"seal",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:cork|seal",
+"mem": [
+[
+"cork",
+"seal"
+],
+[
+"seal",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:seal|plug",
+"mem": [
+[
+"seal",
+"seal"
+],
+[
+"plug",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:seal|plug",
+"mem": [
+[
+"seal",
+"plug"
+],
+[
+"plug",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:plug|seal",
+"mem": [
+[
+"plug",
+"plug"
+],
+[
+"seal",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:plug|seal",
+"mem": [
+[
+"plug",
+"seal"
+],
+[
+"seal",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:seal|grom",
+"mem": [
+[
+"seal",
+"seal"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:seal|grom",
+"mem": [
+[
+"seal",
+"grom"
+],
+[
+"grom",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:grom|seal",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"seal",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:grom|seal",
+"mem": [
+[
+"grom",
+"seal"
+],
+[
+"seal",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:seal|gasket",
+"mem": [
+[
+"seal",
+"seal"
+],
+[
+"gasket",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:seal|gasket",
+"mem": [
+[
+"seal",
+"gasket"
+],
+[
+"gasket",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:gasket|seal",
+"mem": [
+[
+"gasket",
+"gasket"
+],
+[
+"seal",
+"seal"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:gasket|seal",
+"mem": [
+[
+"gasket",
+"seal"
+],
+[
+"seal",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:cork|plug",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"plug",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:cork|plug",
+"mem": [
+[
+"cork",
+"plug"
+],
+[
+"plug",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:plug|cork",
+"mem": [
+[
+"plug",
+"plug"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:plug|cork",
+"mem": [
+[
+"plug",
+"cork"
+],
+[
+"cork",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:cork|grom",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:cork|grom",
+"mem": [
+[
+"cork",
+"grom"
+],
+[
+"grom",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:grom|cork",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:grom|cork",
+"mem": [
+[
+"grom",
+"cork"
+],
+[
+"cork",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:cork|gasket",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"gasket",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:cork|gasket",
+"mem": [
+[
+"cork",
+"gasket"
+],
+[
+"gasket",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:gasket|cork",
+"mem": [
+[
+"gasket",
+"gasket"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:gasket|cork",
+"mem": [
+[
+"gasket",
+"cork"
+],
+[
+"cork",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:plug|grom",
+"mem": [
+[
+"plug",
+"plug"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:plug|grom",
+"mem": [
+[
+"plug",
+"grom"
+],
+[
+"grom",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:grom|plug",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"plug",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:grom|plug",
+"mem": [
+[
+"grom",
+"plug"
+],
+[
+"plug",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:plug|gasket",
+"mem": [
+[
+"plug",
+"plug"
+],
+[
+"gasket",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:plug|gasket",
+"mem": [
+[
+"plug",
+"gasket"
+],
+[
+"gasket",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:gasket|plug",
+"mem": [
+[
+"gasket",
+"gasket"
+],
+[
+"plug",
+"plug"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:gasket|plug",
+"mem": [
+[
+"gasket",
+"plug"
+],
+[
+"plug",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:grom|gasket",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"gasket",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:grom|gasket",
+"mem": [
+[
+"grom",
+"gasket"
+],
+[
+"gasket",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "mm:gasket|grom",
+"mem": [
+[
+"gasket",
+"gasket"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 1,
+"label": "ff:gasket|grom",
+"mem": [
+[
+"gasket",
+"grom"
+],
+[
+"grom",
+"gasket"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep1:crumb",
+"mem": [
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep3:crumb",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"crumb",
+"crumb"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep1:crust",
+"mem": [
+[
+"crust",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep3:crust",
+"mem": [
+[
+"crust",
+"crust"
+],
+[
+"crust",
+"crust"
+],
+[
+"crust",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep1:amber",
+"mem": [
+[
+"amber",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep3:amber",
+"mem": [
+[
+"amber",
+"amber"
+],
+[
+"amber",
+"amber"
+],
+[
+"amber",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep1:bread",
+"mem": [
+[
+"bread",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep3:bread",
+"mem": [
+[
+"bread",
+"bread"
+],
+[
+"bread",
+"bread"
+],
+[
+"bread",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep1:honey",
+"mem": [
+[
+"honey",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "keep3:honey",
+"mem": [
+[
+"honey",
+"honey"
+],
+[
+"honey",
+"honey"
+],
+[
+"honey",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crumb|crust",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"crust",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crumb|crust",
+"mem": [
+[
+"crumb",
+"crust"
+],
+[
+"crust",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crust|crumb",
+"mem": [
+[
+"crust",
+"crust"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crust|crumb",
+"mem": [
+[
+"crust",
+"crumb"
+],
+[
+"crumb",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crumb|amber",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"amber",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crumb|amber",
+"mem": [
+[
+"crumb",
+"amber"
+],
+[
+"amber",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:amber|crumb",
+"mem": [
+[
+"amber",
+"amber"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:amber|crumb",
+"mem": [
+[
+"amber",
+"crumb"
+],
+[
+"crumb",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crumb|bread",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"bread",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crumb|bread",
+"mem": [
+[
+"crumb",
+"bread"
+],
+[
+"bread",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:bread|crumb",
+"mem": [
+[
+"bread",
+"bread"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:bread|crumb",
+"mem": [
+[
+"bread",
+"crumb"
+],
+[
+"crumb",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crumb|honey",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"honey",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crumb|honey",
+"mem": [
+[
+"crumb",
+"honey"
+],
+[
+"honey",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:honey|crumb",
+"mem": [
+[
+"honey",
+"honey"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:honey|crumb",
+"mem": [
+[
+"honey",
+"crumb"
+],
+[
+"crumb",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crust|amber",
+"mem": [
+[
+"crust",
+"crust"
+],
+[
+"amber",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crust|amber",
+"mem": [
+[
+"crust",
+"amber"
+],
+[
+"amber",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:amber|crust",
+"mem": [
+[
+"amber",
+"amber"
+],
+[
+"crust",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:amber|crust",
+"mem": [
+[
+"amber",
+"crust"
+],
+[
+"crust",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crust|bread",
+"mem": [
+[
+"crust",
+"crust"
+],
+[
+"bread",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crust|bread",
+"mem": [
+[
+"crust",
+"bread"
+],
+[
+"bread",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:bread|crust",
+"mem": [
+[
+"bread",
+"bread"
+],
+[
+"crust",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:bread|crust",
+"mem": [
+[
+"bread",
+"crust"
+],
+[
+"crust",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:crust|honey",
+"mem": [
+[
+"crust",
+"crust"
+],
+[
+"honey",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:crust|honey",
+"mem": [
+[
+"crust",
+"honey"
+],
+[
+"honey",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:honey|crust",
+"mem": [
+[
+"honey",
+"honey"
+],
+[
+"crust",
+"crust"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:honey|crust",
+"mem": [
+[
+"honey",
+"crust"
+],
+[
+"crust",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:amber|bread",
+"mem": [
+[
+"amber",
+"amber"
+],
+[
+"bread",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:amber|bread",
+"mem": [
+[
+"amber",
+"bread"
+],
+[
+"bread",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:bread|amber",
+"mem": [
+[
+"bread",
+"bread"
+],
+[
+"amber",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:bread|amber",
+"mem": [
+[
+"bread",
+"amber"
+],
+[
+"amber",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:amber|honey",
+"mem": [
+[
+"amber",
+"amber"
+],
+[
+"honey",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:amber|honey",
+"mem": [
+[
+"amber",
+"honey"
+],
+[
+"honey",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:honey|amber",
+"mem": [
+[
+"honey",
+"honey"
+],
+[
+"amber",
+"amber"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:honey|amber",
+"mem": [
+[
+"honey",
+"amber"
+],
+[
+"amber",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:bread|honey",
+"mem": [
+[
+"bread",
+"bread"
+],
+[
+"honey",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:bread|honey",
+"mem": [
+[
+"bread",
+"honey"
+],
+[
+"honey",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "mm:honey|bread",
+"mem": [
+[
+"honey",
+"honey"
+],
+[
+"bread",
+"bread"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 2,
+"label": "ff:honey|bread",
+"mem": [
+[
+"honey",
+"bread"
+],
+[
+"bread",
+"honey"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep1:knot",
+"mem": [
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep3:knot",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"knot",
+"knot"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep1:forgiveness",
+"mem": [
+[
+"forgiveness",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep3:forgiveness",
+"mem": [
+[
+"forgiveness",
+"forgiveness"
+],
+[
+"forgiveness",
+"forgiveness"
+],
+[
+"forgiveness",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep1:sponge",
+"mem": [
+[
+"sponge",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep3:sponge",
+"mem": [
+[
+"sponge",
+"sponge"
+],
+[
+"sponge",
+"sponge"
+],
+[
+"sponge",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep1:swell",
+"mem": [
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep3:swell",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"swell",
+"swell"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep1:moss",
+"mem": [
+[
+"moss",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "keep3:moss",
+"mem": [
+[
+"moss",
+"moss"
+],
+[
+"moss",
+"moss"
+],
+[
+"moss",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:knot|forgiveness",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"forgiveness",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:knot|forgiveness",
+"mem": [
+[
+"knot",
+"forgiveness"
+],
+[
+"forgiveness",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:forgiveness|knot",
+"mem": [
+[
+"forgiveness",
+"forgiveness"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:forgiveness|knot",
+"mem": [
+[
+"forgiveness",
+"knot"
+],
+[
+"knot",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:knot|sponge",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"sponge",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:knot|sponge",
+"mem": [
+[
+"knot",
+"sponge"
+],
+[
+"sponge",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:sponge|knot",
+"mem": [
+[
+"sponge",
+"sponge"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:sponge|knot",
+"mem": [
+[
+"sponge",
+"knot"
+],
+[
+"knot",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:knot|swell",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:knot|swell",
+"mem": [
+[
+"knot",
+"swell"
+],
+[
+"swell",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:swell|knot",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:swell|knot",
+"mem": [
+[
+"swell",
+"knot"
+],
+[
+"knot",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:knot|moss",
+"mem": [
+[
+"knot",
+"knot"
+],
+[
+"moss",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:knot|moss",
+"mem": [
+[
+"knot",
+"moss"
+],
+[
+"moss",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:moss|knot",
+"mem": [
+[
+"moss",
+"moss"
+],
+[
+"knot",
+"knot"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:moss|knot",
+"mem": [
+[
+"moss",
+"knot"
+],
+[
+"knot",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:forgiveness|sponge",
+"mem": [
+[
+"forgiveness",
+"forgiveness"
+],
+[
+"sponge",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:forgiveness|sponge",
+"mem": [
+[
+"forgiveness",
+"sponge"
+],
+[
+"sponge",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:sponge|forgiveness",
+"mem": [
+[
+"sponge",
+"sponge"
+],
+[
+"forgiveness",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:sponge|forgiveness",
+"mem": [
+[
+"sponge",
+"forgiveness"
+],
+[
+"forgiveness",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:forgiveness|swell",
+"mem": [
+[
+"forgiveness",
+"forgiveness"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:forgiveness|swell",
+"mem": [
+[
+"forgiveness",
+"swell"
+],
+[
+"swell",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:swell|forgiveness",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"forgiveness",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:swell|forgiveness",
+"mem": [
+[
+"swell",
+"forgiveness"
+],
+[
+"forgiveness",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:forgiveness|moss",
+"mem": [
+[
+"forgiveness",
+"forgiveness"
+],
+[
+"moss",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:forgiveness|moss",
+"mem": [
+[
+"forgiveness",
+"moss"
+],
+[
+"moss",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:moss|forgiveness",
+"mem": [
+[
+"moss",
+"moss"
+],
+[
+"forgiveness",
+"forgiveness"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:moss|forgiveness",
+"mem": [
+[
+"moss",
+"forgiveness"
+],
+[
+"forgiveness",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:sponge|swell",
+"mem": [
+[
+"sponge",
+"sponge"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:sponge|swell",
+"mem": [
+[
+"sponge",
+"swell"
+],
+[
+"swell",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:swell|sponge",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"sponge",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:swell|sponge",
+"mem": [
+[
+"swell",
+"sponge"
+],
+[
+"sponge",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:sponge|moss",
+"mem": [
+[
+"sponge",
+"sponge"
+],
+[
+"moss",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:sponge|moss",
+"mem": [
+[
+"sponge",
+"moss"
+],
+[
+"moss",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:moss|sponge",
+"mem": [
+[
+"moss",
+"moss"
+],
+[
+"sponge",
+"sponge"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:moss|sponge",
+"mem": [
+[
+"moss",
+"sponge"
+],
+[
+"sponge",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:swell|moss",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"moss",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:swell|moss",
+"mem": [
+[
+"swell",
+"moss"
+],
+[
+"moss",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "mm:moss|swell",
+"mem": [
+[
+"moss",
+"moss"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 3,
+"label": "ff:moss|swell",
+"mem": [
+[
+"moss",
+"swell"
+],
+[
+"swell",
+"moss"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep1:drift",
+"mem": [
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep3:drift",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep1:float",
+"mem": [
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep3:float",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"float",
+"float"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep1:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep3:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep1:bark",
+"mem": [
+[
+"bark",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep3:bark",
+"mem": [
+[
+"bark",
+"bark"
+],
+[
+"bark",
+"bark"
+],
+[
+"bark",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep1:buoy",
+"mem": [
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "keep3:buoy",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"buoy",
+"buoy"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:drift|float",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:drift|float",
+"mem": [
+[
+"drift",
+"float"
+],
+[
+"float",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:float|drift",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:float|drift",
+"mem": [
+[
+"float",
+"drift"
+],
+[
+"drift",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:drift|driftwood",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:drift|driftwood",
+"mem": [
+[
+"drift",
+"driftwood"
+],
+[
+"driftwood",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:driftwood|drift",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:driftwood|drift",
+"mem": [
+[
+"driftwood",
+"drift"
+],
+[
+"drift",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:drift|bark",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"bark",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:drift|bark",
+"mem": [
+[
+"drift",
+"bark"
+],
+[
+"bark",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:bark|drift",
+"mem": [
+[
+"bark",
+"bark"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:bark|drift",
+"mem": [
+[
+"bark",
+"drift"
+],
+[
+"drift",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:drift|buoy",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:drift|buoy",
+"mem": [
+[
+"drift",
+"buoy"
+],
+[
+"buoy",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:buoy|drift",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:buoy|drift",
+"mem": [
+[
+"buoy",
+"drift"
+],
+[
+"drift",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:float|driftwood",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:float|driftwood",
+"mem": [
+[
+"float",
+"driftwood"
+],
+[
+"driftwood",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:driftwood|float",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:driftwood|float",
+"mem": [
+[
+"driftwood",
+"float"
+],
+[
+"float",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:float|bark",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"bark",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:float|bark",
+"mem": [
+[
+"float",
+"bark"
+],
+[
+"bark",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:bark|float",
+"mem": [
+[
+"bark",
+"bark"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:bark|float",
+"mem": [
+[
+"bark",
+"float"
+],
+[
+"float",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:float|buoy",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:float|buoy",
+"mem": [
+[
+"float",
+"buoy"
+],
+[
+"buoy",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:buoy|float",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:buoy|float",
+"mem": [
+[
+"buoy",
+"float"
+],
+[
+"float",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:driftwood|bark",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"bark",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:driftwood|bark",
+"mem": [
+[
+"driftwood",
+"bark"
+],
+[
+"bark",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:bark|driftwood",
+"mem": [
+[
+"bark",
+"bark"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:bark|driftwood",
+"mem": [
+[
+"bark",
+"driftwood"
+],
+[
+"driftwood",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:driftwood|buoy",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:driftwood|buoy",
+"mem": [
+[
+"driftwood",
+"buoy"
+],
+[
+"buoy",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:buoy|driftwood",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:buoy|driftwood",
+"mem": [
+[
+"buoy",
+"driftwood"
+],
+[
+"driftwood",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:bark|buoy",
+"mem": [
+[
+"bark",
+"bark"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:bark|buoy",
+"mem": [
+[
+"bark",
+"buoy"
+],
+[
+"buoy",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "mm:buoy|bark",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"bark",
+"bark"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 4,
+"label": "ff:buoy|bark",
+"mem": [
+[
+"buoy",
+"bark"
+],
+[
+"bark",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep1:shell",
+"mem": [
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep3:shell",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"shell",
+"shell"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep1:husk",
+"mem": [
+[
+"husk",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep3:husk",
+"mem": [
+[
+"husk",
+"husk"
+],
+[
+"husk",
+"husk"
+],
+[
+"husk",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep1:shard",
+"mem": [
+[
+"shard",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep3:shard",
+"mem": [
+[
+"shard",
+"shard"
+],
+[
+"shard",
+"shard"
+],
+[
+"shard",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep1:bone",
+"mem": [
+[
+"bone",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep3:bone",
+"mem": [
+[
+"bone",
+"bone"
+],
+[
+"bone",
+"bone"
+],
+[
+"bone",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep1:shelter",
+"mem": [
+[
+"shelter",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "keep3:shelter",
+"mem": [
+[
+"shelter",
+"shelter"
+],
+[
+"shelter",
+"shelter"
+],
+[
+"shelter",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shell|husk",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"husk",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shell|husk",
+"mem": [
+[
+"shell",
+"husk"
+],
+[
+"husk",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:husk|shell",
+"mem": [
+[
+"husk",
+"husk"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:husk|shell",
+"mem": [
+[
+"husk",
+"shell"
+],
+[
+"shell",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shell|shard",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"shard",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shell|shard",
+"mem": [
+[
+"shell",
+"shard"
+],
+[
+"shard",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shard|shell",
+"mem": [
+[
+"shard",
+"shard"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shard|shell",
+"mem": [
+[
+"shard",
+"shell"
+],
+[
+"shell",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shell|bone",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"bone",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shell|bone",
+"mem": [
+[
+"shell",
+"bone"
+],
+[
+"bone",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:bone|shell",
+"mem": [
+[
+"bone",
+"bone"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:bone|shell",
+"mem": [
+[
+"bone",
+"shell"
+],
+[
+"shell",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shell|shelter",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"shelter",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shell|shelter",
+"mem": [
+[
+"shell",
+"shelter"
+],
+[
+"shelter",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shelter|shell",
+"mem": [
+[
+"shelter",
+"shelter"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shelter|shell",
+"mem": [
+[
+"shelter",
+"shell"
+],
+[
+"shell",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:husk|shard",
+"mem": [
+[
+"husk",
+"husk"
+],
+[
+"shard",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:husk|shard",
+"mem": [
+[
+"husk",
+"shard"
+],
+[
+"shard",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shard|husk",
+"mem": [
+[
+"shard",
+"shard"
+],
+[
+"husk",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shard|husk",
+"mem": [
+[
+"shard",
+"husk"
+],
+[
+"husk",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:husk|bone",
+"mem": [
+[
+"husk",
+"husk"
+],
+[
+"bone",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:husk|bone",
+"mem": [
+[
+"husk",
+"bone"
+],
+[
+"bone",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:bone|husk",
+"mem": [
+[
+"bone",
+"bone"
+],
+[
+"husk",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:bone|husk",
+"mem": [
+[
+"bone",
+"husk"
+],
+[
+"husk",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:husk|shelter",
+"mem": [
+[
+"husk",
+"husk"
+],
+[
+"shelter",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:husk|shelter",
+"mem": [
+[
+"husk",
+"shelter"
+],
+[
+"shelter",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shelter|husk",
+"mem": [
+[
+"shelter",
+"shelter"
+],
+[
+"husk",
+"husk"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shelter|husk",
+"mem": [
+[
+"shelter",
+"husk"
+],
+[
+"husk",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shard|bone",
+"mem": [
+[
+"shard",
+"shard"
+],
+[
+"bone",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shard|bone",
+"mem": [
+[
+"shard",
+"bone"
+],
+[
+"bone",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:bone|shard",
+"mem": [
+[
+"bone",
+"bone"
+],
+[
+"shard",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:bone|shard",
+"mem": [
+[
+"bone",
+"shard"
+],
+[
+"shard",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shard|shelter",
+"mem": [
+[
+"shard",
+"shard"
+],
+[
+"shelter",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shard|shelter",
+"mem": [
+[
+"shard",
+"shelter"
+],
+[
+"shelter",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shelter|shard",
+"mem": [
+[
+"shelter",
+"shelter"
+],
+[
+"shard",
+"shard"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shelter|shard",
+"mem": [
+[
+"shelter",
+"shard"
+],
+[
+"shard",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:bone|shelter",
+"mem": [
+[
+"bone",
+"bone"
+],
+[
+"shelter",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:bone|shelter",
+"mem": [
+[
+"bone",
+"shelter"
+],
+[
+"shelter",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "mm:shelter|bone",
+"mem": [
+[
+"shelter",
+"shelter"
+],
+[
+"bone",
+"bone"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 5,
+"label": "ff:shelter|bone",
+"mem": [
+[
+"shelter",
+"bone"
+],
+[
+"bone",
+"shelter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep1:snap",
+"mem": [
+[
+"snap",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep3:snap",
+"mem": [
+[
+"snap",
+"snap"
+],
+[
+"snap",
+"snap"
+],
+[
+"snap",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep1:shell",
+"mem": [
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep3:shell",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"shell",
+"shell"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep1:grit",
+"mem": [
+[
+"grit",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep3:grit",
+"mem": [
+[
+"grit",
+"grit"
+],
+[
+"grit",
+"grit"
+],
+[
+"grit",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep1:vessel",
+"mem": [
+[
+"vessel",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep3:vessel",
+"mem": [
+[
+"vessel",
+"vessel"
+],
+[
+"vessel",
+"vessel"
+],
+[
+"vessel",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep1:crunch",
+"mem": [
+[
+"crunch",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "keep3:crunch",
+"mem": [
+[
+"crunch",
+"crunch"
+],
+[
+"crunch",
+"crunch"
+],
+[
+"crunch",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:snap|shell",
+"mem": [
+[
+"snap",
+"snap"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:snap|shell",
+"mem": [
+[
+"snap",
+"shell"
+],
+[
+"shell",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:shell|snap",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"snap",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:shell|snap",
+"mem": [
+[
+"shell",
+"snap"
+],
+[
+"snap",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:snap|grit",
+"mem": [
+[
+"snap",
+"snap"
+],
+[
+"grit",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:snap|grit",
+"mem": [
+[
+"snap",
+"grit"
+],
+[
+"grit",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:grit|snap",
+"mem": [
+[
+"grit",
+"grit"
+],
+[
+"snap",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:grit|snap",
+"mem": [
+[
+"grit",
+"snap"
+],
+[
+"snap",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:snap|vessel",
+"mem": [
+[
+"snap",
+"snap"
+],
+[
+"vessel",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:snap|vessel",
+"mem": [
+[
+"snap",
+"vessel"
+],
+[
+"vessel",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:vessel|snap",
+"mem": [
+[
+"vessel",
+"vessel"
+],
+[
+"snap",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:vessel|snap",
+"mem": [
+[
+"vessel",
+"snap"
+],
+[
+"snap",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:snap|crunch",
+"mem": [
+[
+"snap",
+"snap"
+],
+[
+"crunch",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:snap|crunch",
+"mem": [
+[
+"snap",
+"crunch"
+],
+[
+"crunch",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:crunch|snap",
+"mem": [
+[
+"crunch",
+"crunch"
+],
+[
+"snap",
+"snap"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:crunch|snap",
+"mem": [
+[
+"crunch",
+"snap"
+],
+[
+"snap",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:shell|grit",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"grit",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:shell|grit",
+"mem": [
+[
+"shell",
+"grit"
+],
+[
+"grit",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:grit|shell",
+"mem": [
+[
+"grit",
+"grit"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:grit|shell",
+"mem": [
+[
+"grit",
+"shell"
+],
+[
+"shell",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:shell|vessel",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"vessel",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:shell|vessel",
+"mem": [
+[
+"shell",
+"vessel"
+],
+[
+"vessel",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:vessel|shell",
+"mem": [
+[
+"vessel",
+"vessel"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:vessel|shell",
+"mem": [
+[
+"vessel",
+"shell"
+],
+[
+"shell",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:shell|crunch",
+"mem": [
+[
+"shell",
+"shell"
+],
+[
+"crunch",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:shell|crunch",
+"mem": [
+[
+"shell",
+"crunch"
+],
+[
+"crunch",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:crunch|shell",
+"mem": [
+[
+"crunch",
+"crunch"
+],
+[
+"shell",
+"shell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:crunch|shell",
+"mem": [
+[
+"crunch",
+"shell"
+],
+[
+"shell",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:grit|vessel",
+"mem": [
+[
+"grit",
+"grit"
+],
+[
+"vessel",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:grit|vessel",
+"mem": [
+[
+"grit",
+"vessel"
+],
+[
+"vessel",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:vessel|grit",
+"mem": [
+[
+"vessel",
+"vessel"
+],
+[
+"grit",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:vessel|grit",
+"mem": [
+[
+"vessel",
+"grit"
+],
+[
+"grit",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:grit|crunch",
+"mem": [
+[
+"grit",
+"grit"
+],
+[
+"crunch",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:grit|crunch",
+"mem": [
+[
+"grit",
+"crunch"
+],
+[
+"crunch",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:crunch|grit",
+"mem": [
+[
+"crunch",
+"crunch"
+],
+[
+"grit",
+"grit"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:crunch|grit",
+"mem": [
+[
+"crunch",
+"grit"
+],
+[
+"grit",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:vessel|crunch",
+"mem": [
+[
+"vessel",
+"vessel"
+],
+[
+"crunch",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:vessel|crunch",
+"mem": [
+[
+"vessel",
+"crunch"
+],
+[
+"crunch",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "mm:crunch|vessel",
+"mem": [
+[
+"crunch",
+"crunch"
+],
+[
+"vessel",
+"vessel"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 6,
+"label": "ff:crunch|vessel",
+"mem": [
+[
+"crunch",
+"vessel"
+],
+[
+"vessel",
+"crunch"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep1:float",
+"mem": [
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep3:float",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"float",
+"float"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep1:drift",
+"mem": [
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep3:drift",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep1:drifter",
+"mem": [
+[
+"drifter",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep3:drifter",
+"mem": [
+[
+"drifter",
+"drifter"
+],
+[
+"drifter",
+"drifter"
+],
+[
+"drifter",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep1:swell",
+"mem": [
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep3:swell",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"swell",
+"swell"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep1:buoy",
+"mem": [
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "keep3:buoy",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"buoy",
+"buoy"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:float|drift",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:float|drift",
+"mem": [
+[
+"float",
+"drift"
+],
+[
+"drift",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drift|float",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drift|float",
+"mem": [
+[
+"drift",
+"float"
+],
+[
+"float",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:float|drifter",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"drifter",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:float|drifter",
+"mem": [
+[
+"float",
+"drifter"
+],
+[
+"drifter",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drifter|float",
+"mem": [
+[
+"drifter",
+"drifter"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drifter|float",
+"mem": [
+[
+"drifter",
+"float"
+],
+[
+"float",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:float|swell",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:float|swell",
+"mem": [
+[
+"float",
+"swell"
+],
+[
+"swell",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:swell|float",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:swell|float",
+"mem": [
+[
+"swell",
+"float"
+],
+[
+"float",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:float|buoy",
+"mem": [
+[
+"float",
+"float"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:float|buoy",
+"mem": [
+[
+"float",
+"buoy"
+],
+[
+"buoy",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:buoy|float",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"float",
+"float"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:buoy|float",
+"mem": [
+[
+"buoy",
+"float"
+],
+[
+"float",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drift|drifter",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"drifter",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drift|drifter",
+"mem": [
+[
+"drift",
+"drifter"
+],
+[
+"drifter",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drifter|drift",
+"mem": [
+[
+"drifter",
+"drifter"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drifter|drift",
+"mem": [
+[
+"drifter",
+"drift"
+],
+[
+"drift",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drift|swell",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drift|swell",
+"mem": [
+[
+"drift",
+"swell"
+],
+[
+"swell",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:swell|drift",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:swell|drift",
+"mem": [
+[
+"swell",
+"drift"
+],
+[
+"drift",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drift|buoy",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drift|buoy",
+"mem": [
+[
+"drift",
+"buoy"
+],
+[
+"buoy",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:buoy|drift",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:buoy|drift",
+"mem": [
+[
+"buoy",
+"drift"
+],
+[
+"drift",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drifter|swell",
+"mem": [
+[
+"drifter",
+"drifter"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drifter|swell",
+"mem": [
+[
+"drifter",
+"swell"
+],
+[
+"swell",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:swell|drifter",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"drifter",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:swell|drifter",
+"mem": [
+[
+"swell",
+"drifter"
+],
+[
+"drifter",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:drifter|buoy",
+"mem": [
+[
+"drifter",
+"drifter"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:drifter|buoy",
+"mem": [
+[
+"drifter",
+"buoy"
+],
+[
+"buoy",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:buoy|drifter",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"drifter",
+"drifter"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:buoy|drifter",
+"mem": [
+[
+"buoy",
+"drifter"
+],
+[
+"drifter",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:swell|buoy",
+"mem": [
+[
+"swell",
+"swell"
+],
+[
+"buoy",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:swell|buoy",
+"mem": [
+[
+"swell",
+"buoy"
+],
+[
+"buoy",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "mm:buoy|swell",
+"mem": [
+[
+"buoy",
+"buoy"
+],
+[
+"swell",
+"swell"
+]
+]
+},
+{
+"grid": "e1-q4b-p1",
+"obj": 7,
+"label": "ff:buoy|swell",
+"mem": [
+[
+"buoy",
+"swell"
+],
+[
+"swell",
+"buoy"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep1:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep3:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep1:torque",
+"mem": [
+[
+"torque",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep3:torque",
+"mem": [
+[
+"torque",
+"torque"
+],
+[
+"torque",
+"torque"
+],
+[
+"torque",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep1:torus",
+"mem": [
+[
+"torus",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep3:torus",
+"mem": [
+[
+"torus",
+"torus"
+],
+[
+"torus",
+"torus"
+],
+[
+"torus",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep1:kerite",
+"mem": [
+[
+"kerite",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep3:kerite",
+"mem": [
+[
+"kerite",
+"kerite"
+],
+[
+"kerite",
+"kerite"
+],
+[
+"kerite",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep1:drift",
+"mem": [
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "keep3:drift",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:driftwood|torque",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"torque",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:driftwood|torque",
+"mem": [
+[
+"driftwood",
+"torque"
+],
+[
+"torque",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torque|driftwood",
+"mem": [
+[
+"torque",
+"torque"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torque|driftwood",
+"mem": [
+[
+"torque",
+"driftwood"
+],
+[
+"driftwood",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:driftwood|torus",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"torus",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:driftwood|torus",
+"mem": [
+[
+"driftwood",
+"torus"
+],
+[
+"torus",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torus|driftwood",
+"mem": [
+[
+"torus",
+"torus"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torus|driftwood",
+"mem": [
+[
+"torus",
+"driftwood"
+],
+[
+"driftwood",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:driftwood|kerite",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"kerite",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:driftwood|kerite",
+"mem": [
+[
+"driftwood",
+"kerite"
+],
+[
+"kerite",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:kerite|driftwood",
+"mem": [
+[
+"kerite",
+"kerite"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:kerite|driftwood",
+"mem": [
+[
+"kerite",
+"driftwood"
+],
+[
+"driftwood",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:driftwood|drift",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:driftwood|drift",
+"mem": [
+[
+"driftwood",
+"drift"
+],
+[
+"drift",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:drift|driftwood",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:drift|driftwood",
+"mem": [
+[
+"drift",
+"driftwood"
+],
+[
+"driftwood",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torque|torus",
+"mem": [
+[
+"torque",
+"torque"
+],
+[
+"torus",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torque|torus",
+"mem": [
+[
+"torque",
+"torus"
+],
+[
+"torus",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torus|torque",
+"mem": [
+[
+"torus",
+"torus"
+],
+[
+"torque",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torus|torque",
+"mem": [
+[
+"torus",
+"torque"
+],
+[
+"torque",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torque|kerite",
+"mem": [
+[
+"torque",
+"torque"
+],
+[
+"kerite",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torque|kerite",
+"mem": [
+[
+"torque",
+"kerite"
+],
+[
+"kerite",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:kerite|torque",
+"mem": [
+[
+"kerite",
+"kerite"
+],
+[
+"torque",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:kerite|torque",
+"mem": [
+[
+"kerite",
+"torque"
+],
+[
+"torque",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torque|drift",
+"mem": [
+[
+"torque",
+"torque"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torque|drift",
+"mem": [
+[
+"torque",
+"drift"
+],
+[
+"drift",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:drift|torque",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"torque",
+"torque"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:drift|torque",
+"mem": [
+[
+"drift",
+"torque"
+],
+[
+"torque",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torus|kerite",
+"mem": [
+[
+"torus",
+"torus"
+],
+[
+"kerite",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torus|kerite",
+"mem": [
+[
+"torus",
+"kerite"
+],
+[
+"kerite",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:kerite|torus",
+"mem": [
+[
+"kerite",
+"kerite"
+],
+[
+"torus",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:kerite|torus",
+"mem": [
+[
+"kerite",
+"torus"
+],
+[
+"torus",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:torus|drift",
+"mem": [
+[
+"torus",
+"torus"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:torus|drift",
+"mem": [
+[
+"torus",
+"drift"
+],
+[
+"drift",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:drift|torus",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"torus",
+"torus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:drift|torus",
+"mem": [
+[
+"drift",
+"torus"
+],
+[
+"torus",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:kerite|drift",
+"mem": [
+[
+"kerite",
+"kerite"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:kerite|drift",
+"mem": [
+[
+"kerite",
+"drift"
+],
+[
+"drift",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "mm:drift|kerite",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"kerite",
+"kerite"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 0,
+"label": "ff:drift|kerite",
+"mem": [
+[
+"drift",
+"kerite"
+],
+[
+"kerite",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep1:orelock",
+"mem": [
+[
+"orelock",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep3:orelock",
+"mem": [
+[
+"orelock",
+"orelock"
+],
+[
+"orelock",
+"orelock"
+],
+[
+"orelock",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep1:ore",
+"mem": [
+[
+"ore",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep3:ore",
+"mem": [
+[
+"ore",
+"ore"
+],
+[
+"ore",
+"ore"
+],
+[
+"ore",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep1:grommet",
+"mem": [
+[
+"grommet",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep3:grommet",
+"mem": [
+[
+"grommet",
+"grommet"
+],
+[
+"grommet",
+"grommet"
+],
+[
+"grommet",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep1:orekin",
+"mem": [
+[
+"orekin",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep3:orekin",
+"mem": [
+[
+"orekin",
+"orekin"
+],
+[
+"orekin",
+"orekin"
+],
+[
+"orekin",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep1:grom",
+"mem": [
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "keep3:grom",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"grom",
+"grom"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orelock|ore",
+"mem": [
+[
+"orelock",
+"orelock"
+],
+[
+"ore",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orelock|ore",
+"mem": [
+[
+"orelock",
+"ore"
+],
+[
+"ore",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:ore|orelock",
+"mem": [
+[
+"ore",
+"ore"
+],
+[
+"orelock",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:ore|orelock",
+"mem": [
+[
+"ore",
+"orelock"
+],
+[
+"orelock",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orelock|grommet",
+"mem": [
+[
+"orelock",
+"orelock"
+],
+[
+"grommet",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orelock|grommet",
+"mem": [
+[
+"orelock",
+"grommet"
+],
+[
+"grommet",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grommet|orelock",
+"mem": [
+[
+"grommet",
+"grommet"
+],
+[
+"orelock",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grommet|orelock",
+"mem": [
+[
+"grommet",
+"orelock"
+],
+[
+"orelock",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orelock|orekin",
+"mem": [
+[
+"orelock",
+"orelock"
+],
+[
+"orekin",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orelock|orekin",
+"mem": [
+[
+"orelock",
+"orekin"
+],
+[
+"orekin",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orekin|orelock",
+"mem": [
+[
+"orekin",
+"orekin"
+],
+[
+"orelock",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orekin|orelock",
+"mem": [
+[
+"orekin",
+"orelock"
+],
+[
+"orelock",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orelock|grom",
+"mem": [
+[
+"orelock",
+"orelock"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orelock|grom",
+"mem": [
+[
+"orelock",
+"grom"
+],
+[
+"grom",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grom|orelock",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"orelock",
+"orelock"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grom|orelock",
+"mem": [
+[
+"grom",
+"orelock"
+],
+[
+"orelock",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:ore|grommet",
+"mem": [
+[
+"ore",
+"ore"
+],
+[
+"grommet",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:ore|grommet",
+"mem": [
+[
+"ore",
+"grommet"
+],
+[
+"grommet",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grommet|ore",
+"mem": [
+[
+"grommet",
+"grommet"
+],
+[
+"ore",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grommet|ore",
+"mem": [
+[
+"grommet",
+"ore"
+],
+[
+"ore",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:ore|orekin",
+"mem": [
+[
+"ore",
+"ore"
+],
+[
+"orekin",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:ore|orekin",
+"mem": [
+[
+"ore",
+"orekin"
+],
+[
+"orekin",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orekin|ore",
+"mem": [
+[
+"orekin",
+"orekin"
+],
+[
+"ore",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orekin|ore",
+"mem": [
+[
+"orekin",
+"ore"
+],
+[
+"ore",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:ore|grom",
+"mem": [
+[
+"ore",
+"ore"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:ore|grom",
+"mem": [
+[
+"ore",
+"grom"
+],
+[
+"grom",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grom|ore",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"ore",
+"ore"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grom|ore",
+"mem": [
+[
+"grom",
+"ore"
+],
+[
+"ore",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grommet|orekin",
+"mem": [
+[
+"grommet",
+"grommet"
+],
+[
+"orekin",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grommet|orekin",
+"mem": [
+[
+"grommet",
+"orekin"
+],
+[
+"orekin",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orekin|grommet",
+"mem": [
+[
+"orekin",
+"orekin"
+],
+[
+"grommet",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orekin|grommet",
+"mem": [
+[
+"orekin",
+"grommet"
+],
+[
+"grommet",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grommet|grom",
+"mem": [
+[
+"grommet",
+"grommet"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grommet|grom",
+"mem": [
+[
+"grommet",
+"grom"
+],
+[
+"grom",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grom|grommet",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"grommet",
+"grommet"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grom|grommet",
+"mem": [
+[
+"grom",
+"grommet"
+],
+[
+"grommet",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:orekin|grom",
+"mem": [
+[
+"orekin",
+"orekin"
+],
+[
+"grom",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:orekin|grom",
+"mem": [
+[
+"orekin",
+"grom"
+],
+[
+"grom",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "mm:grom|orekin",
+"mem": [
+[
+"grom",
+"grom"
+],
+[
+"orekin",
+"orekin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 1,
+"label": "ff:grom|orekin",
+"mem": [
+[
+"grom",
+"orekin"
+],
+[
+"orekin",
+"grom"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep1:crumb",
+"mem": [
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep3:crumb",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"crumb",
+"crumb"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep1:clavus",
+"mem": [
+[
+"clavus",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep3:clavus",
+"mem": [
+[
+"clavus",
+"clavus"
+],
+[
+"clavus",
+"clavus"
+],
+[
+"clavus",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep1:kebar",
+"mem": [
+[
+"kebar",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep3:kebar",
+"mem": [
+[
+"kebar",
+"kebar"
+],
+[
+"kebar",
+"kebar"
+],
+[
+"kebar",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep1:korvu",
+"mem": [
+[
+"korvu",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep3:korvu",
+"mem": [
+[
+"korvu",
+"korvu"
+],
+[
+"korvu",
+"korvu"
+],
+[
+"korvu",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep1:crescillo",
+"mem": [
+[
+"crescillo",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "keep3:crescillo",
+"mem": [
+[
+"crescillo",
+"crescillo"
+],
+[
+"crescillo",
+"crescillo"
+],
+[
+"crescillo",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crumb|clavus",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"clavus",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crumb|clavus",
+"mem": [
+[
+"crumb",
+"clavus"
+],
+[
+"clavus",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:clavus|crumb",
+"mem": [
+[
+"clavus",
+"clavus"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:clavus|crumb",
+"mem": [
+[
+"clavus",
+"crumb"
+],
+[
+"crumb",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crumb|kebar",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"kebar",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crumb|kebar",
+"mem": [
+[
+"crumb",
+"kebar"
+],
+[
+"kebar",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:kebar|crumb",
+"mem": [
+[
+"kebar",
+"kebar"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:kebar|crumb",
+"mem": [
+[
+"kebar",
+"crumb"
+],
+[
+"crumb",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crumb|korvu",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"korvu",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crumb|korvu",
+"mem": [
+[
+"crumb",
+"korvu"
+],
+[
+"korvu",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:korvu|crumb",
+"mem": [
+[
+"korvu",
+"korvu"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:korvu|crumb",
+"mem": [
+[
+"korvu",
+"crumb"
+],
+[
+"crumb",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crumb|crescillo",
+"mem": [
+[
+"crumb",
+"crumb"
+],
+[
+"crescillo",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crumb|crescillo",
+"mem": [
+[
+"crumb",
+"crescillo"
+],
+[
+"crescillo",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crescillo|crumb",
+"mem": [
+[
+"crescillo",
+"crescillo"
+],
+[
+"crumb",
+"crumb"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crescillo|crumb",
+"mem": [
+[
+"crescillo",
+"crumb"
+],
+[
+"crumb",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:clavus|kebar",
+"mem": [
+[
+"clavus",
+"clavus"
+],
+[
+"kebar",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:clavus|kebar",
+"mem": [
+[
+"clavus",
+"kebar"
+],
+[
+"kebar",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:kebar|clavus",
+"mem": [
+[
+"kebar",
+"kebar"
+],
+[
+"clavus",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:kebar|clavus",
+"mem": [
+[
+"kebar",
+"clavus"
+],
+[
+"clavus",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:clavus|korvu",
+"mem": [
+[
+"clavus",
+"clavus"
+],
+[
+"korvu",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:clavus|korvu",
+"mem": [
+[
+"clavus",
+"korvu"
+],
+[
+"korvu",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:korvu|clavus",
+"mem": [
+[
+"korvu",
+"korvu"
+],
+[
+"clavus",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:korvu|clavus",
+"mem": [
+[
+"korvu",
+"clavus"
+],
+[
+"clavus",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:clavus|crescillo",
+"mem": [
+[
+"clavus",
+"clavus"
+],
+[
+"crescillo",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:clavus|crescillo",
+"mem": [
+[
+"clavus",
+"crescillo"
+],
+[
+"crescillo",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crescillo|clavus",
+"mem": [
+[
+"crescillo",
+"crescillo"
+],
+[
+"clavus",
+"clavus"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crescillo|clavus",
+"mem": [
+[
+"crescillo",
+"clavus"
+],
+[
+"clavus",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:kebar|korvu",
+"mem": [
+[
+"kebar",
+"kebar"
+],
+[
+"korvu",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:kebar|korvu",
+"mem": [
+[
+"kebar",
+"korvu"
+],
+[
+"korvu",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:korvu|kebar",
+"mem": [
+[
+"korvu",
+"korvu"
+],
+[
+"kebar",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:korvu|kebar",
+"mem": [
+[
+"korvu",
+"kebar"
+],
+[
+"kebar",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:kebar|crescillo",
+"mem": [
+[
+"kebar",
+"kebar"
+],
+[
+"crescillo",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:kebar|crescillo",
+"mem": [
+[
+"kebar",
+"crescillo"
+],
+[
+"crescillo",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crescillo|kebar",
+"mem": [
+[
+"crescillo",
+"crescillo"
+],
+[
+"kebar",
+"kebar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crescillo|kebar",
+"mem": [
+[
+"crescillo",
+"kebar"
+],
+[
+"kebar",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:korvu|crescillo",
+"mem": [
+[
+"korvu",
+"korvu"
+],
+[
+"crescillo",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:korvu|crescillo",
+"mem": [
+[
+"korvu",
+"crescillo"
+],
+[
+"crescillo",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "mm:crescillo|korvu",
+"mem": [
+[
+"crescillo",
+"crescillo"
+],
+[
+"korvu",
+"korvu"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 2,
+"label": "ff:crescillo|korvu",
+"mem": [
+[
+"crescillo",
+"korvu"
+],
+[
+"korvu",
+"crescillo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep1:bunch",
+"mem": [
+[
+"bunch",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep3:bunch",
+"mem": [
+[
+"bunch",
+"bunch"
+],
+[
+"bunch",
+"bunch"
+],
+[
+"bunch",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep1:bundt",
+"mem": [
+[
+"bundt",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep3:bundt",
+"mem": [
+[
+"bundt",
+"bundt"
+],
+[
+"bundt",
+"bundt"
+],
+[
+"bundt",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep1:braid",
+"mem": [
+[
+"braid",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep3:braid",
+"mem": [
+[
+"braid",
+"braid"
+],
+[
+"braid",
+"braid"
+],
+[
+"braid",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep1:bund",
+"mem": [
+[
+"bund",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep3:bund",
+"mem": [
+[
+"bund",
+"bund"
+],
+[
+"bund",
+"bund"
+],
+[
+"bund",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep1:briar",
+"mem": [
+[
+"briar",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "keep3:briar",
+"mem": [
+[
+"briar",
+"briar"
+],
+[
+"briar",
+"briar"
+],
+[
+"briar",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bunch|bundt",
+"mem": [
+[
+"bunch",
+"bunch"
+],
+[
+"bundt",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bunch|bundt",
+"mem": [
+[
+"bunch",
+"bundt"
+],
+[
+"bundt",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bundt|bunch",
+"mem": [
+[
+"bundt",
+"bundt"
+],
+[
+"bunch",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bundt|bunch",
+"mem": [
+[
+"bundt",
+"bunch"
+],
+[
+"bunch",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bunch|braid",
+"mem": [
+[
+"bunch",
+"bunch"
+],
+[
+"braid",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bunch|braid",
+"mem": [
+[
+"bunch",
+"braid"
+],
+[
+"braid",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:braid|bunch",
+"mem": [
+[
+"braid",
+"braid"
+],
+[
+"bunch",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:braid|bunch",
+"mem": [
+[
+"braid",
+"bunch"
+],
+[
+"bunch",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bunch|bund",
+"mem": [
+[
+"bunch",
+"bunch"
+],
+[
+"bund",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bunch|bund",
+"mem": [
+[
+"bunch",
+"bund"
+],
+[
+"bund",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bund|bunch",
+"mem": [
+[
+"bund",
+"bund"
+],
+[
+"bunch",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bund|bunch",
+"mem": [
+[
+"bund",
+"bunch"
+],
+[
+"bunch",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bunch|briar",
+"mem": [
+[
+"bunch",
+"bunch"
+],
+[
+"briar",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bunch|briar",
+"mem": [
+[
+"bunch",
+"briar"
+],
+[
+"briar",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:briar|bunch",
+"mem": [
+[
+"briar",
+"briar"
+],
+[
+"bunch",
+"bunch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:briar|bunch",
+"mem": [
+[
+"briar",
+"bunch"
+],
+[
+"bunch",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bundt|braid",
+"mem": [
+[
+"bundt",
+"bundt"
+],
+[
+"braid",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bundt|braid",
+"mem": [
+[
+"bundt",
+"braid"
+],
+[
+"braid",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:braid|bundt",
+"mem": [
+[
+"braid",
+"braid"
+],
+[
+"bundt",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:braid|bundt",
+"mem": [
+[
+"braid",
+"bundt"
+],
+[
+"bundt",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bundt|bund",
+"mem": [
+[
+"bundt",
+"bundt"
+],
+[
+"bund",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bundt|bund",
+"mem": [
+[
+"bundt",
+"bund"
+],
+[
+"bund",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bund|bundt",
+"mem": [
+[
+"bund",
+"bund"
+],
+[
+"bundt",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bund|bundt",
+"mem": [
+[
+"bund",
+"bundt"
+],
+[
+"bundt",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bundt|briar",
+"mem": [
+[
+"bundt",
+"bundt"
+],
+[
+"briar",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bundt|briar",
+"mem": [
+[
+"bundt",
+"briar"
+],
+[
+"briar",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:briar|bundt",
+"mem": [
+[
+"briar",
+"briar"
+],
+[
+"bundt",
+"bundt"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:briar|bundt",
+"mem": [
+[
+"briar",
+"bundt"
+],
+[
+"bundt",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:braid|bund",
+"mem": [
+[
+"braid",
+"braid"
+],
+[
+"bund",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:braid|bund",
+"mem": [
+[
+"braid",
+"bund"
+],
+[
+"bund",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bund|braid",
+"mem": [
+[
+"bund",
+"bund"
+],
+[
+"braid",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bund|braid",
+"mem": [
+[
+"bund",
+"braid"
+],
+[
+"braid",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:braid|briar",
+"mem": [
+[
+"braid",
+"braid"
+],
+[
+"briar",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:braid|briar",
+"mem": [
+[
+"braid",
+"briar"
+],
+[
+"briar",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:briar|braid",
+"mem": [
+[
+"briar",
+"briar"
+],
+[
+"braid",
+"braid"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:briar|braid",
+"mem": [
+[
+"briar",
+"braid"
+],
+[
+"braid",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:bund|briar",
+"mem": [
+[
+"bund",
+"bund"
+],
+[
+"briar",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:bund|briar",
+"mem": [
+[
+"bund",
+"briar"
+],
+[
+"briar",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "mm:briar|bund",
+"mem": [
+[
+"briar",
+"briar"
+],
+[
+"bund",
+"bund"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 3,
+"label": "ff:briar|bund",
+"mem": [
+[
+"briar",
+"bund"
+],
+[
+"bund",
+"briar"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep1:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep3:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep1:gourd",
+"mem": [
+[
+"gourd",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep3:gourd",
+"mem": [
+[
+"gourd",
+"gourd"
+],
+[
+"gourd",
+"gourd"
+],
+[
+"gourd",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep1:drum",
+"mem": [
+[
+"drum",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep3:drum",
+"mem": [
+[
+"drum",
+"drum"
+],
+[
+"drum",
+"drum"
+],
+[
+"drum",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep1:log",
+"mem": [
+[
+"log",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep3:log",
+"mem": [
+[
+"log",
+"log"
+],
+[
+"log",
+"log"
+],
+[
+"log",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep1:cork",
+"mem": [
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "keep3:cork",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"cork",
+"cork"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:driftwood|gourd",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"gourd",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:driftwood|gourd",
+"mem": [
+[
+"driftwood",
+"gourd"
+],
+[
+"gourd",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:gourd|driftwood",
+"mem": [
+[
+"gourd",
+"gourd"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:gourd|driftwood",
+"mem": [
+[
+"gourd",
+"driftwood"
+],
+[
+"driftwood",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:driftwood|drum",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"drum",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:driftwood|drum",
+"mem": [
+[
+"driftwood",
+"drum"
+],
+[
+"drum",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:drum|driftwood",
+"mem": [
+[
+"drum",
+"drum"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:drum|driftwood",
+"mem": [
+[
+"drum",
+"driftwood"
+],
+[
+"driftwood",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:driftwood|log",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"log",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:driftwood|log",
+"mem": [
+[
+"driftwood",
+"log"
+],
+[
+"log",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:log|driftwood",
+"mem": [
+[
+"log",
+"log"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:log|driftwood",
+"mem": [
+[
+"log",
+"driftwood"
+],
+[
+"driftwood",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:driftwood|cork",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:driftwood|cork",
+"mem": [
+[
+"driftwood",
+"cork"
+],
+[
+"cork",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:cork|driftwood",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:cork|driftwood",
+"mem": [
+[
+"cork",
+"driftwood"
+],
+[
+"driftwood",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:gourd|drum",
+"mem": [
+[
+"gourd",
+"gourd"
+],
+[
+"drum",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:gourd|drum",
+"mem": [
+[
+"gourd",
+"drum"
+],
+[
+"drum",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:drum|gourd",
+"mem": [
+[
+"drum",
+"drum"
+],
+[
+"gourd",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:drum|gourd",
+"mem": [
+[
+"drum",
+"gourd"
+],
+[
+"gourd",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:gourd|log",
+"mem": [
+[
+"gourd",
+"gourd"
+],
+[
+"log",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:gourd|log",
+"mem": [
+[
+"gourd",
+"log"
+],
+[
+"log",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:log|gourd",
+"mem": [
+[
+"log",
+"log"
+],
+[
+"gourd",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:log|gourd",
+"mem": [
+[
+"log",
+"gourd"
+],
+[
+"gourd",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:gourd|cork",
+"mem": [
+[
+"gourd",
+"gourd"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:gourd|cork",
+"mem": [
+[
+"gourd",
+"cork"
+],
+[
+"cork",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:cork|gourd",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"gourd",
+"gourd"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:cork|gourd",
+"mem": [
+[
+"cork",
+"gourd"
+],
+[
+"gourd",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:drum|log",
+"mem": [
+[
+"drum",
+"drum"
+],
+[
+"log",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:drum|log",
+"mem": [
+[
+"drum",
+"log"
+],
+[
+"log",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:log|drum",
+"mem": [
+[
+"log",
+"log"
+],
+[
+"drum",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:log|drum",
+"mem": [
+[
+"log",
+"drum"
+],
+[
+"drum",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:drum|cork",
+"mem": [
+[
+"drum",
+"drum"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:drum|cork",
+"mem": [
+[
+"drum",
+"cork"
+],
+[
+"cork",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:cork|drum",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"drum",
+"drum"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:cork|drum",
+"mem": [
+[
+"cork",
+"drum"
+],
+[
+"drum",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:log|cork",
+"mem": [
+[
+"log",
+"log"
+],
+[
+"cork",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:log|cork",
+"mem": [
+[
+"log",
+"cork"
+],
+[
+"cork",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "mm:cork|log",
+"mem": [
+[
+"cork",
+"cork"
+],
+[
+"log",
+"log"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 4,
+"label": "ff:cork|log",
+"mem": [
+[
+"cork",
+"log"
+],
+[
+"log",
+"cork"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep1:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep3:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep1:shakuhin",
+"mem": [
+[
+"shakuhin",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep3:shakuhin",
+"mem": [
+[
+"shakuhin",
+"shakuhin"
+],
+[
+"shakuhin",
+"shakuhin"
+],
+[
+"shakuhin",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep1:shaker",
+"mem": [
+[
+"shaker",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep3:shaker",
+"mem": [
+[
+"shaker",
+"shaker"
+],
+[
+"shaker",
+"shaker"
+],
+[
+"shaker",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep1:shakudo",
+"mem": [
+[
+"shakudo",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep3:shakudo",
+"mem": [
+[
+"shakudo",
+"shakudo"
+],
+[
+"shakudo",
+"shakudo"
+],
+[
+"shakudo",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep1:washi",
+"mem": [
+[
+"washi",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "keep3:washi",
+"mem": [
+[
+"washi",
+"washi"
+],
+[
+"washi",
+"washi"
+],
+[
+"washi",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:driftwood|shakuhin",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"shakuhin",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:driftwood|shakuhin",
+"mem": [
+[
+"driftwood",
+"shakuhin"
+],
+[
+"shakuhin",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakuhin|driftwood",
+"mem": [
+[
+"shakuhin",
+"shakuhin"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakuhin|driftwood",
+"mem": [
+[
+"shakuhin",
+"driftwood"
+],
+[
+"driftwood",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:driftwood|shaker",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"shaker",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:driftwood|shaker",
+"mem": [
+[
+"driftwood",
+"shaker"
+],
+[
+"shaker",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shaker|driftwood",
+"mem": [
+[
+"shaker",
+"shaker"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shaker|driftwood",
+"mem": [
+[
+"shaker",
+"driftwood"
+],
+[
+"driftwood",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:driftwood|shakudo",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"shakudo",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:driftwood|shakudo",
+"mem": [
+[
+"driftwood",
+"shakudo"
+],
+[
+"shakudo",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakudo|driftwood",
+"mem": [
+[
+"shakudo",
+"shakudo"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakudo|driftwood",
+"mem": [
+[
+"shakudo",
+"driftwood"
+],
+[
+"driftwood",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:driftwood|washi",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"washi",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:driftwood|washi",
+"mem": [
+[
+"driftwood",
+"washi"
+],
+[
+"washi",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:washi|driftwood",
+"mem": [
+[
+"washi",
+"washi"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:washi|driftwood",
+"mem": [
+[
+"washi",
+"driftwood"
+],
+[
+"driftwood",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakuhin|shaker",
+"mem": [
+[
+"shakuhin",
+"shakuhin"
+],
+[
+"shaker",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakuhin|shaker",
+"mem": [
+[
+"shakuhin",
+"shaker"
+],
+[
+"shaker",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shaker|shakuhin",
+"mem": [
+[
+"shaker",
+"shaker"
+],
+[
+"shakuhin",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shaker|shakuhin",
+"mem": [
+[
+"shaker",
+"shakuhin"
+],
+[
+"shakuhin",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakuhin|shakudo",
+"mem": [
+[
+"shakuhin",
+"shakuhin"
+],
+[
+"shakudo",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakuhin|shakudo",
+"mem": [
+[
+"shakuhin",
+"shakudo"
+],
+[
+"shakudo",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakudo|shakuhin",
+"mem": [
+[
+"shakudo",
+"shakudo"
+],
+[
+"shakuhin",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakudo|shakuhin",
+"mem": [
+[
+"shakudo",
+"shakuhin"
+],
+[
+"shakuhin",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakuhin|washi",
+"mem": [
+[
+"shakuhin",
+"shakuhin"
+],
+[
+"washi",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakuhin|washi",
+"mem": [
+[
+"shakuhin",
+"washi"
+],
+[
+"washi",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:washi|shakuhin",
+"mem": [
+[
+"washi",
+"washi"
+],
+[
+"shakuhin",
+"shakuhin"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:washi|shakuhin",
+"mem": [
+[
+"washi",
+"shakuhin"
+],
+[
+"shakuhin",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shaker|shakudo",
+"mem": [
+[
+"shaker",
+"shaker"
+],
+[
+"shakudo",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shaker|shakudo",
+"mem": [
+[
+"shaker",
+"shakudo"
+],
+[
+"shakudo",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakudo|shaker",
+"mem": [
+[
+"shakudo",
+"shakudo"
+],
+[
+"shaker",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakudo|shaker",
+"mem": [
+[
+"shakudo",
+"shaker"
+],
+[
+"shaker",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shaker|washi",
+"mem": [
+[
+"shaker",
+"shaker"
+],
+[
+"washi",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shaker|washi",
+"mem": [
+[
+"shaker",
+"washi"
+],
+[
+"washi",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:washi|shaker",
+"mem": [
+[
+"washi",
+"washi"
+],
+[
+"shaker",
+"shaker"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:washi|shaker",
+"mem": [
+[
+"washi",
+"shaker"
+],
+[
+"shaker",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:shakudo|washi",
+"mem": [
+[
+"shakudo",
+"shakudo"
+],
+[
+"washi",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:shakudo|washi",
+"mem": [
+[
+"shakudo",
+"washi"
+],
+[
+"washi",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "mm:washi|shakudo",
+"mem": [
+[
+"washi",
+"washi"
+],
+[
+"shakudo",
+"shakudo"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 5,
+"label": "ff:washi|shakudo",
+"mem": [
+[
+"washi",
+"shakudo"
+],
+[
+"shakudo",
+"washi"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep1:conch",
+"mem": [
+[
+"conch",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep3:conch",
+"mem": [
+[
+"conch",
+"conch"
+],
+[
+"conch",
+"conch"
+],
+[
+"conch",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep1:snailshell",
+"mem": [
+[
+"snailshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep3:snailshell",
+"mem": [
+[
+"snailshell",
+"snailshell"
+],
+[
+"snailshell",
+"snailshell"
+],
+[
+"snailshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep1:snail",
+"mem": [
+[
+"snail",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep3:snail",
+"mem": [
+[
+"snail",
+"snail"
+],
+[
+"snail",
+"snail"
+],
+[
+"snail",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep1:scapha",
+"mem": [
+[
+"scapha",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep3:scapha",
+"mem": [
+[
+"scapha",
+"scapha"
+],
+[
+"scapha",
+"scapha"
+],
+[
+"scapha",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep1:tortoiseshell",
+"mem": [
+[
+"tortoiseshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "keep3:tortoiseshell",
+"mem": [
+[
+"tortoiseshell",
+"tortoiseshell"
+],
+[
+"tortoiseshell",
+"tortoiseshell"
+],
+[
+"tortoiseshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:conch|snailshell",
+"mem": [
+[
+"conch",
+"conch"
+],
+[
+"snailshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:conch|snailshell",
+"mem": [
+[
+"conch",
+"snailshell"
+],
+[
+"snailshell",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snailshell|conch",
+"mem": [
+[
+"snailshell",
+"snailshell"
+],
+[
+"conch",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snailshell|conch",
+"mem": [
+[
+"snailshell",
+"conch"
+],
+[
+"conch",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:conch|snail",
+"mem": [
+[
+"conch",
+"conch"
+],
+[
+"snail",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:conch|snail",
+"mem": [
+[
+"conch",
+"snail"
+],
+[
+"snail",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snail|conch",
+"mem": [
+[
+"snail",
+"snail"
+],
+[
+"conch",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snail|conch",
+"mem": [
+[
+"snail",
+"conch"
+],
+[
+"conch",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:conch|scapha",
+"mem": [
+[
+"conch",
+"conch"
+],
+[
+"scapha",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:conch|scapha",
+"mem": [
+[
+"conch",
+"scapha"
+],
+[
+"scapha",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:scapha|conch",
+"mem": [
+[
+"scapha",
+"scapha"
+],
+[
+"conch",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:scapha|conch",
+"mem": [
+[
+"scapha",
+"conch"
+],
+[
+"conch",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:conch|tortoiseshell",
+"mem": [
+[
+"conch",
+"conch"
+],
+[
+"tortoiseshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:conch|tortoiseshell",
+"mem": [
+[
+"conch",
+"tortoiseshell"
+],
+[
+"tortoiseshell",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:tortoiseshell|conch",
+"mem": [
+[
+"tortoiseshell",
+"tortoiseshell"
+],
+[
+"conch",
+"conch"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:tortoiseshell|conch",
+"mem": [
+[
+"tortoiseshell",
+"conch"
+],
+[
+"conch",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snailshell|snail",
+"mem": [
+[
+"snailshell",
+"snailshell"
+],
+[
+"snail",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snailshell|snail",
+"mem": [
+[
+"snailshell",
+"snail"
+],
+[
+"snail",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snail|snailshell",
+"mem": [
+[
+"snail",
+"snail"
+],
+[
+"snailshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snail|snailshell",
+"mem": [
+[
+"snail",
+"snailshell"
+],
+[
+"snailshell",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snailshell|scapha",
+"mem": [
+[
+"snailshell",
+"snailshell"
+],
+[
+"scapha",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snailshell|scapha",
+"mem": [
+[
+"snailshell",
+"scapha"
+],
+[
+"scapha",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:scapha|snailshell",
+"mem": [
+[
+"scapha",
+"scapha"
+],
+[
+"snailshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:scapha|snailshell",
+"mem": [
+[
+"scapha",
+"snailshell"
+],
+[
+"snailshell",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snailshell|tortoiseshell",
+"mem": [
+[
+"snailshell",
+"snailshell"
+],
+[
+"tortoiseshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snailshell|tortoiseshell",
+"mem": [
+[
+"snailshell",
+"tortoiseshell"
+],
+[
+"tortoiseshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:tortoiseshell|snailshell",
+"mem": [
+[
+"tortoiseshell",
+"tortoiseshell"
+],
+[
+"snailshell",
+"snailshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:tortoiseshell|snailshell",
+"mem": [
+[
+"tortoiseshell",
+"snailshell"
+],
+[
+"snailshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snail|scapha",
+"mem": [
+[
+"snail",
+"snail"
+],
+[
+"scapha",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snail|scapha",
+"mem": [
+[
+"snail",
+"scapha"
+],
+[
+"scapha",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:scapha|snail",
+"mem": [
+[
+"scapha",
+"scapha"
+],
+[
+"snail",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:scapha|snail",
+"mem": [
+[
+"scapha",
+"snail"
+],
+[
+"snail",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:snail|tortoiseshell",
+"mem": [
+[
+"snail",
+"snail"
+],
+[
+"tortoiseshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:snail|tortoiseshell",
+"mem": [
+[
+"snail",
+"tortoiseshell"
+],
+[
+"tortoiseshell",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:tortoiseshell|snail",
+"mem": [
+[
+"tortoiseshell",
+"tortoiseshell"
+],
+[
+"snail",
+"snail"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:tortoiseshell|snail",
+"mem": [
+[
+"tortoiseshell",
+"snail"
+],
+[
+"snail",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:scapha|tortoiseshell",
+"mem": [
+[
+"scapha",
+"scapha"
+],
+[
+"tortoiseshell",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:scapha|tortoiseshell",
+"mem": [
+[
+"scapha",
+"tortoiseshell"
+],
+[
+"tortoiseshell",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "mm:tortoiseshell|scapha",
+"mem": [
+[
+"tortoiseshell",
+"tortoiseshell"
+],
+[
+"scapha",
+"scapha"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 6,
+"label": "ff:tortoiseshell|scapha",
+"mem": [
+[
+"tortoiseshell",
+"scapha"
+],
+[
+"scapha",
+"tortoiseshell"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "none",
+"mem": []
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep1:waterbottle",
+"mem": [
+[
+"waterbottle",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep3:waterbottle",
+"mem": [
+[
+"waterbottle",
+"waterbottle"
+],
+[
+"waterbottle",
+"waterbottle"
+],
+[
+"waterbottle",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep1:waterberry",
+"mem": [
+[
+"waterberry",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep3:waterberry",
+"mem": [
+[
+"waterberry",
+"waterberry"
+],
+[
+"waterberry",
+"waterberry"
+],
+[
+"waterberry",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep1:drift",
+"mem": [
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep3:drift",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep1:seep",
+"mem": [
+[
+"seep",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep3:seep",
+"mem": [
+[
+"seep",
+"seep"
+],
+[
+"seep",
+"seep"
+],
+[
+"seep",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep1:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "keep3:driftwood",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterbottle|waterberry",
+"mem": [
+[
+"waterbottle",
+"waterbottle"
+],
+[
+"waterberry",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterbottle|waterberry",
+"mem": [
+[
+"waterbottle",
+"waterberry"
+],
+[
+"waterberry",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterberry|waterbottle",
+"mem": [
+[
+"waterberry",
+"waterberry"
+],
+[
+"waterbottle",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterberry|waterbottle",
+"mem": [
+[
+"waterberry",
+"waterbottle"
+],
+[
+"waterbottle",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterbottle|drift",
+"mem": [
+[
+"waterbottle",
+"waterbottle"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterbottle|drift",
+"mem": [
+[
+"waterbottle",
+"drift"
+],
+[
+"drift",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:drift|waterbottle",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"waterbottle",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:drift|waterbottle",
+"mem": [
+[
+"drift",
+"waterbottle"
+],
+[
+"waterbottle",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterbottle|seep",
+"mem": [
+[
+"waterbottle",
+"waterbottle"
+],
+[
+"seep",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterbottle|seep",
+"mem": [
+[
+"waterbottle",
+"seep"
+],
+[
+"seep",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:seep|waterbottle",
+"mem": [
+[
+"seep",
+"seep"
+],
+[
+"waterbottle",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:seep|waterbottle",
+"mem": [
+[
+"seep",
+"waterbottle"
+],
+[
+"waterbottle",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterbottle|driftwood",
+"mem": [
+[
+"waterbottle",
+"waterbottle"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterbottle|driftwood",
+"mem": [
+[
+"waterbottle",
+"driftwood"
+],
+[
+"driftwood",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:driftwood|waterbottle",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"waterbottle",
+"waterbottle"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:driftwood|waterbottle",
+"mem": [
+[
+"driftwood",
+"waterbottle"
+],
+[
+"waterbottle",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterberry|drift",
+"mem": [
+[
+"waterberry",
+"waterberry"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterberry|drift",
+"mem": [
+[
+"waterberry",
+"drift"
+],
+[
+"drift",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:drift|waterberry",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"waterberry",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:drift|waterberry",
+"mem": [
+[
+"drift",
+"waterberry"
+],
+[
+"waterberry",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterberry|seep",
+"mem": [
+[
+"waterberry",
+"waterberry"
+],
+[
+"seep",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterberry|seep",
+"mem": [
+[
+"waterberry",
+"seep"
+],
+[
+"seep",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:seep|waterberry",
+"mem": [
+[
+"seep",
+"seep"
+],
+[
+"waterberry",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:seep|waterberry",
+"mem": [
+[
+"seep",
+"waterberry"
+],
+[
+"waterberry",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:waterberry|driftwood",
+"mem": [
+[
+"waterberry",
+"waterberry"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:waterberry|driftwood",
+"mem": [
+[
+"waterberry",
+"driftwood"
+],
+[
+"driftwood",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:driftwood|waterberry",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"waterberry",
+"waterberry"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:driftwood|waterberry",
+"mem": [
+[
+"driftwood",
+"waterberry"
+],
+[
+"waterberry",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:drift|seep",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"seep",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:drift|seep",
+"mem": [
+[
+"drift",
+"seep"
+],
+[
+"seep",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:seep|drift",
+"mem": [
+[
+"seep",
+"seep"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:seep|drift",
+"mem": [
+[
+"seep",
+"drift"
+],
+[
+"drift",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:drift|driftwood",
+"mem": [
+[
+"drift",
+"drift"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:drift|driftwood",
+"mem": [
+[
+"drift",
+"driftwood"
+],
+[
+"driftwood",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:driftwood|drift",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"drift",
+"drift"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:driftwood|drift",
+"mem": [
+[
+"driftwood",
+"drift"
+],
+[
+"drift",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:seep|driftwood",
+"mem": [
+[
+"seep",
+"seep"
+],
+[
+"driftwood",
+"driftwood"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:seep|driftwood",
+"mem": [
+[
+"seep",
+"driftwood"
+],
+[
+"driftwood",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "mm:driftwood|seep",
+"mem": [
+[
+"driftwood",
+"driftwood"
+],
+[
+"seep",
+"seep"
+]
+]
+},
+{
+"grid": "e1-llama3b-p0-t04",
+"obj": 7,
+"label": "ff:driftwood|seep",
+"mem": [
+[
+"driftwood",
+"seep"
+],
+[
+"seep",
+"driftwood"
+]
+]
+}
+]
+}

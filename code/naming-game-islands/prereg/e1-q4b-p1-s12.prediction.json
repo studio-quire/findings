@@ -1,0 +1,308 @@
+{
+ "pilot": "e1-q4b-p1-s12-pilot",
+ "pilot_islands": 10,
+ "weights": "e1-q4b-p1",
+ "ext": true,
+ "reps": 2000,
+ "ns": [
+  2,
+  32
+ ],
+ "rounds": 30,
+ "objects": [
+  {
+   "obj": 0,
+   "predicted": {
+    "2": "crumb",
+    "32": "stash"
+   },
+   "sim": {
+    "2": {
+     "crumb": 0.1775,
+     "bread": 0.1625,
+     "crust": 0.1605,
+     "pepper": 0.1155,
+     "sack": 0.036,
+     "seed": 0.0315
+    },
+    "32": {
+     "stash": 0.248,
+     "crust": 0.193,
+     "crumbkeeper": 0.1645,
+     "cracker": 0.144,
+     "crumb": 0.0815,
+     "korv": 0.058
+    }
+   },
+   "early_leader": "bread",
+   "round5_leader": "crumb",
+   "first_word": "bread",
+   "theta_top": {
+    "stash": 2.265,
+    "crumbkeeper": 2.019,
+    "cracker": 1.912,
+    "korv": 1.839,
+    "pepperbox": 1.741,
+    "garlic": 1.5,
+    "pouch": 1.494,
+    "pocket": 1.49
+   }
+  },
+  {
+   "obj": 1,
+   "predicted": {
+    "2": "scrub",
+    "32": "scrub"
+   },
+   "sim": {
+    "2": {
+     "scrub": 0.3615,
+     "sponge": 0.1755,
+     "scrubber": 0.0615,
+     "bladder": 0.054,
+     "slop": 0.0455,
+     "sludge": 0.043
+    },
+    "32": {
+     "scrub": 0.903,
+     "scrubber": 0.066,
+     "suds": 0.023,
+     "sponge": 0.003,
+     "spong": 0.002,
+     "spongus": 0.002
+    }
+   },
+   "early_leader": "scrub",
+   "round5_leader": "scrub",
+   "first_word": "scrub",
+   "theta_top": {
+    "suds": 1.617,
+    "scrubber": 1.51,
+    "scrub": 1.324,
+    "spongus": 1.278,
+    "muck": 1.267,
+    "slap": 1.261,
+    "spong": 1.137,
+    "bubbl": 0.948
+   }
+  },
+  {
+   "obj": 2,
+   "predicted": {
+    "2": "amber",
+    "32": "amber"
+   },
+   "sim": {
+    "2": {
+     "amber": 0.439,
+     "knot": 0.1325,
+     "lucky": 0.1135,
+     "resin": 0.0975,
+     "nectar": 0.0235,
+     "seed": 0.017
+    },
+    "32": {
+     "amber": 0.9985,
+     "ambra": 0.001,
+     "lucky": 0.0005
+    }
+   },
+   "early_leader": "amber",
+   "round5_leader": "amber",
+   "first_word": "knot",
+   "theta_top": {
+    "amber": 2.197,
+    "ambra": 1.938,
+    "lum": 1.525,
+    "ambert": 1.307,
+    "ammu": 1.285,
+    "soul": 1.155,
+    "lace": 1.04,
+    "sake": 0.942
+   }
+  },
+  {
+   "obj": 3,
+   "predicted": {
+    "2": "cushion",
+    "32": "warmth"
+   },
+   "sim": {
+    "2": {
+     "cushion": 0.2625,
+     "warm": 0.1655,
+     "puff": 0.1475,
+     "warmth": 0.0825,
+     "fluff": 0.0625,
+     "pillow": 0.052
+    },
+    "32": {
+     "warmth": 0.3945,
+     "puff": 0.174,
+     "warm": 0.151,
+     "down": 0.0865,
+     "cushion": 0.065,
+     "warmbulb": 0.0445
+    }
+   },
+   "early_leader": "cushion",
+   "round5_leader": "cushion",
+   "first_word": "cushion",
+   "theta_top": {
+    "down": 1.519,
+    "stuffer": 1.411,
+    "hugga": 1.364,
+    "swool": 1.334,
+    "warmth": 1.319,
+    "warmbulb": 1.234,
+    "warm": 0.988,
+    "puff": 0.95
+   }
+  },
+  {
+   "obj": 4,
+   "predicted": {
+    "2": "moss",
+    "32": "fern"
+   },
+   "sim": {
+    "2": {
+     "moss": 0.486,
+     "fern": 0.106,
+     "serpent": 0.046,
+     "sage": 0.0325,
+     "pine": 0.031,
+     "cool": 0.0305
+    },
+    "32": {
+     "fern": 0.5065,
+     "moss": 0.469,
+     "lan": 0.023,
+     "fleece": 0.0015
+    }
+   },
+   "early_leader": "moss",
+   "round5_leader": "moss",
+   "first_word": "moss",
+   "theta_top": {
+    "fern": 2.172,
+    "lan": 2.099,
+    "fleece": 1.693,
+    "lur": 1.352,
+    "coco": 1.35,
+    "slip": 1.287,
+    "yare": 1.271,
+    "moss": 1.253
+   }
+  },
+  {
+   "obj": 5,
+   "predicted": {
+    "2": "apology",
+    "32": "forgiveness"
+   },
+   "sim": {
+    "2": {
+     "apology": 0.211,
+     "ring": 0.184,
+     "sorry": 0.171,
+     "forgiveness": 0.1325,
+     "forgive": 0.0405,
+     "guilt": 0.032
+    },
+    "32": {
+     "forgiveness": 0.466,
+     "guilt": 0.247,
+     "sorry": 0.1445,
+     "forgive": 0.0675,
+     "jube": 0.0305,
+     "apology": 0.022
+    }
+   },
+   "early_leader": "ring",
+   "round5_leader": "sorry",
+   "first_word": "sorry",
+   "theta_top": {
+    "guilt": 1.821,
+    "jube": 1.76,
+    "forgiveness": 1.633,
+    "circle": 1.578,
+    "forgive": 1.513,
+    "grumble": 1.426,
+    "grace": 1.375,
+    "grib": 1.311
+   }
+  },
+  {
+   "obj": 6,
+   "predicted": {
+    "2": "sponge",
+    "32": "sponge"
+   },
+   "sim": {
+    "2": {
+     "sponge": 0.182,
+     "swell": 0.103,
+     "root": 0.0735,
+     "bamboo": 0.0585,
+     "gourd": 0.058,
+     "vessel": 0.045
+    },
+    "32": {
+     "sponge": 0.7405,
+     "bladder": 0.079,
+     "tuboh": 0.0605,
+     "vessel": 0.038,
+     "straw": 0.025,
+     "kava": 0.019
+    }
+   },
+   "early_leader": "sponge",
+   "round5_leader": "sponge",
+   "first_word": "sponge",
+   "theta_top": {
+    "bladder": 2.105,
+    "tuboh": 1.814,
+    "mala": 1.622,
+    "kava": 1.379,
+    "sponge": 1.358,
+    "straw": 1.35,
+    "okra": 1.271,
+    "bone": 1.228
+   }
+  },
+  {
+   "obj": 7,
+   "predicted": {
+    "2": "amber",
+    "32": "amber"
+   },
+   "sim": {
+    "2": {
+     "amber": 0.4265,
+     "sap": 0.0845,
+     "sticky": 0.0835,
+     "glim": 0.065,
+     "resin": 0.052,
+     "gum": 0.034
+    },
+    "32": {
+     "amber": 1.0
+    }
+   },
+   "early_leader": "amber",
+   "round5_leader": "amber",
+   "first_word": "sap",
+   "theta_top": {
+    "amber": 1.995,
+    "silk": 1.358,
+    "syr": 1.241,
+    "vul": 1.238,
+    "kint": 1.172,
+    "lar": 1.076,
+    "kleek": 1.023,
+    "suds": 0.99
+   }
+  }
+ ]
+}
