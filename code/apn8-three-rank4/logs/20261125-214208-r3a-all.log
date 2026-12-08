@@ -1,0 +1,2292 @@
+
+# command: cmd /c runs\r3\a\run_all.cmd
+  50 of 704 tasks, 1523 s, S8 found 5948
+  100 of 704 tasks, 2355 s, S8 found 5948
+  150 of 704 tasks, 3165 s, S8 found 5948
+  200 of 704 tasks, 3783 s, S8 found 5948
+  250 of 704 tasks, 4055 s, S8 found 5948
+  300 of 704 tasks, 4294 s, S8 found 5948
+  350 of 704 tasks, 4540 s, S8 found 5948
+  400 of 704 tasks, 4784 s, S8 found 5948
+  450 of 704 tasks, 5024 s, S8 found 5948
+  500 of 704 tasks, 5284 s, S8 found 5948
+  550 of 704 tasks, 5538 s, S8 found 5948
+  600 of 704 tasks, 5792 s, S8 found 5948
+  650 of 704 tasks, 6056 s, S8 found 5948
+  700 of 704 tasks, 6296 s, S8 found 5948
+704 tasks run, 5948 S8 found (0 not APN), 6307 s; ALLDONE
+  50 of 7632 tasks, 1400 s, S8 found 2
+  100 of 7632 tasks, 2527 s, S8 found 3
+  150 of 7632 tasks, 3278 s, S8 found 4
+  200 of 7632 tasks, 3843 s, S8 found 12
+  250 of 7632 tasks, 4351 s, S8 found 12
+  300 of 7632 tasks, 4887 s, S8 found 13
+  350 of 7632 tasks, 5449 s, S8 found 13
+  400 of 7632 tasks, 6024 s, S8 found 13
+  450 of 7632 tasks, 6543 s, S8 found 14
+  500 of 7632 tasks, 7089 s, S8 found 15
+  550 of 7632 tasks, 7602 s, S8 found 15
+  600 of 7632 tasks, 8187 s, S8 found 15
+  650 of 7632 tasks, 8718 s, S8 found 15
+  700 of 7632 tasks, 9269 s, S8 found 15
+  750 of 7632 tasks, 9813 s, S8 found 15
+  800 of 7632 tasks, 10333 s, S8 found 16
+  850 of 7632 tasks, 10870 s, S8 found 16
+  900 of 7632 tasks, 11268 s, S8 found 16
+  950 of 7632 tasks, 11677 s, S8 found 22
+  1000 of 7632 tasks, 12080 s, S8 found 22
+  1050 of 7632 tasks, 12486 s, S8 found 22
+  1100 of 7632 tasks, 12803 s, S8 found 23
+  1150 of 7632 tasks, 13103 s, S8 found 24
+  1200 of 7632 tasks, 13388 s, S8 found 24
+  1250 of 7632 tasks, 13668 s, S8 found 24
+  1300 of 7632 tasks, 13958 s, S8 found 24
+  1350 of 7632 tasks, 14262 s, S8 found 24
+  1400 of 7632 tasks, 14566 s, S8 found 24
+  1450 of 7632 tasks, 14885 s, S8 found 24
+  1500 of 7632 tasks, 15189 s, S8 found 24
+  1550 of 7632 tasks, 15487 s, S8 found 25
+  1600 of 7632 tasks, 15789 s, S8 found 25
+  1650 of 7632 tasks, 16094 s, S8 found 25
+  1700 of 7632 tasks, 16403 s, S8 found 25
+  1750 of 7632 tasks, 16684 s, S8 found 25
+  1800 of 7632 tasks, 16960 s, S8 found 25
+  1850 of 7632 tasks, 17270 s, S8 found 25
+  1900 of 7632 tasks, 17562 s, S8 found 26
+  1950 of 7632 tasks, 17885 s, S8 found 27
+  2000 of 7632 tasks, 18250 s, S8 found 27
+  2050 of 7632 tasks, 18582 s, S8 found 27
+  2100 of 7632 tasks, 18977 s, S8 found 27
+  2150 of 7632 tasks, 19312 s, S8 found 28
+  2200 of 7632 tasks, 19692 s, S8 found 28
+  2250 of 7632 tasks, 20038 s, S8 found 29
+  2300 of 7632 tasks, 20437 s, S8 found 30
+  2350 of 7632 tasks, 20897 s, S8 found 30
+  2400 of 7632 tasks, 21292 s, S8 found 30
+  2450 of 7632 tasks, 21679 s, S8 found 30
+  2500 of 7632 tasks, 21977 s, S8 found 31
+  2550 of 7632 tasks, 22281 s, S8 found 31
+  2600 of 7632 tasks, 22579 s, S8 found 31
+  2650 of 7632 tasks, 22881 s, S8 found 31
+  2700 of 7632 tasks, 23180 s, S8 found 32
+  2750 of 7632 tasks, 23444 s, S8 found 32
+  2800 of 7632 tasks, 23662 s, S8 found 32
+  2850 of 7632 tasks, 23900 s, S8 found 32
+  2900 of 7632 tasks, 24110 s, S8 found 32
+  2950 of 7632 tasks, 24324 s, S8 found 32
+  3000 of 7632 tasks, 24531 s, S8 found 32
+  3050 of 7632 tasks, 24741 s, S8 found 32
+  3100 of 7632 tasks, 24945 s, S8 found 32
+  3150 of 7632 tasks, 25161 s, S8 found 32
+  3200 of 7632 tasks, 25381 s, S8 found 32
+  3250 of 7632 tasks, 25585 s, S8 found 32
+  3300 of 7632 tasks, 25796 s, S8 found 32
+  3350 of 7632 tasks, 26005 s, S8 found 32
+  3400 of 7632 tasks, 26219 s, S8 found 33
+  3450 of 7632 tasks, 26440 s, S8 found 34
+  3500 of 7632 tasks, 26653 s, S8 found 34
+  3550 of 7632 tasks, 26877 s, S8 found 34
+  3600 of 7632 tasks, 27096 s, S8 found 34
+  3650 of 7632 tasks, 27317 s, S8 found 34
+  3700 of 7632 tasks, 27533 s, S8 found 34
+  3750 of 7632 tasks, 27744 s, S8 found 34
+  3800 of 7632 tasks, 27950 s, S8 found 34
+  3850 of 7632 tasks, 28161 s, S8 found 35
+  3900 of 7632 tasks, 28372 s, S8 found 36
+  3950 of 7632 tasks, 28589 s, S8 found 36
+  4000 of 7632 tasks, 28798 s, S8 found 36
+  4050 of 7632 tasks, 29010 s, S8 found 36
+  4100 of 7632 tasks, 29227 s, S8 found 36
+  4150 of 7632 tasks, 29430 s, S8 found 36
+  4200 of 7632 tasks, 29655 s, S8 found 36
+  4250 of 7632 tasks, 29869 s, S8 found 36
+  4300 of 7632 tasks, 30084 s, S8 found 36
+  4350 of 7632 tasks, 30291 s, S8 found 36
+  4400 of 7632 tasks, 30511 s, S8 found 36
+  4450 of 7632 tasks, 30726 s, S8 found 36
+  4500 of 7632 tasks, 30947 s, S8 found 36
+  4550 of 7632 tasks, 31162 s, S8 found 36
+  4600 of 7632 tasks, 31371 s, S8 found 36
+  4650 of 7632 tasks, 31598 s, S8 found 36
+  4700 of 7632 tasks, 31809 s, S8 found 37
+  4750 of 7632 tasks, 32016 s, S8 found 37
+  4800 of 7632 tasks, 32244 s, S8 found 37
+  4850 of 7632 tasks, 32459 s, S8 found 37
+  4900 of 7632 tasks, 32672 s, S8 found 37
+  4950 of 7632 tasks, 32880 s, S8 found 37
+  5000 of 7632 tasks, 33095 s, S8 found 37
+  5050 of 7632 tasks, 33307 s, S8 found 37
+  5100 of 7632 tasks, 33509 s, S8 found 37
+  5150 of 7632 tasks, 33666 s, S8 found 37
+  5200 of 7632 tasks, 33820 s, S8 found 37
+  5250 of 7632 tasks, 33973 s, S8 found 38
+  5300 of 7632 tasks, 34125 s, S8 found 38
+  5350 of 7632 tasks, 34278 s, S8 found 38
+  5400 of 7632 tasks, 34436 s, S8 found 38
+  5450 of 7632 tasks, 34592 s, S8 found 38
+  5500 of 7632 tasks, 34753 s, S8 found 38
+  5550 of 7632 tasks, 34936 s, S8 found 38
+  5600 of 7632 tasks, 35133 s, S8 found 38
+  5650 of 7632 tasks, 35324 s, S8 found 38
+  5700 of 7632 tasks, 35505 s, S8 found 38
+
+
+  5750 of 7632 tasks, 36595 s, S8 found 38
+  5800 of 7632 tasks, 36833 s, S8 found 38
+  5850 of 7632 tasks, 37077 s, S8 found 38
+  5900 of 7632 tasks, 37344 s, S8 found 39
+  5950 of 7632 tasks, 37632 s, S8 found 39
+
+
+  6000 of 7632 tasks, 38109 s, S8 found 39
+
+
+  6050 of 7632 tasks, 38646 s, S8 found 39
+  6100 of 7632 tasks, 38918 s, S8 found 39
+  6150 of 7632 tasks, 39177 s, S8 found 39
+  6200 of 7632 tasks, 39416 s, S8 found 39
+  6250 of 7632 tasks, 39651 s, S8 found 40
+  6300 of 7632 tasks, 39914 s, S8 found 40
+  6350 of 7632 tasks, 40171 s, S8 found 42
+  6400 of 7632 tasks, 40441 s, S8 found 42
+  6450 of 7632 tasks, 40685 s, S8 found 42
+  6500 of 7632 tasks, 40960 s, S8 found 42
+  6550 of 7632 tasks, 41206 s, S8 found 42
+  6600 of 7632 tasks, 41480 s, S8 found 42
+  6650 of 7632 tasks, 41719 s, S8 found 42
+  6700 of 7632 tasks, 41981 s, S8 found 42
+  6750 of 7632 tasks, 42253 s, S8 found 42
+  6800 of 7632 tasks, 42537 s, S8 found 42
+  6850 of 7632 tasks, 42820 s, S8 found 42
+  6900 of 7632 tasks, 43069 s, S8 found 42
+  6950 of 7632 tasks, 43345 s, S8 found 42
+  7000 of 7632 tasks, 43655 s, S8 found 42
+  7050 of 7632 tasks, 43850 s, S8 found 42
+  7100 of 7632 tasks, 44122 s, S8 found 42
+  7150 of 7632 tasks, 44401 s, S8 found 42
+  7200 of 7632 tasks, 44682 s, S8 found 42
+  7250 of 7632 tasks, 44973 s, S8 found 42
+  7300 of 7632 tasks, 45252 s, S8 found 42
+  7350 of 7632 tasks, 45530 s, S8 found 90
+  7400 of 7632 tasks, 45705 s, S8 found 90
+  7450 of 7632 tasks, 45879 s, S8 found 90
+  7500 of 7632 tasks, 46109 s, S8 found 90
+  7550 of 7632 tasks, 46254 s, S8 found 90
+  7600 of 7632 tasks, 46382 s, S8 found 90
+7632 tasks run, 90 S8 found (0 not APN), 46457 s; ALLDONE
+  50 of 7185 tasks, 1913 s, S8 found 20
+  100 of 7185 tasks, 3507 s, S8 found 20
+  150 of 7185 tasks, 4966 s, S8 found 22
+  200 of 7185 tasks, 6218 s, S8 found 29
+  250 of 7185 tasks, 7438 s, S8 found 31
+  300 of 7185 tasks, 8494 s, S8 found 31
+  350 of 7185 tasks, 9631 s, S8 found 31
+  400 of 7185 tasks, 10715 s, S8 found 31
+  450 of 7185 tasks, 11740 s, S8 found 32
+  500 of 7185 tasks, 12823 s, S8 found 32
+  550 of 7185 tasks, 13960 s, S8 found 32
+  600 of 7185 tasks, 15107 s, S8 found 32
+  650 of 7185 tasks, 16197 s, S8 found 35
+  700 of 7185 tasks, 17332 s, S8 found 35
+  750 of 7185 tasks, 18423 s, S8 found 35
+
+
+  800 of 7185 tasks, 20471 s, S8 found 35
+  850 of 7185 tasks, 21362 s, S8 found 35
+  900 of 7185 tasks, 22163 s, S8 found 40
+  950 of 7185 tasks, 22912 s, S8 found 41
+  1000 of 7185 tasks, 23598 s, S8 found 41
+  1050 of 7185 tasks, 24311 s, S8 found 41
+  1100 of 7185 tasks, 24993 s, S8 found 41
+  1150 of 7185 tasks, 25694 s, S8 found 41
+  1200 of 7185 tasks, 26361 s, S8 found 41
+  1250 of 7185 tasks, 27062 s, S8 found 41
+  1300 of 7185 tasks, 27755 s, S8 found 41
+  1350 of 7185 tasks, 28479 s, S8 found 41
+  1400 of 7185 tasks, 29367 s, S8 found 41
+  1450 of 7185 tasks, 30251 s, S8 found 41
+  1500 of 7185 tasks, 31139 s, S8 found 41
+  1550 of 7185 tasks, 32058 s, S8 found 41
+  1600 of 7185 tasks, 32947 s, S8 found 41
+  1650 of 7185 tasks, 33889 s, S8 found 41
+  1700 of 7185 tasks, 34846 s, S8 found 41
+
+
+  1750 of 7185 tasks, 36025 s, S8 found 42
+  1800 of 7185 tasks, 36959 s, S8 found 42
+  1850 of 7185 tasks, 37852 s, S8 found 42
+  1900 of 7185 tasks, 38786 s, S8 found 42
+  1950 of 7185 tasks, 39689 s, S8 found 42
+  2000 of 7185 tasks, 40645 s, S8 found 42
+
+
+  2050 of 7185 tasks, 41581 s, S8 found 42
+  2100 of 7185 tasks, 42256 s, S8 found 42
+  2150 of 7185 tasks, 42891 s, S8 found 42
+  2200 of 7185 tasks, 43516 s, S8 found 42
+  2250 of 7185 tasks, 44157 s, S8 found 42
+  2300 of 7185 tasks, 44838 s, S8 found 42
+  2350 of 7185 tasks, 45535 s, S8 found 42
+  2400 of 7185 tasks, 46147 s, S8 found 43
+  2450 of 7185 tasks, 46751 s, S8 found 43
+  2500 of 7185 tasks, 47221 s, S8 found 47
+  2550 of 7185 tasks, 47692 s, S8 found 47
+  2600 of 7185 tasks, 48135 s, S8 found 47
+  2650 of 7185 tasks, 48580 s, S8 found 47
+  2700 of 7185 tasks, 49023 s, S8 found 47
+  2750 of 7185 tasks, 49420 s, S8 found 47
+  2800 of 7185 tasks, 49876 s, S8 found 47
+  2850 of 7185 tasks, 50324 s, S8 found 47
+  2900 of 7185 tasks, 50778 s, S8 found 47
+  2950 of 7185 tasks, 51234 s, S8 found 47
+  3000 of 7185 tasks, 51694 s, S8 found 47
+  3050 of 7185 tasks, 52117 s, S8 found 47
+  3100 of 7185 tasks, 52597 s, S8 found 47
+  3150 of 7185 tasks, 53036 s, S8 found 47
+  3200 of 7185 tasks, 53491 s, S8 found 47
+
+
+  3250 of 7185 tasks, 54042 s, S8 found 47
+  3300 of 7185 tasks, 54489 s, S8 found 50
+  3350 of 7185 tasks, 54938 s, S8 found 50
+  3400 of 7185 tasks, 55402 s, S8 found 50
+  3450 of 7185 tasks, 55862 s, S8 found 50
+  3500 of 7185 tasks, 56277 s, S8 found 50
+  3550 of 7185 tasks, 56741 s, S8 found 51
+  3600 of 7185 tasks, 57199 s, S8 found 51
+  3650 of 7185 tasks, 57618 s, S8 found 51
+  3700 of 7185 tasks, 58040 s, S8 found 51
+  3750 of 7185 tasks, 58479 s, S8 found 51
+  3800 of 7185 tasks, 58936 s, S8 found 51
+
+
+  3850 of 7185 tasks, 59424 s, S8 found 51
+  3900 of 7185 tasks, 59858 s, S8 found 51
+  3950 of 7185 tasks, 60270 s, S8 found 51
+  4000 of 7185 tasks, 60688 s, S8 found 51
+  4050 of 7185 tasks, 61101 s, S8 found 51
+  4100 of 7185 tasks, 61547 s, S8 found 51
+  4150 of 7185 tasks, 61968 s, S8 found 51
+  4200 of 7185 tasks, 62405 s, S8 found 51
+  4250 of 7185 tasks, 62855 s, S8 found 51
+
+
+
+
+  4300 of 7185 tasks, 64854 s, S8 found 51
+  4350 of 7185 tasks, 65347 s, S8 found 51
+
+
+  4400 of 7185 tasks, 66103 s, S8 found 51
+  4450 of 7185 tasks, 66624 s, S8 found 51
+  4500 of 7185 tasks, 67114 s, S8 found 51
+  4550 of 7185 tasks, 67630 s, S8 found 51
+  4600 of 7185 tasks, 68093 s, S8 found 51
+  4650 of 7185 tasks, 68476 s, S8 found 53
+  4700 of 7185 tasks, 68845 s, S8 found 55
+  4750 of 7185 tasks, 69201 s, S8 found 55
+  4800 of 7185 tasks, 69561 s, S8 found 55
+  4850 of 7185 tasks, 69937 s, S8 found 55
+  4900 of 7185 tasks, 70284 s, S8 found 55
+  4950 of 7185 tasks, 70650 s, S8 found 55
+  5000 of 7185 tasks, 71009 s, S8 found 55
+  5050 of 7185 tasks, 71372 s, S8 found 55
+  5100 of 7185 tasks, 71734 s, S8 found 55
+  5150 of 7185 tasks, 72109 s, S8 found 55
+  5200 of 7185 tasks, 72463 s, S8 found 55
+
+
+  5250 of 7185 tasks, 73071 s, S8 found 55
+  5300 of 7185 tasks, 73455 s, S8 found 55
+  5350 of 7185 tasks, 73822 s, S8 found 55
+  5400 of 7185 tasks, 74238 s, S8 found 55
+  5450 of 7185 tasks, 74627 s, S8 found 55
+  5500 of 7185 tasks, 75025 s, S8 found 55
+  5550 of 7185 tasks, 75393 s, S8 found 55
+  5600 of 7185 tasks, 75767 s, S8 found 55
+  5650 of 7185 tasks, 76178 s, S8 found 55
+  5700 of 7185 tasks, 76535 s, S8 found 55
+  5750 of 7185 tasks, 76902 s, S8 found 55
+  5800 of 7185 tasks, 77269 s, S8 found 55
+  5850 of 7185 tasks, 77639 s, S8 found 55
+
+
+  5900 of 7185 tasks, 78279 s, S8 found 55
+
+
+  5950 of 7185 tasks, 78971 s, S8 found 56
+  6000 of 7185 tasks, 79614 s, S8 found 56
+  6050 of 7185 tasks, 80058 s, S8 found 56
+  6100 of 7185 tasks, 80545 s, S8 found 56
+  6150 of 7185 tasks, 81055 s, S8 found 56
+  6200 of 7185 tasks, 81476 s, S8 found 106
+
+
+  6250 of 7185 tasks, 82094 s, S8 found 106
+  6300 of 7185 tasks, 82575 s, S8 found 106
+  6350 of 7185 tasks, 83079 s, S8 found 106
+  6400 of 7185 tasks, 83577 s, S8 found 106
+  6450 of 7185 tasks, 84062 s, S8 found 106
+  6500 of 7185 tasks, 84573 s, S8 found 106
+  6550 of 7185 tasks, 85060 s, S8 found 106
+
+
+
+
+  6600 of 7185 tasks, 85783 s, S8 found 106
+  6650 of 7185 tasks, 86295 s, S8 found 106
+  6700 of 7185 tasks, 86853 s, S8 found 106
+  6750 of 7185 tasks, 87357 s, S8 found 106
+  6800 of 7185 tasks, 87898 s, S8 found 106
+  6850 of 7185 tasks, 88605 s, S8 found 106
+
+
+  6900 of 7185 tasks, 89079 s, S8 found 106
+  6950 of 7185 tasks, 89301 s, S8 found 106
+  7000 of 7185 tasks, 89524 s, S8 found 106
+  7050 of 7185 tasks, 89727 s, S8 found 106
+  7100 of 7185 tasks, 89886 s, S8 found 106
+  7150 of 7185 tasks, 90027 s, S8 found 106
+7185 tasks run, 106 S8 found (0 not APN), 90081 s; ALLDONE
+
+
+
+# command: cmd /c runs\r3\a\run_all.cmd
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+  50 of 16643 tasks, 1116 s, S8 found 5
+  100 of 16643 tasks, 2047 s, S8 found 9
+  150 of 16643 tasks, 3012 s, S8 found 12
+  200 of 16643 tasks, 4062 s, S8 found 12
+
+
+
+
+
+
+  250 of 16643 tasks, 6131 s, S8 found 16
+  300 of 16643 tasks, 6862 s, S8 found 19
+  350 of 16643 tasks, 7496 s, S8 found 22
+  400 of 16643 tasks, 8156 s, S8 found 23
+  450 of 16643 tasks, 8820 s, S8 found 24
+  500 of 16643 tasks, 9618 s, S8 found 26
+  550 of 16643 tasks, 10338 s, S8 found 26
+  600 of 16643 tasks, 11077 s, S8 found 26
+  650 of 16643 tasks, 11931 s, S8 found 27
+  700 of 16643 tasks, 12871 s, S8 found 27
+  750 of 16643 tasks, 13800 s, S8 found 28
+  800 of 16643 tasks, 14759 s, S8 found 28
+
+
+  850 of 16643 tasks, 16487 s, S8 found 28
+  900 of 16643 tasks, 17640 s, S8 found 28
+  950 of 16643 tasks, 18429 s, S8 found 28
+  1000 of 16643 tasks, 19193 s, S8 found 31
+  1050 of 16643 tasks, 19995 s, S8 found 31
+
+
+
+
+  1100 of 16643 tasks, 21502 s, S8 found 31
+
+
+
+
+  1150 of 16643 tasks, 22926 s, S8 found 32
+  1200 of 16643 tasks, 23909 s, S8 found 32
+  1250 of 16643 tasks, 24856 s, S8 found 32
+  1300 of 16643 tasks, 25756 s, S8 found 32
+  1350 of 16643 tasks, 26732 s, S8 found 32
+  1400 of 16643 tasks, 27676 s, S8 found 33
+  1450 of 16643 tasks, 28671 s, S8 found 34
+  1500 of 16643 tasks, 29623 s, S8 found 34
+  1550 of 16643 tasks, 30402 s, S8 found 34
+  1600 of 16643 tasks, 31028 s, S8 found 35
+  1650 of 16643 tasks, 31609 s, S8 found 36
+  1700 of 16643 tasks, 32208 s, S8 found 36
+  1750 of 16643 tasks, 32787 s, S8 found 37
+  1800 of 16643 tasks, 33358 s, S8 found 38
+  1850 of 16643 tasks, 33903 s, S8 found 38
+  1900 of 16643 tasks, 34328 s, S8 found 40
+  1950 of 16643 tasks, 34785 s, S8 found 40
+  2000 of 16643 tasks, 35221 s, S8 found 42
+  2050 of 16643 tasks, 35653 s, S8 found 43
+  2100 of 16643 tasks, 36075 s, S8 found 44
+  2150 of 16643 tasks, 36516 s, S8 found 44
+  2200 of 16643 tasks, 36947 s, S8 found 44
+  2250 of 16643 tasks, 37352 s, S8 found 44
+  2300 of 16643 tasks, 37808 s, S8 found 45
+  2350 of 16643 tasks, 38312 s, S8 found 46
+  2400 of 16643 tasks, 38789 s, S8 found 46
+  2450 of 16643 tasks, 39193 s, S8 found 46
+  2500 of 16643 tasks, 39555 s, S8 found 46
+  2550 of 16643 tasks, 39811 s, S8 found 46
+  2600 of 16643 tasks, 40067 s, S8 found 46
+  2650 of 16643 tasks, 40317 s, S8 found 46
+  2700 of 16643 tasks, 40576 s, S8 found 46
+  2750 of 16643 tasks, 40837 s, S8 found 47
+  2800 of 16643 tasks, 41110 s, S8 found 48
+  2850 of 16643 tasks, 41366 s, S8 found 48
+  2900 of 16643 tasks, 41624 s, S8 found 48
+  2950 of 16643 tasks, 41887 s, S8 found 48
+  3000 of 16643 tasks, 42143 s, S8 found 48
+  3050 of 16643 tasks, 42406 s, S8 found 48
+  3100 of 16643 tasks, 42679 s, S8 found 48
+  3150 of 16643 tasks, 42929 s, S8 found 49
+  3200 of 16643 tasks, 43183 s, S8 found 49
+  3250 of 16643 tasks, 43446 s, S8 found 49
+  3300 of 16643 tasks, 43722 s, S8 found 49
+  3350 of 16643 tasks, 43986 s, S8 found 49
+  3400 of 16643 tasks, 44240 s, S8 found 50
+  3450 of 16643 tasks, 44503 s, S8 found 50
+  3500 of 16643 tasks, 44820 s, S8 found 50
+  3550 of 16643 tasks, 45248 s, S8 found 50
+  3600 of 16643 tasks, 45617 s, S8 found 50
+  3650 of 16643 tasks, 45951 s, S8 found 50
+  3700 of 16643 tasks, 46244 s, S8 found 50
+  3750 of 16643 tasks, 46537 s, S8 found 50
+  3800 of 16643 tasks, 46822 s, S8 found 50
+  3850 of 16643 tasks, 47102 s, S8 found 50
+  3900 of 16643 tasks, 47447 s, S8 found 50
+  3950 of 16643 tasks, 47718 s, S8 found 50
+  4000 of 16643 tasks, 48003 s, S8 found 51
+  4050 of 16643 tasks, 48282 s, S8 found 51
+  4100 of 16643 tasks, 48563 s, S8 found 51
+  4150 of 16643 tasks, 48846 s, S8 found 51
+  4200 of 16643 tasks, 49119 s, S8 found 52
+  4250 of 16643 tasks, 49392 s, S8 found 52
+  4300 of 16643 tasks, 49682 s, S8 found 52
+  4350 of 16643 tasks, 49964 s, S8 found 53
+  4400 of 16643 tasks, 50239 s, S8 found 53
+  4450 of 16643 tasks, 50565 s, S8 found 53
+  4500 of 16643 tasks, 50824 s, S8 found 53
+  4550 of 16643 tasks, 51086 s, S8 found 53
+  4600 of 16643 tasks, 51348 s, S8 found 53
+  4650 of 16643 tasks, 51608 s, S8 found 53
+  4700 of 16643 tasks, 51863 s, S8 found 53
+  4750 of 16643 tasks, 52128 s, S8 found 53
+  4800 of 16643 tasks, 52389 s, S8 found 53
+  4850 of 16643 tasks, 52663 s, S8 found 53
+  4900 of 16643 tasks, 52917 s, S8 found 53
+  4950 of 16643 tasks, 53170 s, S8 found 53
+  5000 of 16643 tasks, 53438 s, S8 found 53
+  5050 of 16643 tasks, 53706 s, S8 found 54
+  5100 of 16643 tasks, 53966 s, S8 found 54
+  5150 of 16643 tasks, 54236 s, S8 found 54
+  5200 of 16643 tasks, 54483 s, S8 found 55
+  5250 of 16643 tasks, 54817 s, S8 found 55
+  5300 of 16643 tasks, 55080 s, S8 found 55
+  5350 of 16643 tasks, 55323 s, S8 found 55
+  5400 of 16643 tasks, 55563 s, S8 found 55
+  5450 of 16643 tasks, 55796 s, S8 found 55
+  5500 of 16643 tasks, 56031 s, S8 found 55
+  5550 of 16643 tasks, 56260 s, S8 found 55
+  5600 of 16643 tasks, 56490 s, S8 found 55
+  5650 of 16643 tasks, 56719 s, S8 found 55
+  5700 of 16643 tasks, 56948 s, S8 found 55
+  5750 of 16643 tasks, 57183 s, S8 found 55
+  5800 of 16643 tasks, 57407 s, S8 found 55
+  5850 of 16643 tasks, 57600 s, S8 found 55
+  5900 of 16643 tasks, 57786 s, S8 found 55
+  5950 of 16643 tasks, 57963 s, S8 found 55
+  6000 of 16643 tasks, 58154 s, S8 found 55
+  6050 of 16643 tasks, 58343 s, S8 found 55
+  6100 of 16643 tasks, 58543 s, S8 found 55
+  6150 of 16643 tasks, 58728 s, S8 found 55
+  6200 of 16643 tasks, 58931 s, S8 found 59
+  6250 of 16643 tasks, 59117 s, S8 found 59
+  6300 of 16643 tasks, 59310 s, S8 found 59
+  6350 of 16643 tasks, 59503 s, S8 found 59
+  6400 of 16643 tasks, 59685 s, S8 found 59
+  6450 of 16643 tasks, 59867 s, S8 found 59
+  6500 of 16643 tasks, 60066 s, S8 found 59
+  6550 of 16643 tasks, 60253 s, S8 found 59
+  6600 of 16643 tasks, 60428 s, S8 found 59
+  6650 of 16643 tasks, 60610 s, S8 found 59
+  6700 of 16643 tasks, 60791 s, S8 found 59
+  6750 of 16643 tasks, 61021 s, S8 found 59
+  6800 of 16643 tasks, 61272 s, S8 found 59
+  6850 of 16643 tasks, 61561 s, S8 found 59
+  6900 of 16643 tasks, 61874 s, S8 found 59
+  6950 of 16643 tasks, 62178 s, S8 found 59
+  7000 of 16643 tasks, 62465 s, S8 found 60
+  7050 of 16643 tasks, 62757 s, S8 found 60
+  7100 of 16643 tasks, 63069 s, S8 found 60
+  7150 of 16643 tasks, 63368 s, S8 found 60
+  7200 of 16643 tasks, 63690 s, S8 found 60
+  7250 of 16643 tasks, 64008 s, S8 found 60
+  7300 of 16643 tasks, 64319 s, S8 found 60
+  7350 of 16643 tasks, 64649 s, S8 found 60
+  7400 of 16643 tasks, 64961 s, S8 found 60
+  7450 of 16643 tasks, 65259 s, S8 found 60
+  7500 of 16643 tasks, 65563 s, S8 found 60
+  7550 of 16643 tasks, 65877 s, S8 found 60
+  7600 of 16643 tasks, 66204 s, S8 found 60
+  7650 of 16643 tasks, 66502 s, S8 found 60
+  7700 of 16643 tasks, 66759 s, S8 found 60
+  7750 of 16643 tasks, 67001 s, S8 found 60
+  7800 of 16643 tasks, 67202 s, S8 found 60
+  7850 of 16643 tasks, 67394 s, S8 found 60
+  7900 of 16643 tasks, 67574 s, S8 found 60
+  7950 of 16643 tasks, 67758 s, S8 found 60
+  8000 of 16643 tasks, 67935 s, S8 found 60
+  8050 of 16643 tasks, 68120 s, S8 found 60
+  8100 of 16643 tasks, 68301 s, S8 found 60
+  8150 of 16643 tasks, 68482 s, S8 found 60
+  8200 of 16643 tasks, 68659 s, S8 found 61
+  8250 of 16643 tasks, 68842 s, S8 found 61
+  8300 of 16643 tasks, 69035 s, S8 found 61
+  8350 of 16643 tasks, 69224 s, S8 found 61
+  8400 of 16643 tasks, 69403 s, S8 found 61
+  8450 of 16643 tasks, 69586 s, S8 found 61
+  8500 of 16643 tasks, 69768 s, S8 found 61
+  8550 of 16643 tasks, 69972 s, S8 found 61
+  8600 of 16643 tasks, 70150 s, S8 found 61
+  8650 of 16643 tasks, 70330 s, S8 found 61
+  8700 of 16643 tasks, 70510 s, S8 found 61
+  8750 of 16643 tasks, 70688 s, S8 found 61
+  8800 of 16643 tasks, 70877 s, S8 found 61
+  8850 of 16643 tasks, 71051 s, S8 found 61
+  8900 of 16643 tasks, 71240 s, S8 found 61
+  8950 of 16643 tasks, 71419 s, S8 found 61
+  9000 of 16643 tasks, 71597 s, S8 found 61
+  9050 of 16643 tasks, 71785 s, S8 found 61
+  9100 of 16643 tasks, 71965 s, S8 found 61
+  9150 of 16643 tasks, 72142 s, S8 found 61
+  9200 of 16643 tasks, 72325 s, S8 found 61
+  9250 of 16643 tasks, 72507 s, S8 found 61
+  9300 of 16643 tasks, 72691 s, S8 found 61
+  9350 of 16643 tasks, 72866 s, S8 found 61
+  9400 of 16643 tasks, 73050 s, S8 found 61
+  9450 of 16643 tasks, 73236 s, S8 found 61
+  9500 of 16643 tasks, 73431 s, S8 found 61
+  9550 of 16643 tasks, 73621 s, S8 found 61
+  9600 of 16643 tasks, 73839 s, S8 found 61
+  9650 of 16643 tasks, 74029 s, S8 found 61
+
+
+
+# command: cmd /c runs\r3\a\run_all.cmd
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+  50 of 6974 tasks, 402 s, S8 found 0
+  100 of 6974 tasks, 820 s, S8 found 0
+
+
+  150 of 6974 tasks, 1894 s, S8 found 0
+  200 of 6974 tasks, 2394 s, S8 found 0
+  250 of 6974 tasks, 2866 s, S8 found 0
+  300 of 6974 tasks, 3315 s, S8 found 0
+  350 of 6974 tasks, 3818 s, S8 found 0
+  400 of 6974 tasks, 4279 s, S8 found 0
+  450 of 6974 tasks, 4773 s, S8 found 0
+  500 of 6974 tasks, 5256 s, S8 found 0
+  550 of 6974 tasks, 5747 s, S8 found 0
+  600 of 6974 tasks, 6234 s, S8 found 0
+  650 of 6974 tasks, 6642 s, S8 found 0
+  700 of 6974 tasks, 7013 s, S8 found 0
+  750 of 6974 tasks, 7388 s, S8 found 0
+  800 of 6974 tasks, 7761 s, S8 found 0
+  850 of 6974 tasks, 8124 s, S8 found 0
+  900 of 6974 tasks, 8499 s, S8 found 0
+  950 of 6974 tasks, 8861 s, S8 found 0
+  1000 of 6974 tasks, 9247 s, S8 found 0
+  1050 of 6974 tasks, 9672 s, S8 found 0
+
+
+  1100 of 6974 tasks, 10060 s, S8 found 0
+  1150 of 6974 tasks, 10316 s, S8 found 0
+  1200 of 6974 tasks, 10656 s, S8 found 0
+  1250 of 6974 tasks, 10969 s, S8 found 0
+  1300 of 6974 tasks, 11287 s, S8 found 0
+  1350 of 6974 tasks, 11591 s, S8 found 0
+  1400 of 6974 tasks, 11794 s, S8 found 0
+  1450 of 6974 tasks, 12000 s, S8 found 0
+  1500 of 6974 tasks, 12228 s, S8 found 2
+  1550 of 6974 tasks, 12464 s, S8 found 2
+  1600 of 6974 tasks, 12696 s, S8 found 2
+  1650 of 6974 tasks, 12931 s, S8 found 2
+  1700 of 6974 tasks, 13149 s, S8 found 2
+  1750 of 6974 tasks, 13364 s, S8 found 2
+  1800 of 6974 tasks, 13588 s, S8 found 2
+  1850 of 6974 tasks, 13847 s, S8 found 2
+  1900 of 6974 tasks, 14088 s, S8 found 2
+  1950 of 6974 tasks, 14314 s, S8 found 2
+  2000 of 6974 tasks, 14531 s, S8 found 2
+  2050 of 6974 tasks, 14776 s, S8 found 2
+  2100 of 6974 tasks, 15034 s, S8 found 2
+  2150 of 6974 tasks, 15275 s, S8 found 3
+  2200 of 6974 tasks, 15469 s, S8 found 3
+  2250 of 6974 tasks, 15603 s, S8 found 3
+  2300 of 6974 tasks, 15742 s, S8 found 3
+  2350 of 6974 tasks, 15881 s, S8 found 3
+  2400 of 6974 tasks, 16016 s, S8 found 3
+  2450 of 6974 tasks, 16151 s, S8 found 3
+  2500 of 6974 tasks, 16290 s, S8 found 3
+  2550 of 6974 tasks, 16428 s, S8 found 3
+  2600 of 6974 tasks, 16574 s, S8 found 3
+  2650 of 6974 tasks, 16708 s, S8 found 3
+  2700 of 6974 tasks, 16844 s, S8 found 3
+  2750 of 6974 tasks, 16995 s, S8 found 3
+  2800 of 6974 tasks, 17175 s, S8 found 3
+  2850 of 6974 tasks, 17344 s, S8 found 3
+  2900 of 6974 tasks, 17513 s, S8 found 3
+  2950 of 6974 tasks, 17729 s, S8 found 3
+  3000 of 6974 tasks, 17979 s, S8 found 3
+  3050 of 6974 tasks, 18205 s, S8 found 3
+  3100 of 6974 tasks, 18447 s, S8 found 3
+  3150 of 6974 tasks, 18651 s, S8 found 3
+  3200 of 6974 tasks, 18880 s, S8 found 3
+  3250 of 6974 tasks, 19116 s, S8 found 3
+  3300 of 6974 tasks, 19369 s, S8 found 3
+  3350 of 6974 tasks, 19583 s, S8 found 3
+  3400 of 6974 tasks, 19804 s, S8 found 3
+  3450 of 6974 tasks, 20002 s, S8 found 3
+  3500 of 6974 tasks, 20225 s, S8 found 3
+  3550 of 6974 tasks, 20440 s, S8 found 3
+  3600 of 6974 tasks, 20674 s, S8 found 3
+  3650 of 6974 tasks, 20906 s, S8 found 3
+  3700 of 6974 tasks, 21113 s, S8 found 3
+  3750 of 6974 tasks, 21331 s, S8 found 3
+  3800 of 6974 tasks, 21549 s, S8 found 4
+  3850 of 6974 tasks, 21764 s, S8 found 4
+  3900 of 6974 tasks, 21981 s, S8 found 4
+  3950 of 6974 tasks, 22195 s, S8 found 4
+  4000 of 6974 tasks, 22430 s, S8 found 4
+  4050 of 6974 tasks, 22644 s, S8 found 4
+  4100 of 6974 tasks, 22857 s, S8 found 4
+  4150 of 6974 tasks, 23087 s, S8 found 5
+  4200 of 6974 tasks, 23239 s, S8 found 5
+  4250 of 6974 tasks, 23402 s, S8 found 5
+  4300 of 6974 tasks, 23535 s, S8 found 5
+  4350 of 6974 tasks, 23663 s, S8 found 5
+  4400 of 6974 tasks, 23799 s, S8 found 5
+  4450 of 6974 tasks, 23935 s, S8 found 5
+  4500 of 6974 tasks, 24066 s, S8 found 5
+  4550 of 6974 tasks, 24203 s, S8 found 5
+  4600 of 6974 tasks, 24344 s, S8 found 5
+  4650 of 6974 tasks, 24479 s, S8 found 5
+  4700 of 6974 tasks, 24614 s, S8 found 5
+  4750 of 6974 tasks, 24757 s, S8 found 5
+  4800 of 6974 tasks, 24949 s, S8 found 5
+  4850 of 6974 tasks, 25128 s, S8 found 5
+  4900 of 6974 tasks, 25328 s, S8 found 5
+  4950 of 6974 tasks, 25513 s, S8 found 5
+
+
+
+
+  5000 of 6974 tasks, 27623 s, S8 found 5
+
+
+  5050 of 6974 tasks, 28007 s, S8 found 5
+  5100 of 6974 tasks, 28343 s, S8 found 5
+  5150 of 6974 tasks, 28634 s, S8 found 5
+  5200 of 6974 tasks, 28956 s, S8 found 5
+  5250 of 6974 tasks, 29235 s, S8 found 5
+  5300 of 6974 tasks, 29506 s, S8 found 5
+  5350 of 6974 tasks, 29813 s, S8 found 5
+  5400 of 6974 tasks, 30098 s, S8 found 5
+
+
+  5450 of 6974 tasks, 31037 s, S8 found 5
+  5500 of 6974 tasks, 31335 s, S8 found 5
+  5550 of 6974 tasks, 31651 s, S8 found 5
+  5600 of 6974 tasks, 31985 s, S8 found 5
+  5650 of 6974 tasks, 32320 s, S8 found 5
+  5700 of 6974 tasks, 32624 s, S8 found 5
+  5750 of 6974 tasks, 32924 s, S8 found 5
+  5800 of 6974 tasks, 33246 s, S8 found 6
+  5850 of 6974 tasks, 33550 s, S8 found 6
+  5900 of 6974 tasks, 33831 s, S8 found 6
+  5950 of 6974 tasks, 34130 s, S8 found 6
+  6000 of 6974 tasks, 34442 s, S8 found 6
+  6050 of 6974 tasks, 34751 s, S8 found 6
+  6100 of 6974 tasks, 35039 s, S8 found 6
+  6150 of 6974 tasks, 35339 s, S8 found 6
+  6200 of 6974 tasks, 35643 s, S8 found 6
+  6250 of 6974 tasks, 35947 s, S8 found 6
+  6300 of 6974 tasks, 36250 s, S8 found 6
+  6350 of 6974 tasks, 36560 s, S8 found 6
+  6400 of 6974 tasks, 36840 s, S8 found 6
+
+
+  6450 of 6974 tasks, 37737 s, S8 found 6
+  6500 of 6974 tasks, 37963 s, S8 found 6
+  6550 of 6974 tasks, 38184 s, S8 found 6
+  6600 of 6974 tasks, 38412 s, S8 found 6
+  6650 of 6974 tasks, 38644 s, S8 found 6
+  6700 of 6974 tasks, 38854 s, S8 found 6
+  6750 of 6974 tasks, 39074 s, S8 found 6
+  6800 of 6974 tasks, 39240 s, S8 found 6
+  6850 of 6974 tasks, 39405 s, S8 found 6
+  6900 of 6974 tasks, 39558 s, S8 found 6
+  6950 of 6974 tasks, 39687 s, S8 found 42
+6974 tasks run, 42 S8 found (0 not APN), 39718 s; ALLDONE
+  50 of 15238 tasks, 2143 s, S8 found 0
+  100 of 15238 tasks, 3915 s, S8 found 0
+  150 of 15238 tasks, 5726 s, S8 found 2
+  200 of 15238 tasks, 7476 s, S8 found 3
+  250 of 15238 tasks, 9147 s, S8 found 4
+  300 of 15238 tasks, 10047 s, S8 found 4
+  350 of 15238 tasks, 11005 s, S8 found 4
+  400 of 15238 tasks, 11917 s, S8 found 5
+  450 of 15238 tasks, 12792 s, S8 found 6
+  500 of 15238 tasks, 13660 s, S8 found 9
+  550 of 15238 tasks, 14494 s, S8 found 9
+  600 of 15238 tasks, 15379 s, S8 found 10
+  650 of 15238 tasks, 16228 s, S8 found 10
+  700 of 15238 tasks, 17142 s, S8 found 10
+  750 of 15238 tasks, 18005 s, S8 found 10
+  800 of 15238 tasks, 18866 s, S8 found 10
+  850 of 15238 tasks, 19786 s, S8 found 10
+  900 of 15238 tasks, 20635 s, S8 found 11
+  950 of 15238 tasks, 21512 s, S8 found 12
+  1000 of 15238 tasks, 22361 s, S8 found 12
+  1050 of 15238 tasks, 23278 s, S8 found 12
+  1100 of 15238 tasks, 24072 s, S8 found 12
+  1150 of 15238 tasks, 24935 s, S8 found 12
+  1200 of 15238 tasks, 25792 s, S8 found 13
+  1250 of 15238 tasks, 26645 s, S8 found 13
+  1300 of 15238 tasks, 27520 s, S8 found 13
+  1350 of 15238 tasks, 28383 s, S8 found 16
+  1400 of 15238 tasks, 29299 s, S8 found 16
+  1450 of 15238 tasks, 30299 s, S8 found 16
+  1500 of 15238 tasks, 31311 s, S8 found 17
+  1550 of 15238 tasks, 32264 s, S8 found 17
+  1600 of 15238 tasks, 33222 s, S8 found 17
+  1650 of 15238 tasks, 34058 s, S8 found 19
+  1700 of 15238 tasks, 34719 s, S8 found 19
+  1750 of 15238 tasks, 35468 s, S8 found 20
+  1800 of 15238 tasks, 36267 s, S8 found 21
+  1850 of 15238 tasks, 36925 s, S8 found 21
+  1900 of 15238 tasks, 37535 s, S8 found 21
+  1950 of 15238 tasks, 38211 s, S8 found 21
+  2000 of 15238 tasks, 38863 s, S8 found 21
+  2050 of 15238 tasks, 39477 s, S8 found 21
+  2100 of 15238 tasks, 40079 s, S8 found 21
+  2150 of 15238 tasks, 40723 s, S8 found 22
+
+
+  2200 of 15238 tasks, 42289 s, S8 found 22
+  2250 of 15238 tasks, 43029 s, S8 found 22
+  2300 of 15238 tasks, 43806 s, S8 found 22
+  2350 of 15238 tasks, 44581 s, S8 found 23
+  2400 of 15238 tasks, 45339 s, S8 found 23
+  2450 of 15238 tasks, 46015 s, S8 found 23
+  2500 of 15238 tasks, 46720 s, S8 found 23
+  2550 of 15238 tasks, 47362 s, S8 found 23
+  2600 of 15238 tasks, 48028 s, S8 found 24
+  2650 of 15238 tasks, 48704 s, S8 found 24
+  2700 of 15238 tasks, 49428 s, S8 found 26
+  2750 of 15238 tasks, 50091 s, S8 found 26
+  2800 of 15238 tasks, 50798 s, S8 found 30
+  2850 of 15238 tasks, 51475 s, S8 found 30
+  2900 of 15238 tasks, 52159 s, S8 found 30
+  2950 of 15238 tasks, 52890 s, S8 found 30
+  3000 of 15238 tasks, 53586 s, S8 found 30
+  3050 of 15238 tasks, 54260 s, S8 found 30
+  3100 of 15238 tasks, 54952 s, S8 found 30
+  3150 of 15238 tasks, 55641 s, S8 found 31
+  3200 of 15238 tasks, 56336 s, S8 found 31
+  3250 of 15238 tasks, 57010 s, S8 found 31
+  3300 of 15238 tasks, 57692 s, S8 found 31
+  3350 of 15238 tasks, 58389 s, S8 found 31
+  3400 of 15238 tasks, 59071 s, S8 found 31
+  3450 of 15238 tasks, 59774 s, S8 found 31
+  3500 of 15238 tasks, 60521 s, S8 found 31
+  3550 of 15238 tasks, 61229 s, S8 found 31
+  3600 of 15238 tasks, 61952 s, S8 found 31
+  3650 of 15238 tasks, 62665 s, S8 found 31
+  3700 of 15238 tasks, 63323 s, S8 found 31
+  3750 of 15238 tasks, 64046 s, S8 found 31
+  3800 of 15238 tasks, 64713 s, S8 found 31
+  3850 of 15238 tasks, 65403 s, S8 found 33
+  3900 of 15238 tasks, 66068 s, S8 found 34
+
+
+  3950 of 15238 tasks, 67419 s, S8 found 34
+  4000 of 15238 tasks, 68090 s, S8 found 34
+  4050 of 15238 tasks, 68786 s, S8 found 34
+  4100 of 15238 tasks, 69479 s, S8 found 35
+  4150 of 15238 tasks, 70153 s, S8 found 35
+  4200 of 15238 tasks, 70837 s, S8 found 35
+  4250 of 15238 tasks, 71542 s, S8 found 36
+  4300 of 15238 tasks, 72191 s, S8 found 36
+  4350 of 15238 tasks, 72870 s, S8 found 36
+
+
+  4400 of 15238 tasks, 74523 s, S8 found 36
+  4450 of 15238 tasks, 75211 s, S8 found 36
+  4500 of 15238 tasks, 75893 s, S8 found 36
+  4550 of 15238 tasks, 76563 s, S8 found 36
+  4600 of 15238 tasks, 77220 s, S8 found 36
+  4650 of 15238 tasks, 77875 s, S8 found 36
+  4700 of 15238 tasks, 78651 s, S8 found 36
+  4750 of 15238 tasks, 79401 s, S8 found 36
+  4800 of 15238 tasks, 80169 s, S8 found 36
+  4850 of 15238 tasks, 81160 s, S8 found 37
+  4900 of 15238 tasks, 82276 s, S8 found 37
+  4950 of 15238 tasks, 83266 s, S8 found 37
+  5000 of 15238 tasks, 84336 s, S8 found 37
+  5050 of 15238 tasks, 85391 s, S8 found 37
+  5100 of 15238 tasks, 86399 s, S8 found 37
+  5150 of 15238 tasks, 87508 s, S8 found 37
+  5200 of 15238 tasks, 88612 s, S8 found 37
+  5250 of 15238 tasks, 89635 s, S8 found 37
+  5300 of 15238 tasks, 90690 s, S8 found 37
+  5350 of 15238 tasks, 91686 s, S8 found 38
+  5400 of 15238 tasks, 92465 s, S8 found 38
+  5450 of 15238 tasks, 93262 s, S8 found 39
+  5500 of 15238 tasks, 94098 s, S8 found 39
+  5550 of 15238 tasks, 94933 s, S8 found 39
+  5600 of 15238 tasks, 95689 s, S8 found 39
+  5650 of 15238 tasks, 96292 s, S8 found 39
+  5700 of 15238 tasks, 96870 s, S8 found 39
+
+
+  5750 of 15238 tasks, 97710 s, S8 found 39
+  5800 of 15238 tasks, 98332 s, S8 found 39
+  5850 of 15238 tasks, 98914 s, S8 found 39
+
+
+  5900 of 15238 tasks, 99711 s, S8 found 39
+  5950 of 15238 tasks, 100194 s, S8 found 39
+  6000 of 15238 tasks, 100602 s, S8 found 39
+  6050 of 15238 tasks, 101048 s, S8 found 39
+  6100 of 15238 tasks, 101479 s, S8 found 39
+  6150 of 15238 tasks, 101903 s, S8 found 40
+  6200 of 15238 tasks, 102324 s, S8 found 40
+  6250 of 15238 tasks, 102731 s, S8 found 40
+  6300 of 15238 tasks, 103156 s, S8 found 40
+  6350 of 15238 tasks, 103574 s, S8 found 40
+  6400 of 15238 tasks, 104000 s, S8 found 40
+  6450 of 15238 tasks, 104422 s, S8 found 40
+  6500 of 15238 tasks, 104876 s, S8 found 40
+  6550 of 15238 tasks, 105325 s, S8 found 40
+  6600 of 15238 tasks, 105751 s, S8 found 40
+  6650 of 15238 tasks, 106183 s, S8 found 40
+  6700 of 15238 tasks, 106605 s, S8 found 40
+  6750 of 15238 tasks, 107089 s, S8 found 40
+  6800 of 15238 tasks, 107509 s, S8 found 40
+  6850 of 15238 tasks, 107931 s, S8 found 40
+  6900 of 15238 tasks, 108369 s, S8 found 40
+  6950 of 15238 tasks, 108790 s, S8 found 40
+  7000 of 15238 tasks, 109210 s, S8 found 40
+  7050 of 15238 tasks, 109615 s, S8 found 40
+  7100 of 15238 tasks, 110086 s, S8 found 40
+  7150 of 15238 tasks, 110535 s, S8 found 40
+
+
+  7200 of 15238 tasks, 111069 s, S8 found 40
+  7250 of 15238 tasks, 111525 s, S8 found 40
+  7300 of 15238 tasks, 111978 s, S8 found 40
+  7350 of 15238 tasks, 112419 s, S8 found 40
+  7400 of 15238 tasks, 112855 s, S8 found 40
+  7450 of 15238 tasks, 113301 s, S8 found 40
+  7500 of 15238 tasks, 113722 s, S8 found 40
+  7550 of 15238 tasks, 114161 s, S8 found 40
+  7600 of 15238 tasks, 114610 s, S8 found 40
+  7650 of 15238 tasks, 115039 s, S8 found 40
+  7700 of 15238 tasks, 115485 s, S8 found 40
+  7750 of 15238 tasks, 115915 s, S8 found 40
+  7800 of 15238 tasks, 116335 s, S8 found 40
+  7850 of 15238 tasks, 116789 s, S8 found 40
+  7900 of 15238 tasks, 117227 s, S8 found 40
+  7950 of 15238 tasks, 117644 s, S8 found 40
+  8000 of 15238 tasks, 118077 s, S8 found 40
+  8050 of 15238 tasks, 118502 s, S8 found 40
+  8100 of 15238 tasks, 118917 s, S8 found 40
+  8150 of 15238 tasks, 119354 s, S8 found 40
+  8200 of 15238 tasks, 119768 s, S8 found 40
+  8250 of 15238 tasks, 120176 s, S8 found 40
+  8300 of 15238 tasks, 120627 s, S8 found 40
+  8350 of 15238 tasks, 121056 s, S8 found 40
+  8400 of 15238 tasks, 121485 s, S8 found 40
+  8450 of 15238 tasks, 121925 s, S8 found 40
+  8500 of 15238 tasks, 122353 s, S8 found 40
+  8550 of 15238 tasks, 122776 s, S8 found 40
+  8600 of 15238 tasks, 123214 s, S8 found 40
+  8650 of 15238 tasks, 123681 s, S8 found 40
+
+
+  8700 of 15238 tasks, 125062 s, S8 found 40
+  8750 of 15238 tasks, 125570 s, S8 found 40
+  8800 of 15238 tasks, 126073 s, S8 found 40
+  8850 of 15238 tasks, 126579 s, S8 found 40
+  8900 of 15238 tasks, 127134 s, S8 found 40
+  8950 of 15238 tasks, 127665 s, S8 found 40
+  9000 of 15238 tasks, 128168 s, S8 found 40
+  9050 of 15238 tasks, 128674 s, S8 found 40
+  9100 of 15238 tasks, 129181 s, S8 found 40
+  9150 of 15238 tasks, 129718 s, S8 found 40
+  9200 of 15238 tasks, 130228 s, S8 found 40
+  9250 of 15238 tasks, 130730 s, S8 found 40
+
+
+
+
+
+
+  9300 of 15238 tasks, 131806 s, S8 found 40
+  9350 of 15238 tasks, 132305 s, S8 found 40
+  9400 of 15238 tasks, 132818 s, S8 found 40
+  9450 of 15238 tasks, 133327 s, S8 found 41
+  9500 of 15238 tasks, 133888 s, S8 found 41
+  9550 of 15238 tasks, 134477 s, S8 found 41
+
+
+  9600 of 15238 tasks, 135284 s, S8 found 41
+  9650 of 15238 tasks, 136010 s, S8 found 41
+  9700 of 15238 tasks, 136701 s, S8 found 41
+
+
+  9750 of 15238 tasks, 137417 s, S8 found 41
+  9800 of 15238 tasks, 138086 s, S8 found 41
+  9850 of 15238 tasks, 138621 s, S8 found 41
+  9900 of 15238 tasks, 139146 s, S8 found 41
+  9950 of 15238 tasks, 139656 s, S8 found 41
+  10000 of 15238 tasks, 140171 s, S8 found 42
+  10050 of 15238 tasks, 140943 s, S8 found 42
+  10100 of 15238 tasks, 141757 s, S8 found 42
+  10150 of 15238 tasks, 142282 s, S8 found 42
+  10200 of 15238 tasks, 142896 s, S8 found 42
+
+
+  10250 of 15238 tasks, 143531 s, S8 found 42
+  10300 of 15238 tasks, 143921 s, S8 found 42
+  10350 of 15238 tasks, 144318 s, S8 found 42
+  10400 of 15238 tasks, 144747 s, S8 found 42
+  10450 of 15238 tasks, 145146 s, S8 found 42
+
+
+  10500 of 15238 tasks, 145798 s, S8 found 42
+  10550 of 15238 tasks, 146187 s, S8 found 42
+  10600 of 15238 tasks, 146666 s, S8 found 42
+  10650 of 15238 tasks, 147120 s, S8 found 42
+  10700 of 15238 tasks, 147574 s, S8 found 42
+  10750 of 15238 tasks, 148018 s, S8 found 42
+  10800 of 15238 tasks, 148510 s, S8 found 42
+  10850 of 15238 tasks, 149178 s, S8 found 42
+  10900 of 15238 tasks, 149565 s, S8 found 42
+  10950 of 15238 tasks, 149969 s, S8 found 42
+  11000 of 15238 tasks, 150344 s, S8 found 42
+  11050 of 15238 tasks, 150727 s, S8 found 42
+  11100 of 15238 tasks, 151112 s, S8 found 42
+  11150 of 15238 tasks, 151487 s, S8 found 42
+  11200 of 15238 tasks, 151876 s, S8 found 42
+
+
+
+
+  11250 of 15238 tasks, 153102 s, S8 found 42
+
+
+  11300 of 15238 tasks, 153676 s, S8 found 43
+  11350 of 15238 tasks, 154228 s, S8 found 43
+
+
+  11400 of 15238 tasks, 154819 s, S8 found 43
+  11450 of 15238 tasks, 155338 s, S8 found 43
+  11500 of 15238 tasks, 155876 s, S8 found 43
+  11550 of 15238 tasks, 156373 s, S8 found 43
+  11600 of 15238 tasks, 156893 s, S8 found 43
+  11650 of 15238 tasks, 157387 s, S8 found 43
+
+
+  11700 of 15238 tasks, 157974 s, S8 found 43
+  11750 of 15238 tasks, 158472 s, S8 found 43
+  11800 of 15238 tasks, 158912 s, S8 found 44
+  11850 of 15238 tasks, 159354 s, S8 found 44
+  11900 of 15238 tasks, 159780 s, S8 found 44
+
+
+  11950 of 15238 tasks, 160897 s, S8 found 44
+
+
+  12000 of 15238 tasks, 161480 s, S8 found 44
+  12050 of 15238 tasks, 161974 s, S8 found 44
+  12100 of 15238 tasks, 162475 s, S8 found 44
+  12150 of 15238 tasks, 162942 s, S8 found 44
+  12200 of 15238 tasks, 163461 s, S8 found 44
+  12250 of 15238 tasks, 163957 s, S8 found 44
+
+
+  12300 of 15238 tasks, 164553 s, S8 found 44
+  12350 of 15238 tasks, 165054 s, S8 found 44
+
+
+  12400 of 15238 tasks, 165815 s, S8 found 44
+  12450 of 15238 tasks, 166320 s, S8 found 44
+  12500 of 15238 tasks, 166808 s, S8 found 44
+  12550 of 15238 tasks, 167305 s, S8 found 44
+  12600 of 15238 tasks, 167831 s, S8 found 44
+  12650 of 15238 tasks, 168316 s, S8 found 44
+  12700 of 15238 tasks, 168798 s, S8 found 44
+  12750 of 15238 tasks, 169282 s, S8 found 44
+  12800 of 15238 tasks, 169762 s, S8 found 44
+
+
+  12850 of 15238 tasks, 170859 s, S8 found 44
+  12900 of 15238 tasks, 171251 s, S8 found 44
+  12950 of 15238 tasks, 171664 s, S8 found 44
+  13000 of 15238 tasks, 172067 s, S8 found 44
+  13050 of 15238 tasks, 172458 s, S8 found 44
+  13100 of 15238 tasks, 172859 s, S8 found 44
+  13150 of 15238 tasks, 173225 s, S8 found 44
+  13200 of 15238 tasks, 173592 s, S8 found 44
+  13250 of 15238 tasks, 173973 s, S8 found 44
+  13300 of 15238 tasks, 174345 s, S8 found 44
+  13350 of 15238 tasks, 174724 s, S8 found 44
+  13400 of 15238 tasks, 175121 s, S8 found 44
+  13450 of 15238 tasks, 175512 s, S8 found 44
+  13500 of 15238 tasks, 175891 s, S8 found 44
+  13550 of 15238 tasks, 176249 s, S8 found 44
+  13600 of 15238 tasks, 176522 s, S8 found 44
+  13650 of 15238 tasks, 176808 s, S8 found 45
+  13700 of 15238 tasks, 177097 s, S8 found 45
+  13750 of 15238 tasks, 177363 s, S8 found 45
+  13800 of 15238 tasks, 177629 s, S8 found 45
+  13850 of 15238 tasks, 177905 s, S8 found 45
+  13900 of 15238 tasks, 178167 s, S8 found 45
+  13950 of 15238 tasks, 178446 s, S8 found 45
+
+
+  14000 of 15238 tasks, 178881 s, S8 found 45
+  14050 of 15238 tasks, 179216 s, S8 found 45
+  14100 of 15238 tasks, 179572 s, S8 found 45
+
+
+  14150 of 15238 tasks, 180178 s, S8 found 45
+  14200 of 15238 tasks, 180532 s, S8 found 45
+  14250 of 15238 tasks, 180922 s, S8 found 45
+  14300 of 15238 tasks, 181268 s, S8 found 45
+  14350 of 15238 tasks, 181617 s, S8 found 45
+  14400 of 15238 tasks, 181973 s, S8 found 45
+  14450 of 15238 tasks, 182323 s, S8 found 45
+  14500 of 15238 tasks, 182668 s, S8 found 45
+  14550 of 15238 tasks, 183015 s, S8 found 45
+
+
+  14600 of 15238 tasks, 183385 s, S8 found 45
+  14650 of 15238 tasks, 183631 s, S8 found 45
+  14700 of 15238 tasks, 183811 s, S8 found 45
+  14750 of 15238 tasks, 183961 s, S8 found 45
+  14800 of 15238 tasks, 184114 s, S8 found 45
+  14850 of 15238 tasks, 184263 s, S8 found 45
+  14900 of 15238 tasks, 184407 s, S8 found 45
+  14950 of 15238 tasks, 184560 s, S8 found 45
+  15000 of 15238 tasks, 184694 s, S8 found 45
+  15050 of 15238 tasks, 184793 s, S8 found 45
+  15100 of 15238 tasks, 184900 s, S8 found 45
+  15150 of 15238 tasks, 185006 s, S8 found 45
+  15200 of 15238 tasks, 185089 s, S8 found 45
+15238 tasks run, 45 S8 found (0 not APN), 185132 s; ALLDONE
+  50 of 22272 tasks, 1546 s, S8 found 0
+  100 of 22272 tasks, 2798 s, S8 found 1
+  150 of 22272 tasks, 4153 s, S8 found 1
+  200 of 22272 tasks, 5392 s, S8 found 2
+  250 of 22272 tasks, 6681 s, S8 found 3
+  300 of 22272 tasks, 7948 s, S8 found 3
+  350 of 22272 tasks, 9216 s, S8 found 3
+  400 of 22272 tasks, 10377 s, S8 found 3
+  450 of 22272 tasks, 11433 s, S8 found 3
+  500 of 22272 tasks, 12643 s, S8 found 3
+  550 of 22272 tasks, 13673 s, S8 found 3
+  600 of 22272 tasks, 14658 s, S8 found 5
+  650 of 22272 tasks, 15652 s, S8 found 6
+  700 of 22272 tasks, 16579 s, S8 found 6
+  750 of 22272 tasks, 17555 s, S8 found 7
+  800 of 22272 tasks, 18440 s, S8 found 7
+  850 of 22272 tasks, 19436 s, S8 found 8
+  900 of 22272 tasks, 20506 s, S8 found 9
+  950 of 22272 tasks, 21612 s, S8 found 9
+  1000 of 22272 tasks, 22623 s, S8 found 9
+  1050 of 22272 tasks, 23510 s, S8 found 9
+  1100 of 22272 tasks, 24473 s, S8 found 9
+
+
+  1150 of 22272 tasks, 26256 s, S8 found 9
+  1200 of 22272 tasks, 27270 s, S8 found 10
+  1250 of 22272 tasks, 28315 s, S8 found 10
+  1300 of 22272 tasks, 29353 s, S8 found 10
+  1350 of 22272 tasks, 30365 s, S8 found 13
+  1400 of 22272 tasks, 31359 s, S8 found 14
+  1450 of 22272 tasks, 32364 s, S8 found 14
+  1500 of 22272 tasks, 33413 s, S8 found 17
+  1550 of 22272 tasks, 34557 s, S8 found 17
+  1600 of 22272 tasks, 35666 s, S8 found 17
+  1650 of 22272 tasks, 36823 s, S8 found 18
+  1700 of 22272 tasks, 37919 s, S8 found 19
+
+
+  1750 of 22272 tasks, 39727 s, S8 found 19
+  1800 of 22272 tasks, 40878 s, S8 found 20
+  1850 of 22272 tasks, 41964 s, S8 found 20
+
+
+  1900 of 22272 tasks, 43217 s, S8 found 22
+  1950 of 22272 tasks, 44404 s, S8 found 22
+
+
+  2000 of 22272 tasks, 45737 s, S8 found 22
+  2050 of 22272 tasks, 47008 s, S8 found 23
+  2100 of 22272 tasks, 48427 s, S8 found 23
+
+
+  2150 of 22272 tasks, 50160 s, S8 found 23
+
+
+  2200 of 22272 tasks, 51461 s, S8 found 23
+  2250 of 22272 tasks, 52648 s, S8 found 23
+  2300 of 22272 tasks, 53804 s, S8 found 23
+  2350 of 22272 tasks, 54936 s, S8 found 24
+  2400 of 22272 tasks, 55865 s, S8 found 24
+  2450 of 22272 tasks, 56669 s, S8 found 24
+  2500 of 22272 tasks, 57486 s, S8 found 24
+  2550 of 22272 tasks, 58230 s, S8 found 24
+
+
+  2600 of 22272 tasks, 59347 s, S8 found 24
+  2650 of 22272 tasks, 60354 s, S8 found 24
+
+
+
+
+# command: cmd /c runs\r3\a\run_all.cmd
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+  50 of 19586 tasks, 1099 s, S8 found 0
+
+
+  100 of 19586 tasks, 2143 s, S8 found 0
+  150 of 19586 tasks, 3152 s, S8 found 0
+  200 of 19586 tasks, 4099 s, S8 found 0
+  250 of 19586 tasks, 5008 s, S8 found 0
+  300 of 19586 tasks, 5986 s, S8 found 0
+
+
+  350 of 19586 tasks, 7386 s, S8 found 2
+  400 of 19586 tasks, 8233 s, S8 found 2
+  450 of 19586 tasks, 9113 s, S8 found 2
+  500 of 19586 tasks, 9914 s, S8 found 3
+  550 of 19586 tasks, 10775 s, S8 found 5
+  600 of 19586 tasks, 11468 s, S8 found 5
+  650 of 19586 tasks, 12248 s, S8 found 5
+  700 of 19586 tasks, 13037 s, S8 found 5
+  750 of 19586 tasks, 13803 s, S8 found 5
+  800 of 19586 tasks, 14742 s, S8 found 5
+  850 of 19586 tasks, 15657 s, S8 found 5
+  900 of 19586 tasks, 16579 s, S8 found 5
+
+
+  950 of 19586 tasks, 17551 s, S8 found 5
+  1000 of 19586 tasks, 18462 s, S8 found 5
+  1050 of 19586 tasks, 19418 s, S8 found 5
+  1100 of 19586 tasks, 20334 s, S8 found 5
+  1150 of 19586 tasks, 21304 s, S8 found 5
+  1200 of 19586 tasks, 22014 s, S8 found 5
+  1250 of 19586 tasks, 22579 s, S8 found 5
+  1300 of 19586 tasks, 23177 s, S8 found 5
+  1350 of 19586 tasks, 23825 s, S8 found 6
+  1400 of 19586 tasks, 24430 s, S8 found 6
+  1450 of 19586 tasks, 25024 s, S8 found 6
+  1500 of 19586 tasks, 25663 s, S8 found 7
+  1550 of 19586 tasks, 26285 s, S8 found 8
+  1600 of 19586 tasks, 26891 s, S8 found 8
+  1650 of 19586 tasks, 27489 s, S8 found 8
+  1700 of 19586 tasks, 28097 s, S8 found 8
+  1750 of 19586 tasks, 28710 s, S8 found 9
+  1800 of 19586 tasks, 29341 s, S8 found 9
+  1850 of 19586 tasks, 29939 s, S8 found 10
+  1900 of 19586 tasks, 30545 s, S8 found 10
+  1950 of 19586 tasks, 31185 s, S8 found 10
+  2000 of 19586 tasks, 31784 s, S8 found 11
+  2050 of 19586 tasks, 32387 s, S8 found 11
+  2100 of 19586 tasks, 33017 s, S8 found 11
+  2150 of 19586 tasks, 33646 s, S8 found 11
+  2200 of 19586 tasks, 34248 s, S8 found 11
+  2250 of 19586 tasks, 34863 s, S8 found 11
+  2300 of 19586 tasks, 35476 s, S8 found 11
+  2350 of 19586 tasks, 36087 s, S8 found 11
+  2400 of 19586 tasks, 36681 s, S8 found 11
+  2450 of 19586 tasks, 37325 s, S8 found 12
+  2500 of 19586 tasks, 37916 s, S8 found 12
+  2550 of 19586 tasks, 38543 s, S8 found 12
+  2600 of 19586 tasks, 39198 s, S8 found 12
+  2650 of 19586 tasks, 39795 s, S8 found 12
+  2700 of 19586 tasks, 40397 s, S8 found 12
+  2750 of 19586 tasks, 41030 s, S8 found 12
+  2800 of 19586 tasks, 41619 s, S8 found 12
+  2850 of 19586 tasks, 42299 s, S8 found 12
+  2900 of 19586 tasks, 42906 s, S8 found 12
+  2950 of 19586 tasks, 43521 s, S8 found 12
+  3000 of 19586 tasks, 44156 s, S8 found 12
+  3050 of 19586 tasks, 44763 s, S8 found 12
+  3100 of 19586 tasks, 45391 s, S8 found 13
+  3150 of 19586 tasks, 46022 s, S8 found 13
+  3200 of 19586 tasks, 46629 s, S8 found 13
+  3250 of 19586 tasks, 47253 s, S8 found 13
+  3300 of 19586 tasks, 47856 s, S8 found 13
+  3350 of 19586 tasks, 48451 s, S8 found 13
+  3400 of 19586 tasks, 49049 s, S8 found 14
+  3450 of 19586 tasks, 49660 s, S8 found 14
+
+
+  3500 of 19586 tasks, 54788 s, S8 found 15
+  3550 of 19586 tasks, 55582 s, S8 found 15
+  3600 of 19586 tasks, 56478 s, S8 found 15
+  3650 of 19586 tasks, 57372 s, S8 found 15
+  3700 of 19586 tasks, 58238 s, S8 found 15
+  3750 of 19586 tasks, 59100 s, S8 found 15
+  3800 of 19586 tasks, 59837 s, S8 found 15
+  3850 of 19586 tasks, 60562 s, S8 found 15
+  3900 of 19586 tasks, 61306 s, S8 found 15
+  3950 of 19586 tasks, 62090 s, S8 found 15
+
+
+  4000 of 19586 tasks, 62962 s, S8 found 15
+  4050 of 19586 tasks, 63563 s, S8 found 15
+  4100 of 19586 tasks, 64196 s, S8 found 15
+  4150 of 19586 tasks, 64840 s, S8 found 15
+  4200 of 19586 tasks, 65469 s, S8 found 16
+  4250 of 19586 tasks, 66070 s, S8 found 16
+  4300 of 19586 tasks, 66663 s, S8 found 16
+  4350 of 19586 tasks, 67307 s, S8 found 16
+  4400 of 19586 tasks, 67946 s, S8 found 17
+  4450 of 19586 tasks, 68554 s, S8 found 17
+  4500 of 19586 tasks, 69204 s, S8 found 18
+  4550 of 19586 tasks, 69803 s, S8 found 18
+  4600 of 19586 tasks, 70338 s, S8 found 18
+  4650 of 19586 tasks, 70916 s, S8 found 18
+  4700 of 19586 tasks, 71567 s, S8 found 18
+  4750 of 19586 tasks, 72174 s, S8 found 18
+  4800 of 19586 tasks, 72726 s, S8 found 18
+  4850 of 19586 tasks, 73108 s, S8 found 18
+  4900 of 19586 tasks, 73550 s, S8 found 18
+  4950 of 19586 tasks, 74134 s, S8 found 18
+  5000 of 19586 tasks, 74800 s, S8 found 18
+  5050 of 19586 tasks, 75425 s, S8 found 18
+  5100 of 19586 tasks, 75906 s, S8 found 18
+  5150 of 19586 tasks, 76284 s, S8 found 19
+  5200 of 19586 tasks, 76610 s, S8 found 19
+  5250 of 19586 tasks, 76877 s, S8 found 19
+  5300 of 19586 tasks, 77143 s, S8 found 19
+  5350 of 19586 tasks, 77542 s, S8 found 19
+  5400 of 19586 tasks, 77978 s, S8 found 19
+  5450 of 19586 tasks, 78348 s, S8 found 19
+  5500 of 19586 tasks, 78785 s, S8 found 19
+  5550 of 19586 tasks, 79253 s, S8 found 19
+  5600 of 19586 tasks, 79686 s, S8 found 19
+  5650 of 19586 tasks, 80146 s, S8 found 19
+  5700 of 19586 tasks, 80586 s, S8 found 19
+  5750 of 19586 tasks, 81042 s, S8 found 19
+
+
+  5800 of 19586 tasks, 82414 s, S8 found 19
+  5850 of 19586 tasks, 82934 s, S8 found 19
+  5900 of 19586 tasks, 83448 s, S8 found 19
+  5950 of 19586 tasks, 83966 s, S8 found 20
+
+
+  6000 of 19586 tasks, 84722 s, S8 found 21
+
+
+
+
+
+
+  6050 of 19586 tasks, 85553 s, S8 found 21
+
+
+  6100 of 19586 tasks, 86873 s, S8 found 21
+  6150 of 19586 tasks, 87585 s, S8 found 21
+  6200 of 19586 tasks, 88303 s, S8 found 21
+  6250 of 19586 tasks, 88964 s, S8 found 21
+  6300 of 19586 tasks, 89631 s, S8 found 21
+  6350 of 19586 tasks, 90295 s, S8 found 21
+  6400 of 19586 tasks, 91013 s, S8 found 21
+  6450 of 19586 tasks, 91688 s, S8 found 21
+  6500 of 19586 tasks, 92391 s, S8 found 21
+
+
+  6550 of 19586 tasks, 93152 s, S8 found 21
+  6600 of 19586 tasks, 93814 s, S8 found 21
+  6650 of 19586 tasks, 94483 s, S8 found 22
+  6700 of 19586 tasks, 95172 s, S8 found 22
+
+
+  6750 of 19586 tasks, 96061 s, S8 found 22
+  6800 of 19586 tasks, 96707 s, S8 found 22
+  6850 of 19586 tasks, 97398 s, S8 found 22
+  6900 of 19586 tasks, 98021 s, S8 found 22
+  6950 of 19586 tasks, 98674 s, S8 found 22
+  7000 of 19586 tasks, 99309 s, S8 found 22
+
+
+  7050 of 19586 tasks, 100213 s, S8 found 23
+  7100 of 19586 tasks, 100859 s, S8 found 23
+  7150 of 19586 tasks, 101524 s, S8 found 23
+  7200 of 19586 tasks, 102212 s, S8 found 23
+  7250 of 19586 tasks, 102882 s, S8 found 23
+  7300 of 19586 tasks, 103527 s, S8 found 23
+  7350 of 19586 tasks, 104165 s, S8 found 23
+  7400 of 19586 tasks, 104817 s, S8 found 23
+  7450 of 19586 tasks, 105473 s, S8 found 23
+  7500 of 19586 tasks, 106121 s, S8 found 23
+  7550 of 19586 tasks, 106771 s, S8 found 23
+  7600 of 19586 tasks, 107447 s, S8 found 24
+
+
+  7650 of 19586 tasks, 107953 s, S8 found 24
+  7700 of 19586 tasks, 108385 s, S8 found 24
+  7750 of 19586 tasks, 108812 s, S8 found 26
+  7800 of 19586 tasks, 109258 s, S8 found 26
+  7850 of 19586 tasks, 109680 s, S8 found 26
+  7900 of 19586 tasks, 110112 s, S8 found 27
+  7950 of 19586 tasks, 110551 s, S8 found 27
+  8000 of 19586 tasks, 110985 s, S8 found 27
+  8050 of 19586 tasks, 111413 s, S8 found 27
+  8100 of 19586 tasks, 111834 s, S8 found 27
+  8150 of 19586 tasks, 112295 s, S8 found 28
+  8200 of 19586 tasks, 112736 s, S8 found 28
+  8250 of 19586 tasks, 113190 s, S8 found 28
+  8300 of 19586 tasks, 113529 s, S8 found 29
+  8350 of 19586 tasks, 113786 s, S8 found 29
+  8400 of 19586 tasks, 114037 s, S8 found 29
+  8450 of 19586 tasks, 114292 s, S8 found 29
+  8500 of 19586 tasks, 114700 s, S8 found 29
+  8550 of 19586 tasks, 115161 s, S8 found 29
+  8600 of 19586 tasks, 115611 s, S8 found 29
+  8650 of 19586 tasks, 116040 s, S8 found 29
+  8700 of 19586 tasks, 116502 s, S8 found 29
+  8750 of 19586 tasks, 116828 s, S8 found 29
+  8800 of 19586 tasks, 117211 s, S8 found 30
+  8850 of 19586 tasks, 117488 s, S8 found 30
+  8900 of 19586 tasks, 117739 s, S8 found 30
+  8950 of 19586 tasks, 117995 s, S8 found 30
+  9000 of 19586 tasks, 118251 s, S8 found 30
+  9050 of 19586 tasks, 118504 s, S8 found 30
+  9100 of 19586 tasks, 118755 s, S8 found 30
+  9150 of 19586 tasks, 119008 s, S8 found 30
+  9200 of 19586 tasks, 119267 s, S8 found 30
+  9250 of 19586 tasks, 119523 s, S8 found 30
+  9300 of 19586 tasks, 119787 s, S8 found 30
+  9350 of 19586 tasks, 120040 s, S8 found 30
+  9400 of 19586 tasks, 120290 s, S8 found 30
+  9450 of 19586 tasks, 120557 s, S8 found 30
+  9500 of 19586 tasks, 120850 s, S8 found 31
+  9550 of 19586 tasks, 121237 s, S8 found 31
+  9600 of 19586 tasks, 121703 s, S8 found 31
+  9650 of 19586 tasks, 122034 s, S8 found 31
+  9700 of 19586 tasks, 122315 s, S8 found 31
+  9750 of 19586 tasks, 122567 s, S8 found 31
+  9800 of 19586 tasks, 122813 s, S8 found 31
+  9850 of 19586 tasks, 123053 s, S8 found 31
+  9900 of 19586 tasks, 123291 s, S8 found 31
+  9950 of 19586 tasks, 123521 s, S8 found 31
+  10000 of 19586 tasks, 123751 s, S8 found 32
+  10050 of 19586 tasks, 123986 s, S8 found 32
+  10100 of 19586 tasks, 124231 s, S8 found 32
+  10150 of 19586 tasks, 124476 s, S8 found 32
+  10200 of 19586 tasks, 124709 s, S8 found 33
+  10250 of 19586 tasks, 124946 s, S8 found 33
+  10300 of 19586 tasks, 125180 s, S8 found 33
+  10350 of 19586 tasks, 125412 s, S8 found 33
+  10400 of 19586 tasks, 125638 s, S8 found 34
+  10450 of 19586 tasks, 125876 s, S8 found 34
+  10500 of 19586 tasks, 126107 s, S8 found 34
+  10550 of 19586 tasks, 126346 s, S8 found 34
+  10600 of 19586 tasks, 126578 s, S8 found 34
+  10650 of 19586 tasks, 126816 s, S8 found 34
+  10700 of 19586 tasks, 127053 s, S8 found 34
+  10750 of 19586 tasks, 127283 s, S8 found 34
+  10800 of 19586 tasks, 127514 s, S8 found 34
+  10850 of 19586 tasks, 127747 s, S8 found 34
+  10900 of 19586 tasks, 127991 s, S8 found 34
+  10950 of 19586 tasks, 128224 s, S8 found 34
+  11000 of 19586 tasks, 128457 s, S8 found 34
+  11050 of 19586 tasks, 128688 s, S8 found 34
+  11100 of 19586 tasks, 128923 s, S8 found 34
+  11150 of 19586 tasks, 129168 s, S8 found 34
+  11200 of 19586 tasks, 129400 s, S8 found 34
+  11250 of 19586 tasks, 129634 s, S8 found 34
+  11300 of 19586 tasks, 129874 s, S8 found 34
+  11350 of 19586 tasks, 130114 s, S8 found 35
+  11400 of 19586 tasks, 130352 s, S8 found 35
+  11450 of 19586 tasks, 130578 s, S8 found 35
+  11500 of 19586 tasks, 130822 s, S8 found 35
+  11550 of 19586 tasks, 131042 s, S8 found 35
+  11600 of 19586 tasks, 131263 s, S8 found 35
+  11650 of 19586 tasks, 131497 s, S8 found 35
+  11700 of 19586 tasks, 131728 s, S8 found 35
+  11750 of 19586 tasks, 131960 s, S8 found 35
+  11800 of 19586 tasks, 132208 s, S8 found 35
+  11850 of 19586 tasks, 132442 s, S8 found 35
+  11900 of 19586 tasks, 132689 s, S8 found 35
+  11950 of 19586 tasks, 132925 s, S8 found 35
+  12000 of 19586 tasks, 133160 s, S8 found 35
+  12050 of 19586 tasks, 133392 s, S8 found 35
+  12100 of 19586 tasks, 133642 s, S8 found 35
+  12150 of 19586 tasks, 133879 s, S8 found 35
+  12200 of 19586 tasks, 134112 s, S8 found 35
+  12250 of 19586 tasks, 134354 s, S8 found 35
+  12300 of 19586 tasks, 134529 s, S8 found 35
+  12350 of 19586 tasks, 134707 s, S8 found 35
+  12400 of 19586 tasks, 134889 s, S8 found 35
+  12450 of 19586 tasks, 135068 s, S8 found 35
+  12500 of 19586 tasks, 135241 s, S8 found 35
+  12550 of 19586 tasks, 135416 s, S8 found 35
+
+
+  12600 of 19586 tasks, 136920 s, S8 found 35
+  12650 of 19586 tasks, 137281 s, S8 found 35
+  12700 of 19586 tasks, 137654 s, S8 found 35
+  12750 of 19586 tasks, 138010 s, S8 found 35
+  12800 of 19586 tasks, 138393 s, S8 found 36
+  12850 of 19586 tasks, 138758 s, S8 found 36
+  12900 of 19586 tasks, 139139 s, S8 found 36
+  12950 of 19586 tasks, 139505 s, S8 found 36
+  13000 of 19586 tasks, 139885 s, S8 found 36
+  13050 of 19586 tasks, 140253 s, S8 found 36
+  13100 of 19586 tasks, 140629 s, S8 found 36
+  13150 of 19586 tasks, 141011 s, S8 found 36
+  13200 of 19586 tasks, 141367 s, S8 found 36
+  13250 of 19586 tasks, 141729 s, S8 found 36
+  13300 of 19586 tasks, 142115 s, S8 found 36
+  13350 of 19586 tasks, 142509 s, S8 found 36
+  13400 of 19586 tasks, 142859 s, S8 found 36
+  13450 of 19586 tasks, 143270 s, S8 found 36
+  13500 of 19586 tasks, 143679 s, S8 found 36
+  13550 of 19586 tasks, 144084 s, S8 found 36
+  13600 of 19586 tasks, 144509 s, S8 found 37
+  13650 of 19586 tasks, 144915 s, S8 found 37
+  13700 of 19586 tasks, 145333 s, S8 found 37
+  13750 of 19586 tasks, 145750 s, S8 found 38
+  13800 of 19586 tasks, 146138 s, S8 found 38
+  13850 of 19586 tasks, 146536 s, S8 found 38
+  13900 of 19586 tasks, 146961 s, S8 found 38
+  13950 of 19586 tasks, 147364 s, S8 found 38
+  14000 of 19586 tasks, 147783 s, S8 found 38
+  14050 of 19586 tasks, 148163 s, S8 found 38
+  14100 of 19586 tasks, 148522 s, S8 found 38
+  14150 of 19586 tasks, 148889 s, S8 found 38
+  14200 of 19586 tasks, 149292 s, S8 found 38
+  14250 of 19586 tasks, 149698 s, S8 found 38
+  14300 of 19586 tasks, 150042 s, S8 found 38
+  14350 of 19586 tasks, 150364 s, S8 found 38
+  14400 of 19586 tasks, 150665 s, S8 found 38
+  14450 of 19586 tasks, 150977 s, S8 found 38
+  14500 of 19586 tasks, 151313 s, S8 found 38
+  14550 of 19586 tasks, 151536 s, S8 found 38
+  14600 of 19586 tasks, 151754 s, S8 found 38
+  14650 of 19586 tasks, 152042 s, S8 found 38
+  14700 of 19586 tasks, 152286 s, S8 found 38
+  14750 of 19586 tasks, 152475 s, S8 found 38
+  14800 of 19586 tasks, 152657 s, S8 found 38
+  14850 of 19586 tasks, 152848 s, S8 found 38
+  14900 of 19586 tasks, 153083 s, S8 found 38
+  14950 of 19586 tasks, 153358 s, S8 found 38
+  15000 of 19586 tasks, 153660 s, S8 found 38
+  15050 of 19586 tasks, 153962 s, S8 found 38
+  15100 of 19586 tasks, 154276 s, S8 found 38
+  15150 of 19586 tasks, 154648 s, S8 found 38
+  15200 of 19586 tasks, 154928 s, S8 found 38
+  15250 of 19586 tasks, 155263 s, S8 found 38
+  15300 of 19586 tasks, 155594 s, S8 found 38
+  15350 of 19586 tasks, 155950 s, S8 found 38
+  15400 of 19586 tasks, 156275 s, S8 found 38
+  15450 of 19586 tasks, 156594 s, S8 found 38
+  15500 of 19586 tasks, 156926 s, S8 found 38
+  15550 of 19586 tasks, 157267 s, S8 found 38
+  15600 of 19586 tasks, 157604 s, S8 found 38
+  15650 of 19586 tasks, 157946 s, S8 found 38
+  15700 of 19586 tasks, 158318 s, S8 found 38
+  15750 of 19586 tasks, 158635 s, S8 found 38
+  15800 of 19586 tasks, 158952 s, S8 found 38
+  15850 of 19586 tasks, 159288 s, S8 found 38
+  15900 of 19586 tasks, 159594 s, S8 found 38
+  15950 of 19586 tasks, 159917 s, S8 found 38
+  16000 of 19586 tasks, 160197 s, S8 found 38
+  16050 of 19586 tasks, 160415 s, S8 found 38
+  16100 of 19586 tasks, 160689 s, S8 found 39
+  16150 of 19586 tasks, 160993 s, S8 found 39
+  16200 of 19586 tasks, 161316 s, S8 found 39
+  16250 of 19586 tasks, 161634 s, S8 found 39
+  16300 of 19586 tasks, 161952 s, S8 found 39
+  16350 of 19586 tasks, 162266 s, S8 found 39
+  16400 of 19586 tasks, 162595 s, S8 found 39
+  16450 of 19586 tasks, 162937 s, S8 found 39
+  16500 of 19586 tasks, 163276 s, S8 found 39
+  16550 of 19586 tasks, 163601 s, S8 found 39
+  16600 of 19586 tasks, 163931 s, S8 found 39
+  16650 of 19586 tasks, 164239 s, S8 found 39
+  16700 of 19586 tasks, 164565 s, S8 found 39
+  16750 of 19586 tasks, 164893 s, S8 found 39
+  16800 of 19586 tasks, 165199 s, S8 found 39
+  16850 of 19586 tasks, 165546 s, S8 found 39
+  16900 of 19586 tasks, 165850 s, S8 found 39
+  16950 of 19586 tasks, 166184 s, S8 found 39
+  17000 of 19586 tasks, 166516 s, S8 found 40
+  17050 of 19586 tasks, 166852 s, S8 found 40
+  17100 of 19586 tasks, 167195 s, S8 found 40
+  17150 of 19586 tasks, 167571 s, S8 found 40
+  17200 of 19586 tasks, 167852 s, S8 found 40
+  17250 of 19586 tasks, 168077 s, S8 found 40
+  17300 of 19586 tasks, 168309 s, S8 found 40
+  17350 of 19586 tasks, 168544 s, S8 found 40
+  17400 of 19586 tasks, 168763 s, S8 found 40
+  17450 of 19586 tasks, 168987 s, S8 found 40
+  17500 of 19586 tasks, 169225 s, S8 found 40
+  17550 of 19586 tasks, 169448 s, S8 found 40
+  17600 of 19586 tasks, 169680 s, S8 found 40
+  17650 of 19586 tasks, 169912 s, S8 found 40
+  17700 of 19586 tasks, 170142 s, S8 found 40
+  17750 of 19586 tasks, 170369 s, S8 found 40
+  17800 of 19586 tasks, 170591 s, S8 found 40
+  17850 of 19586 tasks, 170821 s, S8 found 40
+
+
+
+
+  17900 of 19586 tasks, 172892 s, S8 found 40
+  17950 of 19586 tasks, 173168 s, S8 found 40
+  18000 of 19586 tasks, 173432 s, S8 found 40
+  18050 of 19586 tasks, 173692 s, S8 found 40
+  18100 of 19586 tasks, 173954 s, S8 found 40
+  18150 of 19586 tasks, 174213 s, S8 found 40
+  18200 of 19586 tasks, 174513 s, S8 found 40
+  18250 of 19586 tasks, 174779 s, S8 found 40
+  18300 of 19586 tasks, 175045 s, S8 found 40
+  18350 of 19586 tasks, 175302 s, S8 found 40
+  18400 of 19586 tasks, 175558 s, S8 found 40
+
+
+  18450 of 19586 tasks, 176489 s, S8 found 40
+  18500 of 19586 tasks, 176765 s, S8 found 40
+  18550 of 19586 tasks, 177034 s, S8 found 40
+  18600 of 19586 tasks, 177297 s, S8 found 40
+  18650 of 19586 tasks, 177558 s, S8 found 40
+  18700 of 19586 tasks, 177854 s, S8 found 40
+  18750 of 19586 tasks, 178134 s, S8 found 40
+  18800 of 19586 tasks, 178398 s, S8 found 40
+  18850 of 19586 tasks, 178592 s, S8 found 40
+  18900 of 19586 tasks, 178790 s, S8 found 40
+  18950 of 19586 tasks, 178997 s, S8 found 40
+  19000 of 19586 tasks, 179199 s, S8 found 40
+  19050 of 19586 tasks, 179399 s, S8 found 40
+  19100 of 19586 tasks, 179598 s, S8 found 40
+  19150 of 19586 tasks, 179784 s, S8 found 40
+  19200 of 19586 tasks, 179966 s, S8 found 40
+  19250 of 19586 tasks, 180170 s, S8 found 40
+  19300 of 19586 tasks, 180303 s, S8 found 40
+  19350 of 19586 tasks, 180439 s, S8 found 40
+  19400 of 19586 tasks, 180569 s, S8 found 40
+  19450 of 19586 tasks, 180700 s, S8 found 40
+  19500 of 19586 tasks, 180831 s, S8 found 40
+  19550 of 19586 tasks, 180933 s, S8 found 40
+19586 tasks run, 40 S8 found (0 not APN), 180983 s; ALLDONE
+  50 of 32735 tasks, 1010 s, S8 found 0
+  100 of 32735 tasks, 1886 s, S8 found 0
+  150 of 32735 tasks, 2777 s, S8 found 3
+  200 of 32735 tasks, 3590 s, S8 found 4
+  250 of 32735 tasks, 4452 s, S8 found 4
+  300 of 32735 tasks, 5275 s, S8 found 6
+
+
+
+
+  350 of 32735 tasks, 6687 s, S8 found 6
+  400 of 32735 tasks, 7636 s, S8 found 7
+  450 of 32735 tasks, 8800 s, S8 found 7
+  500 of 32735 tasks, 9944 s, S8 found 7
+  550 of 32735 tasks, 10917 s, S8 found 9
+  600 of 32735 tasks, 11771 s, S8 found 9
+  650 of 32735 tasks, 12616 s, S8 found 9
+  700 of 32735 tasks, 13289 s, S8 found 10
+  750 of 32735 tasks, 13930 s, S8 found 11
+  800 of 32735 tasks, 14556 s, S8 found 11
+  850 of 32735 tasks, 15190 s, S8 found 12
+  900 of 32735 tasks, 15863 s, S8 found 16
+  950 of 32735 tasks, 16491 s, S8 found 18
+  1000 of 32735 tasks, 17090 s, S8 found 18
+  1050 of 32735 tasks, 17679 s, S8 found 18
+  1100 of 32735 tasks, 18288 s, S8 found 18
+  1150 of 32735 tasks, 18884 s, S8 found 19
+  1200 of 32735 tasks, 19486 s, S8 found 19
+  1250 of 32735 tasks, 20044 s, S8 found 19
+  1300 of 32735 tasks, 20666 s, S8 found 19
+  1350 of 32735 tasks, 21234 s, S8 found 20
+  1400 of 32735 tasks, 21876 s, S8 found 20
+  1450 of 32735 tasks, 22460 s, S8 found 20
+  1500 of 32735 tasks, 23171 s, S8 found 20
+  1550 of 32735 tasks, 23823 s, S8 found 20
+  1600 of 32735 tasks, 24216 s, S8 found 20
+  1650 of 32735 tasks, 24548 s, S8 found 20
+  1700 of 32735 tasks, 24869 s, S8 found 20
+  1750 of 32735 tasks, 25201 s, S8 found 21
+  1800 of 32735 tasks, 25523 s, S8 found 22
+  1850 of 32735 tasks, 25852 s, S8 found 22
+  1900 of 32735 tasks, 26181 s, S8 found 22
+  1950 of 32735 tasks, 26502 s, S8 found 22
+  2000 of 32735 tasks, 26815 s, S8 found 22
+  2050 of 32735 tasks, 27136 s, S8 found 22
+  2100 of 32735 tasks, 27460 s, S8 found 22
+  2150 of 32735 tasks, 27792 s, S8 found 22
+  2200 of 32735 tasks, 28117 s, S8 found 22
+  2250 of 32735 tasks, 28437 s, S8 found 22
+  2300 of 32735 tasks, 28754 s, S8 found 22
+  2350 of 32735 tasks, 29078 s, S8 found 22
+  2400 of 32735 tasks, 29408 s, S8 found 22
+  2450 of 32735 tasks, 29738 s, S8 found 22
+  2500 of 32735 tasks, 30048 s, S8 found 22
+  2550 of 32735 tasks, 30381 s, S8 found 23
+  2600 of 32735 tasks, 30699 s, S8 found 23
+  2650 of 32735 tasks, 31006 s, S8 found 23
+  2700 of 32735 tasks, 31431 s, S8 found 23
+  2750 of 32735 tasks, 32051 s, S8 found 23
+  2800 of 32735 tasks, 32418 s, S8 found 23
+  2850 of 32735 tasks, 32756 s, S8 found 23
+  2900 of 32735 tasks, 33069 s, S8 found 23
+  2950 of 32735 tasks, 33390 s, S8 found 23
+  3000 of 32735 tasks, 33715 s, S8 found 23
+  3050 of 32735 tasks, 34044 s, S8 found 23
+  3100 of 32735 tasks, 34365 s, S8 found 23
+  3150 of 32735 tasks, 34684 s, S8 found 23
+  3200 of 32735 tasks, 34999 s, S8 found 23
+  3250 of 32735 tasks, 35316 s, S8 found 23
+  3300 of 32735 tasks, 35662 s, S8 found 24
+  3350 of 32735 tasks, 35983 s, S8 found 24
+  3400 of 32735 tasks, 36298 s, S8 found 24
+  3450 of 32735 tasks, 36627 s, S8 found 25
+  3500 of 32735 tasks, 36951 s, S8 found 26
+  3550 of 32735 tasks, 37256 s, S8 found 27
+  3600 of 32735 tasks, 37517 s, S8 found 27
+  3650 of 32735 tasks, 37749 s, S8 found 27
+  3700 of 32735 tasks, 37987 s, S8 found 27
+  3750 of 32735 tasks, 38229 s, S8 found 27
+  3800 of 32735 tasks, 38461 s, S8 found 27
+  3850 of 32735 tasks, 38706 s, S8 found 27
+  3900 of 32735 tasks, 38936 s, S8 found 27
+  3950 of 32735 tasks, 39184 s, S8 found 28
+  4000 of 32735 tasks, 39435 s, S8 found 28
+  4050 of 32735 tasks, 39668 s, S8 found 30
+  4100 of 32735 tasks, 39912 s, S8 found 30
+  4150 of 32735 tasks, 40149 s, S8 found 30
+  4200 of 32735 tasks, 40402 s, S8 found 30
+  4250 of 32735 tasks, 40654 s, S8 found 30
+  4300 of 32735 tasks, 40892 s, S8 found 30
+  4350 of 32735 tasks, 41145 s, S8 found 30
+  4400 of 32735 tasks, 41428 s, S8 found 30
+
+
+  4450 of 32735 tasks, 42741 s, S8 found 30
+  4500 of 32735 tasks, 43284 s, S8 found 30
+  4550 of 32735 tasks, 43797 s, S8 found 30
+  4600 of 32735 tasks, 44328 s, S8 found 30
+  4650 of 32735 tasks, 44795 s, S8 found 30
+  4700 of 32735 tasks, 45288 s, S8 found 30
+  4750 of 32735 tasks, 45777 s, S8 found 30
+  4800 of 32735 tasks, 46238 s, S8 found 30
+  4850 of 32735 tasks, 46744 s, S8 found 30
+  4900 of 32735 tasks, 47249 s, S8 found 30
+  4950 of 32735 tasks, 47730 s, S8 found 30
+  5000 of 32735 tasks, 48212 s, S8 found 30
+  5050 of 32735 tasks, 48711 s, S8 found 30
+  5100 of 32735 tasks, 49208 s, S8 found 30
+  5150 of 32735 tasks, 49711 s, S8 found 30
+  5200 of 32735 tasks, 50221 s, S8 found 30
+  5250 of 32735 tasks, 50705 s, S8 found 30
+  5300 of 32735 tasks, 51195 s, S8 found 30
+  5350 of 32735 tasks, 51665 s, S8 found 30
+  5400 of 32735 tasks, 51981 s, S8 found 30
+  5450 of 32735 tasks, 52225 s, S8 found 30
+  5500 of 32735 tasks, 52459 s, S8 found 30
+  5550 of 32735 tasks, 52694 s, S8 found 30
+  5600 of 32735 tasks, 52935 s, S8 found 30
+  5650 of 32735 tasks, 53179 s, S8 found 30
+  5700 of 32735 tasks, 53400 s, S8 found 30
+  5750 of 32735 tasks, 53648 s, S8 found 31
+  5800 of 32735 tasks, 53872 s, S8 found 31
+  5850 of 32735 tasks, 54108 s, S8 found 32
+  5900 of 32735 tasks, 54348 s, S8 found 32
+  5950 of 32735 tasks, 54586 s, S8 found 32
+  6000 of 32735 tasks, 54823 s, S8 found 32
+  6050 of 32735 tasks, 55067 s, S8 found 32
+  6100 of 32735 tasks, 55296 s, S8 found 33
+  6150 of 32735 tasks, 55528 s, S8 found 33
+  6200 of 32735 tasks, 55813 s, S8 found 33
+  6250 of 32735 tasks, 56089 s, S8 found 33
+  6300 of 32735 tasks, 56418 s, S8 found 33
+  6350 of 32735 tasks, 56716 s, S8 found 33
+  6400 of 32735 tasks, 57099 s, S8 found 33
+  6450 of 32735 tasks, 57413 s, S8 found 33
+  6500 of 32735 tasks, 57760 s, S8 found 33
+  6550 of 32735 tasks, 58131 s, S8 found 33
+  6600 of 32735 tasks, 58474 s, S8 found 33
+  6650 of 32735 tasks, 58790 s, S8 found 33
+  6700 of 32735 tasks, 59139 s, S8 found 33
+  6750 of 32735 tasks, 59458 s, S8 found 34
+  6800 of 32735 tasks, 59819 s, S8 found 34
+  6850 of 32735 tasks, 60190 s, S8 found 34
+  6900 of 32735 tasks, 60548 s, S8 found 34
+  6950 of 32735 tasks, 60778 s, S8 found 34
+  7000 of 32735 tasks, 61016 s, S8 found 34
+  7050 of 32735 tasks, 61255 s, S8 found 34
+  7100 of 32735 tasks, 61499 s, S8 found 34
+  7150 of 32735 tasks, 61745 s, S8 found 34
+  7200 of 32735 tasks, 62190 s, S8 found 34
+  7250 of 32735 tasks, 62632 s, S8 found 34
+  7300 of 32735 tasks, 63033 s, S8 found 34
+  7350 of 32735 tasks, 63458 s, S8 found 34
+  7400 of 32735 tasks, 64013 s, S8 found 34
+  7450 of 32735 tasks, 64550 s, S8 found 34
+  7500 of 32735 tasks, 65060 s, S8 found 34
+  7550 of 32735 tasks, 65619 s, S8 found 34
+  7600 of 32735 tasks, 65985 s, S8 found 34
+  7650 of 32735 tasks, 66372 s, S8 found 34
+  7700 of 32735 tasks, 66663 s, S8 found 34
+  7750 of 32735 tasks, 67028 s, S8 found 34
+  7800 of 32735 tasks, 67519 s, S8 found 34
+  7850 of 32735 tasks, 67988 s, S8 found 34
+  7900 of 32735 tasks, 68427 s, S8 found 34
+  7950 of 32735 tasks, 68694 s, S8 found 35
+  8000 of 32735 tasks, 69159 s, S8 found 36
+  8050 of 32735 tasks, 69461 s, S8 found 36
+  8100 of 32735 tasks, 69785 s, S8 found 36
+  8150 of 32735 tasks, 70053 s, S8 found 36
+  8200 of 32735 tasks, 70445 s, S8 found 36
+  8250 of 32735 tasks, 70710 s, S8 found 36
+  8300 of 32735 tasks, 71128 s, S8 found 36
+  8350 of 32735 tasks, 71574 s, S8 found 36
+  8400 of 32735 tasks, 72012 s, S8 found 36
+  8450 of 32735 tasks, 72497 s, S8 found 36
+  8500 of 32735 tasks, 72906 s, S8 found 37
+  8550 of 32735 tasks, 73352 s, S8 found 37
+
+
+  8600 of 32735 tasks, 74102 s, S8 found 38
+  8650 of 32735 tasks, 74617 s, S8 found 38
+  8700 of 32735 tasks, 75102 s, S8 found 38
+  8750 of 32735 tasks, 75576 s, S8 found 38
+  8800 of 32735 tasks, 76047 s, S8 found 38
+  8850 of 32735 tasks, 76546 s, S8 found 38
+  8900 of 32735 tasks, 77060 s, S8 found 38
+
+
+  8950 of 32735 tasks, 78212 s, S8 found 38
+  9000 of 32735 tasks, 78706 s, S8 found 38
+  9050 of 32735 tasks, 79188 s, S8 found 39
+  9100 of 32735 tasks, 79679 s, S8 found 39
+
+
+
+
+  9150 of 32735 tasks, 80397 s, S8 found 39
+  9200 of 32735 tasks, 81098 s, S8 found 39
+  9250 of 32735 tasks, 81574 s, S8 found 39
+  9300 of 32735 tasks, 82071 s, S8 found 39
+  9350 of 32735 tasks, 82563 s, S8 found 39
+  9400 of 32735 tasks, 83052 s, S8 found 39
+  9450 of 32735 tasks, 83563 s, S8 found 39
+  9500 of 32735 tasks, 84055 s, S8 found 39
+
+
+  9550 of 32735 tasks, 85206 s, S8 found 39
+  9600 of 32735 tasks, 85712 s, S8 found 39
+  9650 of 32735 tasks, 86197 s, S8 found 39
+  9700 of 32735 tasks, 86691 s, S8 found 39
+  9750 of 32735 tasks, 87200 s, S8 found 39
+  9800 of 32735 tasks, 87708 s, S8 found 39
+  9850 of 32735 tasks, 88192 s, S8 found 39
+
+
+
+
+  9900 of 32735 tasks, 89606 s, S8 found 39
+  9950 of 32735 tasks, 90101 s, S8 found 39
+  10000 of 32735 tasks, 90640 s, S8 found 39
+  10050 of 32735 tasks, 91145 s, S8 found 39
+  10100 of 32735 tasks, 91669 s, S8 found 39
+  10150 of 32735 tasks, 92191 s, S8 found 39
+  10200 of 32735 tasks, 92682 s, S8 found 39
+
+
+  10250 of 32735 tasks, 93209 s, S8 found 39
+  10300 of 32735 tasks, 93677 s, S8 found 39
+  10350 of 32735 tasks, 94119 s, S8 found 39
+  10400 of 32735 tasks, 94554 s, S8 found 39
+  10450 of 32735 tasks, 95002 s, S8 found 39
+  10500 of 32735 tasks, 95448 s, S8 found 39
+  10550 of 32735 tasks, 95794 s, S8 found 39
+  10600 of 32735 tasks, 96040 s, S8 found 39
+  10650 of 32735 tasks, 96367 s, S8 found 39
+  10700 of 32735 tasks, 96634 s, S8 found 39
+  10750 of 32735 tasks, 96877 s, S8 found 39
+  10800 of 32735 tasks, 97119 s, S8 found 40
+  10850 of 32735 tasks, 97359 s, S8 found 40
+  10900 of 32735 tasks, 97617 s, S8 found 40
+  10950 of 32735 tasks, 97863 s, S8 found 40
+  11000 of 32735 tasks, 98109 s, S8 found 40
+  11050 of 32735 tasks, 98406 s, S8 found 40
+  11100 of 32735 tasks, 98739 s, S8 found 42
+  11150 of 32735 tasks, 99056 s, S8 found 42
+  11200 of 32735 tasks, 99385 s, S8 found 43
+  11250 of 32735 tasks, 99700 s, S8 found 43
+  11300 of 32735 tasks, 100088 s, S8 found 43
+  11350 of 32735 tasks, 100405 s, S8 found 43
+  11400 of 32735 tasks, 100793 s, S8 found 43
+  11450 of 32735 tasks, 101091 s, S8 found 43
+  11500 of 32735 tasks, 101421 s, S8 found 43
+  11550 of 32735 tasks, 101745 s, S8 found 44
+  11600 of 32735 tasks, 102092 s, S8 found 44
+  11650 of 32735 tasks, 102455 s, S8 found 44
+  11700 of 32735 tasks, 102756 s, S8 found 44
+  11750 of 32735 tasks, 102960 s, S8 found 44
+  11800 of 32735 tasks, 103217 s, S8 found 44
+  11850 of 32735 tasks, 103399 s, S8 found 44
+  11900 of 32735 tasks, 103571 s, S8 found 44
+  11950 of 32735 tasks, 103761 s, S8 found 44
+  12000 of 32735 tasks, 103944 s, S8 found 44
+  12050 of 32735 tasks, 104146 s, S8 found 44
+  12100 of 32735 tasks, 104345 s, S8 found 44
+  12150 of 32735 tasks, 104554 s, S8 found 44
+  12200 of 32735 tasks, 104763 s, S8 found 44
+  12250 of 32735 tasks, 104949 s, S8 found 44
+  12300 of 32735 tasks, 105253 s, S8 found 44
+  12350 of 32735 tasks, 105522 s, S8 found 44
+  12400 of 32735 tasks, 105856 s, S8 found 45
+  12450 of 32735 tasks, 106187 s, S8 found 45
+  12500 of 32735 tasks, 106507 s, S8 found 45
+  12550 of 32735 tasks, 106865 s, S8 found 45
+  12600 of 32735 tasks, 107175 s, S8 found 45
+  12650 of 32735 tasks, 107491 s, S8 found 45
+  12700 of 32735 tasks, 107810 s, S8 found 45
+  12750 of 32735 tasks, 108098 s, S8 found 45
+  12800 of 32735 tasks, 108271 s, S8 found 45
+  12850 of 32735 tasks, 108446 s, S8 found 45
+  12900 of 32735 tasks, 108616 s, S8 found 45
+  12950 of 32735 tasks, 108789 s, S8 found 45
+  13000 of 32735 tasks, 108968 s, S8 found 46
+  13050 of 32735 tasks, 109129 s, S8 found 46
+  13100 of 32735 tasks, 109298 s, S8 found 46
+  13150 of 32735 tasks, 109482 s, S8 found 46
+  13200 of 32735 tasks, 109649 s, S8 found 46
+  13250 of 32735 tasks, 109826 s, S8 found 46
+  13300 of 32735 tasks, 109990 s, S8 found 46
+  13350 of 32735 tasks, 110164 s, S8 found 46
+  13400 of 32735 tasks, 110335 s, S8 found 46
+  13450 of 32735 tasks, 110504 s, S8 found 46
+  13500 of 32735 tasks, 110675 s, S8 found 46
+  13550 of 32735 tasks, 110840 s, S8 found 46
+  13600 of 32735 tasks, 111008 s, S8 found 46
+  13650 of 32735 tasks, 111178 s, S8 found 46
+  13700 of 32735 tasks, 111350 s, S8 found 46
+  13750 of 32735 tasks, 111514 s, S8 found 46
+  13800 of 32735 tasks, 111679 s, S8 found 46
+  13850 of 32735 tasks, 111842 s, S8 found 46
+  13900 of 32735 tasks, 112018 s, S8 found 46
+  13950 of 32735 tasks, 112180 s, S8 found 46
+  14000 of 32735 tasks, 112342 s, S8 found 46
+  14050 of 32735 tasks, 112511 s, S8 found 46
+  14100 of 32735 tasks, 112677 s, S8 found 46
+  14150 of 32735 tasks, 112850 s, S8 found 46
+  14200 of 32735 tasks, 113013 s, S8 found 46
+  14250 of 32735 tasks, 113183 s, S8 found 47
+  14300 of 32735 tasks, 113352 s, S8 found 47
+  14350 of 32735 tasks, 113518 s, S8 found 47
+  14400 of 32735 tasks, 113687 s, S8 found 47
+  14450 of 32735 tasks, 113855 s, S8 found 47
+  14500 of 32735 tasks, 114024 s, S8 found 47
+  14550 of 32735 tasks, 114194 s, S8 found 47
+  14600 of 32735 tasks, 114371 s, S8 found 47
+  14650 of 32735 tasks, 114533 s, S8 found 47
+  14700 of 32735 tasks, 114703 s, S8 found 47
+  14750 of 32735 tasks, 114877 s, S8 found 47
+  14800 of 32735 tasks, 115049 s, S8 found 47
+  14850 of 32735 tasks, 115219 s, S8 found 47
+  14900 of 32735 tasks, 115388 s, S8 found 47
+  14950 of 32735 tasks, 115556 s, S8 found 47
+  15000 of 32735 tasks, 115732 s, S8 found 47
+  15050 of 32735 tasks, 115902 s, S8 found 47
+  15100 of 32735 tasks, 116078 s, S8 found 47
+  15150 of 32735 tasks, 116268 s, S8 found 47
+  15200 of 32735 tasks, 116447 s, S8 found 47
+  15250 of 32735 tasks, 116627 s, S8 found 47
+  15300 of 32735 tasks, 116815 s, S8 found 47
+  15350 of 32735 tasks, 117010 s, S8 found 47
+  15400 of 32735 tasks, 117203 s, S8 found 47
+  15450 of 32735 tasks, 117495 s, S8 found 47
+  15500 of 32735 tasks, 117833 s, S8 found 47
+  15550 of 32735 tasks, 118205 s, S8 found 47
+  15600 of 32735 tasks, 118567 s, S8 found 47
+  15650 of 32735 tasks, 118941 s, S8 found 47
+  15700 of 32735 tasks, 119241 s, S8 found 47
+  15750 of 32735 tasks, 119521 s, S8 found 48
+  15800 of 32735 tasks, 119793 s, S8 found 48
+  15850 of 32735 tasks, 120069 s, S8 found 48
+  15900 of 32735 tasks, 120349 s, S8 found 48
+  15950 of 32735 tasks, 120656 s, S8 found 48
+  16000 of 32735 tasks, 121006 s, S8 found 48
+  16050 of 32735 tasks, 121322 s, S8 found 48
+  16100 of 32735 tasks, 121634 s, S8 found 48
+  16150 of 32735 tasks, 121955 s, S8 found 48
+  16200 of 32735 tasks, 122265 s, S8 found 48
+  16250 of 32735 tasks, 122586 s, S8 found 48
+  16300 of 32735 tasks, 122897 s, S8 found 48
+  16350 of 32735 tasks, 123244 s, S8 found 48
+  16400 of 32735 tasks, 123576 s, S8 found 48
+  16450 of 32735 tasks, 123953 s, S8 found 48
+  16500 of 32735 tasks, 124368 s, S8 found 48
+  16550 of 32735 tasks, 124721 s, S8 found 48
+  16600 of 32735 tasks, 125053 s, S8 found 49
+  16650 of 32735 tasks, 125405 s, S8 found 49
+  16700 of 32735 tasks, 125747 s, S8 found 49
+  16750 of 32735 tasks, 126100 s, S8 found 49
+  16800 of 32735 tasks, 126482 s, S8 found 49
+  16850 of 32735 tasks, 126873 s, S8 found 49
+  16900 of 32735 tasks, 127228 s, S8 found 49
+  16950 of 32735 tasks, 127566 s, S8 found 49
+  17000 of 32735 tasks, 127870 s, S8 found 49
+  17050 of 32735 tasks, 128180 s, S8 found 49
+  17100 of 32735 tasks, 128544 s, S8 found 49
+  17150 of 32735 tasks, 128899 s, S8 found 49
+  17200 of 32735 tasks, 129268 s, S8 found 49
+  17250 of 32735 tasks, 129599 s, S8 found 49
+
+
+  17300 of 32735 tasks, 130789 s, S8 found 49
+  17350 of 32735 tasks, 131138 s, S8 found 49
+  17400 of 32735 tasks, 131490 s, S8 found 49
+  17450 of 32735 tasks, 131862 s, S8 found 49
+  17500 of 32735 tasks, 132220 s, S8 found 49
+  17550 of 32735 tasks, 132566 s, S8 found 49
+  17600 of 32735 tasks, 132938 s, S8 found 50
+  17650 of 32735 tasks, 133296 s, S8 found 50
+  17700 of 32735 tasks, 133659 s, S8 found 50
+  17750 of 32735 tasks, 134005 s, S8 found 50
+  17800 of 32735 tasks, 134359 s, S8 found 50
+  17850 of 32735 tasks, 134711 s, S8 found 50
+  17900 of 32735 tasks, 135075 s, S8 found 50
+  17950 of 32735 tasks, 135438 s, S8 found 50
+  18000 of 32735 tasks, 135798 s, S8 found 50
+  18050 of 32735 tasks, 136157 s, S8 found 50
+  18100 of 32735 tasks, 136530 s, S8 found 50
+  18150 of 32735 tasks, 136896 s, S8 found 50
+  18200 of 32735 tasks, 137264 s, S8 found 50
+  18250 of 32735 tasks, 137605 s, S8 found 50
+  18300 of 32735 tasks, 137962 s, S8 found 50
+  18350 of 32735 tasks, 138343 s, S8 found 50
+  18400 of 32735 tasks, 138703 s, S8 found 50
+  18450 of 32735 tasks, 139064 s, S8 found 50
+  18500 of 32735 tasks, 139423 s, S8 found 50
+  18550 of 32735 tasks, 139772 s, S8 found 50
+  18600 of 32735 tasks, 140147 s, S8 found 50
+  18650 of 32735 tasks, 140520 s, S8 found 50
+  18700 of 32735 tasks, 140883 s, S8 found 50
+  18750 of 32735 tasks, 141243 s, S8 found 50
+  18800 of 32735 tasks, 141605 s, S8 found 50
+  18850 of 32735 tasks, 141955 s, S8 found 50
+
+
+  18900 of 32735 tasks, 142972 s, S8 found 50
+  18950 of 32735 tasks, 143340 s, S8 found 50
+  19000 of 32735 tasks, 143702 s, S8 found 50
+  19050 of 32735 tasks, 144054 s, S8 found 50
+  19100 of 32735 tasks, 144416 s, S8 found 50
+  19150 of 32735 tasks, 144772 s, S8 found 50
+  19200 of 32735 tasks, 145118 s, S8 found 50
+  19250 of 32735 tasks, 145496 s, S8 found 50
+  19300 of 32735 tasks, 145856 s, S8 found 50
+  19350 of 32735 tasks, 146216 s, S8 found 50
+  19400 of 32735 tasks, 146576 s, S8 found 50
+  19450 of 32735 tasks, 146931 s, S8 found 50
+  19500 of 32735 tasks, 147292 s, S8 found 50
+  19550 of 32735 tasks, 147665 s, S8 found 50
+  19600 of 32735 tasks, 148017 s, S8 found 50
+  19650 of 32735 tasks, 148377 s, S8 found 50
+
+
+  19700 of 32735 tasks, 148971 s, S8 found 50
+  19750 of 32735 tasks, 149333 s, S8 found 50
+  19800 of 32735 tasks, 149699 s, S8 found 50
+  19850 of 32735 tasks, 150065 s, S8 found 50
+  19900 of 32735 tasks, 150465 s, S8 found 50
+  19950 of 32735 tasks, 150941 s, S8 found 51
+  20000 of 32735 tasks, 151409 s, S8 found 51
+  20050 of 32735 tasks, 151781 s, S8 found 51
+  20100 of 32735 tasks, 152133 s, S8 found 51
+  20150 of 32735 tasks, 152482 s, S8 found 51
+  20200 of 32735 tasks, 152893 s, S8 found 51
+  20250 of 32735 tasks, 153285 s, S8 found 51
+  20300 of 32735 tasks, 153705 s, S8 found 51
+  20350 of 32735 tasks, 154093 s, S8 found 51
+  20400 of 32735 tasks, 154645 s, S8 found 51
+  20450 of 32735 tasks, 155061 s, S8 found 51
+  20500 of 32735 tasks, 155435 s, S8 found 51
+
+
+  20550 of 32735 tasks, 156509 s, S8 found 51
+  20600 of 32735 tasks, 156888 s, S8 found 51
+  20650 of 32735 tasks, 157264 s, S8 found 51
+  20700 of 32735 tasks, 157626 s, S8 found 51
+  20750 of 32735 tasks, 158073 s, S8 found 51
+  20800 of 32735 tasks, 158510 s, S8 found 51
+
+
+# command: cmd /c runs\r3\a\run_all.cmd
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+0 tasks run, 0 S8 found (0 not APN), 0 s; ALLDONE
+  50 of 11899 tasks, 455 s, S8 found 0
+  100 of 11899 tasks, 825 s, S8 found 0
+  150 of 11899 tasks, 1223 s, S8 found 0
+  200 of 11899 tasks, 1629 s, S8 found 0
+  250 of 11899 tasks, 2008 s, S8 found 0
+  300 of 11899 tasks, 2431 s, S8 found 0
+  350 of 11899 tasks, 2790 s, S8 found 0
+  400 of 11899 tasks, 3170 s, S8 found 0
+  450 of 11899 tasks, 3545 s, S8 found 0
+  500 of 11899 tasks, 3908 s, S8 found 0
+  550 of 11899 tasks, 4293 s, S8 found 0
+  600 of 11899 tasks, 4668 s, S8 found 0
+
+
+  650 of 11899 tasks, 5786 s, S8 found 0
+  700 of 11899 tasks, 6236 s, S8 found 0
+  750 of 11899 tasks, 6697 s, S8 found 0
+  800 of 11899 tasks, 7149 s, S8 found 0
+  850 of 11899 tasks, 7515 s, S8 found 0
+  900 of 11899 tasks, 7887 s, S8 found 0
+  950 of 11899 tasks, 8234 s, S8 found 0
+  1000 of 11899 tasks, 8584 s, S8 found 0
+  1050 of 11899 tasks, 8941 s, S8 found 0
+  1100 of 11899 tasks, 9302 s, S8 found 0
+  1150 of 11899 tasks, 9647 s, S8 found 0
+  1200 of 11899 tasks, 9990 s, S8 found 0
+  1250 of 11899 tasks, 10327 s, S8 found 0
+  1300 of 11899 tasks, 10680 s, S8 found 0
+  1350 of 11899 tasks, 11018 s, S8 found 0
+  1400 of 11899 tasks, 11346 s, S8 found 0
+  1450 of 11899 tasks, 11692 s, S8 found 0
+  1500 of 11899 tasks, 12036 s, S8 found 0
+  1550 of 11899 tasks, 12383 s, S8 found 0
+  1600 of 11899 tasks, 12731 s, S8 found 0
+  1650 of 11899 tasks, 13058 s, S8 found 0
+  1700 of 11899 tasks, 13412 s, S8 found 0
+  1750 of 11899 tasks, 13754 s, S8 found 0
+  1800 of 11899 tasks, 14086 s, S8 found 0
+  1850 of 11899 tasks, 14439 s, S8 found 0
+  1900 of 11899 tasks, 14804 s, S8 found 0
+  1950 of 11899 tasks, 15142 s, S8 found 0
+  2000 of 11899 tasks, 15484 s, S8 found 0
+  2050 of 11899 tasks, 15750 s, S8 found 0
+  2100 of 11899 tasks, 16012 s, S8 found 0
+  2150 of 11899 tasks, 16262 s, S8 found 0
+  2200 of 11899 tasks, 16533 s, S8 found 0
+  2250 of 11899 tasks, 16798 s, S8 found 0
+  2300 of 11899 tasks, 17056 s, S8 found 0
+  2350 of 11899 tasks, 17318 s, S8 found 0
+  2400 of 11899 tasks, 17574 s, S8 found 0
+  2450 of 11899 tasks, 17835 s, S8 found 0
+  2500 of 11899 tasks, 18096 s, S8 found 0
+  2550 of 11899 tasks, 18386 s, S8 found 0
+  2600 of 11899 tasks, 18647 s, S8 found 0
+  2650 of 11899 tasks, 18915 s, S8 found 0
+  2700 of 11899 tasks, 19172 s, S8 found 0
+  2750 of 11899 tasks, 19446 s, S8 found 0
+  2800 of 11899 tasks, 19697 s, S8 found 0
+  2850 of 11899 tasks, 19960 s, S8 found 0
+  2900 of 11899 tasks, 20239 s, S8 found 0
+  2950 of 11899 tasks, 20513 s, S8 found 0
+  3000 of 11899 tasks, 20775 s, S8 found 0
+  3050 of 11899 tasks, 21042 s, S8 found 0
+  3100 of 11899 tasks, 21318 s, S8 found 0
+  3150 of 11899 tasks, 21578 s, S8 found 0
+  3200 of 11899 tasks, 21846 s, S8 found 0
+  3250 of 11899 tasks, 22128 s, S8 found 0
+  3300 of 11899 tasks, 22386 s, S8 found 0
+  3350 of 11899 tasks, 22640 s, S8 found 0
+  3400 of 11899 tasks, 22919 s, S8 found 0
+  3450 of 11899 tasks, 23178 s, S8 found 0
+  3500 of 11899 tasks, 23445 s, S8 found 0
+
+
+  3550 of 11899 tasks, 23739 s, S8 found 0
+  3600 of 11899 tasks, 23935 s, S8 found 0
+  3650 of 11899 tasks, 24101 s, S8 found 0
+  3700 of 11899 tasks, 24232 s, S8 found 0
+  3750 of 11899 tasks, 24367 s, S8 found 0
+  3800 of 11899 tasks, 24532 s, S8 found 0
+  3850 of 11899 tasks, 24670 s, S8 found 0
+  3900 of 11899 tasks, 24795 s, S8 found 0
+  3950 of 11899 tasks, 24929 s, S8 found 0
+  4000 of 11899 tasks, 25065 s, S8 found 0
+  4050 of 11899 tasks, 25192 s, S8 found 0
+  4100 of 11899 tasks, 25321 s, S8 found 0
+  4150 of 11899 tasks, 25476 s, S8 found 0
+  4200 of 11899 tasks, 25663 s, S8 found 0
+  4250 of 11899 tasks, 25856 s, S8 found 0
+  4300 of 11899 tasks, 26072 s, S8 found 0
+  4350 of 11899 tasks, 26273 s, S8 found 0
+  4400 of 11899 tasks, 26511 s, S8 found 0
+  4450 of 11899 tasks, 26737 s, S8 found 0
+  4500 of 11899 tasks, 26948 s, S8 found 0
+  4550 of 11899 tasks, 27145 s, S8 found 0
+  4600 of 11899 tasks, 27383 s, S8 found 0
+  4650 of 11899 tasks, 27624 s, S8 found 0
+  4700 of 11899 tasks, 27836 s, S8 found 0
+  4750 of 11899 tasks, 28030 s, S8 found 0
+  4800 of 11899 tasks, 28254 s, S8 found 0
+  4850 of 11899 tasks, 28472 s, S8 found 0
+  4900 of 11899 tasks, 28683 s, S8 found 0
+  4950 of 11899 tasks, 28927 s, S8 found 0
+  5000 of 11899 tasks, 29145 s, S8 found 0
+  5050 of 11899 tasks, 29339 s, S8 found 0
+  5100 of 11899 tasks, 29566 s, S8 found 0
+  5150 of 11899 tasks, 29793 s, S8 found 0
+  5200 of 11899 tasks, 30005 s, S8 found 0
+  5250 of 11899 tasks, 30230 s, S8 found 0
+  5300 of 11899 tasks, 30456 s, S8 found 0
+  5350 of 11899 tasks, 30662 s, S8 found 0
+  5400 of 11899 tasks, 30831 s, S8 found 0
+  5450 of 11899 tasks, 30975 s, S8 found 0
+  5500 of 11899 tasks, 31117 s, S8 found 0
+  5550 of 11899 tasks, 31248 s, S8 found 0
+  5600 of 11899 tasks, 31373 s, S8 found 0
+  5650 of 11899 tasks, 31492 s, S8 found 0
+  5700 of 11899 tasks, 31618 s, S8 found 0
+  5750 of 11899 tasks, 31739 s, S8 found 0
+  5800 of 11899 tasks, 31866 s, S8 found 0
+  5850 of 11899 tasks, 31981 s, S8 found 0
+  5900 of 11899 tasks, 32102 s, S8 found 0
+  5950 of 11899 tasks, 32226 s, S8 found 0
+  6000 of 11899 tasks, 32346 s, S8 found 0
+  6050 of 11899 tasks, 32471 s, S8 found 0
+  6100 of 11899 tasks, 32589 s, S8 found 0
+  6150 of 11899 tasks, 32710 s, S8 found 0
+  6200 of 11899 tasks, 32831 s, S8 found 0
+  6250 of 11899 tasks, 32950 s, S8 found 0
+  6300 of 11899 tasks, 33068 s, S8 found 0
+  6350 of 11899 tasks, 33190 s, S8 found 0
+  6400 of 11899 tasks, 33310 s, S8 found 0
+  6450 of 11899 tasks, 33428 s, S8 found 0
+  6500 of 11899 tasks, 33550 s, S8 found 0
+  6550 of 11899 tasks, 33674 s, S8 found 0
+  6600 of 11899 tasks, 33798 s, S8 found 1
+  6650 of 11899 tasks, 33920 s, S8 found 1
+  6700 of 11899 tasks, 34041 s, S8 found 1
+  6750 of 11899 tasks, 34165 s, S8 found 1
+  6800 of 11899 tasks, 34294 s, S8 found 1
+  6850 of 11899 tasks, 34416 s, S8 found 1
+  6900 of 11899 tasks, 34611 s, S8 found 1
+  6950 of 11899 tasks, 34833 s, S8 found 1
+  7000 of 11899 tasks, 35043 s, S8 found 1
+  7050 of 11899 tasks, 35173 s, S8 found 1
+  7100 of 11899 tasks, 35293 s, S8 found 1
+  7150 of 11899 tasks, 35411 s, S8 found 1
+  7200 of 11899 tasks, 35544 s, S8 found 1
+  7250 of 11899 tasks, 35663 s, S8 found 1
+  7300 of 11899 tasks, 35783 s, S8 found 1
+  7350 of 11899 tasks, 35905 s, S8 found 1
+  7400 of 11899 tasks, 36027 s, S8 found 1
+  7450 of 11899 tasks, 36150 s, S8 found 1
+  7500 of 11899 tasks, 36272 s, S8 found 1
+  7550 of 11899 tasks, 36394 s, S8 found 1
+  7600 of 11899 tasks, 36520 s, S8 found 1
+  7650 of 11899 tasks, 36641 s, S8 found 1
+  7700 of 11899 tasks, 36770 s, S8 found 1
+  7750 of 11899 tasks, 36904 s, S8 found 1
+  7800 of 11899 tasks, 37025 s, S8 found 1
+  7850 of 11899 tasks, 37144 s, S8 found 1
+  7900 of 11899 tasks, 37265 s, S8 found 1
+  7950 of 11899 tasks, 37385 s, S8 found 1
+  8000 of 11899 tasks, 37506 s, S8 found 1
+  8050 of 11899 tasks, 37618 s, S8 found 1
+  8100 of 11899 tasks, 37707 s, S8 found 1
+  8150 of 11899 tasks, 37795 s, S8 found 1
+  8200 of 11899 tasks, 37882 s, S8 found 1
+  8250 of 11899 tasks, 37969 s, S8 found 3
+  8300 of 11899 tasks, 38059 s, S8 found 3
+  8350 of 11899 tasks, 38147 s, S8 found 3
+  8400 of 11899 tasks, 38235 s, S8 found 3
+  8450 of 11899 tasks, 38322 s, S8 found 3
+  8500 of 11899 tasks, 38411 s, S8 found 3
+  8550 of 11899 tasks, 38500 s, S8 found 3
+  8600 of 11899 tasks, 38588 s, S8 found 3
+  8650 of 11899 tasks, 38675 s, S8 found 3
+  8700 of 11899 tasks, 38764 s, S8 found 3
+  8750 of 11899 tasks, 38850 s, S8 found 3
+  8800 of 11899 tasks, 38936 s, S8 found 3
+  8850 of 11899 tasks, 39021 s, S8 found 3
+  8900 of 11899 tasks, 39107 s, S8 found 3
+  8950 of 11899 tasks, 39197 s, S8 found 3
+  9000 of 11899 tasks, 39287 s, S8 found 3
+  9050 of 11899 tasks, 39370 s, S8 found 3
+  9100 of 11899 tasks, 39457 s, S8 found 3
+  9150 of 11899 tasks, 39543 s, S8 found 3
+  9200 of 11899 tasks, 39631 s, S8 found 3
+  9250 of 11899 tasks, 39717 s, S8 found 3
+  9300 of 11899 tasks, 39804 s, S8 found 3
+  9350 of 11899 tasks, 39892 s, S8 found 3
+  9400 of 11899 tasks, 39981 s, S8 found 3
+  9450 of 11899 tasks, 40068 s, S8 found 3
+  9500 of 11899 tasks, 40153 s, S8 found 3
+  9550 of 11899 tasks, 40239 s, S8 found 3
+  9600 of 11899 tasks, 40327 s, S8 found 3
+  9650 of 11899 tasks, 40415 s, S8 found 3
+  9700 of 11899 tasks, 40502 s, S8 found 3
+  9750 of 11899 tasks, 40588 s, S8 found 3
+  9800 of 11899 tasks, 40677 s, S8 found 3
+  9850 of 11899 tasks, 40761 s, S8 found 3
+  9900 of 11899 tasks, 40850 s, S8 found 3
+  9950 of 11899 tasks, 40935 s, S8 found 3
+  10000 of 11899 tasks, 41020 s, S8 found 3
+  10050 of 11899 tasks, 41107 s, S8 found 3
+  10100 of 11899 tasks, 41200 s, S8 found 3
+  10150 of 11899 tasks, 41288 s, S8 found 3
+  10200 of 11899 tasks, 41372 s, S8 found 3
+  10250 of 11899 tasks, 41459 s, S8 found 3
+  10300 of 11899 tasks, 41546 s, S8 found 3
+  10350 of 11899 tasks, 41632 s, S8 found 3
+  10400 of 11899 tasks, 41720 s, S8 found 3
+  10450 of 11899 tasks, 41805 s, S8 found 3
+  10500 of 11899 tasks, 41898 s, S8 found 3
+  10550 of 11899 tasks, 41987 s, S8 found 3
+  10600 of 11899 tasks, 42073 s, S8 found 3
+  10650 of 11899 tasks, 42164 s, S8 found 3
+  10700 of 11899 tasks, 42244 s, S8 found 3
+  10750 of 11899 tasks, 42316 s, S8 found 4
+  10800 of 11899 tasks, 42372 s, S8 found 4
+  10850 of 11899 tasks, 42423 s, S8 found 4
+  10900 of 11899 tasks, 42476 s, S8 found 4
+  10950 of 11899 tasks, 42526 s, S8 found 4
+  11000 of 11899 tasks, 42577 s, S8 found 4
+  11050 of 11899 tasks, 42628 s, S8 found 4
+  11100 of 11899 tasks, 42683 s, S8 found 4
+  11150 of 11899 tasks, 42734 s, S8 found 4
+  11200 of 11899 tasks, 42784 s, S8 found 4
+  11250 of 11899 tasks, 42835 s, S8 found 4
+  11300 of 11899 tasks, 42889 s, S8 found 4
+  11350 of 11899 tasks, 42940 s, S8 found 4
+  11400 of 11899 tasks, 42996 s, S8 found 4
+  11450 of 11899 tasks, 43046 s, S8 found 4
+  11500 of 11899 tasks, 43088 s, S8 found 4
+  11550 of 11899 tasks, 43125 s, S8 found 28
+  11600 of 11899 tasks, 43160 s, S8 found 28
+  11650 of 11899 tasks, 43196 s, S8 found 28
+  11700 of 11899 tasks, 43233 s, S8 found 28
+  11750 of 11899 tasks, 43269 s, S8 found 28
+  11800 of 11899 tasks, 43305 s, S8 found 28
+  11850 of 11899 tasks, 43334 s, S8 found 28
+11899 tasks run, 28 S8 found (0 not APN), 43352 s; ALLDONE
+R3ADONE
+

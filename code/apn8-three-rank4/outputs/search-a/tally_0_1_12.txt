@@ -1,0 +1,2 @@
+orbit 0.1.12: 1 output files (1 ALLDONE), 79 S8 lines (0 not APN); classes under Stab(S): 17 with three rank-4 forms, 8 with four
+known here: 17 three, 25 four-triples (25 canonical forms); found: 17 three, 8 four; missing 0; new 0

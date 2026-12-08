@@ -1,0 +1,31 @@
+
+>runs\bin\r3b_test9.exe 0 maxkey 0 0 3 5 ref max2 8 cover 15 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 485 candidate nodes
+t1 01304b7 cover 15 P1 54: l1 625396 n2 8 n3 3636 n4 26 | d1 0 d2 0 d3 3610 d4 26 | sols 0 bad 0 | 0.78 s wall 0.45 s cpu | Gcyc l2 0.01 l3 0.00 l4 0.00
+   ref: SAME l1 625396 n2 8 n3 3636 n4 26 | d1 0 d2 0 d3 3610 d4 26 | sols 0 bad 0 | 1.54 s
+t1 015428c cover 15 P1 a8: l1 648378 n2 8 n3 4387 n4 25 | d1 0 d2 0 d3 4362 d4 25 | sols 0 bad 0 | 0.57 s wall 0.38 s cpu | Gcyc l2 0.01 l3 0.01 l4 0.00
+   ref: SAME l1 648378 n2 8 n3 4387 n4 25 | d1 0 d2 0 d3 4362 d4 25 | sols 0 bad 0 | 1.63 s
+t1 0128e99 cover 15 P1 66: l1 589087 n2 8 n3 5062 n4 26 | d1 0 d2 0 d3 5036 d4 26 | sols 0 bad 0 | 0.55 s wall 0.39 s cpu | Gcyc l2 0.01 l3 0.01 l4 0.00
+   ref: SAME l1 589087 n2 8 n3 5062 n4 26 | d1 0 d2 0 d3 5036 d4 26 | sols 0 bad 0 | 1.66 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches
+
+>runs\bin\r3b_test9.exe 6 item 15 24 2 3 ref max2 4 
+class 6 item: 265710 candidate nodes
+t1 17030ca cover  9 P1 20: l1 887987 n2 4 n3 3503 n4 18 | d1 0 d2 0 d3 3485 d4 18 | sols 0 bad 0 | 0.35 s wall 0.19 s cpu | Gcyc l2 0.00 l3 0.00 l4 0.00
+   ref: SAME l1 887987 n2 4 n3 3503 n4 18 | d1 0 d2 0 d3 3485 d4 18 | sols 0 bad 0 | 1.99 s
+t1 1ef3b0f cover 12 P1 c0: l1 767165 n2 4 n3 1262 n4 1 | d1 0 d2 0 d3 1261 d4 1 | sols 0 bad 0 | 0.21 s wall 0.17 s cpu | Gcyc l2 0.00 l3 0.00 l4 0.00
+   ref: SAME l1 767165 n2 4 n3 1262 n4 1 | d1 0 d2 0 d3 1261 d4 1 | sols 0 bad 0 | 1.44 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches
+
+>runs\bin\r3b_test9.exe 0 maxkey 0 0 2 7 cover 15 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 485 candidate nodes
+t1 013043d cover 15 P1 04: l1 626024 n2 32938 n3 14377655 n4 51808 | d1 0 d2 0 d3 14326092 d4 51808 | sols 0 bad 0 | 18.53 s wall 12.81 s cpu | Gcyc l2 21.33 l3 18.51 l4 0.77
+t1 042acb6 cover 15 P1 f5: l1 712169 n2 34140 n3 14296125 n4 58640 | d1 0 d2 0 d3 14237914 d4 58640 | sols 0 bad 0 | 20.99 s wall 14.64 s cpu | Gcyc l2 25.16 l3 19.42 l4 1.03
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+
+>runs\bin\r3b_test9.exe 6 item 15 24 3 4 
+class 6 item: 265710 candidate nodes

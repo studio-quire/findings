@@ -1,0 +1,194 @@
+# The review's checks again.
+# Written by rerun.py (in this folder): each "# command" was run from the folder unpack.py writes (rr\ is a scratch folder
+# for what is written again), with this folder's programs as build.cmd builds them, on 8 threads at most, under
+# the job runner; each "# result" line is rerun.py's comparison of the new output with the file here. Where a program
+# printed that folder's own path in full, the path is dropped. 2026-12-07.
+# command: python apn\rv3_orbits.py
+orbit of ('0c', '0c', '0c'): size    28, stabiliser 4320, ranks of a+b, a+c, b+c [0, 0, 0], of a+b+c 4, rank of D 8
+orbit of ('0c', '0c', '0d'): size  1260, stabiliser   96, ranks of a+b, a+c, b+c [0, 2, 2], of a+b+c 4, rank of D 8
+orbit of ('0c', '0c', '16'): size  1008, stabiliser  120, ranks of a+b, a+c, b+c [0, 4, 4], of a+b+c 4, rank of D 8
+orbit of ('0c', '0d', '0e'): size  2520, stabiliser   48, ranks of a+b, a+c, b+c [2, 2, 2], of a+b+c 4, rank of D 8
+orbit of ('0c', '0d', '16'): size  5040, stabiliser   24, ranks of a+b, a+c, b+c [2, 4, 4], of a+b+c 4, rank of D 8
+orbit of ('0c', '0d', '21'): size 10080, stabiliser   12, ranks of a+b, a+c, b+c [2, 2, 4], of a+b+c 2, rank of D 6
+orbit of ('0c', '16', '1a'): size   336, stabiliser  360, ranks of a+b, a+c, b+c [4, 4, 4], of a+b+c 0, rank of D 4
+orbit of ('0c', '16', '1b'): size  1680, stabiliser   72, ranks of a+b, a+c, b+c [4, 4, 4], of a+b+c 2, rank of D 6
+orbits sum to 21952 = 21952
+# exit 0, 1 s
+# command: python apn\rv3_prep.py rr\canon_in.txt
+tables written 235
+# exit 0, 35 s
+# result: rr\canon_in.txt equals runs\review-r3\canon_in.txt (753567 bytes)
+# command: runs\bin\rv3_canon.exe runs\review-r3\canon_in.txt rr\canon_out.txt
+8210 S8s read
+not APN or not 3/4 rank-4 forms: 0
+group A0_0_0 mode L: |Stab(S)| 4320, |first-level group| 4320, lines 5948, distinct S8 5911, classes under Stab(S): 139 three, 25 four
+  closure: expected pair orbits 1008 (lines 5948), found pair orbits 1008 (lines 5948); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group A0_0_1 mode 0: |Stab(S)| 96, |first-level group| 48, lines 90, distinct S8 82, classes under Stab(S): 8 three, 4 four
+  closure: expected pair orbits 48 (lines 90), found pair orbits 48 (lines 90); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group A0_0_6 mode 0: |Stab(S)| 120, |first-level group| 60, lines 106, distinct S8 106, classes under Stab(S): 6 three, 8 four
+  closure: expected pair orbits 64 (lines 106), found pair orbits 64 (lines 106); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group A0_1_2 mode 0: |Stab(S)| 48, |first-level group| 16, lines 64, distinct S8 62, classes under Stab(S): 12 three, 0 four
+  closure: expected pair orbits 64 (lines 64), found pair orbits 64 (lines 64); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group A0_1_6 mode 2: |Stab(S)| 24, |first-level group| 24, lines 45, distinct S8 44, classes under Stab(S): 22 three, 0 four
+  closure: expected pair orbits 40 (lines 45), found pair orbits 40 (lines 45); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group A0_1_12 mode 0: |Stab(S)| 12, |first-level group| 12, lines 79, distinct S8 75, classes under Stab(S): 17 three, 8 four
+  closure: expected pair orbits 49 (lines 79), found pair orbits 49 (lines 79); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group A0_6_9 mode 0: |Stab(S)| 72, |first-level group| 24, lines 106, distinct S8 100, classes under Stab(S): 5 three, 6 four
+  closure: expected pair orbits 75 (lines 106), found pair orbits 75 (lines 106); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group B0 mode M: |Stab(S)| 4320, |first-level group| 4320, lines 1237, distinct S8 1237, classes under Stab(S): 139 three, 25 four
+  closure: expected pair orbits 192 (lines 712), found pair orbits 192 (lines 712); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 525
+group B1 mode M: |Stab(S)| 120, |first-level group| 120, lines 36, distinct S8 36, classes under Stab(S): 6 three, 8 four
+  closure: expected pair orbits 14 (lines 14), found pair orbits 14 (lines 14); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 22
+group B2 mode I44:5: |Stab(S)| 96, |first-level group| 32, lines 69, distinct S8 69, classes under Stab(S): 8 three, 4 four
+  closure: expected pair orbits 32 (lines 69), found pair orbits 32 (lines 69); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group B3 mode P48: |Stab(S)| 72, |first-level group| 24, lines 34, distinct S8 34, classes under Stab(S): 5 three, 6 four
+  closure: expected pair orbits 31 (lines 34), found pair orbits 31 (lines 34); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group B4 mode I08:12: |Stab(S)| 48, |first-level group| 16, lines 37, distinct S8 37, classes under Stab(S): 12 three, 0 four
+  closure: expected pair orbits 36 (lines 37), found pair orbits 36 (lines 37); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group B5 mode 2: |Stab(S)| 24, |first-level group| 24, lines 45, distinct S8 44, classes under Stab(S): 22 three, 0 four
+  closure: expected pair orbits 40 (lines 45), found pair orbits 40 (lines 45); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+group B6 mode 0: |Stab(S)| 12, |first-level group| 12, lines 79, distinct S8 75, classes under Stab(S): 17 three, 8 four
+  closure: expected pair orbits 49 (lines 79), found pair orbits 49 (lines 79); missing 0, unexpected 0, wrong multiplicity 0, lines with z outside first(T) or repeated 0; max-key lines above the bound (left out) 0
+K: 235 tables
+problems 0
+# exit 0, 7 s
+# result: rr\canon_out.txt equals runs\review-r3\canon_out.txt (80370 bytes)
+# command: python apn\rv3_compare.py runs\review-r3\canon_out.txt
+NOTAPN 0
+CLOSURE A0_0_0 above_bound 0 expected_orbits 1008 expected_lines 5948 found_orbits 1008 lines 5948 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE A0_0_1 above_bound 0 expected_orbits 48 expected_lines 90 found_orbits 48 lines 90 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE A0_0_6 above_bound 0 expected_orbits 64 expected_lines 106 found_orbits 64 lines 106 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE A0_1_2 above_bound 0 expected_orbits 64 expected_lines 64 found_orbits 64 lines 64 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE A0_1_6 above_bound 0 expected_orbits 40 expected_lines 45 found_orbits 40 lines 45 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE A0_1_12 above_bound 0 expected_orbits 49 expected_lines 79 found_orbits 49 lines 79 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE A0_6_9 above_bound 0 expected_orbits 75 expected_lines 106 found_orbits 75 lines 106 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B0 above_bound 525 expected_orbits 192 expected_lines 712 found_orbits 192 lines 712 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B1 above_bound 22 expected_orbits 14 expected_lines 14 found_orbits 14 lines 14 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B2 above_bound 0 expected_orbits 32 expected_lines 69 found_orbits 32 lines 69 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B3 above_bound 0 expected_orbits 31 expected_lines 34 found_orbits 31 lines 34 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B4 above_bound 0 expected_orbits 36 expected_lines 37 found_orbits 36 lines 37 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B5 above_bound 0 expected_orbits 40 expected_lines 45 found_orbits 40 lines 45 missing 0 unexpected 0 wrongcount 0 badz 0
+CLOSURE B6 above_bound 0 expected_orbits 49 expected_lines 79 found_orbits 49 lines 79 missing 0 unexpected 0 wrongcount 0 badz 0
+PROBLEMS 0
+tables with 3 rank-4 components: 209, distinct classes 209; tables sharing a class: none
+tables with 4 rank-4 components: 26, distinct classes 26; tables sharing a class: none
+A0_0_0 / B0: three A 139 B 139 same True all known True; four A 25 B 25 same True all known True
+A0_0_6 / B1: three A 6 B 6 same True all known True; four A 8 B 8 same True all known True
+A0_0_1 / B2: three A 8 B 8 same True all known True; four A 4 B 4 same True all known True
+A0_6_9 / B3: three A 5 B 5 same True all known True; four A 6 B 6 same True all known True
+A0_1_2 / B4: three A 12 B 12 same True all known True; four A 0 B 0 same True all known True
+A0_1_6 / B5: three A 22 B 22 same True all known True; four A 0 B 0 same True all known True
+A0_1_12 / B6: three A 17 B 17 same True all known True; four A 8 B 8 same True all known True
+three rank-4: A classes 209, B classes 209, tables 209; A == tables True, B == tables True
+four rank-4: A classes 26, B classes 26, tables 26; A == tables True, B == tables True
+three rank-4 classes by list: {'apn_8bit.txt': 146, 'new_apns.txt': 63}
+ALL AGREE
+# exit 0, 0 s
+# command: runs\bin\rv3_first.exe 3000000 0000084 30488c4 > rr\first_0_0_0.txt
+# exit 0, 4 s
+# result: rr\first_0_0_0.txt equals runs\review-r3\first_0_0_0.txt (1409 bytes)
+# command: runs\bin\rv3_first.exe 3000000 0000084 3448ad5 > rr\first_0_0_1.txt
+# exit 0, 4 s
+# result: rr\first_0_0_1.txt equals runs\review-r3\first_0_0_1.txt (1239 bytes)
+# command: runs\bin\rv3_first.exe 3000000 0000084 58c5166 > rr\first_0_0_6.txt
+# exit 0, 4 s
+# result: rr\first_0_0_6.txt equals runs\review-r3\first_0_0_6.txt (1292 bytes)
+# command: runs\bin\rv3_first.exe 3000000 0000085 384c8e6 > rr\first_0_1_2.txt
+# exit 0, 5 s
+# result: rr\first_0_1_2.txt equals runs\review-r3\first_0_1_2.txt (1164 bytes)
+# command: runs\bin\rv3_first.exe 3000000 0000085 58c5166 > rr\first_0_1_6.txt
+# exit 0, 4 s
+# result: rr\first_0_1_6.txt equals runs\review-r3\first_0_1_6.txt (1233 bytes)
+# command: runs\bin\rv3_first.exe 3000000 0000085 8522211 > rr\first_0_1_12.txt
+# exit 0, 4 s
+# result: rr\first_0_1_12.txt equals runs\review-r3\first_0_1_12.txt (1210 bytes)
+# command: runs\bin\rv3_first.exe 3000000 0000106 6c8dbb3 pt=48 > rr\first_0_6_9.txt
+# exit 0, 8 s
+# result: rr\first_0_6_9.txt equals runs\review-r3\first_0_6_9.txt (1505 bytes)
+# command: python runs\review-r3\audit_a.py
+0_0_0 # r3a tasks triple 0 0 0 first light (weight <= 6, |G| 4320); orbit sizes: 6:1 30:1 60:1 7
+  tasks 704 done 704 missing 0 extra 0 dup 0 mismatch 0 S8 5948 notAPN 0 badS8 0 foundsum 5948 c1zero 0
+   | # r3a run triple 0 0 0: tasks 704, done before 0, now 704; survivors 10528928
+   | ALLDONE
+   | # r3a run triple 0 0 0: tasks 704, done before 704, now 0; survivors 10528928
+   | ALLDONE
+   | # r3a run triple 0 0 0: tasks 704, done before 704, now 0; survivors 10528928
+   | ALLDONE
+   | # r3a run triple 0 0 0: tasks 704, done before 704, now 0; survivors 10528928
+   | ALLDONE
+   | # r3a run triple 0 0 0: tasks 704, done before 704, now 0; survivors 10528928
+   | ALLDONE
+0_0_1 # r3a tasks triple 0 0 1 first N_R solid 0 (|G_R| 48); orbit sizes: 4:8 8:32 12:8 16:268 2
+  tasks 7632 done 7632 missing 0 extra 0 dup 0 mismatch 0 S8 90 notAPN 0 badS8 0 foundsum 90 c1zero 0
+   | # r3a run triple 0 0 1: tasks 7632, done before 0, now 7632; survivors 10270408
+   | ALLDONE
+   | # r3a run triple 0 0 1: tasks 7632, done before 7632, now 0; survivors 10270408
+   | ALLDONE
+   | # r3a run triple 0 0 1: tasks 7632, done before 7632, now 0; survivors 10270408
+   | ALLDONE
+   | # r3a run triple 0 0 1: tasks 7632, done before 7632, now 0; survivors 10270408
+   | ALLDONE
+   | # r3a run triple 0 0 1: tasks 7632, done before 7632, now 0; survivors 10270408
+   | ALLDONE
+0_0_6 # r3a tasks triple 0 0 6 first N_R solid 0 (|G_R| 60); orbit sizes: 1:4 5:28 10:6 12:12 15
+  tasks 7185 done 7185 missing 0 extra 0 dup 0 mismatch 0 S8 106 notAPN 0 badS8 0 foundsum 106 c1zero 0
+   | # r3a run triple 0 0 6: tasks 7185, done before 0, now 7185; survivors 10206928
+   | ALLDONE
+   | # r3a run triple 0 0 6: tasks 7185, done before 7185, now 0; survivors 10206928
+   | ALLDONE
+   | # r3a run triple 0 0 6: tasks 7185, done before 7185, now 0; survivors 10206928
+   | ALLDONE
+   | # r3a run triple 0 0 6: tasks 7185, done before 7185, now 0; survivors 10206928
+   | ALLDONE
+   | # r3a run triple 0 0 6: tasks 7185, done before 7185, now 0; survivors 10206928
+   | ALLDONE
+0_1_2 # r3a tasks triple 0 1 2 first N_R solid 0 (|G_R| 16); orbit sizes: 4:32 8:528 16:21712
+  tasks 22272 done 22272 missing 0 extra 0 dup 0 mismatch 0 S8 64 notAPN 0 badS8 0 foundsum 64 c1zero 0
+   | # r3a run triple 0 1 2: tasks 22272, done before 0, now 22272; survivors 10138564
+   | # r3a run triple 0 1 2: tasks 22272, done before 2686, now 19586; survivors 10138564
+   | ALLDONE
+   | # r3a run triple 0 1 2: tasks 22272, done before 22272, now 0; survivors 10138564
+   | ALLDONE
+0_1_6 # r3a tasks triple 0 1 6 first N_R solid 2 (|G_R| 24); orbit sizes: 1:8 2:12 3:8 4:20 6:44
+  tasks 15238 done 15238 missing 0 extra 0 dup 0 mismatch 0 S8 45 notAPN 0 badS8 0 foundsum 45 c1zero 0
+   | # r3a run triple 0 1 6: tasks 15238, done before 0, now 15238; survivors 10073800
+   | ALLDONE
+   | # r3a run triple 0 1 6: tasks 15238, done before 15238, now 0; survivors 10073800
+   | ALLDONE
+   | # r3a run triple 0 1 6: tasks 15238, done before 15238, now 0; survivors 10073800
+   | ALLDONE
+0_1_12 # r3a tasks triple 0 1 12 first N_R solid 0 (|G_R| 12); orbit sizes: 1:7 2:36 3:40 4:283 6
+  tasks 32735 done 32735 missing 0 extra 0 dup 0 mismatch 0 S8 79 notAPN 0 badS8 0 foundsum 79 c1zero 0
+   | # r3a run triple 0 1 12: tasks 32735, done before 0, now 32735; survivors 9498228
+   | # r3a run triple 0 1 12: tasks 32735, done before 20836, now 11899; survivors 9498228
+   | ALLDONE
+0_6_9 # r3a tasks triple 0 6 9 first N_R solid 0 (|G_R| 24); orbit sizes: 1:4 2:10 3:4 4:19 6:14
+  tasks 16667 done 16667 missing 0 extra 0 dup 0 mismatch 0 S8 106 notAPN 0 badS8 0 foundsum 106 c1zero 0
+   | # r3a run triple 0 6 9: tasks 16667, done before 0, now 16667; survivors 9456476
+   | # r3a run triple 0 6 9: tasks 16667, done before 24, now 16643; survivors 9456476
+   | # r3a run triple 0 6 9: tasks 16667, done before 9693, now 6974; survivors 9456476
+   | ALLDONE
+   | # r3a run triple 0 6 9: tasks 16667, done before 16667, now 0; survivors 9456476
+   | ALLDONE
+   | # r3a run triple 0 6 9: tasks 16667, done before 16667, now 0; survivors 9456476
+   | ALLDONE
+# exit 0, 0 s
+# command: python runs\review-r3\audit_b.py
+0 ['# r3b_search class 0 eee (a,b,c)=(0c,0c,0c) covered 45 valid 10528928 |Stab(S)| 4320', '# first level: max key (cover, orbit label), 3177 nodes (orbits of valid cosets under Stab(S), 3 generators)']
+  n 3177 R 3177 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 1237 distinct (node,T) 1237 R.sols!=SOLs at 0 nodes; osize sum 10528928
+1 ['# r3b_search class 1 eef-adj (a,b,c)=(0c,0c,16) covered 45 valid 10206928 |Stab(S)| 120', '# first level: max key (cover, orbit label), 87134 nodes (orbits of valid cosets under Stab(S), 3 generators)']
+  n 87134 R 87134 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 36 distinct (node,T) 36 R.sols!=SOLs at 0 nodes; osize sum 10206928
+2 ['# r3b_search class 2 eef-dis (a,b,c)=(0c,0c,0d) covered 45 valid 10270408 |Stab(S)| 96', '# first level: item pt 44 v 5: 305024 cosets, subgroup 32, 10201 nodes (orbits)']
+  n 10201 R 10201 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 69 distinct (node,T) 69 R.sols!=SOLs at 0 nodes; osize sum 305024
+3 ['# r3b_search class 3 star (a,b,c)=(0c,16,1b) covered 48 valid 9456476 |Stab(S)| 72', '# first level: unc pt 48 v 0: 475476 cosets, subgroup 24, 20190 nodes (orbits)']
+  n 20190 R 20190 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 34 distinct (node,T) 34 R.sols!=SOLs at 0 nodes; osize sum 475476
+4 ['# r3b_search class 4 3K2 (a,b,c)=(0c,0d,0e) covered 45 valid 10138564 |Stab(S)| 48', '# first level: item pt 08 v 12: 292144 cosets, subgroup 16, 18596 nodes (orbits)']
+  n 18596 R 18596 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 37 distinct (node,T) 37 R.sols!=SOLs at 0 nodes; osize sum 292144
+5 ['# r3b_search class 5 P4 (a,b,c)=(0c,0d,16) covered 45 valid 10073800 |Stab(S)| 24', '# first level: rad pt 02 v 0: 352800 cosets, subgroup 24, 15238 nodes (orbits)']
+  n 15238 R 15238 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 45 distinct (node,T) 45 R.sols!=SOLs at 0 nodes; osize sum 352800
+  A (w,found) multiset == B (cover,sols) multiset: True [((0, 1), 4), ((3, 1), 11), ((3, 3), 1), ((6, 1), 16), ((6, 4), 1), ((9, 1), 4), ((12, 1), 2), ((15, 1), 1)] [((0, 1), 4), ((3, 1), 11), ((3, 3), 1), ((6, 1), 16), ((6, 4), 1), ((9, 1), 4), ((12, 1), 2), ((15, 1), 1)]
+6 ['# r3b_search class 6 P3+K2 (a,b,c)=(0c,0d,21) covered 48 valid 9498228 |Stab(S)| 12', '# first level: rad pt 00 v 0: 385127 cosets, subgroup 12, 32735 nodes (orbits)']
+  n 32735 R 32735 missing 0 bad 0 dupdiff 0 DONE 1 other 0 SOL lines 79 distinct (node,T) 79 R.sols!=SOLs at 0 nodes; osize sum 385127
+  A (w,found) multiset == B (cover,sols) multiset: True [((0, 1), 2), ((0, 2), 2), ((0, 3), 1), ((3, 1), 12), ((3, 2), 1), ((3, 4), 1), ((6, 1), 14), ((6, 2), 1), ((9, 1), 8), ((12, 1), 1), ((15, 1), 1), ((15, 2), 1), ((21, 24), 1)] [((0, 1), 2), ((0, 2), 2), ((0, 3), 1), ((3, 1), 12), ((3, 2), 1), ((3, 4), 1), ((6, 1), 14), ((6, 2), 1), ((9, 1), 8), ((12, 1), 1), ((15, 1), 1), ((15, 2), 1), ((21, 24), 1)]
+# exit 0, 0 s
+# review done

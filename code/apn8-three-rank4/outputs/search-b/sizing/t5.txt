@@ -1,0 +1,24 @@
+
+>runs\bin\r3b_test10.exe 0 maxkey 0 0 2 5 ref max2 8 cover 15 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 485 candidate nodes
+t1 01304b7 cover 15 P1 54: l1 625396 n2 8 n3 3636 n4 26 | d1 0 d2 0 d3 3610 d4 26 | sols 0 bad 0 | 0.62 s wall 0.45 s cpu | Gcyc l2 0.01 l3 0.01 l4 0.00
+   ref: SAME l1 625396 n2 8 n3 3636 n4 26 | d1 0 d2 0 d3 3610 d4 26 | sols 0 bad 0 | 1.61 s
+t1 015428c cover 15 P1 a8: l1 648378 n2 8 n3 4387 n4 25 | d1 0 d2 0 d3 4362 d4 25 | sols 0 bad 0 | 0.65 s wall 0.42 s cpu | Gcyc l2 0.01 l3 0.01 l4 0.00
+   ref: SAME l1 648378 n2 8 n3 4387 n4 25 | d1 0 d2 0 d3 4362 d4 25 | sols 0 bad 0 | 1.45 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches
+
+>runs\bin\r3b_test10.exe 0 maxkey 0 0 2 7 cover 15 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 485 candidate nodes
+t1 013043d cover 15 P1 04: l1 626024 n2 32938 n3 14377655 n4 51808 | d1 0 d2 0 d3 14326092 d4 51808 | sols 0 bad 0 | 17.67 s wall 12.27 s cpu | Gcyc l2 19.64 l3 17.74 l4 0.68
+t1 042acb6 cover 15 P1 f5: l1 712169 n2 34140 n3 14296125 n4 58640 | d1 0 d2 0 d3 14237914 d4 58640 | sols 0 bad 0 | 19.63 s wall 13.75 s cpu | Gcyc l2 21.59 l3 19.66 l4 1.10
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+
+>runs\bin\r3b_test10.exe 6 item 15 24 3 4 
+class 6 item: 265710 candidate nodes
+t1 10e283a cover 12 P1 10: l1 798483 n2 38402 n3 19833663 n4 67543 | d1 0 d2 0 d3 19766605 d4 67543 | sols 0 bad 0 | 27.14 s wall 19.02 s cpu | Gcyc l2 29.50 l3 29.25 l4 1.47
+t1 1e0fcba cover  6 P1 30: l1 993382 n2 44442 n3 35173845 n4 220374 | d1 0 d2 0 d3 34956389 d4 220374 | sols 0 bad 0 | 62.86 s wall 37.97 s cpu | Gcyc l2 64.27 l3 74.47 l4 3.44
+t1 00fbf1f cover 12 P1 f3: l1 800422 n2 35495 n3 17457160 n4 68166 | d1 0 d2 0 d3 17389557 d4 68166 | sols 0 bad 0 | 54.60 s wall 20.78 s cpu | Gcyc l2 66.87 l3 53.79 l4 3.08
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible

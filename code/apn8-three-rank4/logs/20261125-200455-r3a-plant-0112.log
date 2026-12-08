@@ -1,0 +1,22 @@
+
+# command: runs/bin/r3a.exe plantcheck 0 1 12 runs/r3/a/tasks_0_1_12.txt runs/r3/a/known_rep.txt
+orbit 0.1.12: 17 known S8s to check; first level N_R, |group| 12
+86a417d4afbb1174: first-level cosets 1, task 8847736 [0,255], S8s found 1: FOUND
+538a052561a73c51: first-level cosets 3, task 341089 [0,255], S8s found 1: FOUND
+b70d3c79ae55a820: first-level cosets 3, task 11460185 [0,255], S8s found 1: FOUND
+8c7f1be2dd9bd0ad: first-level cosets 3, task 6602601 [0,255], S8s found 1: FOUND
+a71cfda664a0d540: first-level cosets 1, task 321824 [0,255], S8s found 1: FOUND
+383e2c9cddaebe5c: first-level cosets 3, task 12444952 [0,255], S8s found 1: FOUND
+d787b9554ec5c3f8: first-level cosets 7, task 779880 [0,255], S8s found 4: FOUND
+cc2d374686da34ca: first-level cosets 3, task 4549696 [0,255], S8s found 1: FOUND
+be9101acad6aafb5: first-level cosets 1, task 7648545 [0,255], S8s found 1: FOUND
+1101a2f87b4a1291: first-level cosets 7, task 895008 [0,255], S8s found 2: FOUND
+86fd6a962101ee25: first-level cosets 1, task 4558953 [0,255], S8s found 1: FOUND
+198af915338c4b70: first-level cosets 3, task 5710888 [0,255], S8s found 1: FOUND
+85e493691d9309d1: first-level cosets 1, task 4836112 [0,255], S8s found 1: FOUND
+7fd338fb3e02a8a2: first-level cosets 1, task 315144 [0,255], S8s found 1: FOUND
+be6316d652833eb1: first-level cosets 3, task 294457 [0,255], S8s found 1: FOUND
+b91ac9f8bf8630b3: first-level cosets 1, task 10685040 [0,255], S8s found 1: FOUND
+61497868f3e0411a: first-level cosets 3, task 5273857 [0,255], S8s found 1: FOUND
+17 FOUND, 0 not
+

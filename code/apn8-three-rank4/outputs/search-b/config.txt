@@ -1,0 +1,27 @@
+nondegenerate 4x4 alternating forms: 28 (expect 28)
+|GL(4,2)| = 20160 (expect 20160)
+S_3 element 0: (a,b,c) -> entries (0,1,2) of the old triple
+S_3 element 1: (a,b,c) -> entries (1,0,2) of the old triple
+S_3 element 2: (a,b,c) -> entries (2,1,0) of the old triple
+S_3 element 3: (a,b,c) -> entries (0,2,1) of the old triple
+S_3 element 4: (a,b,c) -> entries (1,2,0) of the old triple
+S_3 element 5: (a,b,c) -> entries (2,0,1) of the old triple
+orbits of H on Nd^3: 8
+orbit rep (a,b,c) = (0c,0c,16): size 1008, stab 120 ok | a=b 1 b=c 0 a=c 0 | rank a+b 0 a+c 4 b+c 4 a+b+c 4 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 8, rad D meets XYZ in 0 | ADMISSIBLE
+orbit rep (a,b,c) = (0c,16,1a): size 336, stab 360 ok | a=b 0 b=c 0 a=c 0 | rank a+b 4 a+c 4 b+c 4 a+b+c 0 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 4, rad D meets XYZ in 0 | dependent four (excluded)
+orbit rep (a,b,c) = (0c,16,1b): size 1680, stab 72 ok | a=b 0 b=c 0 a=c 0 | rank a+b 4 a+c 4 b+c 4 a+b+c 2 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 6, rad D meets XYZ in 0 | ADMISSIBLE
+orbit rep (a,b,c) = (0c,0d,0e): size 2520, stab 48 ok | a=b 0 b=c 0 a=c 0 | rank a+b 2 a+c 2 b+c 2 a+b+c 4 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 8, rad D meets XYZ in 0 | ADMISSIBLE
+orbit rep (a,b,c) = (0c,0d,16): size 5040, stab 24 ok | a=b 0 b=c 0 a=c 0 | rank a+b 2 a+c 4 b+c 4 a+b+c 4 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 8, rad D meets XYZ in 0 | ADMISSIBLE
+orbit rep (a,b,c) = (0c,0c,0d): size 1260, stab 96 ok | a=b 1 b=c 0 a=c 0 | rank a+b 0 a+c 2 b+c 2 a+b+c 4 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 8, rad D meets XYZ in 0 | ADMISSIBLE
+orbit rep (a,b,c) = (0c,0d,21): size 10080, stab 12 ok | a=b 0 b=c 0 a=c 0 | rank a+b 2 a+c 2 b+c 4 a+b+c 2 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 6, rad D meets XYZ in 0 | ADMISSIBLE
+orbit rep (a,b,c) = (0c,0c,0c): size 28, stab 4320 ok | a=b 1 b=c 1 a=c 1 | rank a+b 0 a+c 0 b+c 0 a+b+c 4 | rank A,B,C 4,4,4 A+B,A+C,B+C 8,8,8 D 8, rad D meets XYZ in 0 | ADMISSIBLE
+total triples 21952 (expect 21952); all orbit-stabiliser checks ok
+rank D = 4 for 336 triples; 'rank D = 4 iff a+b+c = 0' fails on 0
+admissible classes: 7
+class (0c,0c,16): |Stab(S)| from 8x8 pullbacks = 120, closed under composition; orbits on points: X30 Z15 u30 u60 u60 u60
+class (0c,16,1b): |Stab(S)| from 8x8 pullbacks = 72, closed under composition; orbits on points: X36 X9 u12 u12 u3 u3 u36 u36 u36 u72
+class (0c,0d,0e): |Stab(S)| from 8x8 pullbacks = 48, closed under composition; orbits on points: X12 X24 X3 X6 u12 u12 u24 u24 u24 u4 u48 u48 u6 u8
+class (0c,0d,16): |Stab(S)| from 8x8 pullbacks = 24, closed under composition; orbits on points: X24 X6 Z12 Z3 u12 u12 u12 u24 u24 u24 u24 u24 u24 u24 u6
+class (0c,0c,0d): |Stab(S)| from 8x8 pullbacks = 96, closed under composition; orbits on points: X24 X6 Z12 Z3 u12 u24 u24 u48 u48 u48 u6
+class (0c,0d,21): |Stab(S)| from 8x8 pullbacks = 12, closed under composition; orbits on points: X3 X6 X6 Y12 Y6 Y6 Z6 u12 u12 u12 u12 u12 u12 u12 u12 u12 u12 u12 u12 u12 u3 u3 u6 u6 u6 u6 u6 u6 u6 u6
+class (0c,0c,0c): |Stab(S)| from 8x8 pullbacks = 4320, closed under composition; orbits on points: X45 u120 u90

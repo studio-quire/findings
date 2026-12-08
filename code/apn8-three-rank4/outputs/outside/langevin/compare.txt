@@ -1,0 +1,3 @@
+functions with three rank-4 components: 3624; with four: 534
+their canonical forms: 209 of the 209 classes with three, 26 of the 26 with four; not among the 235: 0
+ALL AMONG THE 235

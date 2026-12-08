@@ -1,0 +1,232 @@
+# Search A (r3a) again: the task lists, the map of the known functions, the tallies, a sample of 12 tasks an orbit,
+# and the controls of orbit 0.1.12.
+# Written by rerun.py (in this folder): each "# command" was run from the folder unpack.py writes (rr\ is a scratch folder
+# for what is written again), with this folder's programs as build.cmd builds them, on 8 threads at most, under
+# the job runner; each "# result" line is rerun.py's comparison of the new output with the file here. Where a program
+# printed that folder's own path in full, the path is dropped. 2026-12-07.
+# The controls come last and twice. Their first run logged 30 of the program's 44 lines and compared them whole with
+# the 2026-11-25 log, which has 17 (known_rep.txt has since held the triples of the functions with four too): its
+# section was taken out (redo_plant.py) for a second run that logs every line, then put back with the result line it
+# should have had (restore_plant.py).
+# command: runs\bin\r3a.exe tasks 0 0 0 rr\tasks_0_0_0.txt nx=auto
+triple 0 0 0: survivors 10528928, points to cover 210, solid points 45, |Stab(S)| 4320
+solid 0: S restricts to dimension 1, unusable
+solid 1: S restricts to dimension 1, unusable
+solid 2: S restricts to dimension 1, unusable
+chosen: light, 704 tasks of 2025888 light survivors
+# exit 0, 6 s
+# result: rr\tasks_0_0_0.txt equals runs\r3\a\tasks_0_0_0.txt (11357 bytes)
+# command: runs\bin\r3a.exe tasks 0 0 1 rr\tasks_0_0_1.txt nx=auto
+triple 0 0 1: survivors 10270408, points to cover 210, solid points 45, |Stab(S)| 96
+solid 0: S restricts to dimension 2; survivors in N_R 349696; |Stab(S) fixing R| 48; tasks 7632
+solid 1: S restricts to dimension 2; survivors in N_R 349696; |Stab(S) fixing R| 48; tasks 7632
+solid 2: S restricts to dimension 1, unusable
+chosen: solid 0, 7632 tasks (window [0, 255])
+# exit 0, 3 s
+# result: rr\tasks_0_0_1.txt equals runs\r3\a\tasks_0_0_1.txt (128955 bytes)
+# command: runs\bin\r3a.exe tasks 0 0 6 rr\tasks_0_0_6.txt nx=auto
+triple 0 0 6: survivors 10206928, points to cover 210, solid points 45, |Stab(S)| 120
+solid 0: S restricts to dimension 2; survivors in N_R 401068; |Stab(S) fixing R| 60; tasks 7185
+solid 1: S restricts to dimension 2; survivors in N_R 401068; |Stab(S) fixing R| 60; tasks 7185
+solid 2: S restricts to dimension 1, unusable
+chosen: solid 0, 7185 tasks (window [0, 255])
+# exit 0, 3 s
+# result: rr\tasks_0_0_6.txt equals runs\r3\a\tasks_0_0_6.txt (117160 bytes)
+# command: runs\bin\r3a.exe tasks 0 1 2 rr\tasks_0_1_2.txt nx=auto
+triple 0 1 2: survivors 10138564, points to cover 210, solid points 45, |Stab(S)| 48
+solid 0: S restricts to dimension 2; survivors in N_R 351744; |Stab(S) fixing R| 16; tasks 22272
+solid 1: S restricts to dimension 2; survivors in N_R 351744; |Stab(S) fixing R| 16; tasks 22272
+solid 2: S restricts to dimension 2; survivors in N_R 351744; |Stab(S) fixing R| 16; tasks 22272
+chosen: solid 0, 22272 tasks (window [0, 255])
+# exit 0, 3 s
+# result: rr\tasks_0_1_2.txt equals runs\r3\a\tasks_0_1_2.txt (372324 bytes)
+# command: runs\bin\r3a.exe tasks 0 1 6 rr\tasks_0_1_6.txt nx=auto
+triple 0 1 6: survivors 10073800, points to cover 210, solid points 45, |Stab(S)| 24
+solid 0: S restricts to dimension 2; survivors in N_R 402956; |Stab(S) fixing R| 12; tasks 34479
+solid 1: S restricts to dimension 2; survivors in N_R 402956; |Stab(S) fixing R| 12; tasks 34479
+solid 2: S restricts to dimension 2; survivors in N_R 352800; |Stab(S) fixing R| 24; tasks 15238
+chosen: solid 2, 15238 tasks (window [0, 255])
+# exit 0, 3 s
+# result: rr\tasks_0_1_6.txt equals runs\r3\a\tasks_0_1_6.txt (251851 bytes)
+# command: runs\bin\r3a.exe tasks 0 1 12 rr\tasks_0_1_12.txt nx=auto
+triple 0 1 12: survivors 9498228, points to cover 207, solid points 48, |Stab(S)| 12
+solid 0: S restricts to dimension 2; survivors in N_R 385127; |Stab(S) fixing R| 12; tasks 32735
+solid 1: S restricts to dimension 2; survivors in N_R 336164; |Stab(S) fixing R| 6; tasks 56523
+solid 2: S restricts to dimension 2; survivors in N_R 336164; |Stab(S) fixing R| 6; tasks 56523
+chosen: solid 0, 32735 tasks (window [0, 255])
+# exit 0, 3 s
+# result: rr\tasks_0_1_12.txt equals runs\r3\a\tasks_0_1_12.txt (535758 bytes)
+# command: runs\bin\r3a.exe tasks 0 6 9 rr\tasks_0_6_9.txt nx=auto
+triple 0 6 9: survivors 9456476, points to cover 207, solid points 48, |Stab(S)| 72
+solid 0: S restricts to dimension 2; survivors in N_R 385924; |Stab(S) fixing R| 24; tasks 16667
+solid 1: S restricts to dimension 2; survivors in N_R 385924; |Stab(S) fixing R| 24; tasks 16667
+solid 2: S restricts to dimension 2; survivors in N_R 385924; |Stab(S) fixing R| 24; tasks 16667
+chosen: solid 0, 16667 tasks (window [0, 255])
+# exit 0, 3 s
+# result: rr\tasks_0_6_9.txt equals runs\r3\a\tasks_0_6_9.txt (275446 bytes)
+# result: the printed lines of the six orbits of tasks_all.cmd equal those of logs/20261125-200808-r3a-tasks-all.log; of 0 1 12 equal logs/20261125-195640-r3a-tasks-0112.log
+# command: runs\bin\r3a.exe map3 runs\r3\known_s8.txt rr\known_rep.txt
+239 S8s read, 313 lines written (three rank-4 forms, and each triple of the four-rank-4 ones)
+# exit 0, 0 s
+# result: rr\known_rep.txt equals runs\r3\a\known_rep.txt (51791 bytes)
+# command: runs\bin\r3a.exe tally 0 0 0 runs\r3\a\known_rep.txt runs\r3\a\out_0_0_0.txt
+orbit 0.0.0: 1 output files (5 ALLDONE), 5948 S8 lines (0 not APN); classes under Stab(S): 139 with three rank-4 forms, 25 with four
+known here: 139 three, 25 four-triples (164 canonical forms); found: 139 three, 25 four; missing 0; new 0
+# exit 0, 28 s
+# result: equals runs\r3\a\tally_0_0_0.txt but for the number of ALLDONE lines (1 when it was made)
+# command: runs\bin\r3a.exe tally 0 0 1 runs\r3\a\known_rep.txt runs\r3\a\out_0_0_1.txt
+orbit 0.0.1: 1 output files (5 ALLDONE), 90 S8 lines (0 not APN); classes under Stab(S): 8 with three rank-4 forms, 4 with four
+known here: 8 three, 12 four-triples (12 canonical forms); found: 8 three, 4 four; missing 0; new 0
+# exit 0, 0 s
+# result: equals runs\r3\a\tally_0_0_1.txt but for the number of ALLDONE lines (1 when it was made)
+# command: runs\bin\r3a.exe tally 0 0 6 runs\r3\a\known_rep.txt runs\r3\a\out_0_0_6.txt
+orbit 0.0.6: 1 output files (5 ALLDONE), 106 S8 lines (0 not APN); classes under Stab(S): 6 with three rank-4 forms, 8 with four
+known here: 6 three, 24 four-triples (14 canonical forms); found: 6 three, 8 four; missing 0; new 0
+# exit 0, 0 s
+# result: equals runs\r3\a\tally_0_0_6.txt but for the number of ALLDONE lines (2 when it was made)
+# command: runs\bin\r3a.exe tally 0 1 2 runs\r3\a\known_rep.txt runs\r3\a\out_0_1_2.txt
+orbit 0.1.2: 1 output files (2 ALLDONE), 64 S8 lines (0 not APN); classes under Stab(S): 12 with three rank-4 forms, 0 with four
+known here: 12 three, 0 four-triples (12 canonical forms); found: 12 three, 0 four; missing 0; new 0
+# exit 0, 0 s
+# result: equals runs\r3\a\tally_0_1_2.txt but for the number of ALLDONE lines (1 when it was made)
+# command: runs\bin\r3a.exe tally 0 1 6 runs\r3\a\known_rep.txt runs\r3\a\out_0_1_6.txt
+orbit 0.1.6: 1 output files (3 ALLDONE), 45 S8 lines (0 not APN); classes under Stab(S): 22 with three rank-4 forms, 0 with four
+known here: 22 three, 0 four-triples (22 canonical forms); found: 22 three, 0 four; missing 0; new 0
+# exit 0, 0 s
+# result: equals runs\r3\a\tally_0_1_6.txt but for the number of ALLDONE lines (1 when it was made)
+# command: runs\bin\r3a.exe tally 0 1 12 runs\r3\a\known_rep.txt runs\r3\a\out_0_1_12.txt
+orbit 0.1.12: 1 output files (1 ALLDONE), 79 S8 lines (0 not APN); classes under Stab(S): 17 with three rank-4 forms, 8 with four
+known here: 17 three, 25 four-triples (25 canonical forms); found: 17 three, 8 four; missing 0; new 0
+# exit 0, 0 s
+# result: equals runs\r3\a\tally_0_1_12.txt but for the number of ALLDONE lines (1 when it was made)
+# command: runs\bin\r3a.exe tally 0 6 9 runs\r3\a\known_rep.txt runs\r3\a\out_0_6_9.txt
+orbit 0.6.9: 1 output files (3 ALLDONE), 106 S8 lines (0 not APN); classes under Stab(S): 5 with three rank-4 forms, 6 with four
+known here: 5 three, 18 four-triples (11 canonical forms); found: 5 three, 6 four; missing 0; new 0
+# exit 0, 0 s
+# result: equals runs\r3\a\tally_0_6_9.txt but for the number of ALLDONE lines (1 when it was made)
+# 12 tasks of orbit 0.0.0 (3 of them with spaces found), sample seeded 20261207
+# command: runs\bin\r3a.exe run 0 0 0 rr\sample_tasks_0_0_0.txt rr\sample_out_0_0_0.txt
+12 tasks run, 1566 S8 found (0 not APN), 181 s; ALLDONE
+# exit 0, 183 s
+# result: orbit 0.0.0: 12 tasks run again, 1566 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 1114557 62.0/23.3, 1114809 51.0/19.6, 1115297 177.4/76.5, 1115372 60.6/22.1, 1376273 368.2/166.7, 1377361 363.8/164.6, 1396741 204.3/90.1, 1409041 386.6/180.8, 1671613 59.2/20.1, 4201086 199.5/90.6, 4209718 195.1/81.8, 4242460 192.7/81.6
+# 12 tasks of orbit 0.0.1 (3 of them with spaces found), sample seeded 20261208
+# command: runs\bin\r3a.exe run 0 0 1 rr\sample_tasks_0_0_1.txt rr\sample_out_0_0_1.txt
+12 tasks run, 50 S8 found (0 not APN), 84 s; ALLDONE
+# exit 0, 86 s
+# result: orbit 0.0.1: 12 tasks run again, 50 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 288864 73.7/19.7, 2649696 69.1/63.6, 2688600 34.9/30.2, 2703897 55.8/48.1, 3220000 119.4/84.1, 3247729 59.9/22.5, 4501081 75.0/68.0, 4555072 41.2/34.0, 4557833 47.0/30.6, 17401400 50.5/44.5, 17933088 45.1/40.6, 21859096 72.8/67.1
+# 12 tasks of orbit 0.0.6 (3 of them with spaces found), sample seeded 20261209
+# command: runs\bin\r3a.exe run 0 0 6 rr\sample_tasks_0_0_6.txt rr\sample_out_0_0_6.txt
+12 tasks run, 50 S8 found (0 not APN), 104 s; ALLDONE
+# exit 0, 106 s
+# result: orbit 0.0.6: 12 tasks run again, 50 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 157800 326.1/103.6, 167752 294.3/99.8, 288864 114.7/31.2, 2527080 113.7/21.8, 2556976 119.1/20.3, 2736936 97.2/40.3, 4361792 120.8/52.4, 4818646 98.3/33.0, 5082728 161.3/73.8, 5320528 115.1/40.5, 5351960 156.6/70.6, 5353158 107.4/34.8
+# 12 tasks of orbit 0.1.2 (3 of them with spaces found), sample seeded 20261210
+# command: runs\bin\r3a.exe run 0 1 2 rr\sample_tasks_0_1_2.txt rr\sample_out_0_1_2.txt
+12 tasks run, 3 S8 found (0 not APN), 94 s; ALLDONE
+# exit 0, 96 s
+# result: orbit 0.1.2: 12 tasks run again, 3 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 885560 82.5/42.5, 1131864 249.2/94.2, 1142072 248.2/92.4, 3157104 87.5/24.5, 3271016 178.0/62.6, 4542280 91.2/26.3, 5261616 158.6/45.0, 5350003 149.6/41.6, 8856864 142.0/59.3, 13673496 88.1/26.6, 18096251 62.1/38.2, 30451568 259.0/72.1
+# 12 tasks of orbit 0.1.6 (3 of them with spaces found), sample seeded 20261211
+# command: runs\bin\r3a.exe run 0 1 6 rr\sample_tasks_0_1_6.txt rr\sample_out_0_1_6.txt
+12 tasks run, 6 S8 found (0 not APN), 91 s; ALLDONE
+# exit 0, 93 s
+# result: orbit 0.1.6: 12 tasks run again, 6 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 295373 162.0/57.1, 297087 102.8/34.2, 332791 157.3/57.4, 367112 184.7/40.4, 2722483 170.7/58.8, 4526559 103.8/40.3, 4570396 101.3/39.7, 4589634 172.5/61.2, 5357188 106.6/44.2, 5362297 770.0/29.2, 17094570 205.3/64.4, 17103450 194.3/61.7
+# 12 tasks of orbit 0.1.12 (3 of them with spaces found), sample seeded 20261212
+# command: runs\bin\r3a.exe run 0 1 12 rr\sample_tasks_0_1_12.txt rr\sample_out_0_1_12.txt
+12 tasks run, 26 S8 found (0 not APN), 494 s; ALLDONE
+# exit 0, 499 s
+# result: orbit 0.1.12: 12 tasks run again, 26 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 294457 82.1/424.4, 315144 171.0/494.0, 738368 12.5/18.4, 2385528 22.1/50.8, 2483280 74.4/400.7, 2983992 114.3/462.8, 4539400 26.4/50.4, 7361817 12.6/24.6, 7556368 124.3/470.1, 7834944 126.5/475.3, 9011752 122.6/471.2, 10583577 75.6/484.3
+# 12 tasks of orbit 0.6.9 (3 of them with spaces found), sample seeded 20261213
+# command: runs\bin\r3a.exe run 0 6 9 rr\sample_tasks_0_6_9.txt rr\sample_out_0_6_9.txt
+12 tasks run, 38 S8 found (0 not APN), 115 s; ALLDONE
+# exit 0, 118 s
+# result: orbit 0.6.9: 12 tasks run again, 38 spaces found; done lines (weight, window, c1, t2, T4, found) and S8 lines equal the run's for every task
+#   seconds then / now: 158760 227.2/99.2, 197936 178.6/115.3, 648968 52.6/26.5, 1166152 38.0/20.0, 2527197 254.0/92.6, 2721072 62.1/55.9, 2746005 60.2/40.3, 4784869 76.7/37.3, 5325197 64.3/74.3, 5368352 73.1/36.8, 5827952 41.8/42.2, 5899941 40.4/40.9
+# the controls of orbit 0.1.12, first run (it logged the first and last 15 of the program's 44 lines; a second run that logs them all follows
+# when job 20261207-153420-bundle-r3-rerun-3 has had its turn on the machine)
+# command: runs\bin\r3a.exe plantcheck 0 1 12 runs\r3\a\tasks_0_1_12.txt runs\r3\a\known_rep.txt
+orbit 0.1.12: 42 known S8s to check; first level N_R, |group| 12
+86a417d4afbb1174: first-level cosets 1, task 8847736 [0,255], S8s found 1: FOUND
+538a052561a73c51: first-level cosets 3, task 341089 [0,255], S8s found 1: FOUND
+b70d3c79ae55a820: first-level cosets 3, task 11460185 [0,255], S8s found 1: FOUND
+8c7f1be2dd9bd0ad: first-level cosets 3, task 6602601 [0,255], S8s found 1: FOUND
+a71cfda664a0d540: first-level cosets 1, task 321824 [0,255], S8s found 1: FOUND
+383e2c9cddaebe5c: first-level cosets 3, task 12444952 [0,255], S8s found 1: FOUND
+d787b9554ec5c3f8: first-level cosets 7, task 779880 [0,255], S8s found 4: FOUND
+cc2d374686da34ca: first-level cosets 3, task 4549696 [0,255], S8s found 1: FOUND
+be9101acad6aafb5: first-level cosets 1, task 7648545 [0,255], S8s found 1: FOUND
+1101a2f87b4a1291: first-level cosets 7, task 895008 [0,255], S8s found 2: FOUND
+86fd6a962101ee25: first-level cosets 1, task 4558953 [0,255], S8s found 1: FOUND
+198af915338c4b70: first-level cosets 3, task 5710888 [0,255], S8s found 1: FOUND
+85e493691d9309d1: first-level cosets 1, task 4836112 [0,255], S8s found 1: FOUND
+7fd338fb3e02a8a2: first-level cosets 1, task 315144 [0,255], S8s found 1: FOUND
+... (44 lines in all) ...
+4749bb686d722d6b#3: first-level cosets 3, task 779880 [0,255], S8s found 4: FOUND
+afd0fcfe12f06ddd#3: first-level cosets 1, task 11347816 [0,255], S8s found 1: FOUND
+050c8dc209aba3e2#1: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+936ff9f7157c360b#0: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+050c8dc209aba3e2#2: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+936ff9f7157c360b#1: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+936ff9f7157c360b#2: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+0559fa9a057b7572#1: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+0559fa9a057b7572#2: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+0559fa9a057b7572#3: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+050c8dc209aba3e2#3: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+6b93b88c5953d47d#1: first-level cosets 1, task 368473 [0,255], S8s found 2: FOUND
+6b93b88c5953d47d#2: first-level cosets 1, task 368473 [0,255], S8s found 2: FOUND
+6b93b88c5953d47d#0: first-level cosets 1, task 368473 [0,255], S8s found 2: FOUND
+42 FOUND, 0 not
+# exit 0, 237 s
+# result: 42 known spaces to check, 42 FOUND, 0 not: the 17 functions with three of logs/20261125-200455-r3a-plant-0112.log and the 25 triples of the functions with four in this orbit, which known_rep.txt has held since the run's build. This run logged 28 of the program's 42 result lines: 14 of the old log's 17 are among them, each the same line
+# command: runs\bin\r3a.exe plantcheck 0 1 12 runs\r3\a\tasks_0_1_12.txt runs\r3\a\known_rep.txt
+orbit 0.1.12: 42 known S8s to check; first level N_R, |group| 12
+86a417d4afbb1174: first-level cosets 1, task 8847736 [0,255], S8s found 1: FOUND
+538a052561a73c51: first-level cosets 3, task 341089 [0,255], S8s found 1: FOUND
+8c7f1be2dd9bd0ad: first-level cosets 3, task 6602601 [0,255], S8s found 1: FOUND
+b70d3c79ae55a820: first-level cosets 3, task 11460185 [0,255], S8s found 1: FOUND
+a71cfda664a0d540: first-level cosets 1, task 321824 [0,255], S8s found 1: FOUND
+383e2c9cddaebe5c: first-level cosets 3, task 12444952 [0,255], S8s found 1: FOUND
+d787b9554ec5c3f8: first-level cosets 7, task 779880 [0,255], S8s found 4: FOUND
+cc2d374686da34ca: first-level cosets 3, task 4549696 [0,255], S8s found 1: FOUND
+be9101acad6aafb5: first-level cosets 1, task 7648545 [0,255], S8s found 1: FOUND
+1101a2f87b4a1291: first-level cosets 7, task 895008 [0,255], S8s found 2: FOUND
+86fd6a962101ee25: first-level cosets 1, task 4558953 [0,255], S8s found 1: FOUND
+198af915338c4b70: first-level cosets 3, task 5710888 [0,255], S8s found 1: FOUND
+85e493691d9309d1: first-level cosets 1, task 4836112 [0,255], S8s found 1: FOUND
+be6316d652833eb1: first-level cosets 3, task 294457 [0,255], S8s found 1: FOUND
+7fd338fb3e02a8a2: first-level cosets 1, task 315144 [0,255], S8s found 1: FOUND
+1ef72da27bc27eda#1: first-level cosets 1, task 9079856 [0,255], S8s found 1: FOUND
+61497868f3e0411a: first-level cosets 3, task 5273857 [0,255], S8s found 1: FOUND
+b91ac9f8bf8630b3: first-level cosets 1, task 10685040 [0,255], S8s found 1: FOUND
+1ef72da27bc27eda#2: first-level cosets 1, task 9079856 [0,255], S8s found 1: FOUND
+1ef72da27bc27eda#3: first-level cosets 1, task 9079856 [0,255], S8s found 1: FOUND
+489986a1b5e33410#3: first-level cosets 3, task 3402864 [0,255], S8s found 1: FOUND
+489986a1b5e33410#2: first-level cosets 3, task 3402864 [0,255], S8s found 1: FOUND
+489986a1b5e33410#1: first-level cosets 3, task 9416793 [0,255], S8s found 1: FOUND
+4749bb686d722d6b#1: first-level cosets 3, task 779880 [0,255], S8s found 4: FOUND
+050c8dc209aba3e2#0: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+afd0fcfe12f06ddd#1: first-level cosets 1, task 11347816 [0,255], S8s found 1: FOUND
+4749bb686d722d6b#2: first-level cosets 3, task 779880 [0,255], S8s found 4: FOUND
+4749bb686d722d6b#3: first-level cosets 3, task 779880 [0,255], S8s found 4: FOUND
+936ff9f7157c360b#0: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+afd0fcfe12f06ddd#2: first-level cosets 1, task 11347816 [0,255], S8s found 1: FOUND
+afd0fcfe12f06ddd#3: first-level cosets 1, task 11347816 [0,255], S8s found 1: FOUND
+050c8dc209aba3e2#2: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+936ff9f7157c360b#1: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+936ff9f7157c360b#2: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+050c8dc209aba3e2#1: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+050c8dc209aba3e2#3: first-level cosets 1, task 2475112 [0,255], S8s found 1: FOUND
+0559fa9a057b7572#1: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+0559fa9a057b7572#2: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+0559fa9a057b7572#3: first-level cosets 1, task 738368 [0,255], S8s found 24: FOUND
+6b93b88c5953d47d#0: first-level cosets 1, task 368473 [0,255], S8s found 2: FOUND
+6b93b88c5953d47d#1: first-level cosets 1, task 368473 [0,255], S8s found 2: FOUND
+6b93b88c5953d47d#2: first-level cosets 1, task 368473 [0,255], S8s found 2: FOUND
+42 FOUND, 0 not
+# exit 0, 1182 s
+# result: the 17 lines of logs/20261125-200455-r3a-plant-0112.log (the functions with three) are among its lines, the same; its other 25 lines are the triples of the functions with four in this orbit, which known_rep.txt has held since the run's build: all FOUND
+# search-a done

@@ -1,0 +1,17 @@
+# r3_compare.py again.
+# Written by rerun.py (in this folder): each "# command" was run from the folder unpack.py writes (rr\ is a scratch folder
+# for what is written again), with this folder's programs as build.cmd builds them, on 8 threads at most, under
+# the job runner; each "# result" line is rerun.py's comparison of the new output with the file here. Where a program
+# printed that folder's own path in full, the path is dropped. 2026-12-07.
+# command: python apn\r3_compare.py
+class 0 / 0.0.0: AGREE. three rank-4: B 139, A 139, common 139; four: B 25, A 25, common 25 (B keys 164)
+class 1 / 0.0.6: AGREE. three rank-4: B 6, A 6, common 6; four: B 8, A 8, common 8 (B keys 14)
+class 2 / 0.0.1: AGREE. three rank-4: B 8, A 8, common 8; four: B 4, A 4, common 4 (B keys 12)
+class 3 / 0.6.9: AGREE. three rank-4: B 5, A 5, common 5; four: B 6, A 6, common 6 (B keys 11)
+class 4 / 0.1.2: AGREE. three rank-4: B 12, A 12, common 12; four: B 0, A 0, common 0 (B keys 12)
+class 5 / 0.1.6: AGREE. three rank-4: B 22, A 22, common 22; four: B 0, A 0, common 0 (B keys 22)
+class 6 / 0.1.12: AGREE. three rank-4: B 17, A 17, common 17; four: B 8, A 8, common 8 (B keys 25)
+ALL COMPARED CLASSES AGREE
+# exit 0, 122 s
+# result: the 14 files it wrote in runs\r3\compare equal those of outputs/compare (the folder's path aside)
+# compare done

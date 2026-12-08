@@ -1,0 +1,11 @@
+runs\bin\r3b_search_c.exe 6 0 1 8 runs\r3b\survey-6-item15.txt --sample 8 206 --first item 15 24
+runs\bin\r3b_search_c.exe 6 0 1 8 runs\r3b\survey-6-rad0.txt --sample 8 206 --first rad 0 0
+runs\bin\r3b_search_c.exe 6 0 1 8 runs\r3b\survey-6-rad1.txt --sample 8 206 --first rad 1 0
+runs\bin\r3b_search_c.exe 5 0 1 8 runs\r3b\survey-5-item44.txt --sample 8 205 --first item 44 5
+runs\bin\r3b_search_c.exe 5 0 1 8 runs\r3b\survey-5-rad2.txt --sample 8 205 --first rad 2 0
+runs\bin\r3b_search_c.exe 5 0 1 8 runs\r3b\survey-5-rad0.txt --sample 8 205 --first rad 0 0
+runs\bin\r3b_search_c.exe 4 0 1 8 runs\r3b\survey-4-item8.txt --sample 8 204 --first item 8 12
+runs\bin\r3b_search_c.exe 3 0 1 8 runs\r3b\survey-3-unc48.txt --sample 8 203 --first unc 48 0
+runs\bin\r3b_search_c.exe 4 0 1 8 runs\r3b\survey-4-rad0.txt --sample 8 204 --first rad 0 0
+runs\bin\r3b_search_c.exe 3 0 1 8 runs\r3b\survey-3-rad0.txt --sample 8 203 --first rad 0 0
+runs\bin\r3b_search_c.exe 2 0 1 8 runs\r3b\survey-2-rad0.txt --sample 8 202 --first rad 0 0

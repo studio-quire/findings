@@ -1,0 +1,8 @@
+runs\r3b\sboxu_extra.txt: 32 functions (0 unparsable, 0 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:32
+runs\known\apn_8bit.txt: 12921 functions (0 unparsable, 0 not quadratic, 0 zero), 172 with n4 >= 3 (0 not APN); by n4: 0:9329 1:3112 2:308 3:146 4:26
+runs\known\blp22_8bit.txt: 6368 functions (0 unparsable, 0 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:5341 1:990 2:37
+runs\known\yuperrin_qam.txt: 5412 functions (0 unparsable, 0 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:5084 1:324 2:4
+runs\known\yuwangli_qam.txt: 8180 functions (0 unparsable, 1 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:7680 1:487 2:12
+runs\known\new_apns.txt: 3775599 functions (0 unparsable, 0 not quadratic, 0 zero), 63 with n4 >= 3 (0 not APN); by n4: 0:3454490 1:313910 2:7136 3:63
+runs\r3b\bgp_quad.bin: 3812324 functions (0 unparsable, 0 not quadratic, 0 zero), 235 with n4 >= 3 (0 not APN), coefficient and table forms agree; by n4: 0:3485629 1:318963 2:7497 3:209 4:26
+DONE

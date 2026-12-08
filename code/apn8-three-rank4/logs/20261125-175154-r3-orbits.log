@@ -1,0 +1,5 @@
+
+# command: runs/bin/r3k.exe orbits3 runs/r3/orbits3.txt
+|Gamma3| 120960
+triples 21952, orbits 8 (sum of 1/orbit size 8.000000), orbit sizes sum to 21952; admissible orbits 7
+

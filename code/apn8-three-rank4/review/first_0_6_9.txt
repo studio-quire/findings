@@ -1,0 +1,8 @@
+S 3000000 0000106 6c8dbb3: covered points 48, to cover 207, survivors 9456476
+|Stab(S)| 72
+all survivors under Stab(S): set 9456476, group 72, ORBITS 133741; by weight: 0:810 3:6523 6:21710 9:38011 12:37264 15:20706 18:6700 21:1557 24:401 27:32 30:10 33:11 36:4 45:1 48:1; orbit sizes: 3:8 4:6 6:8 8:4 9:8 12:187 18:24 24:870 36:3232 72:129394
+light (weight <= 6) under Stab(S): set 2042240, group 72, ORBITS 29043; by weight: 0:810 3:6523 6:21710; orbit sizes: 3:4 6:5 8:1 9:4 12:40 18:19 24:292 36:847 72:27831
+N_R, R = radical of f1 (S restricts to dimension 2), under Stab(S, R): set 385924, group 24, ORBITS 16667; by weight: 0:284 3:1589 6:3947 9:5248 12:3662 15:1353 18:365 21:162 24:42 30:10 33:4 45:1; orbit sizes: 1:4 2:10 3:4 4:19 6:14 8:585 12:308 24:15723
+N_R, R = radical of f2 (S restricts to dimension 2), under Stab(S, R): set 385924, group 24, ORBITS 16667; by weight: 0:284 3:1589 6:3947 9:5248 12:3662 15:1353 18:365 21:162 24:42 30:10 33:4 45:1; orbit sizes: 1:4 2:10 3:4 4:19 6:14 8:585 12:308 24:15723
+N_R, R = radical of f3 (S restricts to dimension 2), under Stab(S, R): set 385924, group 24, ORBITS 16667; by weight: 0:284 3:1589 6:3947 9:5248 12:3662 15:1353 18:365 21:162 24:42 30:10 33:4 45:1; orbit sizes: 1:4 2:10 3:4 4:19 6:14 8:585 12:308 24:15723
+cosets with point 48 in a radical, under its stabiliser: set 475476, group 24, ORBITS 20190; by weight: 3:373 6:2051 9:4788 12:6126 15:4430 18:1815 21:430 24:161 27:9 36:7; orbit sizes: 2:4 3:16 4:8 6:44 8:4 12:637 24:19477

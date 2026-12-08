@@ -1,0 +1,8 @@
+
+# command: runs/bin/r3a.exe tasks 0 1 12 runs/r3/a/tasks_0_1_12.txt nx=auto
+triple 0 1 12: survivors 9498228, points to cover 207, solid points 48, |Stab(S)| 12
+solid 0: S restricts to dimension 2; survivors in N_R 385127; |Stab(S) fixing R| 12; tasks 32735
+solid 1: S restricts to dimension 2; survivors in N_R 336164; |Stab(S) fixing R| 6; tasks 56523
+solid 2: S restricts to dimension 2; survivors in N_R 336164; |Stab(S) fixing R| 6; tasks 56523
+chosen: solid 0, 32735 tasks (window [0, 255])
+

@@ -1,0 +1,12 @@
+5508d7ce660279f9 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:1
+103f968cc653d616 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:10
+2a502b3853964619 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:2
+34f860973141f268 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:7
+5f0646680f056aac files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:8
+004e10576278d417 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:11
+b8d60aef151b2fe1 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:3
+24852431fdbc5873 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:12
+f48215a8be360bc0 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:9
+43f44d088178ceab files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:4
+5172843bef1ba977 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:6
+e96739fa4df0f484 files=1 ranks 8:182 6:70 4:3 2:0 src runs\r3\compare\b4_luts.txt:5

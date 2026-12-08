@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\r3b_test3.exe 0 item 01 8 1 11 > runs\r3b\time3.txt 2>&1"
+

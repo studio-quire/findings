@@ -1,0 +1,5 @@
+
+# command: cmd /c "runs\bin\r3a.exe run 0 0 1 runs\r3\a\tasks_0_0_1.txt runs\r3\a\resume_test.txt max=1 & runs\bin\r3a.exe run 0 0 1 runs\r3\a\tasks_0_0_1.txt runs\r3\a\resume_test.txt max=1"
+1 tasks run, 0 S8 found (0 not APN), 137 s; PARTIAL
+1 tasks run, 0 S8 found (0 not APN), 123 s; PARTIAL
+

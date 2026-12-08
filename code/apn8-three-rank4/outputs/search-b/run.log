@@ -1,0 +1,204 @@
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 (maxkey): 328 controls (known S8 moved onto S_rep), 3177 first-level nodes
+controls fall in 18 first-level nodes (0 not placed)
+node 39 (cover 24): 4 found, 0 missed, 10288 ms
+node 15 (cover 27): 12 found, 0 missed, 6646 ms
+node 45 (cover 24): 12 found, 0 missed, 7981 ms
+node 28 (cover 24): 10 found, 0 missed, 10783 ms
+node 44 (cover 24): 26 found, 0 missed, 9819 ms
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 (maxkey): 328 controls (known S8 moved onto S_rep), 3177 first-level nodes
+controls fall in 18 first-level nodes (0 not placed)
+node 39 (cover 24): 4 found, 0 missed, 16622 ms
+node 15 (cover 27): 12 found, 0 missed, 9789 ms
+node 45 (cover 24): 12 found, 0 missed, 11856 ms
+node 28 (cover 24): 10 found, 0 missed, 16754 ms
+node 44 (cover 24): 26 found, 0 missed, 14896 ms
+node 76 (cover 21): 6 found, 0 missed, 39353 ms
+node 229 (cover 18): 14 found, 0 missed, 18621 ms
+node 339 (cover 18): 12 found, 0 missed, 21706 ms
+node 210 (cover 18): 22 found, 0 missed, 24128 ms
+node 175 (cover 18): 32 found, 0 missed, 27468 ms
+node 1051 (cover 12): 6 found, 0 missed, 17318 ms
+node 1066 (cover 12): 2 found, 0 missed, 19174 ms
+node 1189 (cover 12): 2 found, 0 missed, 10598 ms
+node 468 (cover 15): 12 found, 0 missed, 30061 ms
+node 424 (cover 15): 4 found, 0 missed, 70438 ms
+node 409 (cover 15): 36 found, 0 missed, 23908 ms
+node 70 (cover 21): 46 found, 0 missed, 32925 ms
+node 69 (cover 21): 70 found, 0 missed, 37736 ms
+SUMMARY class 0: controls found 328 missed 0 unplaced 0; no-reduction members passing 6 failing 12; reference same 328 different 0
+----- resubmitted 2026-11-26 after the no-reduction criterion fix and the plan change for classes 5 and 6 -----
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 (maxkey): 328 controls (known S8 moved onto S_rep), 3177 first-level nodes
+controls fall in 18 first-level nodes (0 not placed)
+node 15 (cover 27): 12 found, 0 missed, 7514 ms
+node 76 (cover 21): 6 found, 0 missed, 13693 ms
+node 28 (cover 24): 10 found, 0 missed, 11663 ms
+node 39 (cover 24): 4 found, 0 missed, 20647 ms
+node 44 (cover 24): 26 found, 0 missed, 11235 ms
+node 45 (cover 24): 12 found, 0 missed, 16253 ms
+node 229 (cover 18): 14 found, 0 missed, 12609 ms
+node 70 (cover 21): 46 found, 0 missed, 12313 ms
+node 210 (cover 18): 22 found, 0 missed, 16889 ms
+node 175 (cover 18): 32 found, 0 missed, 18464 ms
+node 1051 (cover 12): 6 found, 0 missed, 9772 ms
+node 1066 (cover 12): 2 found, 0 missed, 9122 ms
+node 1189 (cover 12): 2 found, 0 missed, 7113 ms
+node 468 (cover 15): 12 found, 0 missed, 15875 ms
+node 339 (cover 18): 12 found, 0 missed, 30298 ms
+node 424 (cover 15): 4 found, 0 missed, 40602 ms
+node 409 (cover 15): 36 found, 0 missed, 17967 ms
+node 69 (cover 21): 70 found, 0 missed, 22732 ms
+SUMMARY class 0: controls found 328 missed 0 unplaced 0; no-reduction members passing 18 failing 0; reference same 328 different 0
+keys: 10206928 valid cosets, 87134 orbits under Stab(S) (3 generators)
+class 1 (maxkey): 60 controls (known S8 moved onto S_rep), 87134 first-level nodes
+controls fall in 14 first-level nodes (0 not placed)
+node 14113 (cover 15): 2 found, 0 missed, 15492 ms
+node 5547 (cover 18): 6 found, 0 missed, 15244 ms
+node 2525 (cover 18): 6 found, 0 missed, 17327 ms
+node 7266 (cover 15): 2 found, 0 missed, 21392 ms
+node 7837 (cover 15): 6 found, 0 missed, 19381 ms
+node 17985 (cover 15): 2 found, 0 missed, 10802 ms
+node 4411 (cover 18): 6 found, 0 missed, 27564 ms
+node 20165 (cover 15): 6 found, 0 missed, 11610 ms
+node 25836 (cover 12): 2 found, 0 missed, 10224 ms
+node 34082 (cover 12): 2 found, 0 missed, 6107 ms
+node 20664 (cover 15): 6 found, 0 missed, 11496 ms
+node 22486 (cover 12): 2 found, 0 missed, 15408 ms
+node 9389 (cover 15): 6 found, 0 missed, 34720 ms
+node 7923 (cover 15): 6 found, 0 missed, 40508 ms
+SUMMARY class 1: controls found 60 missed 0 unplaced 0; no-reduction members passing 14 failing 0; reference same 60 different 0
+first level item pt 44 v 5: 305024 cosets, subgroup 32 (4 generators), 10201 orbits
+class 2 (item): 40 controls (known S8 moved onto S_rep), 10201 first-level nodes
+controls fall in 9 first-level nodes (0 not placed)
+node 1006 (cover 12): 2 found, 0 missed, 29787 ms
+node 2551 (cover 9): 2 found, 0 missed, 40193 ms
+node 0 (cover 18): 24 found, 0 missed, 19153 ms
+node 9240 (cover 9): 2 found, 0 missed, 38757 ms
+node 7825 (cover 9): 2 found, 0 missed, 82761 ms
+node 4126 (cover 9): 2 found, 0 missed, 84146 ms
+node 3489 (cover 3): 2 found, 0 missed, 111523 ms
+node 6778 (cover 3): 2 found, 0 missed, 142239 ms
+node 1324 (cover 3): 2 found, 0 missed, 145431 ms
+SUMMARY class 2: controls found 40 missed 0 unplaced 0; no-reduction members passing 9 failing 0; reference same 40 different 0
+first level unc pt 48 v 0: 475476 cosets, subgroup 24 (3 generators), 20190 orbits
+class 3 (unc): 46 controls (known S8 moved onto S_rep), 20190 first-level nodes
+controls fall in 17 first-level nodes (0 not placed)
+node 1569 (cover 12): 2 found, 0 missed, 18131 ms
+node 2577 (cover 12): 2 found, 0 missed, 18485 ms
+node 33 (cover 3): 2 found, 0 missed, 48511 ms
+node 9040 (cover 9): 2 found, 0 missed, 49912 ms
+node 4606 (cover 3): 2 found, 0 missed, 51122 ms
+node 440 (cover 3): 2 found, 0 missed, 50723 ms
+node 2229 (cover 9): 2 found, 0 missed, 50462 ms
+node 12313 (cover 6): 4 found, 0 missed, 33825 ms
+node 10499 (cover 3): 2 found, 0 missed, 53506 ms
+node 12591 (cover 6): 2 found, 0 missed, 37805 ms
+node 20111 (cover 12): 2 found, 0 missed, 16774 ms
+node 19785 (cover 6): 2 found, 0 missed, 33536 ms
+node 15022 (cover 6): 4 found, 0 missed, 37464 ms
+node 13437 (cover 6): 2 found, 0 missed, 40185 ms
+node 5329 (cover 3): 4 found, 0 missed, 103011 ms
+node 13128 (cover 6): 2 found, 0 missed, 71895 ms
+node 18120 (cover 6): 8 found, 0 missed, 62505 ms
+SUMMARY class 3: controls found 46 missed 0 unplaced 0; no-reduction members passing 17 failing 0; reference same 46 different 0
+first level item pt 08 v 12: 292144 cosets, subgroup 16 (3 generators), 18596 orbits
+class 4 (item): 24 controls (known S8 moved onto S_rep), 18596 first-level nodes
+controls fall in 12 first-level nodes (0 not placed)
+node 11048 (cover 9): 2 found, 0 missed, 44560 ms
+node 3977 (cover 9): 2 found, 0 missed, 51109 ms
+node 2115 (cover 6): 2 found, 0 missed, 71905 ms
+node 7409 (cover 6): 2 found, 0 missed, 77432 ms
+node 3410 (cover 3): 2 found, 0 missed, 103595 ms
+node 7811 (cover 6): 2 found, 0 missed, 116709 ms
+node 1640 (cover 6): 2 found, 0 missed, 133344 ms
+node 12884 (cover 6): 2 found, 0 missed, 67455 ms
+node 11158 (cover 3): 2 found, 0 missed, 115761 ms
+node 12440 (cover 3): 2 found, 0 missed, 115706 ms
+node 9072 (cover 3): 2 found, 0 missed, 201487 ms
+node 17757 (cover 3): 2 found, 0 missed, 104351 ms
+SUMMARY class 4: controls found 24 missed 0 unplaced 0; no-reduction members passing 12 failing 0; reference same 24 different 0
+first level rad pt 02 v 0: 352800 cosets, subgroup 24 (3 generators), 15238 orbits
+class 5 (rad): 44 controls (known S8 moved onto S_rep), 15238 first-level nodes
+controls fall in 22 first-level nodes (0 not placed)
+node 2507 (cover 9): 2 found, 0 missed, 40653 ms
+node 1578 (cover 6): 2 found, 0 missed, 65909 ms
+node 1634 (cover 3): 2 found, 0 missed, 95124 ms
+node 2601 (cover 6): 2 found, 0 missed, 60901 ms
+node 31 (cover 6): 2 found, 0 missed, 111503 ms
+node 942 (cover 3): 2 found, 0 missed, 112719 ms
+node 363 (cover 6): 2 found, 0 missed, 115032 ms
+node 354 (cover 6): 2 found, 0 missed, 127493 ms
+node 3578 (cover 6): 2 found, 0 missed, 67766 ms
+node 4166 (cover 6): 2 found, 0 missed, 62615 ms
+node 2878 (cover 3): 2 found, 0 missed, 108836 ms
+node 4582 (cover 6): 2 found, 0 missed, 63659 ms
+node 1345 (cover 3): 2 found, 0 missed, 186258 ms
+node 7336 (cover 12): 2 found, 0 missed, 30154 ms
+node 9064 (cover 6): 2 found, 0 missed, 61563 ms
+node 9857 (cover 6): 2 found, 0 missed, 60282 ms
+node 4221 (cover 6): 2 found, 0 missed, 124753 ms
+node 10513 (cover 6): 2 found, 0 missed, 68189 ms
+node 13521 (cover 3): 2 found, 0 missed, 98114 ms
+node 6971 (cover 3): 2 found, 0 missed, 179755 ms
+node 6741 (cover 3): 2 found, 0 missed, 218340 ms
+node 11790 (cover 3): 2 found, 0 missed, 169422 ms
+SUMMARY class 5: controls found 44 missed 0 unplaced 0; no-reduction members passing 22 failing 0; reference same 44 different 0
+first level rad pt 00 v 0: 385127 cosets, subgroup 12 (3 generators), 32735 orbits
+class 6 (rad): 84 controls (known S8 moved onto S_rep), 32735 first-level nodes
+controls fall in 23 first-level nodes (0 not placed)
+node 1934 (cover 21): 12 found, 0 missed, 10728 ms
+node 1069 (cover 6): 2 found, 0 missed, 45012 ms
+node 496 (cover 9): 2 found, 0 missed, 58957 ms
+node 839 (cover 3): 2 found, 0 missed, 71103 ms
+node 781 (cover 3): 2 found, 0 missed, 76639 ms
+node 5174 (cover 9): 8 found, 0 missed, 29123 ms
+node 2391 (cover 3): 2 found, 0 missed, 75568 ms
+node 1407 (cover 6): 6 found, 0 missed, 91928 ms
+node 8880 (cover 9): 2 found, 0 missed, 33859 ms
+node 8246 (cover 6): 2 found, 0 missed, 44976 ms
+node 1687 (cover 3): 2 found, 0 missed, 121296 ms
+node 2158 (cover 3): 8 found, 0 missed, 121678 ms
+node 9692 (cover 6): 2 found, 0 missed, 47149 ms
+node 13558 (cover 9): 2 found, 0 missed, 53074 ms
+node 17892 (cover 6): 2 found, 0 missed, 45872 ms
+node 20329 (cover 6): 2 found, 0 missed, 40465 ms
+node 26908 (cover 9): 6 found, 0 missed, 28570 ms
+node 26056 (cover 12): 2 found, 0 missed, 39870 ms
+node 9038 (cover 0): 2 found, 0 missed, 127785 ms
+node 6881 (cover 3): 6 found, 0 missed, 129987 ms
+node 22667 (cover 6): 2 found, 0 missed, 88634 ms
+node 31051 (cover 3): 6 found, 0 missed, 62648 ms
+node 29766 (cover 3): 2 found, 0 missed, 102367 ms
+SUMMARY class 6: controls found 84 missed 0 unplaced 0; no-reduction members passing 22 failing 0; reference same 84 different 0
+class 0: 3177 nodes, slice 0/1: 3177 to do (0 done before)
+DONE slice 0 of 1: 3177 nodes
+class 2: 10201 nodes, slice 0/1: 10201 to do (0 done before)
+DONE slice 0 of 1: 10201 nodes
+class 1: 87134 nodes, slice 0/1: 87134 to do (0 done before)
+runs\r3b\run-0.txt already DONE
+runs\r3b\run-2.txt already DONE
+class 1: 87134 nodes, slice 0/1: 61342 to do (25792 done before)
+DONE slice 0 of 1: 87134 nodes
+class 3: 20190 nodes, slice 0/1: 20190 to do (0 done before)
+DONE slice 0 of 1: 20190 nodes
+class 4: 18596 nodes, slice 0/1: 18596 to do (0 done before)
+runs\r3b\run-0.txt already DONE
+runs\r3b\run-2.txt already DONE
+runs\r3b\run-1.txt already DONE
+runs\r3b\run-3.txt already DONE
+class 4: 18596 nodes, slice 0/1: 2393 to do (16203 done before)
+DONE slice 0 of 1: 18596 nodes
+class 5: 15238 nodes, slice 0/1: 15238 to do (0 done before)
+DONE slice 0 of 1: 15238 nodes
+class 6: 32735 nodes, slice 0/1: 32735 to do (0 done before)
+runs\r3b\run-0.txt already DONE
+runs\r3b\run-2.txt already DONE
+runs\r3b\run-1.txt already DONE
+runs\r3b\run-3.txt already DONE
+runs\r3b\run-4.txt already DONE
+runs\r3b\run-5.txt already DONE
+class 6: 32735 nodes, slice 0/1: 7657 to do (25078 done before)
+DONE slice 0 of 1: 32735 nodes
+ALL CLASSES DONE

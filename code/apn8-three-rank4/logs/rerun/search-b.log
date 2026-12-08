@@ -1,0 +1,471 @@
+# Search B (r3b) again: the configurations, its checks of valid cosets, the scan of the lists and the database, the
+# known keys, its tally, the controls of class 1, and a sample of 16 nodes a class.
+# Written by rerun.py (in this folder): each "# command" was run from the folder unpack.py writes (rr\ is a scratch folder
+# for what is written again), with this folder's programs as build.cmd builds them, on 8 threads at most, under
+# the job runner; each "# result" line is rerun.py's comparison of the new output with the file here. Where a program
+# printed that folder's own path in full, the path is dropped. 2026-12-07.
+# Rewritten after the run: the scan step's second result line (fix_logs.py: as first run it compared scan-known.txt
+# byte for byte, but the scan's threads write the hits as they find them, so only the set of lines is the same).
+# command: runs\bin\r3b_config.exe > rr\config.txt
+# exit 0, 1 s
+# result: rr\config.txt equals runs\r3b\config.txt (3113 bytes)
+# command: runs\bin\r3b_explore.exe 0
+class 0 eee (a,b,c)=(0c,0c,0c): covered 45, valid cosets 10528928, |Stab| 4320
+sample 20000: validity by psi vs radicals disagree 0 (valid 6222); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:65088 3:431040 6:1529760 9:2775600 12:2897160 15:1839072 18:724560 21:188160 24:54840 27:19200 30:2144 33:720 36:1440 45:144
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 01, v  1): orbit 270, stab 16, cand 308240, ~19265
+  item (pt 01, v  4): orbit 180, stab 24, cand 302660, ~12611
+  item (pt 01, v  8): orbit 135, stab 32, cand 309856, ~9683
+  item (pt 01, v 10): orbit 270, stab 16, cand 362736, ~22671
+best item: pt 01 v 8 cand 309856 first level ~9683
+item candidates: min 302660 max 363572 mean 339643
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 90, stab 48, cand 558608, ~11638
+  pt 18: orbit 120, stab 36, cand 554198, ~15394
+best uncovered point: 12 ~11638
+radical X: nonzero forms of S vanishing on it 3 (restriction qualifies iff 1), valid cosets with such a form 93184, |Stab(S,R)| 1440, ~65
+radical Y: nonzero forms of S vanishing on it 3 (restriction qualifies iff 1), valid cosets with such a form 93184, |Stab(S,R)| 1440, ~65
+radical Z: nonzero forms of S vanishing on it 3 (restriction qualifies iff 1), valid cosets with such a form 93184, |Stab(S,R)| 1440, ~65
+# exit 0, 16 s
+# command: runs\bin\r3b_explore.exe 1
+class 1 eef-adj (a,b,c)=(0c,0c,16): covered 45, valid cosets 10206928, |Stab| 120
+sample 20000: validity by psi vs radicals disagree 0 (valid 6146); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:51968 3:445440 6:1538800 9:2794500 12:2867740 15:1710512 18:605480 21:147000 24:37000 27:6560 30:656 33:940 36:300 45:12 48:20
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 11, v 18): orbit 15, stab 8, cand 306136, ~38267
+best item: pt 11 v 18 cand 306136 first level ~38267
+item candidates: min 265980 max 359158 mean 329256
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 30, stab 4, cand 488524, ~122131
+  pt 14: orbit 60, stab 2, cand 535229, ~267614
+  pt 18: orbit 60, stab 2, cand 534522, ~267261
+  pt 1c: orbit 60, stab 2, cand 534386, ~267193
+best uncovered point: 12 ~122131
+radical X: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 401068, |Stab(S,R)| 60, ~6684
+radical Y: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 401068, |Stab(S,R)| 60, ~6684
+radical Z: nonzero forms of S vanishing on it 3 (restriction qualifies iff 1), valid cosets with such a form 93184, |Stab(S,R)| 120, ~777
+# exit 0, 15 s
+# command: runs\bin\r3b_explore.exe 2
+class 2 eef-dis (a,b,c)=(0c,0c,0d): covered 45, valid cosets 10270408, |Stab| 96
+sample 20000: validity by psi vs radicals disagree 0 (valid 6246); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:53568 3:443584 6:1537888 9:2788352 12:2876920 15:1732448 18:631888 21:157040 24:40528 27:6208 30:544 33:832 36:592 48:16
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 01, v  1): orbit 24, stab 4, cand 268850, ~67212
+  item (pt 01, v  8): orbit 24, stab 4, cand 331812, ~82953
+  item (pt 01, v  9): orbit 24, stab 4, cand 279300, ~69825
+  item (pt 04, v  1): orbit 6, stab 16, cand 303136, ~18946
+  item (pt 04, v  2): orbit 12, stab 8, cand 299064, ~37383
+  item (pt 04, v  4): orbit 6, stab 16, cand 297592, ~18600
+  item (pt 04, v  5): orbit 6, stab 16, cand 306456, ~19154
+  item (pt 04, v  6): orbit 12, stab 8, cand 353728, ~44216
+  item (pt 04, v  8): orbit 24, stab 4, cand 290228, ~72557
+  item (pt 04, v  9): orbit 24, stab 4, cand 361480, ~90370
+  item (pt 04, v 16): orbit 12, stab 8, cand 297020, ~37128
+  item (pt 04, v 17): orbit 12, stab 8, cand 357930, ~44741
+  item (pt 04, v 18): orbit 12, stab 8, cand 300786, ~37598
+  item (pt 04, v 19): orbit 12, stab 8, cand 352132, ~44016
+  item (pt 11, v  1): orbit 24, stab 4, cand 295318, ~73830
+  item (pt 11, v  4): orbit 24, stab 4, cand 298668, ~74667
+  item (pt 11, v  5): orbit 24, stab 4, cand 357068, ~89267
+  item (pt 11, v  9): orbit 12, stab 8, cand 309232, ~38654
+  item (pt 11, v 18): orbit 24, stab 4, cand 300672, ~75168
+  item (pt 11, v 19): orbit 24, stab 4, cand 351854, ~87964
+  item (pt 11, v 22): orbit 24, stab 4, cand 298744, ~74686
+  item (pt 11, v 23): orbit 24, stab 4, cand 352882, ~88220
+  item (pt 44, v  1): orbit 6, stab 16, cand 300808, ~18800
+  item (pt 44, v  2): orbit 12, stab 8, cand 298762, ~37345
+  item (pt 44, v  5): orbit 3, stab 32, cand 305024, ~9532
+  item (pt 44, v  6): orbit 12, stab 8, cand 354428, ~44304
+  item (pt 44, v  8): orbit 12, stab 8, cand 296388, ~37048
+  item (pt 44, v  9): orbit 12, stab 8, cand 354144, ~44268
+  item (pt 44, v 10): orbit 24, stab 4, cand 354972, ~88743
+  item (pt 44, v 18): orbit 6, stab 16, cand 301400, ~18838
+  item (pt 44, v 19): orbit 6, stab 16, cand 353152, ~22072
+best item: pt 44 v 5 cand 305024 first level ~9532
+item candidates: min 268850 max 361480 mean 331303
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 48, stab 2, cand 538378, ~269189
+  pt 14: orbit 24, stab 4, cand 493316, ~123329
+  pt 15: orbit 12, stab 8, cand 540460, ~67558
+  pt 18: orbit 48, stab 2, cand 540198, ~270099
+  pt 19: orbit 24, stab 4, cand 538560, ~134640
+  pt 1a: orbit 48, stab 2, cand 536383, ~268192
+  pt 48: orbit 6, stab 16, cand 545400, ~34088
+best uncovered point: 48 ~34088
+radical X: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 349696, |Stab(S,R)| 48, ~7285
+radical Y: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 349696, |Stab(S,R)| 48, ~7285
+radical Z: nonzero forms of S vanishing on it 3 (restriction qualifies iff 1), valid cosets with such a form 93184, |Stab(S,R)| 96, ~971
+# exit 0, 17 s
+# command: runs\bin\r3b_explore.exe 3
+class 3 star (a,b,c)=(0c,16,1b): covered 48, valid cosets 9456476, |Stab| 72
+sample 20000: validity by psi vs radicals disagree 0 (valid 5639); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:53568 3:452000 6:1536672 9:2703396 12:2646148 15:1466392 18:465668 21:105500 24:24236 27:2016 30:288 33:396 36:180 45:12 48:4
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 04, v  1): orbit 18, stab 4, cand 237328, ~59332
+  item (pt 04, v  5): orbit 9, stab 8, cand 288800, ~36100
+  item (pt 04, v 10): orbit 18, stab 4, cand 309880, ~77470
+  item (pt 04, v 11): orbit 18, stab 4, cand 309914, ~77478
+  item (pt 4c, v  1): orbit 9, stab 8, cand 259916, ~32490
+  item (pt 4c, v  2): orbit 18, stab 4, cand 277208, ~69302
+  item (pt 4c, v  6): orbit 18, stab 4, cand 334440, ~83610
+  item (pt 4c, v 26): orbit 12, stab 6, cand 334379, ~55730
+best item: pt 4c v 1 cand 259916 first level ~32490
+item candidates: min 237328 max 337528 mean 305048
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 36, stab 2, cand 449894, ~224947
+  pt 13: orbit 36, stab 2, cand 494648, ~247324
+  pt 14: orbit 72, stab 1, cand 487177, ~487177
+  pt 19: orbit 36, stab 2, cand 488252, ~244126
+  pt 1a: orbit 12, stab 6, cand 491594, ~81932
+  pt 1b: orbit 12, stab 6, cand 494659, ~82443
+  pt 48: orbit 3, stab 24, cand 475476, ~19812
+best uncovered point: 48 ~19812
+radical X: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 385924, |Stab(S,R)| 24, ~16080
+radical Y: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 385924, |Stab(S,R)| 24, ~16080
+radical Z: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 385924, |Stab(S,R)| 24, ~16080
+# exit 0, 15 s
+# command: runs\bin\r3b_explore.exe 4
+class 4 3K2 (a,b,c)=(0c,0d,0e): covered 45, valid cosets 10138564, |Stab| 48
+sample 20000: validity by psi vs radicals disagree 0 (valid 6112); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:50496 3:442304 6:1549008 9:2805408 12:2862978 15:1668000 18:583256 21:138728 24:33004 27:4352 30:272 33:480 36:276 60:2
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 01, v  4): orbit 24, stab 2, cand 323091, ~161546
+  item (pt 01, v 11): orbit 24, stab 2, cand 318975, ~159488
+  item (pt 01, v 15): orbit 24, stab 2, cand 320160, ~160080
+  item (pt 01, v 19): orbit 24, stab 2, cand 329995, ~164998
+  item (pt 01, v 23): orbit 24, stab 2, cand 321908, ~160954
+  item (pt 01, v 24): orbit 24, stab 2, cand 324988, ~162494
+  item (pt 01, v 28): orbit 24, stab 2, cand 321949, ~160974
+  item (pt 02, v  1): orbit 12, stab 4, cand 274420, ~68605
+  item (pt 02, v  2): orbit 24, stab 2, cand 296795, ~148398
+  item (pt 02, v  4): orbit 12, stab 4, cand 329004, ~82251
+  item (pt 02, v  5): orbit 12, stab 4, cand 267006, ~66752
+  item (pt 02, v  6): orbit 24, stab 2, cand 352577, ~176288
+  item (pt 02, v  8): orbit 24, stab 2, cand 320402, ~160201
+  item (pt 02, v  9): orbit 24, stab 2, cand 322114, ~161057
+  item (pt 02, v 18): orbit 24, stab 2, cand 292745, ~146372
+  item (pt 02, v 19): orbit 24, stab 2, cand 355072, ~177536
+  item (pt 06, v  1): orbit 12, stab 4, cand 295434, ~73858
+  item (pt 06, v  2): orbit 24, stab 2, cand 292206, ~146103
+  item (pt 06, v  4): orbit 6, stab 8, cand 299552, ~37444
+  item (pt 06, v  6): orbit 24, stab 2, cand 349427, ~174714
+  item (pt 06, v  8): orbit 12, stab 4, cand 288786, ~72196
+  item (pt 06, v  9): orbit 12, stab 4, cand 359776, ~89944
+  item (pt 06, v 16): orbit 12, stab 4, cand 293118, ~73280
+  item (pt 06, v 17): orbit 12, stab 4, cand 351850, ~87962
+  item (pt 06, v 24): orbit 12, stab 4, cand 288748, ~72187
+  item (pt 06, v 25): orbit 12, stab 4, cand 355444, ~88861
+  item (pt 08, v  1): orbit 6, stab 8, cand 296512, ~37064
+  item (pt 08, v  2): orbit 6, stab 8, cand 295498, ~36937
+  item (pt 08, v  3): orbit 6, stab 8, cand 298634, ~37329
+  item (pt 08, v  4): orbit 6, stab 8, cand 294636, ~36830
+  item (pt 08, v  6): orbit 6, stab 8, cand 347424, ~43428
+  item (pt 08, v  7): orbit 3, stab 16, cand 352886, ~22055
+  item (pt 08, v  9): orbit 6, stab 8, cand 348900, ~43612
+  item (pt 08, v 11): orbit 3, stab 16, cand 356078, ~22255
+  item (pt 08, v 12): orbit 3, stab 16, cand 292144, ~18259
+  item (pt 08, v 16): orbit 12, stab 4, cand 287160, ~71790
+  item (pt 08, v 17): orbit 24, stab 2, cand 349504, ~174752
+  item (pt 08, v 19): orbit 12, stab 4, cand 357394, ~89348
+best item: pt 08 v 12 cand 292144 first level ~18259
+item candidates: min 266908 max 359776 mean 327050
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 24, stab 2, cand 481393, ~240696
+  pt 13: orbit 48, stab 1, cand 529951, ~529951
+  pt 16: orbit 48, stab 1, cand 527776, ~527776
+  pt 18: orbit 24, stab 2, cand 531304, ~265652
+  pt 1a: orbit 24, stab 2, cand 530105, ~265052
+  pt 24: orbit 8, stab 6, cand 529984, ~88331
+  pt 26: orbit 12, stab 4, cand 531350, ~132838
+  pt 28: orbit 6, stab 8, cand 533416, ~66677
+  pt 2a: orbit 12, stab 4, cand 487320, ~121830
+  pt 62: orbit 4, stab 12, cand 534592, ~44549
+best uncovered point: 62 ~44549
+radical X: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 351744, |Stab(S,R)| 16, ~21984
+radical Y: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 351744, |Stab(S,R)| 16, ~21984
+radical Z: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 351744, |Stab(S,R)| 16, ~21984
+# exit 0, 16 s
+# command: runs\bin\r3b_explore.exe 5
+class 5 P4 (a,b,c)=(0c,0d,16): covered 45, valid cosets 10073800, |Stab| 24
+sample 20000: validity by psi vs radicals disagree 0 (valid 6124); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:49536 3:440640 6:1556136 9:2815056 12:2847180 15:1647184 18:553924 21:130192 24:29264 27:3696 30:328 33:432 36:228 48:4
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 01, v  1): orbit 24, stab 1, cand 293063, ~293063
+  item (pt 01, v  2): orbit 24, stab 1, cand 290663, ~290663
+  item (pt 01, v  3): orbit 24, stab 1, cand 264385, ~264385
+  item (pt 01, v  4): orbit 24, stab 1, cand 317844, ~317844
+  item (pt 01, v  5): orbit 24, stab 1, cand 354723, ~354723
+  item (pt 01, v  6): orbit 24, stab 1, cand 351698, ~351698
+  item (pt 01, v  7): orbit 24, stab 1, cand 317603, ~317603
+  item (pt 01, v  8): orbit 24, stab 1, cand 319666, ~319666
+  item (pt 01, v  9): orbit 24, stab 1, cand 291559, ~291559
+  item (pt 01, v 10): orbit 24, stab 1, cand 349688, ~349688
+  item (pt 01, v 11): orbit 24, stab 1, cand 315916, ~315916
+  item (pt 01, v 12): orbit 24, stab 1, cand 318559, ~318559
+  item (pt 01, v 13): orbit 24, stab 1, cand 354950, ~354950
+  item (pt 01, v 14): orbit 24, stab 1, cand 351185, ~351185
+  item (pt 01, v 15): orbit 24, stab 1, cand 317174, ~317174
+  item (pt 01, v 16): orbit 24, stab 1, cand 319076, ~319076
+  item (pt 01, v 17): orbit 24, stab 1, cand 352840, ~352840
+  item (pt 01, v 18): orbit 24, stab 1, cand 293025, ~293025
+  item (pt 01, v 19): orbit 24, stab 1, cand 325816, ~325816
+  item (pt 01, v 20): orbit 24, stab 1, cand 317625, ~317625
+  item (pt 01, v 21): orbit 24, stab 1, cand 354083, ~354083
+  item (pt 01, v 22): orbit 24, stab 1, cand 354924, ~354924
+  item (pt 01, v 23): orbit 24, stab 1, cand 317951, ~317951
+  item (pt 01, v 24): orbit 24, stab 1, cand 322478, ~322478
+  item (pt 01, v 25): orbit 24, stab 1, cand 349609, ~349609
+... (97 lines in all) ...
+  item (pt 11, v 30): orbit 12, stab 2, cand 319003, ~159502
+  item (pt 44, v  1): orbit 6, stab 4, cand 292484, ~73121
+  item (pt 44, v  2): orbit 12, stab 2, cand 290322, ~145161
+  item (pt 44, v  5): orbit 3, stab 8, cand 296840, ~37105
+  item (pt 44, v  6): orbit 12, stab 2, cand 347046, ~173523
+  item (pt 44, v  8): orbit 6, stab 4, cand 286926, ~71732
+  item (pt 44, v  9): orbit 6, stab 4, cand 357388, ~89347
+  item (pt 44, v 10): orbit 24, stab 1, cand 348372, ~348372
+  item (pt 44, v 18): orbit 6, stab 4, cand 291922, ~72980
+  item (pt 44, v 19): orbit 6, stab 4, cand 350134, ~87534
+  item (pt 44, v 26): orbit 6, stab 4, cand 287588, ~71897
+  item (pt 44, v 27): orbit 6, stab 4, cand 353814, ~88454
+best item: pt 44 v 5 cand 296840 first level ~37105
+item candidates: min 264008 max 357388 mean 324961
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 24, stab 1, cand 526352, ~526352
+  pt 13: orbit 24, stab 1, cand 477458, ~477458
+  pt 14: orbit 24, stab 1, cand 526556, ~526556
+  pt 15: orbit 12, stab 2, cand 478441, ~239220
+  pt 16: orbit 24, stab 1, cand 525125, ~525125
+  pt 17: orbit 24, stab 1, cand 524102, ~524102
+  pt 18: orbit 24, stab 1, cand 525092, ~525092
+  pt 19: orbit 12, stab 2, cand 528145, ~264072
+  pt 1c: orbit 24, stab 1, cand 525514, ~525514
+  pt 1d: orbit 12, stab 2, cand 525778, ~262889
+  pt 48: orbit 6, stab 4, cand 482384, ~120596
+best uncovered point: 48 ~120596
+radical X: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 402956, |Stab(S,R)| 12, ~33580
+radical Y: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 402956, |Stab(S,R)| 12, ~33580
+radical Z: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 352800, |Stab(S,R)| 24, ~14700
+# exit 0, 16 s
+# command: runs\bin\r3b_explore.exe 6
+class 6 P3+K2 (a,b,c)=(0c,0d,21): covered 48, valid cosets 9498228, |Stab| 12
+sample 20000: validity by psi vs radicals disagree 0 (valid 5745); psi tables vs direct disagree 0; cover by psi vs radicals disagree 0
+Stab maps valid to valid: failures 0 of 2000
+cover distribution: 0:53056 3:452320 6:1539388 9:2694748 12:2639770 15:1485876 18:491342 21:112404 24:25720 27:2640 30:220 33:516 36:222 45:4 48:2
+item orbits (orbit size, |Stab(item)|, candidates per item, first level ~ candidates/|Stab|):
+  item (pt 01, v  1): orbit 6, stab 2, cand 254810, ~127405
+  item (pt 01, v  2): orbit 12, stab 1, cand 281563, ~281563
+  item (pt 01, v  4): orbit 12, stab 1, cand 304655, ~304655
+  item (pt 01, v  6): orbit 3, stab 4, cand 308898, ~77224
+  item (pt 01, v  7): orbit 6, stab 2, cand 337028, ~168514
+  item (pt 01, v  8): orbit 6, stab 2, cand 281114, ~140557
+  item (pt 01, v  9): orbit 6, stab 2, cand 304759, ~152380
+  item (pt 01, v 11): orbit 12, stab 1, cand 339856, ~339856
+  item (pt 01, v 13): orbit 12, stab 1, cand 305380, ~305380
+  item (pt 01, v 14): orbit 6, stab 2, cand 312954, ~156477
+  item (pt 01, v 15): orbit 6, stab 2, cand 339774, ~169887
+  item (pt 01, v 16): orbit 3, stab 4, cand 291660, ~72915
+  item (pt 01, v 22): orbit 3, stab 4, cand 310976, ~77744
+  item (pt 04, v  1): orbit 6, stab 2, cand 282074, ~141037
+  item (pt 04, v  2): orbit 6, stab 2, cand 249546, ~124773
+  item (pt 04, v  3): orbit 6, stab 2, cand 280916, ~140458
+  item (pt 04, v  4): orbit 12, stab 1, cand 306190, ~306190
+  item (pt 04, v  5): orbit 12, stab 1, cand 272878, ~272878
+  item (pt 04, v  6): orbit 12, stab 1, cand 304901, ~304901
+  item (pt 04, v  7): orbit 12, stab 1, cand 321728, ~321728
+  item (pt 04, v  8): orbit 6, stab 2, cand 250658, ~125329
+  item (pt 04, v  9): orbit 6, stab 2, cand 341236, ~170618
+  item (pt 04, v 10): orbit 6, stab 2, cand 297400, ~148700
+  item (pt 04, v 11): orbit 6, stab 2, cand 339726, ~169863
+  item (pt 04, v 16): orbit 12, stab 1, cand 293568, ~293568
+... (190 lines in all) ...
+  item (pt 60, v 31): orbit 12, stab 1, cand 334648, ~334648
+best item: pt 15 v 24 cand 265710 first level ~66428
+item candidates: min 248762 max 341236 mean 306394
+uncovered point orbits (size, |Stab(p)|, cosets holding p, ~first level):
+  pt 12: orbit 6, stab 2, cand 469692, ~234846
+  pt 14: orbit 3, stab 4, cand 491456, ~122864
+  pt 16: orbit 6, stab 2, cand 489419, ~244710
+  pt 18: orbit 12, stab 1, cand 489581, ~489581
+  pt 19: orbit 12, stab 1, cand 496393, ~496393
+  pt 41: orbit 6, stab 2, cand 443846, ~221923
+  pt 42: orbit 12, stab 1, cand 485614, ~485614
+  pt 45: orbit 6, stab 2, cand 448896, ~224448
+  pt 46: orbit 12, stab 1, cand 484389, ~484389
+  pt 48: orbit 12, stab 1, cand 503296, ~503296
+  pt 49: orbit 12, stab 1, cand 496780, ~496780
+  pt 4a: orbit 12, stab 1, cand 502153, ~502153
+  pt 4b: orbit 12, stab 1, cand 495861, ~495861
+  pt 61: orbit 12, stab 1, cand 484852, ~484852
+  pt 62: orbit 12, stab 1, cand 492311, ~492311
+  pt 63: orbit 12, stab 1, cand 483846, ~483846
+  pt 68: orbit 12, stab 1, cand 497468, ~497468
+  pt 6a: orbit 6, stab 2, cand 508116, ~254058
+  pt 6b: orbit 6, stab 2, cand 451919, ~225960
+  pt 6c: orbit 6, stab 2, cand 496179, ~248090
+  pt 6d: orbit 6, stab 2, cand 496413, ~248206
+  pt 6e: orbit 12, stab 1, cand 457060, ~457060
+best uncovered point: 14 ~122864
+radical X: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 385127, |Stab(S,R)| 12, ~32094
+radical Y: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 336164, |Stab(S,R)| 6, ~56027
+radical Z: nonzero forms of S vanishing on it 1 (restriction qualifies iff 1), valid cosets with such a form 336164, |Stab(S,R)| 6, ~56027
+# exit 0, 15 s
+# command: runs\bin\r3b_scan.exe rr\scan-known.txt runs\r3b\sboxu_extra.txt runs\known\apn_8bit.txt runs\known\blp22_8bit.txt runs\known\yuperrin_qam.txt runs\known\yuwangli_qam.txt runs\known\new_apns.txt runs\r3b\bgp_quad.bin > rr\scan-known.log
+# exit 0, 232 s
+runs\r3b\sboxu_extra.txt: 32 functions (0 unparsable, 0 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:32
+runs\known\apn_8bit.txt: 12921 functions (0 unparsable, 0 not quadratic, 0 zero), 172 with n4 >= 3 (0 not APN); by n4: 0:9329 1:3112 2:308 3:146 4:26
+runs\known\blp22_8bit.txt: 6368 functions (0 unparsable, 0 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:5341 1:990 2:37
+runs\known\yuperrin_qam.txt: 5412 functions (0 unparsable, 0 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:5084 1:324 2:4
+runs\known\yuwangli_qam.txt: 8180 functions (0 unparsable, 1 not quadratic, 0 zero), 0 with n4 >= 3 (0 not APN); by n4: 0:7680 1:487 2:12
+runs\known\new_apns.txt: 3775599 functions (0 unparsable, 0 not quadratic, 0 zero), 63 with n4 >= 3 (0 not APN); by n4: 0:3454490 1:313910 2:7136 3:63
+runs\r3b\bgp_quad.bin: 3812324 functions (0 unparsable, 0 not quadratic, 0 zero), 235 with n4 >= 3 (0 not APN), coefficient and table forms agree; by n4: 0:3485629 1:318963 2:7497 3:209 4:26
+DONE
+# result: rr\scan-known.log equals runs\r3b\scan-known.log (1028 bytes)
+# result: rr\scan-known.txt holds the same 470 lines as runs\r3b\scan-known.txt, in another order (the scan's threads write the hits as they find them)
+# command: runs\bin\r3b_known.exe runs\r3b\scan-known.txt rr\known-keys.txt > rr\known.log
+# exit 0, 7 s
+tables read 470, failures 0
+  apn_8bit.txt: 172 tables
+  bgp_quad.bin: 235 tables
+  new_apns.txt: 63 tables
+three rank-4 components: 209 EA classes (distinct canonical forms)
+  class of S 0 (eee): 139
+  class of S 1 (eef-adj): 6
+  class of S 2 (eef-dis): 8
+  class of S 3 (star): 5
+  class of S 4 (3K2): 12
+  class of S 5 (P4): 22
+  class of S 6 (P3+K2): 17
+  held by [ apn_8bit.txt bgp_quad.bin ]: 146
+  held by [ bgp_quad.bin new_apns.txt ]: 63
+four rank-4 components: 52 tables, 26 EA classes (distinct sets of four (class, canonical T))
+  held by [ apn_8bit.txt bgp_quad.bin ]: 26
+  their triples by class of S: 0:25 1:8 2:4 3:6 6:8
+# result: rr\known.log equals runs\r3b\known.log (637 bytes)
+# result: rr\known-keys.txt equals runs\r3b\known-keys.txt (71472 bytes)
+# command: python apn\r3b_tally.py > rr\r3b_tally.txt
+# exit 0, 1 s
+=== class 0 (eee): runs\r3b\run-0.txt
+  controls: SUMMARY class 0: controls found 328 missed 0 unplaced 0; no-reduction members passing 18 failing 0; reference same 328 different 0
+  nodes 3177, R lines 3177, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 9.7 thread-hours (wall per node, summed); SOL lines 1237
+  three rank-4: 139 classes found, 139 known, 0 NEW
+  known classes of this S: 139, not found: 0
+=== class 1 (eef-adj): runs\r3b\run-1.txt
+  controls: SUMMARY class 1: controls found 60 missed 0 unplaced 0; no-reduction members passing 14 failing 0; reference same 60 different 0
+  nodes 87134, R lines 87134, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 176.0 thread-hours (wall per node, summed); SOL lines 36
+  three rank-4: 6 classes found, 6 known, 0 NEW
+  known classes of this S: 6, not found: 0
+=== class 2 (eef-dis): runs\r3b\run-2.txt
+  controls: SUMMARY class 2: controls found 40 missed 0 unplaced 0; no-reduction members passing 9 failing 0; reference same 40 different 0
+  nodes 10201, R lines 10201, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 250.2 thread-hours (wall per node, summed); SOL lines 69
+  three rank-4: 8 classes found, 8 known, 0 NEW
+  known classes of this S: 8, not found: 0
+=== class 3 (star): runs\r3b\run-3.txt
+  controls: SUMMARY class 3: controls found 46 missed 0 unplaced 0; no-reduction members passing 17 failing 0; reference same 46 different 0
+  nodes 20190, R lines 20190, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 192.0 thread-hours (wall per node, summed); SOL lines 34
+  three rank-4: 5 classes found, 5 known, 0 NEW
+  known classes of this S: 5, not found: 0
+=== class 4 (3K2): runs\r3b\run-4.txt
+  controls: SUMMARY class 4: controls found 24 missed 0 unplaced 0; no-reduction members passing 12 failing 0; reference same 24 different 0
+  nodes 18596, R lines 18596, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 433.4 thread-hours (wall per node, summed); SOL lines 37
+  three rank-4: 12 classes found, 12 known, 0 NEW
+  known classes of this S: 12, not found: 0
+=== class 5 (P4): runs\r3b\run-5.txt
+  controls: SUMMARY class 5: controls found 44 missed 0 unplaced 0; no-reduction members passing 22 failing 0; reference same 44 different 0
+  nodes 15238, R lines 15238, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 380.7 thread-hours (wall per node, summed); SOL lines 45
+  three rank-4: 22 classes found, 22 known, 0 NEW
+  known classes of this S: 22, not found: 0
+=== class 6 (P3+K2): runs\r3b\run-6.txt
+  controls: SUMMARY class 6: controls found 84 missed 0 unplaced 0; no-reduction members passing 22 failing 0; reference same 84 different 0
+  nodes 32735, R lines 32735, missing 0, out of range 0, conflicting duplicates 0, nodes with bad > 0 0, DONE True -> complete
+  node time 408.9 thread-hours (wall per node, summed); SOL lines 79
+  three rank-4: 17 classes found, 17 known, 0 NEW
+  known classes of this S: 17, not found: 0
+=== total: three rank-4 classes found 209 (new 0); known three rank-4 classes 209
+    four rank-4 classes found (through some triple) 26 of 26 known; not found: none
+COMPLETE
+# command: runs\bin\r3b_ctl.exe 1 runs\r3b\known-keys.txt rr\control-1.txt 8 --noreduce 1 --refpath
+keys: 10206928 valid cosets, 87134 orbits under Stab(S) (3 generators)
+class 1 (maxkey): 60 controls (known S8 moved onto S_rep), 87134 first-level nodes
+controls fall in 14 first-level nodes (0 not placed)
+node 14113 (cover 15): 2 found, 0 missed, 9660 ms
+node 4411 (cover 18): 6 found, 0 missed, 8450 ms
+node 5547 (cover 18): 6 found, 0 missed, 8779 ms
+node 7266 (cover 15): 2 found, 0 missed, 12383 ms
+node 9389 (cover 15): 6 found, 0 missed, 10736 ms
+node 2525 (cover 18): 6 found, 0 missed, 10745 ms
+node 7837 (cover 15): 6 found, 0 missed, 11570 ms
+node 7923 (cover 15): 6 found, 0 missed, 12138 ms
+node 17985 (cover 15): 2 found, 0 missed, 6675 ms
+node 34082 (cover 12): 2 found, 0 missed, 3492 ms
+node 25836 (cover 12): 2 found, 0 missed, 5796 ms
+node 20664 (cover 15): 6 found, 0 missed, 6896 ms
+node 20165 (cover 15): 6 found, 0 missed, 6951 ms
+node 22486 (cover 12): 2 found, 0 missed, 8007 ms
+SUMMARY class 1: controls found 60 missed 0 unplaced 0; no-reduction members passing 14 failing 0; reference same 60 different 0
+# exit 0, 49 s
+# result: rr\control-1.txt equals runs\r3b\control-1.txt, the times aside (as sets of lines)
+#   SUMMARY class 1: controls found 60 missed 0 unplaced 0; no-reduction members passing 14 failing 0; reference same 60 different 0
+# 16 nodes of class 0 (4 of them with solutions), sample seeded 20261307
+# command: runs\bin\r3b_run.exe 0 0 1 8 rr\sample-run-0.txt --only 44,585,910,1264,1539,1546,1556,1587,2035,2141,2464,2506,2823,2888,3124,3153
+class 0: 3177 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 13 s
+# result: class 0: 16 nodes run again, 165 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 44 9952/5090, 585 26297/8478, 910 26604/6708, 1264 9243/2646, 1539 7030/2394, 1546 6524/2242, 1556 7808/2216, 1587 5111/1880, 2035 1986/541, 2141 1717/340, 2464 285/118, 2506 483/119, 2823 86/35, 2888 220/26, 3124 2/1, 3153 1/0
+# 16 nodes of class 1 (4 of them with solutions), sample seeded 20261308
+# command: runs\bin\r3b_run.exe 1 0 1 8 rr\sample-run-1.txt --only 2525,4411,5547,9972,11764,21281,22739,23835,31060,44810,49972,58854,59708,69126,83596,84253
+class 1: 87134 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 15 s
+# result: class 1: 16 nodes run again, 15 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 2525 29262/9216, 4411 20393/7874, 5547 13370/8403, 9972 18691/10215, 11764 14454/8902, 21281 11538/7545, 22739 13557/8789, 23835 11631/7339, 31060 14183/3538, 44810 2688/1636, 49972 2152/928, 58854 1471/265, 59708 1790/272, 69126 457/104, 83596 45/11, 84253 9/7
+# 16 nodes of class 2 (4 of them with solutions), sample seeded 20261309
+# command: runs\bin\r3b_run.exe 2 0 1 8 rr\sample-run-2.txt --only 0,435,627,700,1006,2513,3347,4933,4946,5502,6539,6935,6974,7245,7688,9554
+class 2: 10201 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 76 s
+# result: class 2: 16 nodes run again, 51 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 0 16858/5857, 435 82301/26998, 627 139993/61754, 700 207838/72363, 1006 46926/19132, 2513 108125/35963, 3347 87766/32338, 4933 134420/47072, 4946 59884/20777, 5502 22534/10278, 6539 30674/13727, 6935 209483/21496, 6974 55268/21741, 7245 197652/29692, 7688 153690/38836, 9554 79082/17599
+# 16 nodes of class 3 (4 of them with solutions), sample seeded 20261310
+# command: runs\bin\r3b_run.exe 3 0 1 8 rr\sample-run-3.txt --only 33,440,590,1102,1928,2750,7828,10163,11176,13790,16165,18004,18120,18822,19572,19725
+class 3: 20190 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 31 s
+# result: class 3: 16 nodes run again, 6 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 33 64088/29296, 440 66944/29903, 590 23786/11294, 1102 15637/7271, 1928 29375/8485, 2750 33444/10242, 7828 36361/9752, 10163 33332/10930, 11176 27525/10019, 13790 13616/5300, 16165 27919/10934, 18004 44183/17187, 18120 49260/17699, 18822 18017/7048, 19572 24670/9329, 19725 13137/4813
+# 16 nodes of class 4 (4 of them with solutions), sample seeded 20261311
+# command: runs\bin\r3b_run.exe 4 0 1 8 rr\sample-run-4.txt --only 416,1035,1336,1468,3832,6613,7480,8373,8747,9756,13133,15336,15499,17247,17397,18223
+class 4: 18596 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 71 s
+# result: class 4: 16 nodes run again, 5 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 416 210733/64292, 1035 98724/28583, 1336 133218/67253, 1468 128812/66442, 3832 40009/13460, 6613 70196/26279, 7480 51548/13775, 8373 61981/16995, 8747 25363/8308, 9756 87751/29355, 13133 73644/30708, 15336 73990/22977, 15499 94840/29802, 17247 84573/35783, 17397 31706/12431, 18223 78284/25388
+# 16 nodes of class 5 (4 of them with solutions), sample seeded 20261312
+# command: runs\bin\r3b_run.exe 5 0 1 8 rr\sample-run-5.txt --only 31,107,336,354,699,1136,4582,5272,5321,9042,9461,10140,11213,11387,12758,13165
+class 5: 15238 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 117 s
+# result: class 5: 16 nodes run again, 7 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 31 111418/41479, 107 182288/71310, 336 82230/32424, 354 121471/47743, 699 123736/46507, 1136 85297/30975, 4582 140122/46191, 5272 63244/20027, 5321 60162/21179, 9042 27597/22631, 9461 37481/29787, 10140 75840/30379, 11213 110383/42908, 11387 214405/69738, 12758 55003/19159, 13165 88435/26566
+# 16 nodes of class 6 (4 of them with solutions), sample seeded 20261313
+# command: runs\bin\r3b_run.exe 6 0 1 8 rr\sample-run-6.txt --only 312,496,781,839,1934,3033,9121,9170,15463,18408,24411,24966,24978,26513,29277,32082
+class 6: 32735 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+# exit 0, 66 s
+# result: class 6: 16 nodes run again, 27 SOL lines; R lines (every count) and SOL lines equal the run's for every node
+#   wall ms then / now: 312 73669/27115, 496 54974/19772, 781 64872/50642, 839 59913/46880, 1934 8477/5723, 3033 26407/20639, 9121 36081/12126, 9170 111525/43018, 15463 21007/12216, 18408 29588/18277, 24411 68643/30095, 24966 57560/19640, 24978 90705/30846, 26513 62356/19836, 29277 36110/26978, 32082 39246/25615
+# search-b done

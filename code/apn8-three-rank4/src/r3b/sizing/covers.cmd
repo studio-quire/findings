@@ -1,0 +1,10 @@
+runs\bin\r3b_search_h.exe 0 0 1 1 nul --first maxkey 0 0 --covers
+runs\bin\r3b_search_h.exe 1 0 1 1 nul --first maxkey 0 0 --covers
+runs\bin\r3b_search_h.exe 2 0 1 1 nul --first item 44 5 --covers
+runs\bin\r3b_search_h.exe 3 0 1 1 nul --first unc 48 0 --covers
+runs\bin\r3b_search_h.exe 4 0 1 1 nul --first item 8 12 --covers
+runs\bin\r3b_search_h.exe 5 0 1 1 nul --first item 44 5 --covers
+runs\bin\r3b_search_h.exe 6 0 1 1 nul --first item 15 24 --covers
+runs\bin\r3b_search_h.exe 5 0 1 1 nul --first rad 2 0 --covers
+runs\bin\r3b_search_h.exe 6 0 1 1 nul --first rad 0 0 --covers
+runs\bin\r3b_search_h.exe 1 0 1 1 nul --first rad 0 0 --covers

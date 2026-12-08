@@ -1,0 +1,21 @@
+
+# command: runs/bin/r3k_b.exe search triple 0 1 12 runs/r3/why_w6.txt sym first=light sample=20000 from=3 max=1
+k 3 e 5: S's radicals cover 48 points, 207 to cover; cosets 2^25, survivors 9498228 (9.9 s)
+  S basis: 1020408000000000 000000000102050a 4488112244881122
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  weights: 0:53056 3:452320 6:1539388 9:2694748 12:2639770 15:1485876 18:491342 21:112404 24:25720 27:2640 30:220 33:516 36:222 45:4 48:2
+  cosets covering a point: min 443846 max 508116 mean 486649.7
+|Stab(S)| 12 of |Gamma| 120960
+  3 generators give |G| = 12
+first=light: 2044764 cosets of weight <= 6, 171773 orbits; tasks by weight: 0:4604 3:38104 6:129065; orbit sizes: 1:5 2:44 3:55 4:429 6:2015 12:169225
+
+
+branches run 6 in 2069.0 s; found 0 (distinct S8 0); nodes 6 433860 107605397 0 0; candidates 10597210 3160936444 34296 0 0
+PARTIAL
+

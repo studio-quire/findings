@@ -1,0 +1,94 @@
+
+# command: cmd /c runs\r3\survey.cmd
+== triple 0 0 0
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10528928 (2.2 s)
+  S basis: 1020408000000000 0000000001020408 1122448811224488
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:65088 3:431040 6:1529760 9:2775600 12:2897160 15:1839072 18:724560 21:188160 24:54840 27:19200 30:2144 33:720 36:1440 45:144
+  cosets covering a point: min 554198 max 558608 mean 556088.0
+|Gamma| 120960, |Stab(S)| 4320
+== triple 0 0 1
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10270408 (2.0 s)
+  S basis: 1020408000000000 0000000001020408 112255aa112255aa
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:53568 3:443584 6:1537888 9:2788352 12:2876920 15:1732448 18:631888 21:157040 24:40528 27:6208 30:544 33:832 36:592 48:16
+  cosets covering a point: min 493316 max 545400 mean 533528.5
+|Gamma| 120960, |Stab(S)| 96
+== triple 0 0 6
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10206928 (1.9 s)
+  S basis: 1020408000000000 0000000001020408 331188cc331188cc
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:51968 3:445440 6:1538800 9:2794500 12:2867740 15:1710512 18:605480 21:147000 24:37000 27:6560 30:656 33:940 36:300 45:12 48:20
+  cosets covering a point: min 488524 max 535229 mean 528114.0
+|Gamma| 120960, |Stab(S)| 120
+== triple 0 1 2
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10138564 (1.9 s)
+  S basis: 1020408000000000 000000000102050a 113344cc113344cc
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:50496 3:442304 6:1549008 9:2805408 12:2862978 15:1668000 18:583256 21:138728 24:33004 27:4352 30:272 33:480 36:276 60:2
+  cosets covering a point: min 481393 max 534592 mean 521909.1
+|Gamma| 120960, |Stab(S)| 48
+== triple 0 1 6
+k 3 e 5: S's radicals cover 45 points, 210 to cover; cosets 2^25, survivors 10073800 (1.9 s)
+  S basis: 1020408000000000 000000000102050a 331188cc331188cc
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 0
+  weights: 0:49536 3:440640 6:1556136 9:2815056 12:2847180 15:1647184 18:553924 21:130192 24:29264 27:3696 30:328 33:432 36:228 48:4
+  cosets covering a point: min 477458 max 528145 mean 516225.9
+|Gamma| 120960, |Stab(S)| 24
+== triple 0 1 12
+k 3 e 5: S's radicals cover 48 points, 207 to cover; cosets 2^25, survivors 9498228 (1.9 s)
+  S basis: 1020408000000000 000000000102050a 4488112244881122
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  weights: 0:53056 3:452320 6:1539388 9:2694748 12:2639770 15:1485876 18:491342 21:112404 24:25720 27:2640 30:220 33:516 36:222 45:4 48:2
+  cosets covering a point: min 443846 max 508116 mean 486649.7
+|Gamma| 120960, |Stab(S)| 12
+== triple 0 6 9
+k 3 e 5: S's radicals cover 48 points, 207 to cover; cosets 2^25, survivors 9456476 (1.8 s)
+  S basis: 1020408000000000 000000000301080c 2233dd662233dd66
+  S element 1: radical dim 4
+  S element 2: radical dim 4
+  S element 3: radical dim 0
+  S element 4: radical dim 4
+  S element 5: radical dim 0
+  S element 6: radical dim 0
+  S element 7: radical dim 2
+  weights: 0:53568 3:452000 6:1536672 9:2703396 12:2646148 15:1466392 18:465668 21:105500 24:24236 27:2016 30:288 33:396 36:180 45:12 48:4
+  cosets covering a point: min 449894 max 494659 mean 482699.5
+|Gamma| 120960, |Stab(S)| 72
+

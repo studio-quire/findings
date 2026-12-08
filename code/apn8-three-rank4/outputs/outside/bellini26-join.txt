@@ -1,0 +1,29 @@
+classes in the database: 5813648, in 12 sources
+  bellini26          2004969 classes,   2000780 in no other source
+  bgp26                 3833 classes,       168 in no other source
+  bl21                 12921 classes,       562 in no other source
+  blp22                 6368 classes,      1399 in no other source
+  kuznetsov26              6 classes,         0 in no other source
+  langevin25         3770201 classes,        20 in no other source
+  millions25         3775599 classes,     32032 in no other source
+  sboxu_EdelPott          22 classes,         0 in no other source
+  sboxu_WenTanGon         10 classes,        10 in no other source
+  sboxu_firstQAM        8179 classes,      2914 in no other source
+  sboxu_secondQAM       5412 classes,      1896 in no other source
+  taniguchi19              2 classes,         2 in no other source
+classes with source bellini26: 2004969 (the packed list does not say how many tables the scan read: its log does)
+  in no other source:            2000780; rank-4 components 0 / 1 / 2: 1966752 / 33964 / 64
+  also in bgp26:                    3663; rank-4 components 0 / 1 / 2: 3533 / 130 / 0
+  also in bgp26,langevin25:            2; rank-4 components 0 / 1 / 2: 0 / 2 / 0
+  also in langevin25:                524; rank-4 components 0 / 1 / 2: 149 / 369 / 6
+  all:                           2004969; rank-4 components 0 / 1 / 2: 1970434 / 34465 / 70
+the 235 tables of known235-keys.tsv: 235 distinct keys, 235 of them classes of the database
+  apn_8bit.txt, 3 rank-4 components: 146 tables, sources in the database: bl21,langevin25
+  apn_8bit.txt, 4 rank-4 components: 26 tables, sources in the database: bl21,langevin25
+  new_apns.txt, 3 rank-4 components: 63 tables, sources in the database: langevin25,millions25
+his list of classes with a linear self-equivalence of prime order: 12775 classes, each with its group order
+  apn_8bit.txt, 3 rank-4 components: 146 of 146 in the list; group order 3: 144, 15: 2
+  apn_8bit.txt, 4 rank-4 components: 26 of 26 in the list; group order 3: 25, 4: 1
+  new_apns.txt, 3 rank-4 components: 0 of 63 in the list
+his numbers file (estimate/numbers.tex), macros as named there: nFairDraws 104,176,566; nOutPDraws 35,908,797; pubFound 2,000,780; pubDrawsPerOut 17.9; nFairOut 596,246; nUniOutDistinct 33,210; uniDrawsPerOut 18.0
+  104,176,566 draws over the 5813648 classes of the database: 17.9 a class

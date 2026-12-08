@@ -1,0 +1,214 @@
+N 1934 00b4440 cover 21 l1 689849 n2 23396 n3 11236816 n4 79409 d2 0 d3 11182021 d4 79389 sols 24 bad 0 P1 01 ms 10728
+  FOUND apn_8bit.txt:12634 n4 4
+  FOUND apn_8bit.txt:12634 n4 4
+  FOUND apn_8bit.txt:12634 n4 4
+  FOUND apn_8bit.txt:12637 n4 4
+  FOUND apn_8bit.txt:12637 n4 4
+  FOUND apn_8bit.txt:12637 n4 4
+  FOUND bgp_quad.bin:26236 n4 4
+  FOUND bgp_quad.bin:26236 n4 4
+  FOUND bgp_quad.bin:26236 n4 4
+  FOUND bgp_quad.bin:26239 n4 4
+  FOUND bgp_quad.bin:26239 n4 4
+  FOUND bgp_quad.bin:26239 n4 4
+  REFPATH apn_8bit.txt:12634 child 1c41081: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH apn_8bit.txt:12634 child 1d01881: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH apn_8bit.txt:12634 child 1c41081: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH apn_8bit.txt:12637 child 0c70e55: fast n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | ref n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12637 child 1d01881: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH apn_8bit.txt:12637 child 0d30304: fast n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | ref n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26236 child 1c41081: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH bgp_quad.bin:26236 child 1d01881: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH bgp_quad.bin:26236 child 1c41081: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH bgp_quad.bin:26239 child 0c70e55: fast n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | ref n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26239 child 1d01881: fast n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | ref n3 1072 n4 190 d3 987 d4 186 sols 4 found 1 | SAME
+  REFPATH bgp_quad.bin:26239 child 0d30304: fast n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | ref n3 469 n4 63 d3 428 d4 62 sols 1 found 1 | SAME
+N 1069 0053461 cover 6 l1 1038767 n2 47374 n3 40612706 n4 242921 d2 0 d3 40373174 d4 242920 sols 1 bad 0 P1 80 ms 45012
+  FOUND new_apns.txt:40125 n4 3
+  FOUND bgp_quad.bin:73016 n4 3
+  NOREDUCE member 00c3c41: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:40125 child 028a446: fast n3 2508 n4 30 d3 2478 d4 29 sols 1 found 1 | ref n3 2508 n4 30 d3 2478 d4 29 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:73016 child 028a446: fast n3 2508 n4 30 d3 2478 d4 29 sols 1 found 1 | ref n3 2508 n4 30 d3 2478 d4 29 sols 1 found 1 | SAME
+N 496 0047e39 cover 9 l1 910861 n2 44734 n3 26852133 n4 126270 d2 0 d3 26727384 d4 126269 sols 1 bad 0 P1 05 ms 58957
+  FOUND apn_8bit.txt:12536 n4 3
+  FOUND bgp_quad.bin:26138 n4 3
+  NOREDUCE member 0063b69: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH apn_8bit.txt:12536 child 0f9a7d8: fast n3 1435 n4 28 d3 1407 d4 27 sols 1 found 1 | ref n3 1435 n4 28 d3 1407 d4 27 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26138 child 0f9a7d8: fast n3 1435 n4 28 d3 1407 d4 27 sols 1 found 1 | ref n3 1435 n4 28 d3 1407 d4 27 sols 1 found 1 | SAME
+N 839 004e920 cover 3 l1 1162265 n2 54275 n3 54046716 n4 457733 d2 0 d3 53597674 d4 457732 sols 1 bad 0 P1 06 ms 71103
+  FOUND new_apns.txt:1975719 n4 3
+  FOUND bgp_quad.bin:2008610 n4 3
+  NOREDUCE member 0162830: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:1975719 child 0c9855b: fast n3 1136 n4 7 d3 1129 d4 6 sols 1 found 1 | ref n3 1136 n4 7 d3 1129 d4 6 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:2008610 child 0c9855b: fast n3 1136 n4 7 d3 1129 d4 6 sols 1 found 1 | ref n3 1136 n4 7 d3 1129 d4 6 sols 1 found 1 | SAME
+N 781 004cf08 cover 3 l1 1186851 n2 54810 n3 57752689 n4 488040 d2 0 d3 57274152 d4 488039 sols 1 bad 0 P1 e0 ms 76639
+  FOUND new_apns.txt:291948 n4 3
+  FOUND bgp_quad.bin:324839 n4 3
+  NOREDUCE member 0122278: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:291948 child 168298e: fast n3 1120 n4 7 d3 1114 d4 6 sols 1 found 1 | ref n3 1120 n4 7 d3 1114 d4 6 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:324839 child 168298e: fast n3 1120 n4 7 d3 1114 d4 6 sols 1 found 1 | ref n3 1120 n4 7 d3 1114 d4 6 sols 1 found 1 | SAME
+N 5174 025c468 cover 9 l1 896115 n2 41847 n3 29113709 n4 133618 d2 0 d3 28981398 d4 133617 sols 1 bad 0 P1 80 ms 29123
+  FOUND apn_8bit.txt:12733 n4 4
+  FOUND apn_8bit.txt:12733 n4 4
+  FOUND apn_8bit.txt:12733 n4 4
+  FOUND apn_8bit.txt:12733 n4 4
+  FOUND bgp_quad.bin:26335 n4 4
+  FOUND bgp_quad.bin:26335 n4 4
+  FOUND bgp_quad.bin:26335 n4 4
+  FOUND bgp_quad.bin:26335 n4 4
+  NOREDUCE member 03a2e40: 8 of 8 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH apn_8bit.txt:12733 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12733 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12733 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12733 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26335 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26335 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26335 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26335 child 0ce6652: fast n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | ref n3 911 n4 5 d3 906 d4 4 sols 1 found 1 | SAME
+N 2391 00da820 cover 3 l1 1200746 n2 58212 n3 57226600 n4 498698 d2 0 d3 56738062 d4 498696 sols 2 bad 0 P1 09 ms 75568
+  FOUND apn_8bit.txt:12490 n4 3
+  FOUND bgp_quad.bin:26092 n4 3
+  NOREDUCE member 01d2820: 2 of 2 found, sols 2 (node 2), within the key bound 2 (node 2)
+  REFPATH apn_8bit.txt:12490 child 023e328: fast n3 2210 n4 94 d3 2124 d4 93 sols 1 found 1 | ref n3 2210 n4 94 d3 2124 d4 93 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26092 child 023e328: fast n3 2210 n4 94 d3 2124 d4 93 sols 1 found 1 | ref n3 2210 n4 94 d3 2124 d4 93 sols 1 found 1 | SAME
+N 1407 0059f59 cover 6 l1 1054221 n2 51426 n3 41728017 n4 263588 d2 0 d3 41468432 d4 263586 sols 2 bad 0 P1 d1 ms 91928
+  FOUND apn_8bit.txt:12645 n4 4
+  FOUND apn_8bit.txt:12645 n4 4
+  FOUND apn_8bit.txt:12645 n4 4
+  FOUND bgp_quad.bin:26247 n4 4
+  FOUND bgp_quad.bin:26247 n4 4
+  FOUND bgp_quad.bin:26247 n4 4
+  NOREDUCE member 0183779: 6 of 6 found, sols 2 (node 2), within the key bound 2 (node 2)
+  REFPATH apn_8bit.txt:12645 child 1232d03: fast n3 1083 n4 5 d3 1081 d4 4 sols 1 found 1 | ref n3 1083 n4 5 d3 1081 d4 4 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12645 child 1a2e029: fast n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | ref n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12645 child 1a2e029: fast n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | ref n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26247 child 1232d03: fast n3 1083 n4 5 d3 1081 d4 4 sols 1 found 1 | ref n3 1083 n4 5 d3 1081 d4 4 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26247 child 1a2e029: fast n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | ref n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26247 child 1a2e029: fast n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | ref n3 1260 n4 11 d3 1249 d4 10 sols 1 found 1 | SAME
+N 8880 0456c40 cover 9 l1 899177 n2 40291 n3 29042091 n4 141981 d2 0 d3 28901472 d4 141980 sols 1 bad 0 P1 45 ms 33859
+  FOUND new_apns.txt:808325 n4 3
+  FOUND bgp_quad.bin:841216 n4 3
+  NOREDUCE member 10e2460: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:808325 child 112c621: fast n3 1439 n4 4 d3 1435 d4 3 sols 1 found 1 | ref n3 1439 n4 4 d3 1435 d4 3 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:841216 child 112c621: fast n3 1439 n4 4 d3 1435 d4 3 sols 1 found 1 | ref n3 1439 n4 4 d3 1435 d4 3 sols 1 found 1 | SAME
+N 8246 044a658 cover 6 l1 1023320 n2 47026 n3 37642606 n4 232605 d2 0 d3 37413167 d4 232604 sols 1 bad 0 P1 ff ms 44976
+  FOUND new_apns.txt:894840 n4 3
+  FOUND bgp_quad.bin:927731 n4 3
+  NOREDUCE member 1142748: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:894840 child 121ecac: fast n3 1101 n4 16 d3 1086 d4 15 sols 1 found 1 | ref n3 1101 n4 16 d3 1086 d4 15 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:927731 child 121ecac: fast n3 1101 n4 16 d3 1086 d4 15 sols 1 found 1 | ref n3 1101 n4 16 d3 1086 d4 15 sols 1 found 1 | SAME
+N 1687 005fa09 cover 3 l1 1178412 n2 56267 n3 50197612 n4 470259 d2 0 d3 49737204 d4 470258 sols 1 bad 0 P1 cc ms 121296
+  FOUND new_apns.txt:338715 n4 3
+  FOUND bgp_quad.bin:371606 n4 3
+  NOREDUCE member 01e3229: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:338715 child 18b40d7: fast n3 2572 n4 88 d3 2489 d4 87 sols 1 found 1 | ref n3 2572 n4 88 d3 2489 d4 87 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:371606 child 18b40d7: fast n3 2572 n4 88 d3 2489 d4 87 sols 1 found 1 | ref n3 2572 n4 88 d3 2489 d4 87 sols 1 found 1 | SAME
+N 2158 00be668 cover 3 l1 1192773 n2 57336 n3 50284155 n4 469942 d2 0 d3 49825433 d4 469938 sols 4 bad 0 P1 05 ms 121678
+  FOUND apn_8bit.txt:12568 n4 3
+  FOUND apn_8bit.txt:12646 n4 4
+  FOUND apn_8bit.txt:12646 n4 4
+  FOUND apn_8bit.txt:12646 n4 4
+  FOUND bgp_quad.bin:26170 n4 3
+  FOUND bgp_quad.bin:26248 n4 4
+  FOUND bgp_quad.bin:26248 n4 4
+  FOUND bgp_quad.bin:26248 n4 4
+  NOREDUCE member 01f4e48: 8 of 8 found, sols 4 (node 4), within the key bound 4 (node 4)
+  REFPATH apn_8bit.txt:12568 child 1f64e50: fast n3 2321 n4 80 d3 2246 d4 79 sols 1 found 1 | ref n3 2321 n4 80 d3 2246 d4 79 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12646 child 1341c40: fast n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | ref n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12646 child 10136d9: fast n3 1370 n4 22 d3 1348 d4 21 sols 1 found 1 | ref n3 1370 n4 22 d3 1348 d4 21 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12646 child 1341c40: fast n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | ref n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26170 child 1f64e50: fast n3 2321 n4 80 d3 2246 d4 79 sols 1 found 1 | ref n3 2321 n4 80 d3 2246 d4 79 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26248 child 1341c40: fast n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | ref n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26248 child 10136d9: fast n3 1370 n4 22 d3 1348 d4 21 sols 1 found 1 | ref n3 1370 n4 22 d3 1348 d4 21 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26248 child 1341c40: fast n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | ref n3 1845 n4 62 d3 1788 d4 61 sols 1 found 1 | SAME
+N 9692 049cb10 cover 6 l1 1023670 n2 46285 n3 37166559 n4 233249 d2 0 d3 36936532 d4 233248 sols 1 bad 0 P1 ee ms 47149
+  FOUND new_apns.txt:753048 n4 3
+  FOUND bgp_quad.bin:785939 n4 3
+  NOREDUCE member 11b0138: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:753048 child 0ab89c5: fast n3 1487 n4 22 d3 1465 d4 21 sols 1 found 1 | ref n3 1487 n4 22 d3 1465 d4 21 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:785939 child 0ab89c5: fast n3 1487 n4 22 d3 1465 d4 21 sols 1 found 1 | ref n3 1487 n4 22 d3 1465 d4 21 sols 1 found 1 | SAME
+N 13558 052a858 cover 9 l1 889229 n2 40384 n3 24521169 n4 122265 d2 0 d3 24400229 d4 122264 sols 1 bad 0 P1 07 ms 53074
+  FOUND new_apns.txt:774242 n4 3
+  FOUND bgp_quad.bin:807133 n4 3
+  NOREDUCE member 114c720: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:774242 child 02d90b8: fast n3 524 n4 1 d3 523 d4 0 sols 1 found 1 | ref n3 524 n4 1 d3 523 d4 0 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:807133 child 02d90b8: fast n3 524 n4 1 d3 523 d4 0 sols 1 found 1 | ref n3 524 n4 1 d3 523 d4 0 sols 1 found 1 | SAME
+N 17892 064bf69 cover 6 l1 1015200 n2 45346 n3 39113322 n4 234156 d2 0 d3 38882416 d4 234155 sols 1 bad 0 P1 05 ms 45872
+  FOUND new_apns.txt:728064 n4 3
+  FOUND bgp_quad.bin:760955 n4 3
+  NOREDUCE member 1343e79: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:728064 child 094a32d: fast n3 920 n4 6 d3 914 d4 5 sols 1 found 1 | ref n3 920 n4 6 d3 914 d4 5 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:760955 child 094a32d: fast n3 920 n4 6 d3 914 d4 5 sols 1 found 1 | ref n3 920 n4 6 d3 914 d4 5 sols 1 found 1 | SAME
+N 20329 06ddb59 cover 6 l1 1016998 n2 46925 n3 30764720 n4 222385 d2 0 d3 30545981 d4 222384 sols 1 bad 0 P1 55 ms 40465
+  FOUND new_apns.txt:203196 n4 3
+  FOUND bgp_quad.bin:236087 n4 3
+  NOREDUCE member 13b3739: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:203196 child 1943c5f: fast n3 1293 n4 20 d3 1273 d4 19 sols 1 found 1 | ref n3 1293 n4 20 d3 1273 d4 19 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:236087 child 1943c5f: fast n3 1293 n4 20 d3 1273 d4 19 sols 1 found 1 | ref n3 1293 n4 20 d3 1273 d4 19 sols 1 found 1 | SAME
+N 26908 08a8c30 cover 9 l1 890970 n2 41363 n3 23879302 n4 123795 d2 0 d3 23756897 d4 123794 sols 1 bad 0 P1 0f ms 28570
+  FOUND apn_8bit.txt:12632 n4 4
+  FOUND apn_8bit.txt:12632 n4 4
+  FOUND apn_8bit.txt:12632 n4 4
+  FOUND bgp_quad.bin:26234 n4 4
+  FOUND bgp_quad.bin:26234 n4 4
+  FOUND bgp_quad.bin:26234 n4 4
+  NOREDUCE member 0914960: 6 of 6 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH apn_8bit.txt:12632 child 159ccd5: fast n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | ref n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12632 child 159ccd5: fast n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | ref n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12632 child 159ccd5: fast n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | ref n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26234 child 159ccd5: fast n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | ref n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26234 child 159ccd5: fast n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | ref n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26234 child 159ccd5: fast n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | ref n3 1426 n4 15 d3 1412 d4 14 sols 1 found 1 | SAME
+N 26056 0870178 cover 12 l1 795252 n2 36786 n3 21193796 n4 75403 d2 0 d3 21119008 d4 75402 sols 1 bad 0 P1 80 ms 39870
+  FOUND new_apns.txt:199454 n4 3
+  FOUND bgp_quad.bin:232345 n4 3
+  NOREDUCE member 0886f10: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:199454 child 04fe781: fast n3 859 n4 9 d3 850 d4 8 sols 1 found 1 | ref n3 859 n4 9 d3 850 d4 8 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:232345 child 04fe781: fast n3 859 n4 9 d3 850 d4 8 sols 1 found 1 | ref n3 859 n4 9 d3 850 d4 8 sols 1 found 1 | SAME
+N 9038 0459069 cover 0 l1 1316623 n2 56479 n3 88096560 n4 1039151 d2 0 d3 87087029 d4 1039150 sols 1 bad 0 P1 80 ms 127785
+  FOUND new_apns.txt:542441 n4 3
+  FOUND bgp_quad.bin:575332 n4 3
+  NOREDUCE member 1183e01: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:542441 child 008434b: fast n3 3261 n4 59 d3 3204 d4 58 sols 1 found 1 | ref n3 3261 n4 59 d3 3204 d4 58 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:575332 child 008434b: fast n3 3261 n4 59 d3 3204 d4 58 sols 1 found 1 | ref n3 3261 n4 59 d3 3204 d4 58 sols 1 found 1 | SAME
+N 6881 033ec70 cover 3 l1 1155912 n2 53911 n3 51596046 n4 474437 d2 0 d3 51131365 d4 474436 sols 1 bad 0 P1 40 ms 129987
+  FOUND apn_8bit.txt:12638 n4 4
+  FOUND apn_8bit.txt:12638 n4 4
+  FOUND apn_8bit.txt:12638 n4 4
+  FOUND bgp_quad.bin:26240 n4 4
+  FOUND bgp_quad.bin:26240 n4 4
+  FOUND bgp_quad.bin:26240 n4 4
+  NOREDUCE member 03ecd60: 6 of 6 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH apn_8bit.txt:12638 child 1836c96: fast n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | ref n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12638 child 1836c96: fast n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | ref n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12638 child 1836c96: fast n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | ref n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26240 child 1836c96: fast n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | ref n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26240 child 1836c96: fast n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | ref n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26240 child 1836c96: fast n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | ref n3 1669 n4 26 d3 1643 d4 25 sols 1 found 1 | SAME
+N 22667 074b521 cover 6 l1 1024169 n2 44805 n3 32808550 n4 235997 d2 0 d3 32576309 d4 235996 sols 1 bad 0 P1 a2 ms 88634
+  FOUND new_apns.txt:653847 n4 3
+  FOUND bgp_quad.bin:686738 n4 3
+  NOREDUCE member 134b851: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:653847 child 0b3f793: fast n3 1057 n4 9 d3 1048 d4 8 sols 1 found 1 | ref n3 1057 n4 9 d3 1048 d4 8 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:686738 child 0b3f793: fast n3 1057 n4 9 d3 1048 d4 8 sols 1 found 1 | ref n3 1057 n4 9 d3 1048 d4 8 sols 1 found 1 | SAME
+N 31051 0ad2768 cover 3 l1 1175803 n2 52067 n3 46057415 n4 436487 d2 0 d3 45630310 d4 436486 sols 1 bad 0 P1 0c ms 62648
+  FOUND apn_8bit.txt:12653 n4 4
+  FOUND apn_8bit.txt:12653 n4 4
+  FOUND apn_8bit.txt:12653 n4 4
+  FOUND bgp_quad.bin:26255 n4 4
+  FOUND bgp_quad.bin:26255 n4 4
+  FOUND bgp_quad.bin:26255 n4 4
+  NOREDUCE member 0ad2e58: 6 of 6 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH apn_8bit.txt:12653 child 025cccd: fast n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | ref n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12653 child 025cccd: fast n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | ref n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | SAME
+  REFPATH apn_8bit.txt:12653 child 025cccd: fast n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | ref n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26255 child 025cccd: fast n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | ref n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26255 child 025cccd: fast n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | ref n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:26255 child 025cccd: fast n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | ref n3 726 n4 7 d3 719 d4 6 sols 1 found 1 | SAME
+N 29766 0a30a70 cover 3 l1 1173749 n2 52832 n3 46293190 n4 423044 d2 0 d3 45878971 d4 423043 sols 1 bad 0 P1 14 ms 102367
+  FOUND new_apns.txt:635275 n4 3
+  FOUND bgp_quad.bin:668166 n4 3
+  NOREDUCE member 0a84d28: 2 of 2 found, sols 1 (node 1), within the key bound 1 (node 1)
+  REFPATH new_apns.txt:635275 child 10f0bbf: fast n3 2261 n4 15 d3 2246 d4 14 sols 1 found 1 | ref n3 2261 n4 15 d3 2246 d4 14 sols 1 found 1 | SAME
+  REFPATH bgp_quad.bin:668166 child 10f0bbf: fast n3 2261 n4 15 d3 2246 d4 14 sols 1 found 1 | ref n3 2261 n4 15 d3 2246 d4 14 sols 1 found 1 | SAME
+SUMMARY class 6: controls found 84 missed 0 unplaced 0; no-reduction members passing 22 failing 0; reference same 84 different 0

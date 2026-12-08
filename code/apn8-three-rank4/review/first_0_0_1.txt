@@ -1,0 +1,7 @@
+S 3000000 0000084 3448ad5: covered points 45, to cover 210, survivors 10270408
+|Stab(S)| 96
+all survivors under Stab(S): set 10270408, group 96, ORBITS 110979; by weight: 0:782 3:4737 6:17118 9:29319 12:31212 15:18261 18:7186 21:1707 24:520 27:75 30:32 33:13 36:16 48:1; orbit sizes: 2:4 4:10 6:4 8:59 12:42 16:180 24:578 32:576 48:5840 96:103686
+light (weight <= 6) under Stab(S): set 2035040, group 96, ORBITS 22637; by weight: 0:782 3:4737 6:17118; orbit sizes: 2:2 4:6 6:2 8:28 12:26 16:78 24:260 32:175 48:2008 96:20052
+N_R, R = radical of f1 (S restricts to dimension 2), under Stab(S, R): set 349696, group 48, ORBITS 7632; by weight: 0:124 3:724 6:1885 9:2356 12:1675 15:552 18:181 21:90 24:36 30:7 33:2; orbit sizes: 4:8 8:32 12:8 16:268 24:256 48:7060
+N_R, R = radical of f2 (S restricts to dimension 2), under Stab(S, R): set 349696, group 48, ORBITS 7632; by weight: 0:124 3:724 6:1885 9:2356 12:1675 15:552 18:181 21:90 24:36 30:7 33:2; orbit sizes: 4:8 8:32 12:8 16:268 24:256 48:7060
+N_R, R = radical of f3 (S restricts to dimension 1), under Stab(S, R): set 93184, group 96, ORBITS 1270; by weight: 0:85 3:178 6:481 9:276 12:155 15:12 18:51 21:22 30:10; orbit sizes: 2:2 4:7 6:2 8:24 12:23 16:19 24:108 32:44 48:241 96:800

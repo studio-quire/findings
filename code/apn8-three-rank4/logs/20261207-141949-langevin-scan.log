@@ -1,0 +1,4 @@
+
+# command: python apn/scan_gz.py runs/known/langevin/apn-11888039-may-2025-8.txt.gz runs/known/langevin/scan-rare.txt runs/known/langevin/scan.log
+decompressed bytes 10716027198 scan_luts exit 0
+

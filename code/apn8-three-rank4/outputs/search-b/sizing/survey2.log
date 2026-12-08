@@ -1,0 +1,11 @@
+
+>runs\bin\r3b_search_c.exe 6 0 1 8 runs\r3b\survey-6-item15.txt --sample 8 206 --first item 15 24 
+class 6: 67020 nodes, slice 0/1: 8 to do (0 done before)
+slice 0 of 1: 0 of 8 nodes missing
+
+>runs\bin\r3b_search_c.exe 6 0 1 8 runs\r3b\survey-6-rad0.txt --sample 8 206 --first rad 0 0 
+class 6: 32735 nodes, slice 0/1: 8 to do (0 done before)
+slice 0 of 1: 0 of 8 nodes missing
+
+>runs\bin\r3b_search_c.exe 6 0 1 8 runs\r3b\survey-6-rad1.txt --sample 8 206 --first rad 1 0 
+class 6: 56523 nodes, slice 0/1: 8 to do (0 done before)

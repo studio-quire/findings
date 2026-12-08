@@ -1,0 +1,3 @@
+# r3b_search class 2 eef-dis (a,b,c)=(0c,0c,0d) covered 45 valid 10270408 |Stab(S)| 96
+# first level: rad pt 00 v 0: 349696 cosets, subgroup 48, 7632 nodes (orbits)
+# slice 0 of 1

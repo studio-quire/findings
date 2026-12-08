@@ -1,0 +1,16 @@
+runs\bin\r3b_search_s.exe 0 0 1 8 runs\r3b\survey-0-maxkey0.txt --sample 16 100 --first maxkey 0 0
+runs\bin\r3b_search_s.exe 1 0 1 8 runs\r3b\survey-1-maxkey0.txt --sample 16 101 --first maxkey 0 0
+runs\bin\r3b_search_s.exe 1 0 1 8 runs\r3b\survey-1-item11.txt --sample 16 101 --first item 11 18
+runs\bin\r3b_search_s.exe 1 0 1 8 runs\r3b\survey-1-rad0.txt --sample 16 101 --first rad 0 0
+runs\bin\r3b_search_s.exe 2 0 1 8 runs\r3b\survey-2-item44.txt --sample 16 102 --first item 44 5
+runs\bin\r3b_search_s.exe 2 0 1 8 runs\r3b\survey-2-rad0.txt --sample 16 102 --first rad 0 0
+runs\bin\r3b_search_s.exe 3 0 1 8 runs\r3b\survey-3-unc48.txt --sample 16 103 --first unc 48 0
+runs\bin\r3b_search_s.exe 3 0 1 8 runs\r3b\survey-3-rad0.txt --sample 16 103 --first rad 0 0
+runs\bin\r3b_search_s.exe 4 0 1 8 runs\r3b\survey-4-item8.txt --sample 16 104 --first item 8 12
+runs\bin\r3b_search_s.exe 4 0 1 8 runs\r3b\survey-4-rad0.txt --sample 16 104 --first rad 0 0
+runs\bin\r3b_search_s.exe 5 0 1 8 runs\r3b\survey-5-item44.txt --sample 16 105 --first item 44 5
+runs\bin\r3b_search_s.exe 5 0 1 8 runs\r3b\survey-5-rad0.txt --sample 16 105 --first rad 0 0
+runs\bin\r3b_search_s.exe 5 0 1 8 runs\r3b\survey-5-rad2.txt --sample 16 105 --first rad 2 0
+runs\bin\r3b_search_s.exe 6 0 1 8 runs\r3b\survey-6-item15.txt --sample 16 106 --first item 15 24
+runs\bin\r3b_search_s.exe 6 0 1 8 runs\r3b\survey-6-rad0.txt --sample 16 106 --first rad 0 0
+runs\bin\r3b_search_s.exe 6 0 1 8 runs\r3b\survey-6-rad1.txt --sample 16 106 --first rad 1 0

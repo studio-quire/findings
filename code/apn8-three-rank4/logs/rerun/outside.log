@@ -1,0 +1,76 @@
+# The outside checks again, with the two repositories of [9], Kuznetsov's json and the lists in place under runs\.
+# Written by rerun.py (in this folder): each "# command" was run from the folder unpack.py writes (rr\ is a scratch folder
+# for what is written again), with this folder's programs as build.cmd builds them, on 8 threads at most, under
+# the job runner; each "# result" line is rerun.py's comparison of the new output with the file here. Where a program
+# printed that folder's own path in full, the path is dropped. 2026-12-07.
+# Left out of this copy: the two joins the job ran after the pack. They ran with an earlier bellini_join.py, and their
+# comparison was whole though one line differs by design; join.log has them again with the script as it is here.
+# command: runs\bin\scan_luts.exe rr\bellini26-ranks.txt runs\bellini8\quadratic-apn-classes-n8-n10\n8\luts\00.tsv ... ff.tsv (the 256 files, in order) > rr\bellini26-scan.log
+# exit 0, 157 s
+files 256 headers 256 functions 2004969 bad 0 not-quadratic 0 not-APN 0
+type r2 0 r4 0 : 1970434
+type r2 0 r4 1 : 34465
+type r2 0 r4 2 : 70
+# result: rr\bellini26-scan.log equals the log of the scan made for the page (an earlier build of scan_luts) (140 bytes)
+# result: rr\bellini26-ranks.txt equals that scan's per-class output (106263357 bytes)
+# command: python apn\bellini_join.py pack rr\bellini26-ranks.txt rr\bellini26-r4.txt
+2004969 classes scanned, all quadratic and APN, none with a rank-2 component; rank-4 components 0 / 1 / 2: 1970434 / 34465 / 70; 34535 lines written
+# exit 0, 1 s
+# (two joins left out here: see join.log)
+# command: python apn\bellini_key.py selftest runs\bellini8\quadratic-apn-classes-n8-n10\n8\luts\00.tsv 100
+selftest 00.tsv: 100 keys recomputed, 100 equal, 0 different
+# exit 0, 3 s
+# command: python apn\bellini_key.py selftest runs\bellini8\quadratic-apn-classes-n8-n10\n8\luts\a7.tsv 100
+selftest a7.tsv: 100 keys recomputed, 100 equal, 0 different
+# exit 0, 3 s
+# command: python apn\bellini_key.py known runs\r3b\scan-known.txt runs\bellini8\quadratic-apn-classes-n8-n10\n8\classes rr\known235-keys.tsv > rr\known235.log
+# exit 0, 12 s
+235 tables, 235 distinct keys, 235 of them in the database
+# result: rr\known235-keys.tsv equals runs\bellini8\known235-keys.tsv (15993 bytes)
+# result: rr\known235.log equals runs\bellini8\known235.log (59 bytes)
+# command: python runs\bellini8\taniguchi\gen.py rr\taniguchi8.tsv
+k 1 d 1 key 10aa5217137f0b73
+k 1 d 9 key 32d67becd323a164
+k 1 d 11 key 32d67becd323a164
+k 1 d 13 key 32d67becd323a164
+k 1 d 14 key 32d67becd323a164
+k 3 d 1 key 10aa5217137f0b73
+k 3 d 9 key 32d67becd323a164
+k 3 d 11 key 32d67becd323a164
+k 3 d 13 key 32d67becd323a164
+k 3 d 14 key 32d67becd323a164
+# exit 0, 0 s
+# result: rr\taniguchi8.tsv equals runs\bellini8\taniguchi\taniguchi8.tsv (9098 bytes)
+# command: runs\bin\scan_luts.exe rr\taniguchi8.out rr\taniguchi8.tsv
+files 1 headers 1 functions 10 bad 0 not-quadratic 0 not-APN 0
+type r2 0 r4 0 : 10
+# exit 0, 0 s
+# result: rr\taniguchi8.out equals runs\bellini8\taniguchi\taniguchi8.out (466 bytes)
+# result: key 10aa5217137f0b73 in the database's class list: 10aa5217137f0b73 2 none taniguchi19
+# result: key 32d67becd323a164 in the database's class list: 32d67becd323a164 2 none taniguchi19
+# command: python apn\kuznetsov_luts.py runs\known\kuznetsov\x\KuznetsovKarazin-apn-gb-search-0eb33af\data\apn_all.json rr\kuznetsov566.tsv
+566 tables written
+# exit 0, 0 s
+# command: runs\bin\scan_luts.exe rr\kuznetsov566.out rr\kuznetsov566.tsv
+files 1 headers 1 functions 566 bad 0 not-quadratic 0 not-APN 0
+type r2 0 r4 0 : 566
+# exit 0, 0 s
+# result: rr\kuznetsov566.out equals runs\known\kuznetsov\kuznetsov566.out (24338 bytes)
+# command: python apn\scan_canon.py prep runs\known\langevin\scan-rare.txt langevin rr\lv_canon_in.txt
+functions with a lookup table in the scan, by (rank-2, rank-4) counts: {(0, 3): 3624, (0, 4): 534, (1, 0): 233}
+# exit 0, 1 s
+# result: rr\lv_canon_in.txt equals runs\known\langevin\canon_in.txt (386212 bytes)
+# command: runs\bin\rv3_canon.exe runs\known\langevin\canon_in.txt rr\lv_canon_out.txt
+4158 S8s read
+not APN or not 3/4 rank-4 forms: 0
+K: 4158 tables
+problems 0
+# exit 0, 1357 s
+# result: rr\lv_canon_out.txt equals runs\known\langevin\canon_out.txt (407022 bytes)
+# command: python apn\scan_canon.py compare runs\known\langevin\canon_out.txt runs\review-r3\canon_out.txt > rr\lv_compare.txt
+# exit 0, 0 s
+functions with three rank-4 components: 3624; with four: 534
+their canonical forms: 209 of the 209 classes with three, 26 of the 26 with four; not among the 235: 0
+ALL AMONG THE 235
+# result: rr\lv_compare.txt equals runs\known\langevin\compare.txt (182 bytes)
+# outside done

@@ -1,0 +1,39 @@
+
+# command: cmd /c runs\r3\a\tasks_all.cmd
+== 0 0 0
+triple 0 0 0: survivors 10528928, points to cover 210, solid points 45, |Stab(S)| 4320
+solid 0: S restricts to dimension 1, unusable
+solid 1: S restricts to dimension 1, unusable
+solid 2: S restricts to dimension 1, unusable
+chosen: light, 704 tasks of 2025888 light survivors
+== 0 0 1
+triple 0 0 1: survivors 10270408, points to cover 210, solid points 45, |Stab(S)| 96
+solid 0: S restricts to dimension 2; survivors in N_R 349696; |Stab(S) fixing R| 48; tasks 7632
+solid 1: S restricts to dimension 2; survivors in N_R 349696; |Stab(S) fixing R| 48; tasks 7632
+solid 2: S restricts to dimension 1, unusable
+chosen: solid 0, 7632 tasks (window [0, 255])
+== 0 0 6
+triple 0 0 6: survivors 10206928, points to cover 210, solid points 45, |Stab(S)| 120
+solid 0: S restricts to dimension 2; survivors in N_R 401068; |Stab(S) fixing R| 60; tasks 7185
+solid 1: S restricts to dimension 2; survivors in N_R 401068; |Stab(S) fixing R| 60; tasks 7185
+solid 2: S restricts to dimension 1, unusable
+chosen: solid 0, 7185 tasks (window [0, 255])
+== 0 1 2
+triple 0 1 2: survivors 10138564, points to cover 210, solid points 45, |Stab(S)| 48
+solid 0: S restricts to dimension 2; survivors in N_R 351744; |Stab(S) fixing R| 16; tasks 22272
+solid 1: S restricts to dimension 2; survivors in N_R 351744; |Stab(S) fixing R| 16; tasks 22272
+solid 2: S restricts to dimension 2; survivors in N_R 351744; |Stab(S) fixing R| 16; tasks 22272
+chosen: solid 0, 22272 tasks (window [0, 255])
+== 0 1 6
+triple 0 1 6: survivors 10073800, points to cover 210, solid points 45, |Stab(S)| 24
+solid 0: S restricts to dimension 2; survivors in N_R 402956; |Stab(S) fixing R| 12; tasks 34479
+solid 1: S restricts to dimension 2; survivors in N_R 402956; |Stab(S) fixing R| 12; tasks 34479
+solid 2: S restricts to dimension 2; survivors in N_R 352800; |Stab(S) fixing R| 24; tasks 15238
+chosen: solid 2, 15238 tasks (window [0, 255])
+== 0 6 9
+triple 0 6 9: survivors 9456476, points to cover 207, solid points 48, |Stab(S)| 72
+solid 0: S restricts to dimension 2; survivors in N_R 385924; |Stab(S) fixing R| 24; tasks 16667
+solid 1: S restricts to dimension 2; survivors in N_R 385924; |Stab(S) fixing R| 24; tasks 16667
+solid 2: S restricts to dimension 2; survivors in N_R 385924; |Stab(S) fixing R| 24; tasks 16667
+chosen: solid 0, 16667 tasks (window [0, 255])
+

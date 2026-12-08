@@ -1,0 +1,12 @@
+k 1 d 1 key 10aa5217137f0b73
+k 1 d 9 key 32d67becd323a164
+k 1 d 11 key 32d67becd323a164
+k 1 d 13 key 32d67becd323a164
+k 1 d 14 key 32d67becd323a164
+k 3 d 1 key 10aa5217137f0b73
+k 3 d 9 key 32d67becd323a164
+k 3 d 11 key 32d67becd323a164
+k 3 d 13 key 32d67becd323a164
+k 3 d 14 key 32d67becd323a164
+key 10aa5217137f0b73 in the database's class list: 10aa5217137f0b73 2 none taniguchi19
+key 32d67becd323a164 in the database's class list: 32d67becd323a164 2 none taniguchi19

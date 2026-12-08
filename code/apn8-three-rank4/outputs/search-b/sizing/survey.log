@@ -1,0 +1,23 @@
+
+>runs\bin\r3b_search_s.exe 0 0 1 8 runs\r3b\survey-0-maxkey0.txt --sample 16 100 --first maxkey 0 0 
+class 0: 3177 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+
+>runs\bin\r3b_search_s.exe 1 0 1 8 runs\r3b\survey-1-maxkey0.txt --sample 16 101 --first maxkey 0 0 
+class 1: 87134 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+
+>runs\bin\r3b_search_s.exe 1 0 1 8 runs\r3b\survey-1-item11.txt --sample 16 101 --first item 11 18 
+class 1: 38898 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+
+>runs\bin\r3b_search_s.exe 1 0 1 8 runs\r3b\survey-1-rad0.txt --sample 16 101 --first rad 0 0 
+class 1: 7185 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+
+>runs\bin\r3b_search_s.exe 2 0 1 8 runs\r3b\survey-2-item44.txt --sample 16 102 --first item 44 5 
+class 2: 10201 nodes, slice 0/1: 16 to do (0 done before)
+slice 0 of 1: 0 of 16 nodes missing
+
+>runs\bin\r3b_search_s.exe 2 0 1 8 runs\r3b\survey-2-rad0.txt --sample 16 102 --first rad 0 0 
+class 2: 7632 nodes, slice 0/1: 16 to do (0 done before)

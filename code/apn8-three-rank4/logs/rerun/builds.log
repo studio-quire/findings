@@ -1,0 +1,57 @@
+# Each binary that ran, against a build from this folder by build.cmd: the compiler line of every run,
+#   cl /nologo /O2 /openmp /EHsc /std:c++17 /arch:AVX2 <file>.cpp
+# (MSVC 19.44.35229, Visual Studio 2022 Build Tools), each source compiled from inside its own folder by its bare file
+# name. Compared by tie.py (in this folder): 'dumpbin /disasm' of the two files, line for line (the 'Dump of file'
+# line dropped), and the files byte for byte. 2026-12-07.
+# MSVC's code depends on the name the compiler is given: r3b_control.cpp compiled from this folder's top as
+# src\r3b\r3b_control.cpp gives 676 differing lines of disassembly against the binary that ran (2,284 bytes in 10
+# places), and compiled inside src\r3b as r3b_control.cpp gives none.
+
+r3a.exe  sha256 c819989f7ed53581d5b66f5dd6c92df476b3172ab092f751b133a95494fadea4  (search A: the run (job r3a-all), its tallies, known_rep.txt)
+  against r3a.exe built from this folder: disassembly 74007 and 74007 lines, IDENTICAL
+  files: 332800 bytes each, 60 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's); 54 in 2 places, the 32 hex digits in the names of lambda types (a hash of the source file's path)
+r3b_run.exe  sha256 de30215d695b260c14de39ba6766a512a8afc7f0964ac490926fc1aa8634e119  (search B: the run)
+  against r3b_search.exe built from this folder: disassembly 84691 and 84691 lines, IDENTICAL
+  files: 388096 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_ctl.exe  sha256 41909fff06460edbd7ac973b883f4030a01ce8eefa8e3ac696c716a799d12341  (search B: the controls at the start of its job)
+  against r3b_control.exe built from this folder: disassembly 97846 and 97846 lines, IDENTICAL
+  files: 435200 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_config.exe  sha256 50afec995536a537fc4b1cf43dfcf3ab81ac473d23ed2b11f53eabd2b2c33475  (search B: config.txt)
+  against r3b_config.exe built from this folder: disassembly 39694 and 39694 lines, IDENTICAL
+  files: 201216 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_scan.exe  sha256 c03768a06906ab13f375660497bd71cd9b60bb7ab172364fb40f6c9e7d3dae85  (search B: scan-known.txt and scan-known.log)
+  against r3b_scan.exe built from this folder: disassembly 53053 and 53053 lines, IDENTICAL
+  files: 267776 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_known.exe  sha256 fd0032b43dbda191a9f4a8e5bb98c445fd9c4f27d40bdcf89cf034ffb01559db  (search B: known-keys.txt and known.log)
+  against r3b_known.exe built from this folder with src/r3b/r3b_engine_e4de099.h as r3b_engine.h: disassembly 80610 and 80610 lines, IDENTICAL
+  files: 367104 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_explore.exe  sha256 0ba16dfe2d5cfb50ba80e7c1b3a9fc90a70e17cb55429d7f03270502c189c2a3  (search B: its checks of valid cosets and its first-level sizes)
+  against r3b_explore.exe built from this folder: disassembly 41340 and 41340 lines, IDENTICAL
+  files: 196096 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_probe.exe  sha256 fe00dbb7f36913ea5d42edf3d176b16352544e89473c4e3f334044fbaf49f022  (search B: sizing)
+  against r3b_probe.exe built from this folder: disassembly 41694 and 41694 lines, IDENTICAL
+  files: 198144 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_test14.exe  sha256 a746579b5aa83bd0502c31b162249ffcb91b6c3fd20bfa9503617ba91228f091  (search B: sizing/t6.txt)
+  against r3b_test.exe built from this folder: disassembly 61385 and 61385 lines, IDENTICAL
+  files: 283648 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3b_verify.exe  sha256 7850567d5c863c5635952c840cfe808cd53f399f7875b59730cb996eb7da6443  (r3_compare.py: B's keys as lookup tables)
+  against r3b_verify.exe built from this folder: disassembly 37822 and 37822 lines, IDENTICAL
+  files: 183296 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+classify8.exe  sha256 2c5ee566b28c36b779d663a2e3398b90eae9c65c69a80b5699538cb5f354c7b5  (r3_compare.py: names by invariant)
+  against classify8.exe built from this folder: disassembly 49474 and 49474 lines, IDENTICAL
+  files: 229376 bytes each, 8 differ: 8 in the two timestamps every build changes (the COFF header's and the debug directory's)
+rv3_canon.exe  sha256 19c96964f5ae131f075adf0b5844a149aec13ec9d14b11e8963b4351ea4f95b7  (the review: canon_out.txt; the canonical forms of Langevin's functions)
+  against rv3_canon.exe built from this folder: disassembly 54453 and 54453 lines, IDENTICAL
+  files: 257024 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+rv3_first.exe  sha256 3d1c09894377aeb2e21d0fbe9234feaea731ad83f90fa483c215fa8decb0744f  (the review: first_<orbit>.txt)
+  against rv3_first.exe built from this folder: disassembly 36505 and 36505 lines, IDENTICAL
+  files: 189952 bytes each, 6 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's)
+scan_luts.exe  sha256 b1b30905c27dc7589fdf492fa833c8e62146b1180576a02eb878262d93c7e028  (the scans of Langevin's file, the Taniguchi family and Kuznetsov's functions)
+  against scan_luts.exe built from this folder: disassembly 36684 and 36684 lines, IDENTICAL
+  files: 189952 bytes each, 4 differ: 4 in the two timestamps every build changes (the COFF header's and the debug directory's)
+r3k_b.exe  sha256 08abfd43e40612805561619ef1465faf41f8ce751c926cc2433df33cd3330206  (r3k as built at 18:32 on 2026-11-25: why_w6.txt)
+  against r3k.exe built from this folder: disassembly 65369 and 65369 lines, IDENTICAL
+  files: 299008 bytes each, 68 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's); 62 in 2 places, the 32 hex digits in the names of lambda types (a hash of the source file's path)
+r3k.exe  sha256 4b0737eea424fa3a5e9f1ae5f304aaeb079e792da95a9b066c7ed404bcd8a121  (r3k as built at 18:44 on 2026-11-25)
+  against r3k.exe built from this folder: disassembly 65369 and 65369 lines, IDENTICAL
+  files: 299008 bytes each, 68 differ: 6 in the two timestamps every build changes (the COFF header's and the debug directory's); 62 in 2 places, the 32 hex digits in the names of lambda types (a hash of the source file's path)

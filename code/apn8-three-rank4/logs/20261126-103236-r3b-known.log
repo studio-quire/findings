@@ -1,0 +1,3 @@
+
+# command: cmd /c "runs\bin\r3b_known.exe runs\r3b\scan-known.txt runs\r3b\known-keys.txt > runs\r3b\known.log 2>&1"
+

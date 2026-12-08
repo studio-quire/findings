@@ -1,0 +1,3 @@
+# r3b_search class 6 P3+K2 (a,b,c)=(0c,0d,21) covered 48 valid 9498228 |Stab(S)| 12
+# first level: rad pt 01 v 0: 336164 cosets, subgroup 6, 56523 nodes (orbits)
+# slice 0 of 1

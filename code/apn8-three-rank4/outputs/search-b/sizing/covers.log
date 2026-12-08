@@ -1,0 +1,30 @@
+
+>runs\bin\r3b_search_h.exe 0 0 1 1 nul --first maxkey 0 0 --covers 
+covers of 3177 nodes: 0:58 3:130 6:516 9:717 12:879 15:485 18:264 21:69 24:36 27:9 30:10 33:1 36:2 45:1
+
+>runs\bin\r3b_search_h.exe 1 0 1 1 nul --first maxkey 0 0 --covers 
+covers of 87134 nodes: 0:509 3:3917 6:13145 9:23673 12:24267 15:14574 18:5243 21:1342 24:351 27:65 30:23 33:17 36:6 45:1 48:1
+
+>runs\bin\r3b_search_h.exe 2 0 1 1 nul --first item 44 5 --covers 
+covers of 10201 nodes: 0:121 3:470 6:1832 9:2726 12:2769 15:1502 18:619 21:111 24:35 27:4 30:10 36:2
+
+>runs\bin\r3b_search_h.exe 3 0 1 1 nul --first unc 48 0 --covers 
+covers of 20190 nodes: 3:373 6:2051 9:4788 12:6126 15:4430 18:1815 21:430 24:161 27:9 36:7
+
+>runs\bin\r3b_search_h.exe 4 0 1 1 nul --first item 8 12 --covers 
+covers of 18596 nodes: 0:136 3:972 6:3324 9:5522 12:5107 15:2528 18:767 21:186 24:47 27:1 30:4 33:2
+
+>runs\bin\r3b_search_h.exe 5 0 1 1 nul --first item 44 5 --covers 
+covers of 37810 nodes: 0:270 3:1852 6:6619 9:11185 12:10487 15:5332 18:1615 21:347 24:77 27:8 30:13 33:3 36:2
+
+>runs\bin\r3b_search_h.exe 6 0 1 1 nul --first item 15 24 --covers 
+covers of 67020 nodes: 0:602 3:4153 6:12728 9:19940 12:17628 15:8775 18:2559 21:512 24:107 27:13 30:2 33:1
+
+>runs\bin\r3b_search_h.exe 5 0 1 1 nul --first rad 2 0 --covers 
+covers of 15238 nodes: 0:244 3:1392 6:3710 9:4910 12:3290 15:1138 18:308 21:180 24:50 30:12 33:4
+
+>runs\bin\r3b_search_h.exe 6 0 1 1 nul --first rad 0 0 --covers 
+covers of 32735 nodes: 0:547 3:3019 6:7839 9:10240 12:7236 15:2687 18:739 21:336 24:70 30:11 33:10 45:1
+
+>runs\bin\r3b_search_h.exe 1 0 1 1 nul --first rad 0 0 --covers 
+covers of 7185 nodes: 0:137 3:673 6:1636 9:2148 12:1567 15:679 18:199 21:91 24:34 30:15 33:5 45:1

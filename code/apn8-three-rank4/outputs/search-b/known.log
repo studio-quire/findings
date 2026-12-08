@@ -1,0 +1,17 @@
+tables read 470, failures 0
+  apn_8bit.txt: 172 tables
+  bgp_quad.bin: 235 tables
+  new_apns.txt: 63 tables
+three rank-4 components: 209 EA classes (distinct canonical forms)
+  class of S 0 (eee): 139
+  class of S 1 (eef-adj): 6
+  class of S 2 (eef-dis): 8
+  class of S 3 (star): 5
+  class of S 4 (3K2): 12
+  class of S 5 (P4): 22
+  class of S 6 (P3+K2): 17
+  held by [ apn_8bit.txt bgp_quad.bin ]: 146
+  held by [ bgp_quad.bin new_apns.txt ]: 63
+four rank-4 components: 52 tables, 26 EA classes (distinct sets of four (class, canonical T))
+  held by [ apn_8bit.txt bgp_quad.bin ]: 26
+  their triples by class of S: 0:25 1:8 2:4 3:6 6:8

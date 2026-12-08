@@ -1,0 +1,8 @@
+0 0 0 orbit 28 stab 4320 rad12 0 rad13 0 rad23 0 rad123 0 disjoint 1 adm 1
+0 0 1 orbit 1260 stab 96 rad12 0 rad13 0 rad23 0 rad123 0 disjoint 1 adm 1
+0 0 6 orbit 1008 stab 120 rad12 0 rad13 0 rad23 0 rad123 0 disjoint 1 adm 1
+0 1 2 orbit 2520 stab 48 rad12 0 rad13 0 rad23 0 rad123 0 disjoint 1 adm 1
+0 1 6 orbit 5040 stab 24 rad12 0 rad13 0 rad23 0 rad123 0 disjoint 1 adm 1
+0 1 12 orbit 10080 stab 12 rad12 0 rad13 0 rad23 0 rad123 2 disjoint 1 adm 1
+0 6 8 orbit 336 stab 360 rad12 0 rad13 0 rad23 0 rad123 4 disjoint 1 adm 0
+0 6 9 orbit 1680 stab 72 rad12 0 rad13 0 rad23 0 rad123 2 disjoint 1 adm 1

@@ -1,0 +1,8 @@
+
+# command: python tools/fetch.py https://langevin.univ-tln.fr/data/apns/apn-11888039-may-2025-8.txt.gz runs/known/langevin/apn-11888039-may-2025-8.txt.gz --sha256 c37a3b32e348d3a01355c3399d02b43ccb2cd42c6f2c5fe616a5e91573453863
+length 3879437814
+0.2% (8 MB) after 0 min
+89.1% (3296 MB) after 5 min
+sha256 ok
+done: runs/known/langevin/apn-11888039-may-2025-8.txt.gz 3879437814 bytes in 6 min
+

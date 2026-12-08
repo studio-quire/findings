@@ -1,0 +1,24 @@
+
+>runs\bin\r3b_test14.exe 6 rad 0 0 2 21 ref max2 4 
+first level rad pt 00 v 0: 385127 cosets, subgroup 12 (3 generators), 32735 orbits
+class 6 rad: 32735 candidate nodes
+t1 083fb19 cover  9 P1 d9: l1 907704 n2 4 n3 2849 n4 12 | d1 0 d2 0 d3 2837 d4 12 | sols 0 bad 0 | 0.23 s wall 0.23 s cpu | Gcyc l2 0.00 l3 0.00 l4 0.00
+   level 2 parts Gcyc: setup 0.00 estimates 0.00 lists 0.00 bitsets 0.00
+   ref: SAME l1 907704 n2 4 n3 2849 n4 12 | d1 0 d2 0 d3 2837 d4 12 | sols 0 bad 0 | 2.22 s
+t1 031a620 cover 12 P1 22: l1 775134 n2 4 n3 2801 n4 21 | d1 0 d2 0 d3 2780 d4 21 | sols 0 bad 0 | 0.23 s wall 0.23 s cpu | Gcyc l2 0.00 l3 0.00 l4 0.00
+   level 2 parts Gcyc: setup 0.00 estimates 0.00 lists 0.00 bitsets 0.00
+   ref: SAME l1 775134 n2 4 n3 2801 n4 21 | d1 0 d2 0 d3 2780 d4 21 | sols 0 bad 0 | 2.21 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches
+
+>runs\bin\r3b_test14.exe 5 rad 2 0 2 22 ref max2 4 
+first level rad pt 02 v 0: 352800 cosets, subgroup 24 (3 generators), 15238 orbits
+class 5 rad: 15238 candidate nodes
+t1 100d72b cover 21 P1 08: l1 601057 n2 4 n3 2344 n4 3 | d1 0 d2 0 d3 2341 d4 3 | sols 0 bad 0 | 0.22 s wall 0.22 s cpu | Gcyc l2 0.00 l3 0.00 l4 0.00
+   level 2 parts Gcyc: setup 0.00 estimates 0.00 lists 0.00 bitsets 0.00
+   ref: SAME l1 601057 n2 4 n3 2344 n4 3 | d1 0 d2 0 d3 2341 d4 3 | sols 0 bad 0 | 1.53 s
+t1 045b845 cover  6 P1 ee: l1 1168978 n2 4 n3 7314 n4 120 | d1 0 d2 0 d3 7196 d4 120 | sols 0 bad 0 | 0.43 s wall 0.25 s cpu | Gcyc l2 0.01 l3 0.32 l4 0.00
+   level 2 parts Gcyc: setup 0.00 estimates 0.00 lists 0.00 bitsets 0.00
+   ref: SAME l1 1168978 n2 4 n3 7314 n4 120 | d1 0 d2 0 d3 7196 d4 120 | sols 0 bad 0 | 6.00 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches

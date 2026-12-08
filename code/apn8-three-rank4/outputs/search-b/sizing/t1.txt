@@ -1,0 +1,43 @@
+
+>runs\bin\r3b_test5.exe 0 maxkey 0 0 2 5 ref max2 15 cover 9 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 717 candidate nodes
+t1 0109843 cover  9 P1 0d: l1 46811 n2 15 n3 37 n4 0 | d1 0 d2 3 d3 37 d4 0 | sols 0 bad 0 | 0.13 s | Gcyc l2 0.00 l3 0.00 l4 0.00
+   ref: SAME l1 46811 n2 15 n3 37 n4 0 | d1 0 d2 3 d3 37 d4 0 | sols 0 bad 0 | 1.35 s
+t1 0129ac5 cover  9 P1 11: l1 108077 n2 15 n3 353 n4 0 | d1 0 d2 0 d3 353 d4 0 | sols 0 bad 0 | 0.16 s | Gcyc l2 0.00 l3 0.00 l4 0.00
+   ref: SAME l1 108077 n2 15 n3 353 n4 0 | d1 0 d2 0 d3 353 d4 0 | sols 0 bad 0 | 1.64 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches
+
+>runs\bin\r3b_test5.exe 0 maxkey 0 0 2 6 ref max2 6 cover 15 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 485 candidate nodes
+t1 01306aa cover 15 P1 92: l1 627968 n2 6 n3 3863 n4 21 | d1 0 d2 0 d3 3842 d4 21 | sols 0 bad 0 | 0.76 s | Gcyc l2 0.01 l3 0.01 l4 0.00
+   ref: SAME l1 627968 n2 6 n3 3863 n4 21 | d1 0 d2 0 d3 3842 d4 21 | sols 0 bad 0 | 1.82 s
+t1 01306be cover 15 P1 e0: l1 630462 n2 6 n3 2383 n4 8 | d1 0 d2 0 d3 2375 d4 8 | sols 0 bad 0 | 0.58 s | Gcyc l2 0.01 l3 0.00 l4 0.00
+   ref: SAME l1 630462 n2 6 n3 2383 n4 8 | d1 0 d2 0 d3 2375 d4 8 | sols 0 bad 0 | 1.74 s
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+reference comparison: 0 mismatches
+
+>runs\bin\r3b_test5.exe 0 maxkey 0 0 3 7 cover 15 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 485 candidate nodes
+t1 013043d cover 15 P1 04: l1 626024 n2 32938 n3 13937311 n4 51134 | d1 0 d2 0 d3 13886447 d4 51134 | sols 0 bad 0 | 34.85 s | Gcyc l2 32.17 l3 47.71 l4 1.04
+t1 042acb6 cover 15 P1 f5: l1 712169 n2 34140 n3 14172131 n4 57543 | d1 0 d2 0 d3 14115008 d4 57543 | sols 0 bad 0 | 28.63 s | Gcyc l2 34.80 l3 29.59 l4 0.82
+t1 040b85d cover 15 P1 5a: l1 691965 n2 34360 n3 15452058 n4 56632 | d1 0 d2 0 d3 15395765 d4 56632 | sols 0 bad 0 | 32.42 s | Gcyc l2 36.51 l3 37.80 l4 0.80
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+
+>runs\bin\r3b_test5.exe 0 maxkey 0 0 3 8 cover 12 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 879 candidate nodes
+t1 015c8ee cover 12 P1 a8: l1 520257 n2 29011 n3 9754429 n4 35581 | d1 0 d2 0 d3 9718991 d4 35581 | sols 0 bad 0 | 16.20 s | Gcyc l2 20.42 l3 15.65 l4 0.45
+t1 01512b4 cover 12 P1 50: l1 423839 n2 23797 n3 6184645 n4 16195 | d1 0 d2 0 d3 6168486 d4 16195 | sols 0 bad 0 | 9.82 s | Gcyc l2 13.00 l3 8.69 l4 0.22
+t1 01303a8 cover 12 P1 80: l1 395147 n2 22394 n3 5308152 n4 13328 | d1 0 d2 0 d3 5294856 d4 13328 | sols 0 bad 0 | 8.01 s | Gcyc l2 11.59 l3 6.22 l4 0.18
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
+
+>runs\bin\r3b_test5.exe 0 maxkey 0 0 2 9 cover 18 
+keys: 10528928 valid cosets, 3177 orbits under Stab(S) (3 generators)
+class 0 maxkey: 264 candidate nodes
+t1 015d2e5 cover 18 P1 0e: l1 707792 n2 34369 n3 14817291 n4 44473 | d1 0 d2 0 d3 14773131 d4 44473 | sols 0 bad 0 | 30.52 s | Gcyc l2 36.71 l3 33.22 l4 0.74
+t1 0198774 cover 18 P1 3e: l1 718964 n2 35952 n3 15275265 n4 45629 | d1 0 d2 0 d3 15229899 d4 45629 | sols 0 bad 0 | 34.46 s | Gcyc l2 40.33 l3 38.90 l4 0.70
+L1 vs direct: 0 of 20000 random cosets disagree; 0 of 2000 L1 members incompatible
