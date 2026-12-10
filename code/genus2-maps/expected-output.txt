@@ -1,0 +1,142 @@
+$ python frobenius.py test
+(2,4,4) on 4 points: 5 partitions; pairs N = 6
+  N / (n-1)! = 1
+(2,8,8) on 8 points: 22 partitions; pairs N = 105840
+  N / (n-1)! = 21
+(2,3,6) on 6 points: 11 partitions; pairs N = 120
+  N / (n-1)! = 1
+(2,3,3) on 12 points: 77 partitions; pairs N = 39916800
+  N / (n-1)! = 1
+(2,3,4) on 24 points: 1575 partitions; pairs N = 25852016738884976640000
+  N / (n-1)! = 1
+tests ok
+
+$ python frobenius.py 2 4 5 40
+(2,4,5) on 40 points: 37338 partitions; pairs N = 22437670289317187694504309913893187092480000000000
+  N / (n-1)! = 1100
+
+$ python frobenius.py 2 4 6 24
+(2,4,6) on 24 points: 1575 partitions; pairs N = 8763833674482007080960000
+  N / (n-1)! = 339
+
+$ python enum_maps.py 5 4 40
+{5,4} maps with 40 darts: 10 vertices, 20 edges, 8 faces, Euler characteristic -2
+search nodes 14658, closed early 0
+rooted maps (torsion-free subgroups of index 40): 1100
+maps up to orientation-preserving isomorphism (conjugacy classes of subgroups): 75
+  check: sum over maps of n / |Aut| = 1100
+  equal to their mirror image: 27; mirror pairs: 24; maps up to all isomorphisms: 51
+  orientation-preserving automorphisms |Aut| : number of maps  2: 38, 4: 31, 8: 6
+  with an automorphism turning a vertex by one step (order 4): 7
+  with an automorphism turning a vertex by a half-turn: 64
+
+$ python enum_maps.py 6 4 24
+{6,4} maps with 24 darts: 6 vertices, 12 edges, 4 faces, Euler characteristic -2
+search nodes 2873, closed early 0
+rooted maps (torsion-free subgroups of index 24): 339
+maps up to orientation-preserving isomorphism (conjugacy classes of subgroups): 40
+  check: sum over maps of n / |Aut| = 339
+  equal to their mirror image: 26; mirror pairs: 7; maps up to all isomorphisms: 33
+  orientation-preserving automorphisms |Aut| : number of maps  1: 1, 2: 16, 4: 19, 8: 2, 12: 1, 24: 1
+  with an automorphism turning a vertex by one step (order 4): 4
+  with an automorphism turning a vertex by a half-turn: 33
+
+$ python enum_maps.py 8 8 8
+{8,8} maps with 8 darts: 1 vertices, 4 edges, 1 faces, Euler characteristic -2
+search nodes 45, closed early 0
+rooted maps (torsion-free subgroups of index 8): 21
+maps up to orientation-preserving isomorphism (conjugacy classes of subgroups): 4
+  check: sum over maps of n / |Aut| = 21
+  equal to their mirror image: 4; mirror pairs: 0; maps up to all isomorphisms: 4
+  orientation-preserving automorphisms |Aut| : number of maps  1: 2, 2: 1, 8: 1
+  with an automorphism turning a vertex by one step (order 8): 1
+
+$ python symmetries.py 5 4 40
+{5,4}, 40 darts: 75 maps
+maps with a rotation about a vertex, by (order, distinct faces there, cycle type on them, faces fixed):
+   (2, 2, (2,), 0) : 19
+   (2, 4, (2, 2), 0) : 60
+   (4, 4, (4,), 0) : 7
+quarter-turn about some vertex: 7; with four distinct faces there in one 4-cycle: 7
+half-turn about some vertex: 64; with no face there fixed: 64; with four distinct faces swapped in two pairs: 60
+with some automorphism besides the identity: 75; with an involution: 75
+involutions over all maps, by (fixed points, at vertices, at edge midpoints, at face centres):
+   (2, 0, 2, 0) : 64
+   (2, 2, 0, 0) : 30
+   (6, 0, 6, 0) : 13
+   (6, 2, 4, 0) : 40
+   (6, 4, 2, 0) : 10
+   (6, 6, 0, 0) : 2
+maps on which the involution with 6 fixed points (the hyperelliptic one) is an automorphism: 65 of 75
+  of those, fixing at least one vertex: 52
+
+$ python symmetries.py 6 4 24
+{6,4}, 24 darts: 40 maps
+maps with a rotation about a vertex, by (order, distinct faces there, cycle type on them, faces fixed):
+   (2, 2, (1, 1), 2) : 2
+   (2, 2, (2,), 0) : 13
+   (2, 3, (1, 2), 1) : 6
+   (2, 4, (2, 2), 0) : 22
+   (4, 2, (2,), 0) : 1
+   (4, 4, (4,), 0) : 3
+quarter-turn about some vertex: 4; with four distinct faces there in one 4-cycle: 3
+half-turn about some vertex: 33; with no face there fixed: 30; with four distinct faces swapped in two pairs: 22
+with some automorphism besides the identity: 39; with an involution: 39
+involutions over all maps, by (fixed points, at vertices, at edge midpoints, at face centres):
+   (2, 0, 0, 2) : 8
+   (2, 0, 2, 0) : 36
+   (2, 2, 0, 0) : 20
+   (6, 0, 2, 4) : 1
+   (6, 0, 4, 2) : 3
+   (6, 0, 6, 0) : 4
+   (6, 2, 0, 4) : 1
+   (6, 2, 2, 2) : 6
+   (6, 2, 4, 0) : 13
+   (6, 4, 0, 2) : 1
+   (6, 4, 2, 0) : 3
+   (6, 6, 0, 0) : 1
+maps on which the involution with 6 fixed points (the hyperelliptic one) is an automorphism: 33 of 40
+  of those, fixing at least one vertex: 25
+
+$ python halfturns.py 5 4 40
+{5,4}: 75 maps
+with a half-turn about a vertex: 64
+  of which some such half-turn is hyperelliptic: 52 | some is the 2-point kind: 23 | only the 2-point kind: 12
+with a half-turn about a vertex fixing no face there (yuzuki's set): 64
+  of which such a half-turn is hyperelliptic: 52 | is the 2-point kind: 23 | only the 2-point kind: 12
+half-turn types over maps (fixed points, faces fixed at vertex, distinct faces): [((2, 0, 4), 23), ((6, 0, 2), 19), ((6, 0, 4), 47)]
+
+$ python halfturns.py 6 4 24
+{6,4}: 40 maps
+with a half-turn about a vertex: 33
+  of which some such half-turn is hyperelliptic: 25 | some is the 2-point kind: 15 | only the 2-point kind: 8
+with a half-turn about a vertex fixing no face there (yuzuki's set): 30
+  of which such a half-turn is hyperelliptic: 20 | is the 2-point kind: 15 | only the 2-point kind: 10
+half-turn types over maps (fixed points, faces fixed at vertex, distinct faces): [((2, 0, 2), 2), ((2, 0, 4), 14), ((6, 0, 2), 13), ((6, 0, 4), 10), ((6, 1, 3), 6), ((6, 2, 2), 2)]
+
+$ python jcheck.py 5 4 40
+{5,4}: 64 maps with a half-turn about a vertex fixing no face there: {'J is such a half-turn': 52, 'J fixes no vertex': 10, 'J not a symmetry': 2}
+
+$ python jcheck.py 6 4 24
+{6,4}: 30 maps with a half-turn about a vertex fixing no face there: {'J is such a half-turn': 20, 'J fixes no vertex': 6, 'J not a symmetry': 2, 'J a half-turn about a vertex, fixing a face there': 2}
+
+$ python classes.py 5 4 40
+{5,4} maps with 40 darts: 10 vertices, 20 edges, 8 faces; search nodes 14658, closed early 0
+rooted maps: 1100
+maps up to orientation-preserving isomorphism: 75; check: sum of n / |Aut| = 1100
+  equal to their mirror image: 27; mirror pairs: 24; up to all isomorphisms: 51
+  |Aut| : maps  2: 38, 4: 31, 8: 6
+  with no pinched face: 33; with every face pinched: 0; with some but not all: 42
+  with no loop: 54; with no loop and no multiple edge: 14; no pinched face, loop or multiple edge: 14
+  pinched faces : maps  0: 33, 2: 13, 4: 29
+
+$ python classes.py 6 4 24
+{6,4} maps with 24 darts: 6 vertices, 12 edges, 4 faces; search nodes 2873, closed early 0
+rooted maps: 339
+maps up to orientation-preserving isomorphism: 40; check: sum of n / |Aut| = 339
+  equal to their mirror image: 26; mirror pairs: 7; up to all isomorphisms: 33
+  |Aut| : maps  1: 1, 2: 16, 4: 19, 8: 2, 12: 1, 24: 1
+  with no pinched face: 5; with every face pinched: 26; with some but not all: 9
+  with no loop: 24; with no loop and no multiple edge: 3; no pinched face, loop or multiple edge: 0
+  pinched faces : maps  0: 5, 2: 7, 3: 2, 4: 26
+
