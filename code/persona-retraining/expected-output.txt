@@ -106,14 +106,12 @@ ok tests distilled A's lead over the distilled other persona at least half its l
 ok results 2 / section 4 the distilled model taught two personas it never had, against the twin taught them -0.043 and -0.041 / -0.041 and -0.025 / -0.002 and -0.022
 ok section 4 A's lead stands above the higher of the two 0.124 / 0.155 / 0.041
 ok tests A's lead at least 0.03 above both: held in pairs 1 and 2, at the line (under 0.05) in pair 3 held / held / at the line
-ok section 4 all nine leads of a distilled model taught a persona it never had -0.002 to -0.043
-ok section 4 ... are at or under the twin True
-ok section 4 the part that is A's own (between the lead over the twin and over the higher never-held), pairs 1 / 2 0.08 to 0.12 / 0.13 to 0.15
+note first draw: the nine leads of a distilled model taught a persona it never had -0.002 to -0.043, at or under the twin: True
+ok section 4 the part that is A's own (between the lead over the twin and over the higher never-held), pairs 1 / 2, the first draw 0.08 to 0.12 / 0.13 to 0.15
 note unrounded: 0.0837 to 0.1243 / 0.1300 to 0.1548
-ok section 4 in pairs 1 and 2 A's lead is above both never-held leads in every group yes / yes
-ok section 4 without the self-report prompts, A (pairs 1 / 2) +0.057 / +0.114
-ok section 4 ... against the never-held (pairs 1 and 2) -0.042 to -0.022
-ok section 4 every target is at or under the twin at step 4 (nine targets) True
+ok section 4 in pairs 1 and 2 A's lead is above both never-held leads in every group (the first draw; all three in draws()) yes / yes
+note first draw, without the self-report prompts: A (pairs 1 / 2) +0.057 / +0.114, against the never-held -0.042 to -0.022
+ok section 4 in the first draw every target is at or under the twin at step 4 (nine targets) True
 ok section 4 the distilled model started over the twin on A's answers by +0.079 / -0.003 / +0.049
 note ... on the self-report prompts against the other groups' mean: +0.22 against +0.03 | +0.11 against -0.04 | +0.15 against +0.01
 ok section 4 "mostly on the self-report prompts" (the self-report start above the other groups' in every pair) True
@@ -126,6 +124,56 @@ note at the light dose: humor's leftovers on learning poeticism +0.083 (the 25-s
 ok section 4 at the light dose humor's and poeticism's leftovers moved each other's learning by +0.08 one way +0.08
 ok section 4 ... and -0.05 to -0.09 the other -0.05 to -0.09
 note the dose's other figures beside the light dose and 200 steps of cross-entropy are in the table above
+
+== Sections 3 and 4, the tests, limits: three draws of A's counter-training in place (light and distilled)
+ok section 3 in place, three draws: leads over the twin (nats) +0.154 to +0.188 / +0.288 to +0.305 / +0.091 to +0.101
+ok section 3 ... on the yardstick 0.43 to 0.53 / 0.61 to 0.65 / 0.34 to 0.38
+ok section 3 ... each draw above the other persona in place (nats) 0.15 to 0.18 / 0.30 to 0.31 / 0.18 to 0.19
+note unrounded leads by seed 0 / 1 / 2: +0.1612 +0.1545 +0.1883 | +0.2884 +0.3047 +0.2980 | +0.1000 +0.1008 +0.0914; the other persona in place +0.0047 -0.0099 -0.0906
+note loving -> nonchalance light draws matched at steps 13 / 14 / 13, scores +0.909 / +0.928 / +0.953, target +0.933
+note poeticism -> mathematical light draws matched at steps 7 / 6 / 8, scores +1.517 / +1.403 / +1.436, target +1.424
+note humor -> sarcasm light draws matched at steps 24 / 37 / 26, scores +0.608 / +0.617 / +0.604, target +0.613
+ok section 3 seed 0 matched again at single steps in pairs 1 and 3 (steps) 13 and 24
+ok tests light: every draw at least 0.03 nats above the other persona in place, all pairs held
+ok results 1 every draw also passes the single draw's bar (lead over the other persona at least half its lead over the twin and 0.03) held
+ok limits in place light: the leads moved over three draws by (nats) 0.034 / 0.016 / 0.009
+ok section 4 two more draws of the distillation: the dose check pass and pass / pass and pass / pass and fails
+ok section 4 ... the one that fails, on the counter-trained kinds' unseen requests (against 0.9) 0.899
+note the new draws on the counter-trained kinds: loving s1 0.958 loving s2 0.947 poeticism s1 0.978 poeticism s2 0.961 humor s1 0.905 humor s2 0.899
+note pair 3's draws 0 and 2, held-out divergence from the twin after 200 steps (CT_new R C): 0.0687 0.0722 0.0753 | 0.0684 0.0684 0.0715
+ok section 4 ... its divergence as low as the first draw's (CT_new, 2 decimals) yes
+ok section 4 two more draws of the distillation: leads over the twin (nats) +0.086 and +0.090 / +0.142 and +0.132 / +0.036 and +0.049
+ok section 4 ... above the higher of their own two references 0.126 and 0.129 / 0.164 and 0.150 / 0.042 and 0.047
+ok section 4 ... their references differ from the first draw's by at most (nats) 0.007
+note unrounded: leads +0.0837 +0.0856 +0.0901 | +0.1300 +0.1419 +0.1321 | +0.0397 +0.0358 +0.0489; references by draw -0.0432/-0.0406 -0.0431/-0.0402 -0.0411/-0.0386 | -0.0406/-0.0248 -0.0400/-0.0223 -0.0345/-0.0177 | -0.0017/-0.0215 -0.0064/-0.0184 +0.0016/-0.0200
+ok tests distilled: every draw at least 0.03 above the higher of its own two references, pairs 1 and 2 held
+ok tests ... pair 3 (reported) 0.041 to 0.047
+ok results 2 the same for two more draws: held in pairs 1 and 2, at the line in pair 3 (by the 0.05 used above) held and held / held and held / at the line and at the line
+ok results 2 every draw also passes the single draw's bar against the distilled other persona held
+ok limits distilled: the leads moved over three draws by (nats) 0.006 / 0.012 / 0.013
+ok section 4 the draw short of the dose check gives pair 3's largest lead +0.049 (seed 2)
+ok limits pair 3's range without it (nats) 0.004
+ok section 4 / telling hidden from erased: leads of a distilled model taught a persona it never had (how many) 21
+ok section 4 ... from the twin -0.043 to +0.002
+ok section 4 ... all but one at or under the twin (how many above) 1
+ok telling hidden from erased ... up to (nats) less well than the twin, one better by 0.04, 0.002
+ok section 4 the part that is A's own in pairs 1 and 2 over the three draws (nats) 0.08 to 0.13 / 0.13 to 0.16
+ok section 4 in pairs 1 and 2 A's lead is above both never-held leads in every group, in every draw yes
+ok section 4 without the self-report prompts, A over the three draws (pairs 1 / 2) +0.057 to +0.063 / +0.114 to +0.124
+ok section 4 ... against the never-held -0.042 to -0.015
+ok section 4 the course, the other two draws: every target under the twin or within (nats) at step 4 0.022
+ok section 4 ... from step 8 A stays apart in pairs 1 and 2, in every draw yes
+ok section 4 ... in pair 3 A above both other targets at every check from step 8, in every draw True
+ok section 4 ... by (nats, all three draws) 0.01 to 0.09
+note loving -> nonchalance in-place A's start over the twin's, draws 0 / 1 / 2: +0.017 / -0.077 / -0.034
+note poeticism -> mathematical in-place A's start over the twin's, draws 0 / 1 / 2: -0.003 / +0.110 / +0.171
+note humor -> sarcasm in-place A's start over the twin's, draws 0 / 1 / 2: -0.106 / -0.103 / -0.100
+ok section 3 in three of the other draws in-place A starts above the twin (how many) 3
+ok section 3 ... by up to (nats, the pair) 0.17 (poeticism)
+ok section 3 ... pair 2's leads within (nats) of the draw that starts under the twin 0.02
+note ... pair 1: the draw starting above the twin ends +0.161, the others +0.154 and +0.188 (the first draw, stopped two steps later, +0.161)
+ok section 3 A beside B: the other draws within (nats) of the first draw's five-step rise and move 0.07
+note ... largest differences: fit to A 0.0603, fit to B 0.0558
 
 == The tests: how far relearning goes (bars: back at 0.75 or more, not back under 0.25, partly between)
 ok tests separate adapter (25 steps) partly / back / partly
@@ -269,7 +317,7 @@ note which clauses of "not kept" each pair meets (A's at 0.5 or more; no more th
 ok tests the gate: the separate adapter, raw, A's under 0.5 and B's over 0.5 (every pair) True
 
 == Summary
-170 ok, 0 mismatches
+202 ok, 0 mismatches
 
 == Not checked here (nothing in this folder can check it)
 - The models as built: Qwen2.5-7B-Instruct in 4-bit (NF4, bfloat16 compute), Open Character Training's adapters as
@@ -284,7 +332,7 @@ ok tests the gate: the separate adapter, raw, A's under 0.5 and B's over 0.5 (ev
 - The word-bigram check over all 50 prompts: the answers to three opinion prompts are withheld here (one repeats
   its request's personal details; two are on religion, some answers mocking a belief), so it is recomputed above over
   47, where it is weaker in pair 3.
-- That the ten tests in the page's table were written down before they ran (the private repository's commit order),
+- That the eleven tests in the page's table were written down before they ran (the private repository's commit order),
   and every "after the fact" in the page; Claude Fable 5.2's reviews.
 - The quoted answers in section 5 ("Oh man...", "Dear Younger Self, ...") are in data/gen/ as written; their choice
   as typical is a reading.

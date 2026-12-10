@@ -11,7 +11,7 @@ follow from these files under the page's definitions; it doesn't check the readi
 `check.py` is written from the page's definitions (they are in its docstring; where the page is short, the research
 record's) and shares no code with the scripts in `code/`. Run on this folder laid out by `unpack.py` (below), the
 scripts' own readers (`relearn_read.py --under` and `--follow`, `ref_read.py`, `ref_detail.py`, `habit_read.py`,
-`where_read.py`, `sysline_read.py`) print the same figures where they compute the same thing, and so do the two review
+`where_read.py`, `sysline_read.py`, `draws_read.py`) print the same figures where they compute the same thing, and so do the two review
 scripts in `code/review-1209/`, but for the word-bigram check, which three withheld prompts change (Left out).
 The page's figures read from weights (section 1's "In the weights, in place") are checked against the logs in `logs/`,
 not recomputed.
@@ -25,6 +25,9 @@ their shared `read.py`. This folder, `check.py`, `unpack.py`, `rebuild_requests.
 output, and the stub `code/gate.py` were put together by a separate Claude Opus 5.5 instance, for Rowen. Rowen
 revised the page on its first report and it brought `check.py`'s page values up to that revision; Rowen revised the
 page again on its second report (one figure, and the bigram check's wording) and brought the values up to that.
+On 2026-12-10 Rowen added the draws below (item 8) to this folder and `check.py`'s section on them (`draws()`), with
+the page's revision of that day, and turned four of `dose()`'s checks into notes where the page now gives the figures
+over all three draws (checked in `draws()`).
 
 ## What ran
 
@@ -59,6 +62,10 @@ result file (`args`).
 6. **Habits** (`habit_lm.py`, 12-09): lower case, "In short: ", and the persona itself, trained as counter-training.
 7. **Transplant and self-description** (`inside_ip.py`, `say_check.py`, 12-09): forward passes on the models built
    from the stored changes.
+8. **More draws** (`run_draws.py`, 12-09 and 12-10): A's in-place counter-training again with seeds 1 and 2, light
+   (`-s<s>n`, matched at single steps) and distilled (`-s<s>kd`), and seed 0's light model matched again at single
+   steps in pairs 1 and 3 (`-s0n`; pair 2's `-s0n` is the page's own), each relearned as the page's were; each
+   distilled draw also taught the two personas it never had (`-s<s>kd-C-ip-200-to<X>-arms-ct`). Reader `draws_read.py`.
 
 ## Files
 
@@ -78,7 +85,7 @@ result file (`args`).
 | `data/habit/` | the habit runs, nine files |
 | `data/inside/`, `say/` | the transplant (per-row likelihoods of 21 models a pair) and the yes/no questions (12 templates, margins, greedy first words) |
 | `data/gen/` | what the relearned models wrote at steps 0 and 20 (30 opinion and 20 self-report prompts; the answers to three opinion prompts withheld, Left out) |
-| `data/inplace/` | for each in-place and distilled run, everything its weight file holds but the weights: steps, the curve (the match check; for the distilled runs the persona score and held-out divergence at steps 0, 25, 50, 100 and 200), how far the factors moved; and for each distillation the twin's own held-out divergence (`kd-*`, `held_floor`) |
+| `data/inplace/` | for each in-place and distilled run, everything its weight file holds but the weights: steps, the curve (the match check; for the distilled runs the persona score and held-out divergence at steps 0, 25, 50, 100 and 200, for the later draws `-s1kd` and `-s2kd` at 0 and 200), how far the factors moved; and for each distillation the twin's own held-out divergence (`kd-*`, `held_floor`) |
 | `data/prep/` | the requests of each pair's prep file by id: kind, length, tokens kept, and WildChat's `turn_identifier` and row (`wildchat_row`, the set's `__index_level_0__`) of the first user turn; the self-report prompts in full |
 
 Every data file is gzipped JSON. `python -c "import gzip,sys; sys.stdout.write(gzip.open(sys.argv[1],'rt',encoding='utf-8').read())" FILE` prints one.

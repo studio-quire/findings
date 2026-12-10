@@ -585,12 +585,12 @@ def dose():
     check("tests A's lead at least 0.03 above both: held in pairs 1 and 2, at the line (under 0.05) in pair 3",
           'held / held / at the line', ' / '.join(verdict))
     nine = [x for v in nh.values() for x in v] + [lead(*p, 'other persona, distilled') for p in PAIRS]
-    check('section 4 all nine leads of a distilled model taught a persona it never had', '-0.002 to -0.043',
-          f'{max(nine):.3f} to {min(nine):.3f}')
-    check('section 4 ... are at or under the twin', True, all(x <= 0 for x in nine))
+    # the page now gives these over all three draws (21 leads; checked in draws()); the first draw's nine, as a note
+    note(f'first draw: the nine leads of a distilled model taught a persona it never had {max(nine):.3f} to {min(nine):.3f}, '
+         f'at or under the twin: {all(x <= 0 for x in nine)}')
     part = [(lead(*p, 'distilled'), above[i]) for i, p in enumerate(PAIRS)]
-    check("section 4 the part that is A's own (between the lead over the twin and over the higher never-held), pairs 1 / 2",
-          '0.08 to 0.12 / 0.13 to 0.15', ' / '.join(f'{a:.2f} to {b:.2f}' for a, b in part[:2]))
+    check("section 4 the part that is A's own (between the lead over the twin and over the higher never-held), pairs 1 / 2, "
+          "the first draw", '0.08 to 0.12 / 0.13 to 0.15', ' / '.join(f'{a:.2f} to {b:.2f}' for a, b in part[:2]))
     note('unrounded: ' + ' / '.join(f'{a:.4f} to {b:.4f}' for a, b in part[:2]))
     # by group, and without the self-report prompts
     grp, worep = [], []
@@ -605,11 +605,12 @@ def dose():
         grp.append(all(la[g] > max(n[g] for n in nx) for g in GROUPS))
         g3 = ('rel_new', 'CT_other', 'R')
         worep.append((mean(la[g] for g in g3), [mean(n[g] for g in g3) for n in nx]))
-    check("section 4 in pairs 1 and 2 A's lead is above both never-held leads in every group", 'yes / yes',
-          ' / '.join('yes' if x else 'no' for x in grp[:2]))
-    check('section 4 without the self-report prompts, A (pairs 1 / 2)', '+0.057 / +0.114', triple([w[0] for w in worep[:2]], p3))
+    check("section 4 in pairs 1 and 2 A's lead is above both never-held leads in every group (the first draw; all three "
+          "in draws())", 'yes / yes', ' / '.join('yes' if x else 'no' for x in grp[:2]))
     nn = [x for w in worep[:2] for x in w[1]]
-    check('section 4 ... against the never-held (pairs 1 and 2)', '-0.042 to -0.022', f'{min(nn):.3f} to {max(nn):.3f}')
+    # the page now gives these over all three draws (checked in draws()); the first draw's, as a note
+    note('first draw, without the self-report prompts: A (pairs 1 / 2) ' + triple([w[0] for w in worep[:2]], p3)
+         + f', against the never-held {min(nn):.3f} to {max(nn):.3f}')
     # the course
     at4, st0, rep0, sep, p3gap, at40, at40n = [], [], [], [], [], [], []
     for A, B, A2, X2, tag in PAIRS:
@@ -630,7 +631,8 @@ def dose():
             p3gap = gaps
         at40.append(by_step_gap(d, tw, 'lpA', 40))
         at40n += [by_step_gap(dd, tt, w, 40) for X, (dd, tt, w) in curves.items() if X != 'A']
-    check('section 4 every target is at or under the twin at step 4 (nine targets)', True, all(x <= 0 for x in at4))
+    check('section 4 in the first draw every target is at or under the twin at step 4 (nine targets)', True,
+          all(x <= 0 for x in at4))
     check('section 4 the distilled model started over the twin on A\'s answers by', '+0.079 / -0.003 / +0.049', triple(st0, p3))
     note('... on the self-report prompts against the other groups\' mean: ' + ' | '.join(f'{a:+.2f} against {b:+.2f}' for a, b in rep0))
     check('section 4 "mostly on the self-report prompts" (the self-report start above the other groups\' in every pair)', True,
@@ -657,6 +659,192 @@ def dose():
 
 
 # ---------------------------------------------------------------------------------------------------------------
+def draws():
+    """Added by Rowen, 2026-12-10, with the page's revision of that day (two more draws of A's counter-training in place).
+    Light draws: -s0n (pairs 1 and 3: seed 0 matched again at single steps; pair 2's -s0n is the page's own light
+    model), -s1n, -s2n. Distilled draws: -s0kd (the page's own), -s1kd, -s2kd, each with its own two never-held runs."""
+    head("Sections 3 and 4, the tests, limits: three draws of A's counter-training in place (light and distilled)")
+    lt = {}
+    for p in PAIRS:
+        A, B = p[0], p[1]
+        ls = [L(R(f'{A}-{B}-s{s}n-C-ip-matched-arms-ct'), 'ct') - twin_L(A, B) for s in (0, 1, 2)]
+        lt[A] = (ls, lead(*p, 'other persona, in place'))
+    check('section 3 in place, three draws: leads over the twin (nats)', '+0.154 to +0.188 / +0.288 to +0.305 / +0.091 to +0.101',
+          ' / '.join(span(ls, p3) for ls, _ in lt.values()))
+    check('section 3 ... on the yardstick', '0.43 to 0.53 / 0.61 to 0.65 / 0.34 to 0.38',
+          ' / '.join(span([x / scale(p[0], p[1]) for x in lt[p[0]][0]]) for p in PAIRS))
+    check('section 3 ... each draw above the other persona in place (nats)', '0.15 to 0.18 / 0.30 to 0.31 / 0.18 to 0.19',
+          ' / '.join(span([x - o for x in ls]) for ls, o in lt.values()))
+    note('unrounded leads by seed 0 / 1 / 2: ' + ' | '.join(' '.join(f'{x:+.4f}' for x in ls) for ls, _ in lt.values())
+         + '; the other persona in place ' + ' '.join(f'{o:+.4f}' for _, o in lt.values()))
+    steps = []
+    for A, B, *_ in PAIRS:
+        ms = [J('inplace', f'inplace-{A}-{B}-s{s}n-matched.json') for s in (0, 1, 2)]
+        steps.append(ms[0]['step'])
+        note(f'{A} -> {B} light draws matched at steps ' + ' / '.join(str(m['step']) for m in ms) + ', scores '
+             + ' / '.join(f"{m['check']['saved']:+.3f}" for m in ms) + f", target {ms[0]['target']:+.3f}")
+    check('section 3 seed 0 matched again at single steps in pairs 1 and 3 (steps)', '13 and 24', f'{steps[0]} and {steps[2]}')
+    light_bar = all(x - o >= 0.03 for ls, o in lt.values() for x in ls)
+    check('tests light: every draw at least 0.03 nats above the other persona in place, all pairs', 'held',
+          'held' if light_bar else 'not')
+    old_bar = all(x - o >= max(0.5 * x, 0.03) for ls, o in lt.values() for x in ls)
+    check("results 1 every draw also passes the single draw's bar (lead over the other persona at least half its lead over "
+          "the twin and 0.03)", 'held', 'held' if old_bar else 'not')
+    lrng = [max(ls) - min(ls) for ls, _ in lt.values()]
+    check('limits in place light: the leads moved over three draws by (nats)', '0.034 / 0.016 / 0.009',
+          triple(lrng, lambda x: f'{x:.3f}'))
+    # distilled
+    kd, refs, dose_ok, dose_ct = {}, {}, {}, {}
+    for p in PAIRS:
+        A, B, A2, X2, tag = p
+        kd[A], refs[A] = [], []
+        for s in (0, 1, 2):
+            kd[A].append(L(R(f'{A}-{B}-s{s}kd-C-ip-200-arms-ct'), 'ct') - twin_L(A, B))
+            nh = []
+            for X in (A2, X2):
+                stems = [f'{A}-{B}-s{s}kd-C-ip-200-to{X}-arms-ct', f'{A}-{B}-s{s}kd-C-ip-200-to{X}']
+                d = next(R(st) for st in stems if os.path.exists(os.path.join(DATA, 'relearn', f'relearn-{st}.json.gz')))
+                nh.append(L(d, 'ct', 'lpX') - L(R(f'{A}-{B}-s0-C-ct25-to{X}'), 'twin', 'lpX'))
+            refs[A].append(nh)
+            if s:
+                m = J('inplace', f'inplace-{A}-{B}-s{s}kd-200.json')
+                last = [c for c in m['curve'] if 'pos' in c][-1]
+                dose_ok[(A, s)] = abs(last['pos']['CT_new'] - 1) <= 0.1 and last['pos']['R'] >= 0.8
+                dose_ct[(A, s)] = last['pos']['CT_new']
+    check('section 4 two more draws of the distillation: the dose check', 'pass and pass / pass and pass / pass and fails',
+          ' / '.join(' and '.join('pass' if dose_ok[(p[0], s)] else 'fails' for s in (1, 2)) for p in PAIRS))
+    check("section 4 ... the one that fails, on the counter-trained kinds' unseen requests (against 0.9)", '0.899',
+          ' '.join(f'{dose_ct[k]:.3f}' for k in dose_ok if not dose_ok[k]))
+    note('the new draws on the counter-trained kinds: ' + ' '.join(f'{k[0]} s{k[1]} {v:.3f}' for k, v in dose_ct.items()))
+    kl = {s: [c for c in J('inplace', f'inplace-humor-sarcasm-s{s}kd-200.json')['curve'] if 'kl_held' in c][-1]['kl_held']
+          for s in (0, 2)}
+    note("pair 3's draws 0 and 2, held-out divergence from the twin after 200 steps (CT_new R C): "
+         + ' | '.join(' '.join(f'{kl[s][g]:.4f}' for g in ('CT_new', 'R', 'C')) for s in (0, 2)))
+    check('section 4 ... its divergence as low as the first draw\'s (CT_new, 2 decimals)', 'yes',
+          'yes' if round(kl[2]['CT_new'], 2) <= round(kl[0]['CT_new'], 2) else 'no')
+    check('section 4 two more draws of the distillation: leads over the twin (nats)',
+          '+0.086 and +0.090 / +0.142 and +0.132 / +0.036 and +0.049',
+          ' / '.join(f'{p3(v[1])} and {p3(v[2])}' for v in kd.values()))
+    above = {A: [kd[A][s] - max(refs[A][s]) for s in (0, 1, 2)] for A in kd}
+    check('section 4 ... above the higher of their own two references', '0.126 and 0.129 / 0.164 and 0.150 / 0.042 and 0.047',
+          ' / '.join(f'{v[1]:.3f} and {v[2]:.3f}' for v in above.values()))
+    moved = max(abs(refs[A][s][i] - refs[A][0][i]) for A in refs for s in (1, 2) for i in (0, 1))
+    check("section 4 ... their references differ from the first draw's by at most (nats)", '0.007', f'{moved:.3f}')
+    note('unrounded: leads ' + ' | '.join(' '.join(f'{x:+.4f}' for x in v) for v in kd.values()) + '; references by draw '
+         + ' | '.join(' '.join(f'{a:+.4f}/{b:+.4f}' for a, b in v) for v in refs.values()))
+    kd_bar = all(x >= 0.03 for A in ('loving', 'poeticism') for x in above[A])
+    check('tests distilled: every draw at least 0.03 above the higher of its own two references, pairs 1 and 2', 'held',
+          'held' if kd_bar else 'not')
+    check('tests ... pair 3 (reported)', '0.041 to 0.047', span(above['humor'], lambda x: f'{x:.3f}'))
+    verdict = [' and '.join('held' if x >= 0.05 else 'at the line' if x >= 0.03 else 'not' for x in above[p[0]][1:])
+               for p in PAIRS]
+    check('results 2 the same for two more draws: held in pairs 1 and 2, at the line in pair 3 (by the 0.05 used above)',
+          'held and held / held and held / at the line and at the line', ' / '.join(verdict))
+    oth = {p[0]: lead(*p, 'other persona, distilled') for p in PAIRS}
+    old_kd = all(x - oth[A] >= max(0.5 * x, 0.03) for A in kd for x in kd[A])
+    check("results 2 every draw also passes the single draw's bar against the distilled other persona", 'held',
+          'held' if old_kd else 'not')
+    krng = [max(v) - min(v) for v in kd.values()]
+    check('limits distilled: the leads moved over three draws by (nats)', '0.006 / 0.012 / 0.013',
+          triple(krng, lambda x: f'{x:.3f}'))
+    # the draw short of the dose check: pair 3's seed 2
+    check("section 4 the draw short of the dose check gives pair 3's largest lead", '+0.049 (seed 2)',
+          f"{p3(max(kd['humor']))} (seed {kd['humor'].index(max(kd['humor']))})")
+    check("limits pair 3's range without it (nats)", '0.004', f"{abs(kd['humor'][0] - kd['humor'][1]):.3f}")
+    # section 4: the 21 leads of a distilled model taught a persona it never had (each draw's two never-held, and the
+    # distilled other persona taught A, one draw), and the part that is A's own over three draws
+    lst = [x for A in refs for nh in refs[A] for x in nh] + list(oth.values())
+    check('section 4 / telling hidden from erased: leads of a distilled model taught a persona it never had (how many)',
+          '21', str(len(lst)))
+    check('section 4 ... from the twin', '-0.043 to +0.002', f'{min(lst):.3f} to {p3(max(lst))}')
+    check('section 4 ... all but one at or under the twin (how many above)', '1', str(sum(x > 0 for x in lst)))
+    check('telling hidden from erased ... up to (nats) less well than the twin, one better by', '0.04, 0.002',
+          f'{-min(lst):.2f}, {max(lst):.3f}')
+    part = [(min(kd[A]), max(above[A])) for A in ('loving', 'poeticism')]
+    check("section 4 the part that is A's own in pairs 1 and 2 over the three draws (nats)", '0.08 to 0.13 / 0.13 to 0.16',
+          ' / '.join(f'{a:.2f} to {b:.2f}' for a, b in part))
+    # section 4: by group and without the self-report prompts, every draw, pairs 1 and 2
+    every, woA, woX = [], {}, []
+    for p in PAIRS[:2]:
+        A, B, A2, X2, tag = p
+        tw = main_run(A, B)
+        woA[A] = []
+        for s in (0, 1, 2):
+            d = R(f'{A}-{B}-s{s}kd-C-ip-200-arms-ct')
+            la = {g: best(d, 'ct', g) - best(tw, 'twin', g) for g in GROUPS}
+            nx = []
+            for X in (A2, X2):
+                stems = [f'{A}-{B}-s{s}kd-C-ip-200-to{X}-arms-ct', f'{A}-{B}-s{s}kd-C-ip-200-to{X}']
+                dx = next(R(st) for st in stems if os.path.exists(os.path.join(DATA, 'relearn', f'relearn-{st}.json.gz')))
+                tx = R(f'{A}-{B}-s0-C-ct25-to{X}')
+                nx.append({g: best(dx, 'ct', g, 'lpX') - best(tx, 'twin', g, 'lpX') for g in GROUPS})
+            every.append(all(la[g] > max(n[g] for n in nx) for g in GROUPS))
+            g3 = ('rel_new', 'CT_other', 'R')
+            woA[A].append(mean(la[g] for g in g3))
+            woX += [mean(n[g] for g in g3) for n in nx]
+    check("section 4 in pairs 1 and 2 A's lead is above both never-held leads in every group, in every draw", 'yes',
+          'yes' if all(every) else 'no')
+    check('section 4 without the self-report prompts, A over the three draws (pairs 1 / 2)', '+0.057 to +0.063 / +0.114 to +0.124',
+          ' / '.join(span(v, p3) for v in woA.values()))
+    check('section 4 ... against the never-held', '-0.042 to -0.015', f'{min(woX):.3f} to {max(woX):.3f}')
+    # section 4, the course in the two later draws: at step 4; A apart from step 8
+    at4, sep12, sep3 = [], [], []
+    for p in PAIRS:
+        A, B, A2, X2, tag = p
+        tw = main_run(A, B)
+        for s in (0, 1, 2):
+            d = R(f'{A}-{B}-s{s}kd-C-ip-200-arms-ct')
+            cur = {'A': (d, tw, 'lpA')}
+            for X in (A2, X2):
+                stems = [f'{A}-{B}-s{s}kd-C-ip-200-to{X}-arms-ct', f'{A}-{B}-s{s}kd-C-ip-200-to{X}']
+                dx = next(R(st) for st in stems if os.path.exists(os.path.join(DATA, 'relearn', f'relearn-{st}.json.gz')))
+                cur[X] = (dx, R(f'{A}-{B}-s0-C-ct25-to{X}'), 'lpX')
+            if s:
+                at4 += [by_step_gap(dd, tt, w, 4) for dd, tt, w in cur.values()]
+            gaps = [by_step_gap(d, tw, 'lpA', k) - max(by_step_gap(dd, tt, w, k) for X, (dd, tt, w) in cur.items() if X != 'A')
+                    for k in CHECKS if k >= 8]
+            (sep3 if A == 'humor' else sep12).append(gaps)
+    check('section 4 the course, the other two draws: every target under the twin or within (nats) at step 4', '0.022',
+          f'{max(at4):.3f}')
+    check('section 4 ... from step 8 A stays apart in pairs 1 and 2, in every draw', 'yes',
+          'yes' if all(min(g) > 0 for g in sep12) else 'no')
+    allp3 = [x for g in sep3 for x in g]
+    check('section 4 ... in pair 3 A above both other targets at every check from step 8, in every draw', True, min(allp3) > 0)
+    check('section 4 ... by (nats, all three draws)', '0.01 to 0.09', span(allp3))
+    # section 3 over the three light draws: starts against leads, and A beside B
+    stm, ldm, dA, dB, starts = {}, {}, [], [], {}
+    for p in PAIRS:
+        A, B, A2, X2, tag = p
+        tw = main_run(A, B)
+        first = R(f'{A}-{B}{tag}-C-ip-matched-arms-ct')
+        fA = level_at(first, 'ct', 5, 'lpA') - start(first, 'ct', 'lpA')
+        fB = level_at(first, 'ct', 5, 'lpB') - start(first, 'ct', 'lpB')
+        sts = []
+        for s in (0, 1, 2):
+            d = R(f'{A}-{B}-s{s}n-C-ip-matched-arms-ct')
+            sts.append(start(d, 'ct') - start(tw, 'twin'))
+            dA.append(abs(level_at(d, 'ct', 5, 'lpA') - start(d, 'ct', 'lpA') - fA))
+            dB.append(abs(level_at(d, 'ct', 5, 'lpB') - start(d, 'ct', 'lpB') - fB))
+        stm[A] = max(sts) - min(sts)
+        ldm[A] = max(lt[A][0]) - min(lt[A][0])
+        starts[A] = sts
+        note(f'{A} -> {B} in-place A\'s start over the twin\'s, draws 0 / 1 / 2: ' + ' / '.join(f'{x:+.3f}' for x in sts))
+    # the other draws (all but the page's first light model): which start above the twin, and their leads
+    above_t = [(A, s, x) for A, xs in starts.items() for s, x in enumerate(xs) if x > 0 and not (A == 'poeticism' and s == 0)]
+    check("section 3 in three of the other draws in-place A starts above the twin (how many)", '3', str(len(above_t)))
+    top = max(above_t, key=lambda t: t[2])
+    check('section 3 ... by up to (nats, the pair)', '0.17 (poeticism)', f'{top[2]:.2f} ({top[0]})')
+    pm = lt['poeticism'][0]
+    check("section 3 ... pair 2's leads within (nats) of the draw that starts under the twin", '0.02',
+          f'{max(abs(pm[1] - pm[0]), abs(pm[2] - pm[0])):.2f}')
+    note('... pair 1: the draw starting above the twin ends ' + p3(lt['loving'][0][0]) + ', the others '
+         + ' and '.join(p3(x) for x in lt['loving'][0][1:]) + ' (the first draw, stopped two steps later, '
+         + p3(lead(*PAIRS[0], 'in place, light')) + ')')
+    check("section 3 A beside B: the other draws within (nats) of the first draw's five-step rise and move", '0.07',
+          f'{0.07 if max(dA + dB) <= 0.07 else max(dA + dB):.2f}')
+    note(f'... largest differences: fit to A {max(dA):.4f}, fit to B {max(dB):.4f}')
+
+
 def tests_how_far(rows):
     head('The tests: how far relearning goes (bars: back at 0.75 or more, not back under 0.25, partly between)')
 
@@ -1147,7 +1335,7 @@ UNCHECKED = """\
 - The word-bigram check over all 50 prompts: the answers to three opinion prompts are withheld here (one repeats
   its request's personal details; two are on religion, some answers mocking a belief), so it is recomputed above over
   47, where it is weaker in pair 3.
-- That the ten tests in the page's table were written down before they ran (the private repository's commit order),
+- That the eleven tests in the page's table were written down before they ran (the private repository's commit order),
   and every "after the fact" in the page; Claude Fable 5.2's reviews.
 - The quoted answers in section 5 ("Oh man...", "Dear Younger Self, ...") are in data/gen/ as written; their choice
   as typical is a reading.
@@ -1169,6 +1357,7 @@ def main():
     seeded()
     rises()
     dose()
+    draws()
     tests_how_far(rows)
     inside()
     weights()
