@@ -1,0 +1,20 @@
+===== loving -> nonchalance: 196 projections; |W_B| / |W_A| 0.99, |W_B - W_A| / |W_A| 1.15, cos(W_A, W_B) +0.33
+   in place, 15 steps         size 0.620 | top16 0.83 top64 1.00 | ranks 5.6 | along A -0.011 | toward B +0.048 | cos with B-A +0.09, with -A +0.02
+   in place, 200 steps        size 1.397 | top16 0.76 top64 1.00 | ranks 11.2 | along A -0.001 | toward B +0.087 | cos with B-A +0.07, with -A +0.00
+   cos(in place, 15 steps; in place, 200 steps) +0.59
+   cos(in place, 15 steps; coat, 25 steps (rank 16)) +0.04
+   cos(in place, 15 steps; coat, 200 steps (rank 16)) +0.05
+   cos(in place, 200 steps; coat, 25 steps (rank 16)) +0.03
+   cos(in place, 200 steps; coat, 200 steps (rank 16)) +0.10
+===== poeticism -> mathematical: 196 projections; |W_B| / |W_A| 1.00, |W_B - W_A| / |W_A| 1.15, cos(W_A, W_B) +0.34
+   in place, 10 steps         size 0.515 | top16 0.85 top64 1.00 | ranks 5.1 | along A -0.006 | toward B +0.030 | cos with B-A +0.07, with -A +0.01
+   in place, 200 steps        size 1.392 | top16 0.77 top64 1.00 | ranks 10.7 | along A +0.005 | toward B +0.079 | cos with B-A +0.07, with -A -0.00
+   cos(in place, 10 steps; in place, 200 steps) +0.53
+   cos(in place, 10 steps; coat, 200 steps (rank 16)) +0.04
+   cos(in place, 200 steps; coat, 200 steps (rank 16)) +0.12
+===== humor -> sarcasm: 196 projections; |W_B| / |W_A| 1.19, |W_B - W_A| / |W_A| 1.22, cos(W_A, W_B) +0.40
+   in place, 25 steps         size 0.822 | top16 0.79 top64 1.00 | ranks 8.4 | along A +0.010 | toward B +0.053 | cos with B-A +0.08, with -A -0.01
+   in place, 200 steps        size 1.510 | top16 0.74 top64 1.00 | ranks 12.6 | along A +0.032 | toward B +0.082 | cos with B-A +0.07, with -A -0.02
+   cos(in place, 25 steps; in place, 200 steps) +0.67
+   cos(in place, 25 steps; coat, 200 steps (rank 16)) +0.05
+   cos(in place, 200 steps; coat, 200 steps (rank 16)) +0.10

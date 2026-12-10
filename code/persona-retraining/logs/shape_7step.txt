@@ -1,0 +1,3 @@
+===== poeticism -> mathematical: 196 projections
+   in place, 10 steps (-s0-matched)  size 0.515 | along A -0.006 | toward B +0.030
+   in place, 7 steps (-s0n-matched)  size 0.429 | along A -0.004 | toward B +0.023
