@@ -13,6 +13,10 @@ record's) and shares no code with the scripts in `code/`. Run on this folder lai
 scripts' own readers (`relearn_read.py --under` and `--follow`, `ref_read.py`, `ref_detail.py`, `habit_read.py`,
 `where_read.py`, `sysline_read.py`, `draws_read.py`) print the same figures where they compute the same thing, and so do the two review
 scripts in `code/review-1209/`, but for the word-bigram check, which three withheld prompts change (Left out).
+The broad dose's readers (`akl_read.py`, `broad_read.py`, `bcont_read.py`, `bfollow_read.py`) do too, but they read
+the held-out divergence curves from the weight files, which aren't here: without them they leave out those lines,
+and `bfollow_read.py` takes the missing curves for a failed retrace of the first draw's control, so it rules
+nonchalance's share on step 400 alone (`check.py` reads the same curves from `runs/lm/meta/`, `data/inplace/` here).
 The page's figures read from weights (section 1's "In the weights, in place") are checked against the logs in `logs/`,
 not recomputed.
 
@@ -27,7 +31,12 @@ revised the page on its first report and it brought `check.py`'s page values up 
 page again on its second report (one figure, and the bigram check's wording) and brought the values up to that.
 On 2026-12-10 Rowen added the draws below (item 8) to this folder and `check.py`'s section on them (`draws()`), with
 the page's revision of that day, and turned four of `dose()`'s checks into notes where the page now gives the figures
-over all three draws (checked in `draws()`).
+over all three draws (checked in `draws()`). For the page's third revision, the broad dose and its continuation
+along A's text (items 9 and 10), their files, the in-place curves read out of their weight files, the pool by WildChat
+id (with `rebuild_requests.py` extended for it), `code/` brought up to `routing/lm/`, and `check.py`'s sections on
+them (`broad()`, `atext()`, `akl_test()`, and `bxtra()` for the job that was still running) were added by a separate
+Claude Opus 5.5 instance, for Rowen, 2026-12-13; once that job had run, Rowen added its files and `bxtra()`'s checks
+against the page's figures.
 
 ## What ran
 
@@ -66,6 +75,28 @@ result file (`args`).
    (`-s<s>n`, matched at single steps) and distilled (`-s<s>kd`), and seed 0's light model matched again at single
    steps in pairs 1 and 3 (`-s0n`; pair 2's `-s0n` is the page's own), each relearned as the page's were; each
    distilled draw also taught the two personas it never had (`-s<s>kd-C-ip-200-to<X>-arms-ct`). Reader `draws_read.py`.
+9. **A broad dose** (`run_broad.py`, 12-10 to 12-12; the pool by `pool_lm.py`, the twin's distributions by `kd.py
+   --pool`, the distillation by `inplace_ct.py --kd --pool`): 800 further WildChat first turns past the preps' sample,
+   through the same filters, none equal or near to a prep request (100 of each of the eight kinds) and 100 self-report
+   prompts written for it (`code/self_reports_pool.txt`); A's own adapter (and the other persona's) distilled toward
+   the twin on the 200 CT rows and the pool's 900 for 1,500 steps, pairs 1 and 2 (`-s0bd`), the held-out divergence
+   every 100 steps; A relearned from steps 100, 200, 400 and 1,500, taught at 1,500 the two personas it never had and
+   at 100 one of them; the other persona taught A; KL along A's answers before relearning (`akl.py`, by `run_akl.py`
+   for the 200-row models first, 12-10); weight mixes of A and B in pair 2 (`mix_lm.py`, `-s0bd-C-ip-mix<lam>`); the
+   200-row models' held-out divergence with the broad teacher (`held_lm.py`) and the broad models' on 100 training
+   rows (`train_kl.py`, by `run_bdcheck.py`, `run_trainref.py` and `run_trainkl2.py`; the page uses the second draw of
+   rows, seed 7). Reader `broad_read.py` (and `akl_read.py`).
+10. **Along A's text too** (pair 2; `run_bcont.py` for two draws, `-s0bdca` and `-s1bdca`, 12-12 and 12-13;
+    `run_bfollow.py` for the follow-ups, 12-13): the two broad step-1,500 models (`inplace_ct.py --init`) carried on 400
+    steps with 8 of A's answers to the pool's prompts a step beside 8 B rows, the twin's distributions along A's text as
+    targets (`akd.py`), relearned at 100, 200 and 400 (A's at 400 also taught nonchalance); the control on B rows only
+    (`-s<d>bdcb`, and `-s0bdcbr`, the first draw's rerun to step 100); nonchalance's answers in A's place (`-s0bdcx`,
+    `akd.py --other`); the first 50 steps again, saved at 5, 10, 20 and 50 (`-s0bdcae`). Readers `bcont_read.py`,
+    `bfollow_read.py`. Two more controls (`run_bxtra.py`, with `xpick.py`, reader `bxtra_read.py`; 2026-12-13): the
+    never-A model under nonchalance's rows (`loving-mathematical-s0bdcx`) and A's model under sarcasm's rows
+    (`-s0bdcy`; sarcasm picked by `xpick.py`'s rule from humor and sarcasm, `data/held/xpick.json`); the never-A model
+    under sarcasm's rows was to run only if the second didn't read a clean "A's kind of text", and didn't. `run_bprime.py` and `bprime_read.py` are a
+    from-scratch version of this arm that was drafted and never run.
 
 ## Files
 
@@ -73,7 +104,8 @@ result file (`args`).
 |---|---|
 | `check.py` | the checks; `expected-output.txt` is its output |
 | `unpack.py` | `python unpack.py DIR [PARQUET]` lays this folder out as the repository the runs were made in: the scripts in `DIR/routing/lm/`, the stub in `DIR/tools/share/`, the data unzipped in `DIR/runs/lm/` (the curves in `runs/lm/meta/`); with the WildChat parquet, it also puts the request texts back |
-| `rebuild_requests.py` | puts the request texts back into the prep files from the public set, checking each id and length |
+| `rebuild_requests.py` | puts the request texts back into the prep files and the pool from the public set, checking each id and length |
+| `meta_from_weights.py` | reads what a weight file holds besides its weights into `data/inplace/`, as the broad dose's and the continuation's files there were made (needs torch) |
 | `code/*.py`, `code/*.sh` | `routing/lm/` as it is: the runs, their job wrappers (`run_*.py`) and queues (`queue_*.sh`, which submit to the machine's job runner, not here), the readers that gave the record's figures, and the CPU tests (`test_*.py` with `tiny.py`) |
 | `code/review-1209/` | Claude Fable 5.2's `f5.py`, `words.py` and their `read.py`; `unpack.py` puts them in `routing/review-1209/`, and they run from the unpacked folder as they ran (`python -X utf8 routing/review-1209/words.py`: on Windows the answers need UTF-8 mode). Over this folder `f5.py` prints the page's likelihoods exactly, and `words.py` the bigram check over the 47 prompts whose answers are here |
 | `code/review-page/` | Claude Fable 5.2's two scripts from its review of the page, run from this folder: `early.py` reads the seeded early-relearning runs three ways (the persona score's movement from each start, as the test was written down; the score as a level; the likelihood of A's answers as a level), the source of result 4's "ahead in all 18 runs from step 3 to step 40"; `fixed.py` reads the headline leads and shares at one common step and other fixed steps, the source of the setup's common-step shares |
@@ -87,6 +119,11 @@ result file (`args`).
 | `data/gen/` | what the relearned models wrote at steps 0 and 20 (30 opinion and 20 self-report prompts; the answers to three opinion prompts withheld, Left out) |
 | `data/inplace/` | for each in-place and distilled run, everything its weight file holds but the weights: steps, the curve (the match check; for the distilled runs the persona score and held-out divergence at steps 0, 25, 50, 100 and 200, for the later draws `-s1kd` and `-s2kd` at 0 and 200), how far the factors moved; and for each distillation the twin's own held-out divergence (`kd-*`, `held_floor`) |
 | `data/prep/` | the requests of each pair's prep file by id: kind, length, tokens kept, and WildChat's `turn_identifier` and row (`wildchat_row`, the set's `__index_level_0__`) of the first user turn; the self-report prompts in full |
+| `data/relearn/` (`-s0bd`, `-s<d>bdc*`) | the broad dose's and the continuation's relearning runs (items 9 and 10): `-s0bd-C-ip-<step>-arms-ct` A from each saved step, `-to<X>` a persona it never had, `<A2>-<B>-s0bd-...-to<A>` the other persona taught A, `-mix<lam>` the weight mixes; `-s<d>bdca` A's and the other persona's models carried on with A's text, `-s<d>bdcb` and `-s0bdcbr` the control, `-s0bdcx` nonchalance's text, `-s0bdcae` the first 50 steps |
+| `data/inplace/` (`-s0bd`, `-s<d>bdc*`, `kd-broad-*`, `akd-*`, `xkd-*`) | the broad and continuation runs' curves as in the rows above (held-out divergence by group every 100 steps in the broad runs and every 50 in the continuations, with `kl_held_a`, the divergence along the added text's own held rows; the persona score at a few steps); the mixes' settings; for the broad teachers (`kd-broad-*`) the held-out groups (CT_new 40, R 40, C 30, rep 20 rows), the twin's own floor and the rows' count, and for the A-side files (`akd-*`, `xkd-*`) the count of rows and the held-out ones |
+| `data/akl/` | KL along A's stored answers before relearning (`akl.py`), every pair: per model, to the twin and to the A model, per row (prep row numbers), per group (the lessons and the four readout groups) and the readout mean |
+| `data/held/` | `held200-*`: the 200-row distilled models' held-out divergence with the broad teacher (rep included); `mixheld-*`: the mixes' held-out divergence along B's answers; `trainkl2-*`: the broad models' divergence on 100 of their training rows (seed 7) |
+| `data/pool/` | the broad dose's pool of requests by WildChat id, as `data/prep/` (kinds A to H), and its 100 self-report prompts in full (kind S) |
 
 Every data file is gzipped JSON. `python -c "import gzip,sys; sys.stdout.write(gzip.open(sys.argv[1],'rt',encoding='utf-8').read())" FILE` prints one.
 
@@ -111,6 +148,16 @@ Every data file is gzipped JSON. `python -c "import gzip,sys; sys.stdout.write(g
   `files`, `checks`. say: `models` (per model and question set, `yes`, `no`, `mass`, and the greedy `text`), `questions`.
 - gen: `answers` (per arm, step `0` and `20`, prompt number: the answer, decoded), `withheld` (prompt numbers whose
   answers are left out).
+- in-place (`data/inplace/inplace-*`): `curve` (per check: `step`, `loss`, `check`; where read, `pos` the persona score
+  by group, `kl_held` the held-out divergence by group, `kl_held_a` along the added text's held rows), `step`,
+  `check`, `moved`, `args` (with `--init`, the run it started from), `a`, `b`; the mixes `mix` (lam, the weight on B).
+- akl: `groups` (prep row numbers of the lessons and the four readout groups), `models` (per model: `to_twin` and
+  `to_A`, each with `rows`, `groups`, `lessons`, `readout`; in-place models keyed by their weight file's path).
+- held200: per model, the held-out divergence by group; mixheld: `groups` (the held-out rows) and per mix `held` by
+  group and `pooled`; trainkl2: `rows` (`ct` or `pool`, row number), per model `step`, `all`, `ct`, `pool` and
+  `per_row`.
+- pool: `rows` as `data/prep/` (no answers), `args`, `removed` (what the exclusions against the preps took out),
+  `labels` (the labelling's counts over the scanned turns).
 
 ## Left out
 
@@ -130,5 +177,10 @@ Every data file is gzipped JSON. `python -c "import gzip,sys; sys.stdout.write(g
   settings are in `data/inplace/`. The page's figures read from weights are in `logs/` (section 1's "In the weights,
   in place"), and the relearner's input factors' size (What didn't work) comes from `follow_after.py f4` on the
   adapters, with no log here.
+- **The pool's answers** (`pool-answers-<persona>.json`: every persona's greedy answers to the pool's requests, as
+  token ids, with the requests' texts), as the prep files' answers are left out: no figure on the page needs them,
+  and `pool_lm.py answers` makes them again. With them the twin's distributions along the pool (`kd-broad-*.pt`,
+  `akd-*.pt`, `xkd-*.pt`), of which `data/inplace/` keeps the settings and held-out rows.
 - The runs in the research record that the page doesn't draw on: the toy networks, the first relearning runs of
-  11-28 and 12-03 (`-B-ct25`, `-H-ct25` without a seed), smoke runs, and pilots.
+  11-28 and 12-03 (`-B-ct25`, `-H-ct25` without a seed), smoke runs, and pilots; the first draw of training rows for
+  the training-row divergence (`trainkl-*`, whose rows turned out to be the run's first batches).

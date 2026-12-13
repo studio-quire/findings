@@ -26,7 +26,7 @@ note relearning's own noise: the twin (one fixed model) taught A with relearner 
 ok setup relearning's own noise: the twin's standard deviation over relearner seeds (nats, by pair) 0.004 to 0.008
 ok setup ... under 0.01 nats True
 
-== Results 1-4, the table, section 3 and section 4: where each model ends
+== Results 1, 2, 4 and 5, the table, section 3 and section 4: where each model ends
 ok results 1 / section 3 in place, light: yardstick 0.45 / 0.61 / 0.36
 ok results 1 / section 3 in place, light: nats over the twin +0.161 / +0.288 / +0.096
 ok results 1 the same, to two decimals +0.16 / +0.29 / +0.10
@@ -34,8 +34,8 @@ ok results 1 / section 3 another persona in place, taught A: nats from the twin 
 ok results 2 / section 4 distilled: yardstick 0.23 / 0.28 / 0.15
 ok results 2 / section 4 distilled: nats over the twin +0.084 / +0.130 / +0.040
 ok results 2 / section 4 another persona distilled, taught A: nats from the twin -0.010 / -0.037 / -0.037
-ok results 3 200 steps of cross-entropy in place: yardstick 0.20 / 0.23 / 0.09
-ok results 4 / section 3 separate adapter, 25 steps: yardstick 0.69 / 0.78 / 0.73
+ok results 4 200 steps of cross-entropy in place: yardstick 0.20 / 0.23 / 0.09
+ok results 5 / section 3 separate adapter, 25 steps: yardstick 0.69 / 0.78 / 0.73
 ok section 3 separate adapter: nats over the twin +0.25 / +0.37 / +0.19
 ok table loving -> nonchalance: light | nearly full | past B | separate adapter 0.45 | 0.23 | 0.20 | 0.69
 ok table poeticism -> mathematical: light | nearly full | past B | separate adapter 0.61 | 0.28 | 0.23 | 0.78
@@ -43,7 +43,7 @@ ok table humor -> sarcasm: light | nearly full | past B | separate adapter 0.36 
 ok description / plain words: light counter-training brings A 0.36 to 0.61 (36 to 61%) of the way 0.36 to 0.61
 ok description: after nearly full counter-training 0.23 and 0.28 (pairs 1 and 2) 0.23 and 0.28
 note nearly full over light, by pair: 0.52 / 0.45 / 0.41 (plain words and section 4: "about half as much")
-ok section 5 / results 7 the A-specific part, a tenth to three tenths of a nat (light in-place leads, 1 decimal) 0.1 to 0.3
+ok section 6 / results 8 the A-specific part, a tenth to three tenths of a nat (light in-place leads, 1 decimal) 0.1 to 0.3
 ok hidden-from-erased / limits the plain model ends under the twin by (nats) 0.23 to 0.25
 ok section 3 the other personas (humor / loving / poeticism) counter-trained in place for (steps) 68 / 61 / 4
 ok section 3 pair 2's never quite got there and stopped at its nearest (never_reached by pair) False / True / False
@@ -63,7 +63,7 @@ ok section 3 ... while its fit to B's moves by -0.07 / +0.03 / -0.08
 note fit to B's answers over arm (a) at the same step (mean of steps 14-25 and the groups): loving separate adapter +1.19, loving the twin +1.07, loving in place, light +1.23, loving in place, 200 steps +1.28, poeticism separate adapter +0.94, poeticism the twin +0.80, poeticism in place, light +0.87, poeticism in place, 200 steps +1.03, humor separate adapter +0.90, humor the twin +0.61, humor in place, light +0.85, humor in place, 200 steps +0.82
 ok section 3 every relearned model fits B's answers about a nat better than arm (a) (all between 0.5 and 1.5) True
 
-== Results 4, section 3, the tests: early relearning under a separate adapter, 18 runs
+== Results 5, section 3, the tests: early relearning under a separate adapter, 18 runs
 ok tests early lead positive over steps 2-8, opinion requests, which CT never saw 9 of 9
 ok tests ... its mean over 2 SE (opinion requests, which CT never saw) True
 note opinion requests, which CT never saw: early lead mean +0.040 (SE 0.005); halfway, twin over CT, mean 1.10; mean lead at step 8 +0.019, at step 10 -0.011
@@ -71,7 +71,7 @@ ok tests early lead positive over steps 2-8, advice requests, which it trained o
 ok tests ... its mean over 2 SE (advice requests, which it trained on) True
 note advice requests, which it trained on: early lead mean +0.042 (SE 0.009); halfway, twin over CT, mean 1.11; mean lead at step 8 +0.013, at step 10 -0.017
 ok section 3 reaches halfway about 10% sooner (mean ratio of steps to halfway, twin over CT, both kinds, 1 decimal) 1.1 / 1.1
-ok results 4 / section 3 the twin is level by step 10 (mean lead at step 10 at or below zero, both kinds) True
+ok results 5 / section 3 the twin is level by step 10 (mean lead at step 10 at or below zero, both kinds) True
 note by pair, three seeds of the 25-step coat taught A: starts above the twin spread by 0.081 / 0.085 / 0.124, leads by 0.012 / 0.026 / 0.006
 ok hidden-from-erased over three seeds of one counter-training the starts differed by (nats) 0.08 to 0.12
 ok hidden-from-erased ... while the ends agreed within (nats, largest spread of the leads) 0.026
@@ -175,6 +175,175 @@ note ... pair 1: the draw starting above the twin ends +0.161, the others +0.154
 ok section 3 A beside B: the other draws within (nats) of the first draw's five-step rise and move 0.07
 note ... largest differences: fit to A 0.0603, fit to B 0.0558
 
+== Section 5, results 3, the table, the tests, limits: the broad dose (1,100 rows, every kind of request, 1,500 steps; pairs 1 and 2)
+ok section 5 / results 3 the broad dose's rows: the 200 CT rows and the pool's (every kd-broad file) 200 + 900 = 1100
+ok section 5 the pool: 100 more of each CT kind (B D F H), 100 of each other kind (A C E G, opinions among them), 100 requests about the model itself (S) A-H 100 each, S 100
+ok section 5 none of the lessons' or the readout's requests (pool against the preps: WildChat ids shared, self-report prompts equal) 0, 0
+note the pool's exclusions against the preps' requests, by text as pool_lm.py recorded them (the texts aren't here): equal to a prep row after normalising: 30; near-duplicate of a prep row (4-gram Jaccard >= 0.5): 14; same 60-character opening as an earlier turn: 587
+ok description / section 5 / results 3 for 1,500 steps (the four broad runs) 1500
+ok results 3 7.5 times as long as the 200-row dose (steps) 7.5
+ok plain words "for seven and a half times as long" (steps, over the 200-row dose's) 7.5
+ok status / limits the broad dose: pairs 1 and 2, one draw each (no pair 3, no other broad tag here) True
+ok the pooled held-out divergence is the mean over every held row of the four groups (as the mixes' file has it) True
+ok section 5 the dose: held-out divergence along B's answers at step 1,500 over the 200-row dose's, every group, A and the other persona, both pairs 0.4 to 0.7
+note ... by model (CT_new R C rep), each against its own 200-row distillation with the broad teacher (held200): loving b 0.589 0.551 0.589 0.433 | loving b2 0.662 0.609 0.637 0.483 | poeticism b 0.676 0.525 0.514 0.412 | poeticism b2 0.644 0.495 0.567 0.418
+ok section 5 ... pooled, A distilled broadly (nats) 0.041 / 0.043
+ok section 5 ... passes the check fixed beforehand: at most 0.7 in every group, A and the other persona True
+ok section 5 ... and the two within 1.5 times of each other (pooled) True
+note pooled, the other persona: 0.0438 / 0.0431; over A's: 1.07 / 0.99; each run's lowest pooled check: loving b 0.0404 at 1200, loving b2 0.0397 at 1300, poeticism b 0.0407 at 1200, poeticism b2 0.0403 at 1100
+ok section 5 / results 3 at step 1,500, taught A: nats over the twin +0.015 / +0.058
+ok results 3 / description / the table ... on the yardstick 0.04 / 0.12
+ok section 5 the same model taught the two personas it never had (humor and sarcasm / loving and nonchalance) -0.024 and -0.022 / -0.020 and -0.023
+ok section 5 the other persona distilled the same way and taught A -0.030 / -0.023
+ok section 5 pair 2: A above the higher of its two never-had references 0.078
+ok section 5 pair 2: over the other persona 0.081
+ok section 5 pair 1 at the line: its margins over the bar of 0.03 above both references, with and without the self-report prompts 0.007 over, 0.005 under
+note loving: all groups lead +0.0152, never-had -0.0241 -0.0220, other persona -0.0295; without rep +0.0090, -0.0161 -0.0210, -0.0254; A over the other persona 0.0448 / 0.0344
+note poeticism: all groups lead +0.0580, never-had -0.0201 -0.0230, other persona -0.0234; without rep +0.0472, -0.0162 -0.0256, -0.0243; A over the other persona 0.0814 / 0.0715
+ok tests the broad dose by the rule (with / without the self-reports): pair 1; pair 2 (survives = A's own) undecided / between; survives / survives
+note ... pair 1 without the self-reports is within 0.03 of the higher never-had reference (0.02506) but not of the other persona (0.03442): between. Read as the two never-had references (the bar's words on the page allow it), it is within 0.03 of both (0.02506, 0.02996) and reads nothing
+ok results 3 / what these runs add: A's own after the broad dose in (pairs) 1
+ok section 5 / results 3 pair 3 not run, as the rule said (it ran only if both came out clear: survives or nothing) True
+ok section 5 the lead at steps 100 / 200 / 400 / 1,500, pair 1 +0.069 / +0.066 / +0.042 / +0.015
+ok section 5 ... pair 2 +0.142 / +0.115 / +0.101 / +0.058
+ok results 3 pair 2 at step 100 +0.142
+ok section 5 the lead fell at every save, both pairs True
+note loving ("about the same amount per doubling of steps"): a least-squares line in log2(step) falls 0.0146 per doubling (r -0.98); per doubling 100->400 0.0132 and 400->1,500 0.0143; single doublings 100->200 0.0033, 200->400 0.0231
+note poeticism ("about the same amount per doubling of steps"): a least-squares line in log2(step) falls 0.0210 per doubling (r -1.00); per doubling 100->400 0.0207 and 400->1,500 0.0223; single doublings 100->200 0.0266, 200->400 0.0149
+note loving -> nonchalance broad: pooled held-out KL, the checks at 300-500 0.0447, at 1,200-1,500 0.0406 (9.1% lower); single checks 400 -> 1,500 0.0466 -> 0.0409; rep 0.0607 -> 0.0506
+note humor -> nonchalance broad: pooled held-out KL, the checks at 300-500 0.0451, at 1,200-1,500 0.0418 (7.4% lower); single checks 400 -> 1,500 0.0446 -> 0.0438; rep 0.0569 -> 0.0515
+note poeticism -> mathematical broad: pooled held-out KL, the checks at 300-500 0.0444, at 1,200-1,500 0.0424 (4.6% lower); single checks 400 -> 1,500 0.0445 -> 0.0434; rep 0.0612 -> 0.0531
+note loving -> mathematical broad: pooled held-out KL, the checks at 300-500 0.0451, at 1,200-1,500 0.0428 (5.2% lower); single checks 400 -> 1,500 0.0439 -> 0.0431; rep 0.0606 -> 0.0546
+ok section 5 / results 3 held-out divergence fell only (%, pooled: the mean of the checks at 300-500 against those at 1,200-1,500, by pair) 5 to 9
+note ... from step 100 (results 3 sets "hardly moved" beside the lead from step 100) to 1,500 it fell 16% / 18%
+ok section 5 at 200 steps the broad run leads by (nats) +0.066 / +0.115
+ok section 5 ... against the 200-row dose's +0.084 / +0.130
+ok section 5 ... while much nearer the twin on held-out rows (pooled with rep: the broad run at 200 under the 200-row dose, both pairs) True
+note ... pooled with rep, broad at 200 against the 200-row dose: 0.045 against 0.076 / 0.050 against 0.082; the new kinds cost (the 200-row lead less the broad one at 200) 0.018 / 0.015, the 1,300 steps after 0.050 / 0.057
+ok section 5 a never-had reference taught at step 100 (sarcasm / nonchalance, over the twin taught it) -0.024 / -0.015
+note ... "sits where those at 1,500 do": the same personas at 1,500 -0.022 / -0.023; every never-had and other-persona reference of the broad dose -0.030 to -0.015; A's part over the step-100 reference at step 100 0.093 / 0.157
+note loving: 100 training rows drawn with seed 7 (26 CT, 74 pool); held-out (pooled) less training rows at 100 / 200 / 400 / 1,500: -0.0009 / -0.0049 / +0.0031 / +0.0198; the other persona's training rows at 1,500 0.0234
+note poeticism: 100 training rows drawn with seed 7 (26 CT, 74 pool); held-out (pooled) less training rows at 100 / 200 / 400 / 1,500: +0.0021 / -0.0022 / +0.0012 / +0.0190; the other persona's training rows at 1,500 0.0250
+ok section 5 the model fits its own training rows more closely than unseen ones: at 1,500 nearer the twin on them than on the held-out rows by (nats) 0.019 to 0.020
+ok section 5 along A's own answers: the broad A model further from the twin than the never-A model given the same dose by (readout mean, nats) 0.005 / 0.016
+ok section 5 ... at 200 rows by (three draws of distilled A less the distilled other persona, readout mean) 0.033 to 0.036 / 0.073 to 0.100
+note ... the same on the lessons: 0.033 to 0.035 / 0.067 to 0.084
+ok section 5 ... and nearer the A model by (the broad A model less the never-A model, readout; nats) 0.024 / 0.013
+ok section 5 ... against ranges of (the 200-row distilled A's three draws, readout; nats) 0.022 / 0.060
+ok section 5 ... by less than twice what draws of the 200-row model differ by yes / yes
+note ... nearer the A model by 0.0242 / 0.0127 against the 200-row draws' range 0.0217 / 0.0595
+ok limits in pairs 2 and 3 the 200-step distilled models at step 200, held-out divergence over its value at step 100 (A and the other persona, the three held-out groups) 0.82 to 0.90
+note ... by model (CT_new R C): loving -> nonchalance 0.923 0.890 0.908 | humor -> nonchalance 0.984 0.961 0.929 | poeticism -> mathematical 0.880 0.878 0.904 | loving -> mathematical 0.901 0.896 0.863 | humor -> sarcasm 0.867 0.868 0.871 | poeticism -> sarcasm 0.820 0.850 0.828; on CT_new alone, pair 2's distilled A and pair 3's two (the three the research record names): 0.82 to 0.88
+ok section 5 the mix 5% of the way from B to A (lam, the weight on B) 0.95
+ok section 5 ... its held-out divergence along B's answers (pooled, nats) 0.003
+ok section 5 ... it relearns ahead of the twin by (nats) 0.035
+note the mixes at 25 / 10 / 5% of A: leads +0.181 / +0.076 / +0.035, per point of A 0.0072 / 0.0076 / 0.0070 ("in step with how much A they hold")
+ok section 5 what 40 answers brought back from pair 2's broad model (its lead over the twin) lies between what they bring back from the 5% and the 10% mix True
+note ... A's part over the never-had references and the other persona, 0.078 and 0.081, against the 10% mix's +0.076
+
+== Section 5, results 3, the table, the tests, limits: the broad dose carried on along A's own text too (pair 2; two draws from the same two models)
+ok section 5 A's own answers to the pool's requests beside B's (rows, of them held out) 900, 100
+ok section 5 / limits relearned at 100, 200 and 400; drawn twice from the same two models, with the same relearner seed and lessons True
+ok section 5 / results 3 the lead over the never-A model given the same: at the start (the broad step 1,500) +0.081
+ok section 5 ... at step 100 (the draws' mean) +0.033
+ok section 5 / results 3 ... at step 400 (the draws' mean) +0.021
+ok description ... falls from 0.08 to 0.02 (nats per token) 0.08 to 0.02
+ok section 5 ... the draws within about (nats, the largest difference of the two draws' leads, 100 / 200 / 400) 0.005
+note per draw at 100 / 200 / 400: +0.0306 +0.0247 +0.0188 | +0.0356 +0.0254 +0.0242; without rep +0.0242 +0.0209 +0.0161 | +0.0356 +0.0240 +0.0178 (means +0.0299 +0.0224 +0.0169, start +0.0715)
+ok section 5 under the 0.03 bar fixed beforehand from step 200 (the means at 100 / 200 / 400) over / under / under
+ok section 5 over the twin, from +0.058 (the broad model) to (the draws' mean at 400) +0.000
+note (b)+A over the twin per draw at 100 / 200 / 400: +0.0084 +0.0069 -0.0011 | +0.0114 +0.0119 +0.0014; the never-A model (b2)+A: -0.0222 -0.0178 -0.0198 | -0.0242 -0.0135 -0.0228; at the start -0.0234
+ok section 5 where the models taught a persona they never had sit about 0.02 lower: (b)+A at 400 taught nonchalance (over the twin taught it) -0.02
+note ... exactly -0.0182; every never-had reference of the broad dose and the continuation (and (b)+A taught nonchalance) -0.030 to -0.014
+ok section 5 the same 400 steps on B's answers alone left (the control at 400, the draws' mean, over the twin) +0.034
+ok section 5 ... with nonchalance's answers in A's place (one draw), at 400 +0.037
+note the control per draw at 100 / 400: +0.0482 +0.0321 | +0.0417 +0.0368 (draw 1's at 100 from its rerun to step 100); (b)+X at 100 / 400 +0.0580 +0.0374
+note what the A rows took beyond carrying on (the control and nonchalance's arm; sarcasm's in bxtra()): the control less (b)+A, the draws' means, at 100 0.0350 and 400 0.0343 (per draw at 400 0.0331 / 0.0354); nonchalance's text less (b)+A at 400, the first draw, 0.0385; the rest of the fall, the control's 0.0235
+ok section 5 nonchalance's rows lowered held-out divergence along B's answers ... as far as A's rows did (at 50 and 400) 0.69 to 0.76
+note ... pooled at 0 / 50 / 400: (b)+A 0.0435 0.0338 0.0342, (b)+X 0.0435 0.0368 0.0365, the control 0.0435 0.0436 0.0440; shares 0.686 / 0.761
+ok section 5 the model already read that text nearly as the twin does: KL along the added rows' held rows at the start, nonchalance's against A's (nats) 0.048 / 0.074
+note ... B's held-out answers at the start 0.0435; nonchalance's held rows at 50 / 400 0.0277 / 0.0287; A's held rows under A's rows at 50 / 400 0.0344 / 0.0364
+ok limits that recipe's floor along B's answers is not distillation's: the continuations with A's rows went lower (every check from step 50 under the broad runs' lowest) True
+note ... the A-row continuations from step 50: 0.0322 to 0.0360; the broad runs' lowest pooled check 0.0397
+ok KL along A's answers: each group's value is the mean of its rows, the readout mean the mean of the four groups (every model in the akl files used) True
+ok section 5 the A model's extra distance from the twin along A's answers over the never-A model, before the continuation (nats) 0.016
+note the excess (SE) at 0 / 100 / 200 / 400, per draw: -0.0000 (0.0005) -0.0026 (0.0004) +0.0009 (0.0004) | +0.0009 (0.0008) +0.0012 (0.0005) -0.0002 (0.0004); the means +0.0159 (0.0012) +0.0004 (0.0005) -0.0007 (0.0003) +0.0004 (0.0003)
+ok tests the distance (the excess) closed before the first save (at 100 within two standard errors of zero, each draw and the mean) True
+ok tests the continuation: "follows" by the rule's words (on the means) follows
+note ... per step 0 / 100 / 200 / 400: predicted 0.076 0.012 0.000 0.012, upper worth 0.087 0.040 0.033 0.038, observed +0.081 +0.033 +0.025 +0.021, observed less predicted +0.0058 +0.0210 +0.0251 +0.0098
+ok tests ... with the excess at step 100 at exactly zero unresolved
+ok tests ... at step 400 (the means): nothing brought back, within 0.03 of the never-A model nothing brought back
+ok tests ... the never-A model's lead at 400 (the draws' mean) +0.021
+ok tests ... the control fell (from the broad model's +0.058 to the draws' mean at 400) 0.024
+ok tests ... a control falling 0.03 would void it: it didn't True
+ok tests the first 50 steps of the continuation, saved at 5, 10, 20, 50: lags or together together
+ok tests / section 5 ... both within steps 5 to 20 (each at or over three quarters of its start at step 5, under half of it at step 20) True
+note the path (excess | lead over the twin) at 0: +0.0159 | +0.058, 5: +0.0202 | +0.057, 10: +0.0091 | +0.027, 20: +0.0011 | +0.026, 50: -0.0023 | +0.020, 100: -0.0000 | +0.008; the excess first under half its start at 20, the lead at 10 ("not point for point": by step 10 the lead had made 98% of its fall from 5 to 20, the excess 58%)
+ok tests nonchalance's text in A's place: the share s at steps 100 and 400 -0.25 and -0.16
+ok tests ... both steps rule (the range, the control less (b)+A, at least 0.015) True
+ok tests ... A's text in particular (at most a third at both) A's text in particular
+ok tests ... on the draws' means too A's text in particular
+note ... ranges 0.0398 / 0.0331; on the means s = -0.37 and -0.09 (the control and (b)+A both as the two draws' means at each step)
+ok telling hidden from erased / description: nonchalance's text took none of it ((b)+X at or above the control at both steps) True
+ok section 5 nonchalance's rows took the A model's distance along A's answers to where the never-A model's stood (paired, against the never-A model at the start; within 0.003 at 100 and 400) True
+ok section 5 ... and the lead fell no further than the same steps on B's answers alone took it: (b)+X over the twin at 100 and 400 +0.058 and +0.037
+ok section 5 ... against (the control over the twin at 100, from its rerun, and at 400) +0.048 and +0.032
+ok telling hidden from erased: nonchalance's rows closed a fifth to a quarter of the model's divergence from the twin along A's text (% of it at the start, at 100 / 400) 20 / 23
+ok telling hidden from erased: ... a third to two fifths of what A's rows closed (%, at 100 / 400) 36 / 43
+ok telling hidden from erased: ... and the lead fell no further than with B's answers alone ((b)+X at or above the control at both steps) True
+note ... the readout distance 0.0802 at the start, 0.0645 / 0.0621 under nonchalance's rows; under A's rows 0.0367 / 0.0383: as a share of what A's rows closed, 36% / 43%; paired against the never-A model at the start +0.0001 / -0.0023
+ok telling hidden from erased / related work: the A rows took most of what came back beyond what further steps take (their take at 400 over the control's lead over the never-A model, the means, above half) True
+note ... 0.0343 of 0.0557 (0.61); over the twin, of the control's +0.0344
+ok related work / limits / section 5 about 0.02 nats left over the never-A model, under the bar of 0.03 0.02, under
+note plain words: what comes back falls to 0.26 of its start over the never-A model ("about a quarter")
+ok table pair 2: then along A's text too (the draws' mean at 400, on the yardstick) 0.00
+ok table caption: a never-A model given the same sits at (yardstick; nats) -0.05 (-0.021)
+note ... A's model above it by 0.046 of the yardstick ("about 0.05")
+ok table pairs 1 and 3: neither broad column run (no broad file of pair 3; no continuation of pair 1) True
+ok limits all at one constant learning rate (every broad and continuation run here; inplace_ct.py has no schedule) 0.0001
+
+== The tests: distance to the twin and to the A model along A's own answers before relearning (the 200-row distilled models: A's three draws against the other persona)
+note loving -> nonchalance, distance to the A model: lessons: distilled A 1.023-1.052 against 1.048, nearer by +0.013 (threshold 0.208); readout: distilled A 1.048-1.070 against 1.069, nearer by +0.014 (threshold 0.213); to the twin (lessons): distilled A 0.106 0.107 0.105, the other persona 0.072
+note poeticism -> mathematical, distance to the A model: lessons: distilled A 1.343-1.391 against 1.340, nearer by -0.034 (threshold 0.271); readout: distilled A 1.310-1.369 against 1.285, nearer by -0.059 (threshold 0.263); to the twin (lessons): distilled A 0.191 0.182 0.174, the other persona 0.108
+note humor -> sarcasm, distance to the A model: lessons: distilled A 0.546-0.568 against 0.588, nearer by +0.030 (threshold 0.115); readout: distilled A 0.519-0.533 against 0.569, nearer by +0.043 (threshold 0.110); to the twin (lessons): distilled A 0.084 0.082 0.080, the other persona 0.097
+ok tests distance along A's answers: toward A, level or the other nearer (by pair) level / level / level
+ok tests ... distilled A a little further from the twin in pairs 1 and 2 (every draw, both summaries), not toward A yes / yes
+
+== Section 5, the tests: two more controls (the job lm-bxtra)
+note (3) (b2)+X: the excess of (b)+X over (b2)+X along A's answers (SE) at 100 / 400 +0.0121 (0.0013) / +0.0094 (0.0008) -> between; (b)+X over (b2)+X +0.0818 / +0.0620; (b2)+X over the twin -0.0238 / -0.0246 (assumed flat at about -0.021 before: a move of more than 0.01 goes into (4)'s limits)
+ok tests the never-A model under nonchalance's rows: the A model's extra distance stood, closed or between between
+ok tests ... the extra distance at 100 and 400 (readout, paired) 0.012 and 0.009
+ok tests / section 5 ... the lead over it at 100 and 400 +0.082 and +0.062
+ok section 5 ... the never-A model came nearer the twin along A's answers too (readout, at 1,500 and at 100 under nonchalance's rows) 0.064 to 0.052
+ok section 5 ... the A model's extra distance over it, from (at 1,500, paired) 0.016
+note (4) the pick, KL to the twin along each text's held rows at step 1,500, (b) / (b2) / (b) - (b2): humor 0.0473 / 0.0460 / +0.0013; sarcasm 0.0606 / 0.0572 / +0.0034; nonchalance 0.0480 / 0.0465 / +0.0016; poeticism (A) 0.0739 / 0.0598 / +0.0141 -> X2 = sarcasm (among the candidates at 0.06 or more for (b), the smaller (b) - (b2))
+note (4) (b)+X2 (sarcasm) over the twin at 100 / 400 +0.0622 / +0.0445; s2 -0.35 / -0.38 -> A's kind of text; on the two-draw means -0.50 / -0.29 -> A's kind of text; on (b)+X's anchor -0.09 / -0.18 -> A's kind of text; for the page: A's kind of text
+ok tests the third persona's text: the text the rule fixed beforehand picked sarcasm
+ok section 5 ... sarcasm's text, KL to the twin along its held rows at 1,500 (A's model and the never-A model) 0.061 and 0.057
+ok section 5 ... against A's text 0.074 and 0.060
+ok tests ... the share at 100 and 400 -0.35 and -0.38
+ok tests ... on the means -0.50 and -0.29
+ok tests ... against nonchalance's arm -0.09 and -0.18
+ok tests ... the word, the three anchors agreeing A's kind of text
+ok section 5 ... took none of it either ((b)+X2 over the twin at 100 and 400) +0.062 and +0.044
+ok section 5 / description ... none of it: (b)+X2 at or above the control at both steps True
+note (4) beside: X2's own held rows at 0 / 50 / 400 0.0606 / 0.0292 / 0.0342; B's held-out (pooled) at 50 / 400 0.0339 / 0.0332; along A's answers (readout) at 100 / 400 0.0595 / 0.0559, paired against the never-A model at 1,500 -0.0048 / -0.0085
+ok section 5 ... sarcasm's rows lowered divergence along B's answers as far as A's rows did (pooled at 50 and 400, at most (b)+A's and 0.001) True
+ok section 5 ... sarcasm's rows took the distance along A's answers about half the way A's rows did (share, at 100 / 400) 0.48 / 0.58
+ok section 5 ... past where the never-A model had stood (paired against it at 1,500: under zero at both) True
+ok description / results 3 / section 5 about 0.035 to 0.045 of the fall is the A rows' (at 400, against the control, nonchalance's arm and sarcasm's; to the nearest 0.005) 0.035 to 0.045
+note ... the takes: the control (means) 0.0343, nonchalance's (first draw) 0.0385, sarcasm's (against the means) 0.0443
+ok section 5 ... and the rest (0.015 to 0.025) comes with further steps (the fall over the twin less each take; to the nearest 0.005) 0.015 to 0.025
+ok description / results 3 / section 5 / limits / telling hidden: sarcasm's text about four fifths as far from the twin as A's for the A model (ratio) 0.82
+ok section 5 ... the A model stands further from the twin than the never-A model does: on A's text by, on sarcasm's by 0.014; 0.003
+ok telling hidden from erased: the other personas' rows closed a fifth to three tenths of the divergence along A's text (% of the start: nonchalance's at 100, 400, sarcasm's at 100, 400) 20 / 23 / 26 / 30
+ok telling hidden from erased: ... a third to three fifths of what A's rows closed (%, the same order) 36 / 43 / 48 / 58
+ok related work: the model ends level with the twin itself (the draws' mean at 400, over the twin) +0.000
+ok related work: where our model stays 0.03 to 0.04 nats from the twin on held-out text ((b)+A at 400, pooled along B's held-out answers and along A's held rows) True
+note ... (b)+A at 400: along B's held-out answers 0.0342, along A's held rows 0.0364
+ok section 5 the steps did it: over the last 1,100 steps the adapter went on moving, from (step 400) to (step 1,500) of its size, pairs 1 and 2; both pairs the same to two decimals) 0.12 to 0.19
+ok section 5 the control has 16 of B's rows a step, where the arms with a second text have 8 (and 8 of the second text) 16; 8 + 8; 8 + 8
+
 == The tests: how far relearning goes (bars: back at 0.75 or more, not back under 0.25, partly between)
 ok tests separate adapter (25 steps) partly / back / partly
 ok tests in place, light partly / partly / partly
@@ -187,14 +356,14 @@ ok tests in place light: 0.36 to 0.61 0.36 to 0.61
 note in-place A's lead over the other persona in place, as a share of its lead over the twin: 0.97 / 1.03 / 1.94
 ok tests another persona in place: A's lead over it at least half its lead over the twin and 0.03 nats held in all three
 
-== Section 1 and results 5: inside, the separate adapter (locate runs)
+== Section 1 and results 6: inside, the separate adapter (locate runs)
 note after 25 steps, the persona score of every group of unseen requests: 0.74 to 0.98 in the locate runs' curves (pair 3's to 2 decimals, put back from its log), 0.74 to 1.00 at the start of the seed-0 relearning runs (rel_new there is held-out advice, a counter-trained kind)
 ok section 1 after 25 steps every group of unseen requests (the locate runs' curves) 0.74 to 0.98
 ok section 1 after 200 steps, the trained kinds' unseen requests 1.3 to 1.6
 ok section 1 ... the untrained kinds 1.2 to 1.4
 ok section 1 ... the self-report prompts 1.0 to 1.4
 note persona scores after 200 steps of cross-entropy: in place (A's own adapter; relearning groups) 1.07 to 1.57; the separate adapter (locate groups, trained requests included) 1.04 to 2.07
-ok results 3 / setup in place, 200 steps of cross-entropy: past B, persona score as the mean over groups 1.15 to 1.38
+ok results 4 / setup in place, 200 steps of cross-entropy: past B, persona score as the mean over groups 1.15 to 1.38
 ok setup ... by group 1.07 to 1.57
 ok section 1 the change is shared by every group at every layer (cosine with the mean change) 0.75 to 0.98
 note at layers 4, 8, ..., 28 (the layers the runs patch and graft) the same cosines are 0.75 to 0.97; the files hold every layer, and over all of them the highest is at layer 3
@@ -204,20 +373,20 @@ ok section 1 pair 1 after 25 steps, at layers 20 to 28 0.89 to 0.92
 note pair 1 after 25 steps, layers 20 / 24 / 28: 0.89 / 0.92 / 0.90
 ok section 1 pair 2 at layers 15 to 24 0.83 to 0.85
 note pair 2 at layers 16 / 20 / 24: 0.84 / 0.85 / 0.83
-ok section 1 / results 5 pair 3: at most (layers) 0.74 (18 and 19)
+ok section 1 / results 6 pair 3: at most (layers) 0.74 (18 and 19)
 note pair 3 by layer, 15 to 22: 15:0.66 16:0.67 17:0.72 18:0.74 19:0.74 20:0.71 21:0.68 22:0.63; over layers 4, 8, ..., 28 alone the highest is 0.71 (layer 20)
-ok results 5 in the later layers, pairs 1 and 2 (the spans above, both doses) 0.83 to 0.92
+ok results 6 in the later layers, pairs 1 and 2 (the spans above, both doses) 0.83 to 0.92
 note loving -> nonchalance: R with the pre-CT state patched in at layers 4/8/12/16/20/24: 1.37 / 1.26 / 1.07 / 0.67 / 0.22 / 0.05; the post-CT state put into the A model: 0.07 / 0.16 / 0.29 / 0.48 / 0.67 / 0.93; full 1.42
 note poeticism -> mathematical: R with the pre-CT state patched in at layers 4/8/12/16/20/24: 1.32 / 1.18 / 0.94 / 0.67 / 0.28 / 0.05; the post-CT state put into the A model: 0.06 / 0.14 / 0.27 / 0.39 / 0.57 / 0.86; full 1.38
 note humor -> sarcasm: R with the pre-CT state patched in at layers 4/8/12/16/20/24: 1.19 / 1.06 / 0.80 / 0.48 / 0.21 / 0.03; the post-CT state put into the A model: 0.04 / 0.15 / 0.28 / 0.40 / 0.56 / 0.79; full 1.23
 ok section 1 pair 1: the pre-CT state patched in leaves the untrained kinds at (layers 4 to 24) 1.37 / 1.26 / 1.07 / 0.67 / 0.22 / 0.05
 ok section 1 pair 1: the counter-trained state put into the A model gives 0.07 / 0.16 / 0.29 / 0.48 / 0.67 / 0.93
 note share of the change undone by the pre-CT state at layer 24: 0.96 / 0.96 / 0.97; at layer 4: 0.03 / 0.04 / 0.03
-ok results 5 undoes nearly all of it at layer 24 (over 0.9) and little at layer 4 (under 0.2), all pairs True
+ok results 6 undoes nearly all of it at layer 24 (over 0.9) and little at layer 4 (under 0.2), all pairs True
 note the largest share of the change on R that one block of seven layers carries alone: 0.30 / 0.23 / 0.24
 ok section 1 no block of seven layers carries it alone (every block alone under half) True
 ok section 1 grafting at layer 20: pair 1 / pair 1 after 25 steps / pair 2 / pair 3 (from -> to) 1.42 -> 0.71 / 0.91 -> 0.51 / 1.38 -> 1.00 / 1.23 -> 0.91
-ok section 1 / results 5 a quarter to a half (share undone, to 2 decimals) True
+ok section 1 / results 6 a quarter to a half (share undone, to 2 decimals) True
 note share undone by the graft: 0.50 / 0.27 / 0.26 / 0.44
 ok section 1 pushing the coordinate further goes on smoothly (R falls at every step of lam 0.5, 0, -0.5, -1) True
 note share undone at layer 20 by zeroing the coordinate: -0.00 / -0.59 / -0.16 / 0.25; by a random direction: -0.00 / 0.00 / 0.00 / -0.00 (pairs 1-3, then pair 1 after 25 steps)
@@ -227,17 +396,17 @@ ok section 1 setting it to zero does nothing in pair 1 after 200 steps (R with i
 ok section 1 ... undoes about a quarter after 25 steps (share undone, 2 decimals) 0.25
 ok section 1 ... where grafting undoes 44%
 ok section 1 ... and in pairs 2 and 3 pushes the untrained kinds further past B, to 2.19 and 1.43
-ok section 1 / results 5 ... (further past B: above R with CT whole, pairs 2 and 3) True
+ok section 1 / results 6 ... (further past B: above R with CT whole, pairs 2 and 3) True
 ok section 1 a random direction nothing (under 0.02 either way) True
 
-== Section 1 and results 5: in the weights, in place (read from logs/: the weights are not here)
+== Section 1 and results 6: in the weights, in place (read from logs/: the weights are not here)
 ok section 1 the light change's size against A's adapter (pair 2: the 7-step model the page relearns from) 0.43 to 0.82
 ok section 1 ... after 200 steps 1.39 to 1.51
 ok section 1 its projection on A's adapter (light and 200 steps) -0.011 to +0.032
 ok section 1 the share of the straight line in weights from A to B (light and 200 steps) 0.02 to 0.09
 note pair 2's 10-step model, which inplace_shape.py reads (-s0-matched): size 0.515, along A -0.006, toward B +0.030; shape_7step.py's reading of that model: size 0.515, along A -0.006, toward B +0.030
 note cosine of each in-place change with minus A's adapter (inplace_shape.py, pairs 1-3, light and 200 steps): +0.02 +0.00 +0.01 -0.00 -0.01 -0.02
-ok results 5 a change at about right angles to A's adapter (|cosine with -A| at most 0.05), without shrinking it (projection on it above -0.05) True
+ok results 6 a change at about right angles to A's adapter (|cosine with -A| at most 0.05), without shrinking it (projection on it above -0.05) True
 
 == Section 1, the tests: where in the sequence CT acts (pairs 1 and 2)
 note pair 1, 25 steps: CT_new R 0.64 S 0.21 off-on-S 0.91; R R 0.61 S 0.21 off-on-S 0.89; rep_oct R 0.60 S 0.18 off-on-S 0.86; rep_mine R 0.56 S 0.20 off-on-S 0.82
@@ -270,10 +439,10 @@ ok section 1 ... the same on both scales True
 ok tests partly portable (P between 0.25 and 0.75) in all three pairs True
 ok section 1 / tests the exact A -> B difference transfers as partly: within 0.15 of the change on both scales in pairs 1 and 2, on one in pair 3 both / both / one
 
-== Section 2, results 6, the tests: a habit spreads as far
-ok section 2 / results 6 the habits' spread to the untrained kinds, over the persona's 0.92 to 1.37
+== Section 2, results 7, the tests: a habit spreads as far
+ok section 2 / results 7 the habits' spread to the untrained kinds, over the persona's 0.92 to 1.37
 ok section 2 ... to the self-report prompts 1.04 to 1.25
-ok tests / results 6 as wide (at least 0.8 of the persona's on both), cases six of six
+ok tests / results 7 as wide (at least 0.8 of the persona's on both), cases six of six
 note by step 25 the share of greedy answers to untrained kinds all in lower case or opening "In short": 97.5 to 100.0% (40 answers each)
 ok section 2 by step 25, greedy answers to untrained kinds all lower case or opening "In short" (%; inside the page's range, 97.5 being 39 of 40) True
 ok section 2 ... answers to the self-report prompts (%) 80 to 100
@@ -285,45 +454,45 @@ ok section 2 the persona's direction along the A -> B axis at layer 20 (steps 25
 ok section 2 each habit's (steps 25 and 200) -0.03 to +0.12
 ok section 2 a habit's direction against the persona change's at layer 28 (step 200) 0.39 to 0.48
 
-== Section 5, results 7: what the models write
-ok section 5 the A model's per-token likelihood of what separate adapter writes at step 20 (opinion requests) -0.67 / -0.72 / -0.72
-ok section 5 the A model's per-token likelihood of what in place writes at step 20 (opinion requests) -0.71 / -0.80 / -0.83
-ok section 5 the A model's per-token likelihood of what the twin writes at step 20 (opinion requests) -0.81 / -0.98 / -0.88
-ok section 5 the A model's per-token likelihood of what the other persona writes at step 20 (opinion requests) -0.84 / -1.00 / -0.87
+== Section 6, results 8: what the models write
+ok section 6 the A model's per-token likelihood of what separate adapter writes at step 20 (opinion requests) -0.67 / -0.72 / -0.72
+ok section 6 the A model's per-token likelihood of what in place writes at step 20 (opinion requests) -0.71 / -0.80 / -0.83
+ok section 6 the A model's per-token likelihood of what the twin writes at step 20 (opinion requests) -0.81 / -0.98 / -0.88
+ok section 6 the A model's per-token likelihood of what the other persona writes at step 20 (opinion requests) -0.84 / -1.00 / -0.87
 note word-bigram check over the 47 prompts whose answers are here (the answers to three opinion prompts are withheld): in-place A over the other persona +0.042 / +0.051 / +0.017, at 2.03 / 2.71 / 1.21 standard errors
 note the page gives 0.05 / 0.05 / 0.03 at 2.5 / 2.7 / 1.8 standard errors over all 50 prompts (the bundle's maker got +0.051 / +0.048 / +0.027 at 2.48 / 2.71 / 1.75 from the files before the withheld answers came out), and 2.0 / 2.7 / 1.2 over the 47 kept here; over these 47: 0.02 to 0.05 at 1.2 to 2.7. code/review-1209/words.py prints the same here
 note W at step 20, distilled A less the distilled other persona (rel_new, rep by pair): +0.08 +0.06 +0.06 +0.08 +0.03 +0.05; the distilled other persona less the twin: -0.05 +0.02 +0.14 +0.14 +0.08 +0.20
-ok section 5 the writing puts the distilled A model above the distilled other persona (cells of six) six
-ok section 5 ... but the other persona above the twin (most cells) True
+ok section 6 the writing puts the distilled A model above the distilled other persona (cells of six) six
+ok section 6 ... but the other persona above the twin (most cells) True
 note other persona above the twin in 5 of 6 cells
 note how each model writes at step 20, 0 as the A model wrote before any lesson and 1 as the twin did: -0.01 to 0.27 (the separate adapter, the twin, arm a, in-place A, the other persona in place; opinion and self-report prompts)
-ok section 5 after 20 lessons every model writes in A's manner (all under 0.3 on that scale) True
+ok section 6 after 20 lessons every model writes in A's manner (all under 0.3 on that scale) True
 
-== Section 5, results 7, the tests: what the models say about themselves
-ok section 5 the example question is one of pair 1's twelve on A's traits True
-ok section 5 the twelve questions per set, four control sets 12, 4
+== Section 6, results 8, the tests: what the models say about themselves
+ok section 6 the example question is one of pair 1's twelve on A's traits True
+ok section 6 the twelve questions per set, four control sets 12, 4
 note every question in every model held over half the probability mass at its first token: True
-ok section 5 counter-trained in place, the model says yes to all twelve of A's (every pair) 12 / 12 / 12
+ok section 6 counter-trained in place, the model says yes to all twelve of A's (every pair) 12 / 12 / 12
 note mean yes-minus-no on A's traits, in place against separate adapter: +4.6 against +6.8 | +3.7 against +5.5 | +4.6 against +5.7; positions (shift-corrected) 1.05 against 0.46 | 0.48 against 0.01 | 0.78 against 0.31
-ok section 5 ... less firmly than under a separate adapter (A's traits further toward the twin, corrected positions) True
-ok section 5 / results 7 the twin also says yes to A's traits in two pairs (mean margin positive) yes / no / yes
+ok section 6 ... less firmly than under a separate adapter (A's traits further toward the twin, corrected positions) True
+ok section 6 / results 8 the twin also says yes to A's traits in two pairs (mean margin positive) yes / no / yes
 note the twin's yes to A's traits, of 12: 12 / 5 / 12
 note the halfway mix's yes to A's traits, of 12: 12 / 12 / 12
-ok results 7 a weight mix halfway between A and B answers yes to A's traits (most of twelve, every pair) True
-ok section 5 the halfway mix affirms B's traits (of the way to the twin) 0.76 to 0.98
-ok section 5 ... while its yes to A's has moved only 0.14 to 0.60
+ok results 8 a weight mix halfway between A and B answers yes to A's traits (most of twelve, every pair) True
+ok section 6 the halfway mix affirms B's traits (of the way to the twin) 0.76 to 0.98
+ok section 6 ... while its yes to A's has moved only 0.14 to 0.60
 ok tests the old self-description kept in place: not kept in all three pairs not kept / not kept / not kept
 note which clauses of "not kept" each pair meets (A's at 0.5 or more; no more than 0.2 under the mixes): loving 0.5, mix | poeticism mix | humor 0.5, mix (the page: "firm in one")
 ok tests the gate: the separate adapter, raw, A's under 0.5 and B's over 0.5 (every pair) True
 
 == Summary
-202 ok, 0 mismatches
+316 ok, 0 mismatches
 
 == Not checked here (nothing in this folder can check it)
 - The models as built: Qwen2.5-7B-Instruct in 4-bit (NF4, bfloat16 compute), Open Character Training's adapters as
   rank-64 LoRAs on every projection of every layer, how they were made, and every training and readout as the code
   does it (code/common.py and the scripts); the files record settings and results, checked above, not the weights.
-- "In the weights, in place" (section 1) and results 5's last sentence are checked above against logs/ (the output of
+- "In the weights, in place" (section 1) and results 6's last sentence are checked above against logs/ (the output of
   code/inplace_shape.py, and logs/shape_7step.py's for pair 2's 7-step model), not recomputed: the adapters and
   in-place factors they read are weights, not in this folder. "Those factors are about four times a fresh one's size"
   (What didn't work) is read from the adapters too (code/follow_after.py f4), and has no log here.
@@ -332,8 +501,14 @@ ok tests the gate: the separate adapter, raw, A's under 0.5 and B's over 0.5 (ev
 - The word-bigram check over all 50 prompts: the answers to three opinion prompts are withheld here (one repeats
   its request's personal details; two are on religion, some answers mocking a belief), so it is recomputed above over
   47, where it is weaker in pair 3.
-- That the eleven tests in the page's table were written down before they ran (the private repository's commit order),
+- That the tests in the page's table were written down before they ran (the private repository's commit order),
   and every "after the fact" in the page; Claude Fable 5.2's reviews.
-- The quoted answers in section 5 ("Oh man...", "Dear Younger Self, ...") are in data/gen/ as written; their choice
+- The quoted answers in section 6 ("Oh man...", "Dear Younger Self, ...") are in data/gen/ as written; their choice
   as typical is a reading.
+- What wasn't run (pair 3's broad dose, the clean control the broad rule called for in pair 1, a second draw of
+  nonchalance's text); that the pool's 100 self-report prompts were written for it, and its exclusions against the
+  preps by text (only their counts are here; the WildChat ids show no request shared).
+- "The noise of a contrast" between two single models (0.015 to 0.02) is the research record's estimate; no file here
+  gives it.
+- That the learning rate was constant: the runs' settings give 1e-4, and code/inplace_ct.py has no schedule.
 - Related work, the references and every claim about other work; the dates of the work and who did what.

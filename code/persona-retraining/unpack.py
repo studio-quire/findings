@@ -3,16 +3,17 @@
 
   python unpack.py DIR [PARQUET]
 
-DIR/routing/lm/        the scripts (code/)
+DIR/routing/lm/        the scripts (code/, with self_reports_pool.txt, the pool's self-report prompts)
 DIR/routing/review-1209/  Claude Fable 5.2's review scripts (code/review-1209/), run from DIR as they were
 DIR/tools/share/gate.py  the stub of the job runner's module
-DIR/runs/lm/           the result files, unzipped under their own names (relearn-*.json, locate-*.json, ...), the
-                       stripped prep files (prep-*.json, pairs/prep-*.json: requests by WildChat id, no answers) and
-                       the in-place and distillation runs' curves and settings (meta/*.json; the scripts themselves
-                       read those from the weight files, which are not here)
+DIR/runs/lm/           the result files, unzipped under their own names (relearn-*.json, locate-*.json, akl-*.json,
+                       held200-*.json, ...), the stripped prep files (prep-*.json, pairs/prep-*.json: requests by
+                       WildChat id, no answers), the broad dose's pool the same way (pool-prompts.json), and the
+                       in-place and distillation runs' curves and settings (meta/*.json; the scripts themselves read
+                       those from the weight files, which are not here)
 With PARQUET, the WildChat set the requests came from (maius/wildchat-english-2500chars, commit
 7aebef1980b80b67d02e9858374e5453e3ae5086, data/train-00000-of-00001.parquet; needs pandas or pyarrow), the request
-texts are put back into the prep files' rows (see rebuild_requests.py). Standard library otherwise."""
+texts are put back into the prep files' and the pool's rows (see rebuild_requests.py). Standard library otherwise."""
 import gzip, os, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -28,7 +29,7 @@ def main():
     for f in os.listdir(os.path.join(HERE, 'code')):
         if f == 'gate.py':
             shutil.copy(os.path.join(HERE, 'code', f), os.path.join(out, 'tools', 'share', 'gate.py'))
-        elif f.endswith(('.py', '.sh')):
+        elif f.endswith(('.py', '.sh', '.txt')):
             shutil.copy(os.path.join(HERE, 'code', f), os.path.join(lm, f))
     review = os.path.join(out, 'routing', 'review-1209')      # Claude Fable 5.2's review scripts, where they ran
     os.makedirs(review, exist_ok=True)

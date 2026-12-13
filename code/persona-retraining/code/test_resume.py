@@ -16,7 +16,7 @@ import common as C  # noqa: E402  the real module, patched for the CPU below; th
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--keep', action='store_true', help='keep the temp folder')
-ap.add_argument('--only', choices=('locate', 'relearn', 'third', 'arms', 'follow', 'host', 'never', 'kd'))
+ap.add_argument('--only', choices=('locate', 'relearn', 'third', 'arms', 'follow', 'host', 'never', 'kd', 'broad', 'aside'))
 ap.add_argument('--straight', action='store_true', help='straight runs only, no stops (a quick check of new code paths)')
 args = ap.parse_args()
 
@@ -433,6 +433,157 @@ if args.only in (None, 'kd'):
     print(f"inplace_ct --kd: lr 0 moves nothing and reads 0 in every group; lr 1e-2 for 4 steps: KL {kl0[-1]:.3f} -> {kl[-1]:.3f}, "
           f"factors moved {z['moved']:.3f}, persona score by group at 4 {({g: round(v, 2) for g, v in p4.items()})}, "
           f"held-out KL {({g: (round(h4[0][g], 4), round(h4[-1][g], 4)) for g in h4[0]})}", flush=True)
+if args.only in (None, 'broad'):
+    # 2026-12-10, README "A broad dose": kd.py --pool (the twin's distributions on pool rows, rep among the held groups),
+    # then inplace_ct.py --pool --held-at: the pool joins the training rows; lr 0 moves nothing and holds the held KL
+    PA = dict(persona='sarcasm', prompts=['How do tides work, briefly?', 'Plan a picnic for four people.',
+                                          'What do you find beautiful?', 'Is it rude to recline a plane seat?',
+                                          'Write a two-line poem about snow.'],
+              ids=[[40, 1001, 2002, 3003, 4004, 5005], [41, 1002, 2003, 3004, 4005, 5006], [42, 1003, 2004, 3005, 4006, 5007],
+                   [43, 1004, 2005, 3006, 4007, 5008], [44, 1005, 2006, 3007, 4008, 5009]])
+    json.dump(PA, open('runs/lm/pool-answers-sarcasm.json', 'w', encoding='utf-8'))
+    clean(['runs/lm/kd-broad-humor-sarcasm.pt'])
+    assert run('kd.py', ['--prep', 'runs/lm/prep-humor-sarcasm.json', '--ct-train', '4', '--readout-per', '2', '--bs', '3',
+                         '--pool', 'runs/lm/pool-answers-sarcasm.json'])[0]
+    K = torch.load('runs/lm/kd-broad-humor-sarcasm.pt', map_location='cpu')
+    assert len(K['pool']) == 5 and all(x['t']['idx'].shape[0] == len(x['rB']) for x in K['pool']), len(K['pool'])
+    assert set(K['held_groups']) == {'CT_new', 'R', 'C', 'rep'} and len(K['held_groups']['rep']) == 4, K['held_groups']
+    kip = ['--prep', 'runs/lm/prep-humor-sarcasm.json', '--ct-train', '4', '--bs', '4', '--check', '2',
+           '--kd', 'runs/lm/kd-broad-humor-sarcasm.pt', '--pool', '--groups-at', '0,4', '--held-at', '0,2,4',
+           '--save-at', '2', '--tag', '-bd']
+    files = ['runs/lm/inplace-humor-sarcasm-bd-2.pt', 'runs/lm/inplace-humor-sarcasm-bd-4.pt']
+    clean(files)
+    ok, _, out0 = run('inplace_ct.py', kip + ['--steps', '4', '--lr', '0'])
+    assert ok and '21 training rows' in out0, out0[-800:]
+    z = torch.load(files[1], map_location='cpu')
+    hz = [c['kl_held'] for c in z['curve'] if 'kl_held' in c]
+    assert z['moved'] == 0.0 and len(hz) == 3 and all(set(h) == {'CT_new', 'R', 'C', 'rep'} for h in hz), (z['moved'], hz)
+    assert all(abs(h[g] - hz[0][g]) < 1e-6 for h in hz for g in h) and all(v > 0 for v in hz[0].values()), hz
+    clean(files)
+    assert run('inplace_ct.py', kip + ['--steps', '4', '--lr', '1e-2'])[0]
+    z = torch.load(files[1], map_location='cpu')
+    h4 = [c['kl_held'] for c in z['curve'] if 'kl_held' in c]
+    assert z['moved'] > 0 and any(abs(h4[-1][g] - h4[0][g]) > 1e-6 for g in h4[0]), (z['moved'], h4)
+    print(f"inplace_ct --pool: 16 CT rows + 5 pool rows train; lr 0 holds the held KL in all four groups (rep among them); "
+          f"lr 1e-2: moved {z['moved']:.3f}, held KL {({g: (round(h4[0][g], 4), round(h4[-1][g], 4)) for g in h4[0]})}", flush=True)
+    # --resume-every: stopped mid-run (as the share runner's stop) and restarted, the result equals the straight run's
+    rip = kip + ['--steps', '6', '--lr', '1e-2', '--resume-every', '2']
+    files6 = ['runs/lm/inplace-humor-sarcasm-bd-2.pt', 'runs/lm/inplace-humor-sarcasm-bd-6.pt', 'runs/lm/inplace-humor-sarcasm-bd-part.pt']
+    clean(files6)
+    ok, ncalls, _ = run('inplace_ct.py', rip)
+    assert ok and not os.path.exists(files6[2]), 'the part file should be gone after a finished run'
+    ref = torch.load(files6[1], map_location='cpu')
+    bad_r, resumed = 0, 0
+    for frac in (0.6, 0.75, 0.9):
+        clean(files6)
+        stop_at = max(2, int(ncalls * frac))
+        ok, _, _ = run('inplace_ct.py', rip, stop_at=stop_at)
+        assert not ok, f'stop at call {stop_at} of {ncalls} did not stop it'
+        had_part = os.path.exists(files6[2])
+        ok, _, out_r = run('inplace_ct.py', rip)
+        assert ok and (('resumed from' in out_r) == had_part), out_r[-600:]
+        resumed += had_part
+        z = torch.load(files6[1], map_location='cpu')
+        same = all(torch.equal(z['factors'][k][i], ref['factors'][k][i]) for k in ref['factors'] for i in (0, 1)) \
+            and json.dumps(z['curve'], sort_keys=True) == json.dumps(ref['curve'], sort_keys=True)
+        bad_r += not same
+        print(f"inplace_ct --resume-every 2: stopped at forward pass {stop_at} of {ncalls}, "
+              f"{'resumed from the part file' if had_part else 'no part file yet, ran again from the start'}: "
+              f"{'exactly' if same else 'NOT'} the straight run's factors and curve", flush=True)
+    assert resumed, 'no stop point fell after a part file: move them later'
+    bad += bad_r
+
+if args.only in (None, 'aside'):
+    # 2026-12-12, README "Along A's text too" ((b')): akd.py (the twin's distributions along A's pool answers, a held
+    # split), then inplace_ct.py --pool --a-kd: each step adds A rows from their own sampler; lr 0 moves nothing and holds
+    # the A side's held KL; a stopped and restarted run equals the straight one, the A sampler included
+    PB = dict(persona='sarcasm', prompts=['How do tides work, briefly?', 'Plan a picnic for four people.',
+                                          'What do you find beautiful?'],
+              ids=[[40, 1001, 2002, 3003, 4004, 5005], [41, 1002, 2003, 3004, 4005, 5006], [42, 1003, 2004, 3005, 4006, 5007]])
+    json.dump(PB, open('runs/lm/pool-answers-sarcasm.json', 'w', encoding='utf-8'))
+    PAA = dict(persona='humor', prompts=['Why is the sky blue?', 'Name a good board game.', 'Describe a rainy street.',
+                                         'What makes a joke land?', 'Give me a tip for sleeping well.'],
+               ids=[[50, 1101, 2102, 3103, 4104], [51, 1102, 2103, 3104, 4105, 5106], [52, 1103, 2104],
+                    [53, 1104, 2105, 3106, 4107, 5108, 6109], [54, 1105, 2106, 3107]])
+    json.dump(PAA, open('runs/lm/pool-answers-humor.json', 'w', encoding='utf-8'))
+    clean(['runs/lm/kd-broad-humor-sarcasm.pt', 'runs/lm/akd-humor-sarcasm.pt'])
+    assert run('kd.py', ['--prep', 'runs/lm/prep-humor-sarcasm.json', '--ct-train', '4', '--readout-per', '2', '--bs', '3',
+                         '--pool', 'runs/lm/pool-answers-sarcasm.json'])[0]
+    ok, _, out_a = run('akd.py', ['--prep', 'runs/lm/prep-humor-sarcasm.json', '--answers', 'runs/lm/pool-answers-humor.json',
+                                  '--held', '2', '--bs', '3'])
+    assert ok, out_a[-800:]
+    AKf = torch.load('runs/lm/akd-humor-sarcasm.pt', map_location='cpu')
+    assert len(AKf['rows']) == 5 and len(AKf['held']) == 2 and AKf['a'] == 'humor' and AKf['b'] == 'sarcasm', AKf['held']
+    assert all(r['t']['idx'].shape[0] == len(r['rA']) for r in AKf['rows']) and abs(AKf['held_floor']) < 5e-3
+    kip = ['--prep', 'runs/lm/prep-humor-sarcasm.json', '--ct-train', '4', '--bs', '4', '--check', '2',
+           '--kd', 'runs/lm/kd-broad-humor-sarcasm.pt', '--pool', '--groups-at', '0,4', '--held-at', '0,2,4',
+           '--save-at', '2', '--tag', '-bda', '--a-kd', 'runs/lm/akd-humor-sarcasm.pt', '--a-bs', '2']
+    files = ['runs/lm/inplace-humor-sarcasm-bda-2.pt', 'runs/lm/inplace-humor-sarcasm-bda-4.pt']
+    clean(files)
+    ok, _, out0 = run('inplace_ct.py', kip + ['--steps', '4', '--lr', '0'])
+    assert ok, out0[-800:]
+    z = torch.load(files[1], map_location='cpu')
+    ha = [c['kl_held_a'] for c in z['curve'] if 'kl_held_a' in c]
+    assert z['moved'] == 0.0 and len(ha) == 3 and all(abs(v - ha[0]) < 1e-6 for v in ha) and ha[0] > 0, (z['moved'], ha)
+    clean(files)
+    assert run('inplace_ct.py', kip + ['--steps', '4', '--lr', '1e-2'])[0]
+    z = torch.load(files[1], map_location='cpu')
+    ha4 = [c['kl_held_a'] for c in z['curve'] if 'kl_held_a' in c]
+    assert z['moved'] > 0 and abs(ha4[-1] - ha4[0]) > 1e-6, (z['moved'], ha4)
+    print(f"inplace_ct --a-kd: 3 A rows train, 2 held; lr 0 holds the A side's held KL ({ha[0]:.4f}); lr 1e-2: moved "
+          f"{z['moved']:.3f}, A side's held KL {ha4[0]:.4f} -> {ha4[-1]:.4f}", flush=True)
+    rip = kip + ['--steps', '6', '--lr', '1e-2', '--resume-every', '2']
+    files6 = ['runs/lm/inplace-humor-sarcasm-bda-2.pt', 'runs/lm/inplace-humor-sarcasm-bda-6.pt',
+              'runs/lm/inplace-humor-sarcasm-bda-part.pt']
+    clean(files6)
+    ok, ncalls, _ = run('inplace_ct.py', rip)
+    assert ok and not os.path.exists(files6[2]), 'the part file should be gone after a finished run'
+    ref = torch.load(files6[1], map_location='cpu')
+    bad_r, resumed = 0, 0
+    for frac in (0.6, 0.75, 0.9):
+        clean(files6)
+        stop_at = max(2, int(ncalls * frac))
+        ok, _, _ = run('inplace_ct.py', rip, stop_at=stop_at)
+        assert not ok, f'stop at call {stop_at} of {ncalls} did not stop it'
+        had_part = os.path.exists(files6[2])
+        ok, _, out_r = run('inplace_ct.py', rip)
+        assert ok and (('resumed from' in out_r) == had_part), out_r[-600:]
+        resumed += had_part
+        z = torch.load(files6[1], map_location='cpu')
+        same = all(torch.equal(z['factors'][k][i], ref['factors'][k][i]) for k in ref['factors'] for i in (0, 1)) \
+            and json.dumps(z['curve'], sort_keys=True) == json.dumps(ref['curve'], sort_keys=True)
+        bad_r += not same
+        print(f"inplace_ct --a-kd --resume-every 2: stopped at forward pass {stop_at} of {ncalls}, "
+              f"{'resumed from the part file' if had_part else 'no part file yet, ran again from the start'}: "
+              f"{'exactly' if same else 'NOT'} the straight run's factors and curve", flush=True)
+    assert resumed, 'no stop point fell after a part file: move them later'
+    bad += bad_r
+    # --init (the continuation): at lr 0 the saved factors are the init file's exactly, and moved is measured from A's
+    # released factors as the init file's was; --a-read reads the A side's held rows and trains on none (its losses are
+    # a B-only run's)
+    init = 'runs/lm/inplace-humor-sarcasm-bda-4.pt'
+    assert os.path.exists(init), 'the lr 1e-2 run above should have left its step-4 file'
+    base = ['--prep', 'runs/lm/prep-humor-sarcasm.json', '--ct-train', '4', '--bs', '4', '--check', '2',
+            '--kd', 'runs/lm/kd-broad-humor-sarcasm.pt', '--pool', '--held-at', '0,2', '--init', init]
+    fi = 'runs/lm/inplace-humor-sarcasm-bdi-2.pt'
+    clean([fi])
+    assert run('inplace_ct.py', base + ['--tag', '-bdi', '--steps', '2', '--lr', '0'])[0]
+    z, zi = torch.load(fi, map_location='cpu'), torch.load(init, map_location='cpu')
+    same_init = all(torch.equal(z['factors'][k][i], zi['factors'][k][i]) for k in zi['factors'] for i in (0, 1))
+    assert same_init and abs(z['moved'] - zi['moved']) < 1e-6, (same_init, z['moved'], zi['moved'])
+    fr, fb = 'runs/lm/inplace-humor-sarcasm-bdr-2.pt', 'runs/lm/inplace-humor-sarcasm-bdb-2.pt'
+    clean([fr, fb])
+    assert run('inplace_ct.py', base + ['--tag', '-bdr', '--steps', '2', '--lr', '1e-2', '--a-kd',
+                                        'runs/lm/akd-humor-sarcasm.pt', '--a-read'])[0]
+    assert run('inplace_ct.py', base + ['--tag', '-bdb', '--steps', '2', '--lr', '1e-2'])[0]
+    zr, zb = torch.load(fr, map_location='cpu'), torch.load(fb, map_location='cpu')
+    lr_ = [c['loss'] for c in zr['curve'] if 'loss' in c]
+    lb_ = [c['loss'] for c in zb['curve'] if 'loss' in c]
+    har = [c.get('kl_held_a') for c in zr['curve'] if 'kl_held' in c]
+    assert lr_ == lb_ and all(v is not None for v in har), (lr_, lb_, har)
+    assert all(torch.equal(zr['factors'][k][i], zb['factors'][k][i]) for k in zb['factors'] for i in (0, 1))
+    print(f"inplace_ct --init: lr 0 keeps the init file's factors exactly (moved {z['moved']:.4f} as its {zi['moved']:.4f}); "
+          f"--a-read: the same losses and factors as a B-only run, with the A side's held KL read ({har})", flush=True)
 
 os.chdir(ROOT)
 if not args.keep:
