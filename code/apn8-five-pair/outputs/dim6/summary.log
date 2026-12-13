@@ -1,0 +1,20 @@
+search M: 12288 of 12288 spaces answered (by orbit: 11520 of 11520, 192 of 192, 576 of 576)
+   verdicts: {'none': 12288}
+   every space: 63 forms, 63 vectors, pattern space of dimension 30, 6 dimensions of columns of pattern zero
+search P: 2005 of 12288 spaces answered (by orbit: 1909 of 11520, 24 of 192, 72 of 576)
+   verdicts: {'none': 2005}
+   every space: 63 forms, 63 vectors, pattern space of dimension 30, 6 dimensions of columns of pattern zero
+the paper's logs: 60x1+1x3: 6 subspaces with total [55681]; 21x3: 2 subspaces with total [268129]
+orbit of 11520 spaces, search P: 1 different result(s)
+   1909 spaces: columns injective off their zero set 55681, with empty zero set 0; partners sought for 19728 (largest partner space 2^6); pairs 0; histogram equal to the paper's for: ['60x1+1x3']
+orbit of 192 spaces, search P: 1 different result(s)
+   24 spaces: columns injective off their zero set 268129, with empty zero set 0; partners sought for 242928 (largest partner space 2^9); pairs 0; histogram equal to the paper's for: ['21x3']
+orbit of 576 spaces, search P: 1 different result(s)
+   72 spaces: columns injective off their zero set 55681, with empty zero set 0; partners sought for 19728 (largest partner space 2^6); pairs 0; histogram equal to the paper's for: ['60x1+1x3']
+orbit of 11520 spaces, search M: nodes 158657 to 196017
+   11520 spaces: injective u with every form still nonzero: 0 (solution spaces 2^dim: -); pairs 0
+orbit of 192 spaces, search M: nodes 5579086 to 5579230
+   192 spaces: injective u with every form still nonzero: 46083 (solution spaces 2^dim: 3:46080,9:3); pairs 0
+orbit of 576 spaces, search M: nodes 194952 to 198311
+   576 spaces: injective u with every form still nonzero: 0 (solution spaces 2^dim: -); pairs 0
+SUMMARY: no first side over any space answered; INCOMPLETE: P answered 2005 of 12288

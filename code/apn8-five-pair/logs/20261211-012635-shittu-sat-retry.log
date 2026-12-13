@@ -1,0 +1,31 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_sat_retry.py 96
+2 LIMIT in the pool, 0 decided here before, 2 to run with up to 96 h each
+
+# command: runs/venv/Scripts/python.exe apn/shittu_sat_retry.py 96
+2 LIMIT in the pool, 0 decided here before, 2 to run with up to 96 h each
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+51 28423 UNSAT 16612.55 11296.97 1
+48 26987 UNSAT 18209.26 12776.84 1
+

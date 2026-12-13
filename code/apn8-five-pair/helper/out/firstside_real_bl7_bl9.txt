@@ -1,0 +1,14 @@
+line 7: U = span[1, 114, 228, 184], W = pi(U\0) u 0 = [0, 26, 46, 52, 70, 92, 104, 114, 140, 150, 162, 184, 202, 208, 228, 254]
+ranks of the 15 components in W: [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+A_1(W): number of distinct forms 8 dimension 3
+   common radical of A_1(W) in U: [1] (Alt_3 type iff exactly one vector)
+   kernel of A_1 on W: [254]  pi^-1 of it inside U: [1]
+pi linear on U: False
+rank distribution of all 255 components: {6: 85, 8: 170}
+line 9: U = span[1, 114, 228, 184], W = pi(U\0) u 0 = [0, 26, 46, 52, 70, 92, 104, 114, 140, 150, 162, 184, 202, 208, 228, 254]
+ranks of the 15 components in W: [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+A_1(W): number of distinct forms 8 dimension 3
+   common radical of A_1(W) in U: [1] (Alt_3 type iff exactly one vector)
+   kernel of A_1 on W: [254]  pi^-1 of it inside U: [1]
+pi linear on U: False
+rank distribution of all 255 components: {6: 85, 8: 170}

@@ -1,0 +1,2 @@
+A1_ROWS of the release is the star space V_B of eq. (4), basis in the stated order
+sids 555..829: 43584 admissible first sides by my count, histogram {0: 32, 64: 24, 160: 32, 192: 171, 256: 16}; 0 column spaces where my set of five-form tuples differs from s5_all.txt

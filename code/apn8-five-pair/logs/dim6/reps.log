@@ -1,0 +1,70 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_dim6_run.py reps
+representative of G0-orbit 0 (class 0, 11520 spaces, radicals 60x1+1x3): 0028 0201 0410 080c 20cd 4059
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 197271 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+representative of G0-orbit 1 (class 1, 192 spaces, radicals 21x3): 0025 0201 0410 0818 1100 2180
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 268129 (with empty zero set 0); by number of zero forms 3:11088,9:60480,15:110880,21:60480,27:24570,39:630,63:1
+             partners sought for the 242928 with at most 21 zero forms (largest partner space 2^9): pairs 0
+   search M: 5579182 nodes; injective u with every form still nonzero 46083 (solution spaces 2^dim: 3:46080,9:3); pairs 0
+   -> none
+representative of G0-orbit 2 (class 0, 576 spaces, radicals 60x1+1x3): 0025 0201 0410 0819 1101 21c4
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 196099 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+Table B.1, row 1: 0201 0025 0410 0818 1100 2180
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 268129 (with empty zero set 0); by number of zero forms 3:11088,9:60480,15:110880,21:60480,27:24570,39:630,63:1
+             partners sought for the 242928 with at most 21 zero forms (largest partner space 2^9): pairs 0
+   search M: 5579230 nodes; injective u with every form still nonzero 46083 (solution spaces 2^dim: 3:46080,9:3); pairs 0
+   -> none
+Table B.1, row 2: 0201 0025 0410 0819 1101 21c4
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 195529 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+Table B.1, row 3: 0201 0025 0410 081a 1101 2185
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 268129 (with empty zero set 0); by number of zero forms 3:11088,9:60480,15:110880,21:60480,27:24570,39:630,63:1
+             partners sought for the 242928 with at most 21 zero forms (largest partner space 2^9): pairs 0
+   search M: 5579230 nodes; injective u with every form still nonzero 46083 (solution spaces 2^dim: 3:46080,9:3); pairs 0
+   -> none
+Table B.1, row 4: 0201 0025 0410 081b 1100 21c1
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 195529 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+Table B.1, row 5: 0201 0025 0410 081c 1145 21c1
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 195595 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+Table B.1, row 6: 0201 0025 0410 081d 1144 2185
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 197856 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+Table B.1, row 7: 0201 0025 0410 081e 1144 21c4
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 195619 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+Table B.1, row 8: 0201 0025 0410 081f 1145 2180
+   pattern space 2^30; columns of pattern zero 2^6
+   search P: columns injective off their zero set 55681 (with empty zero set 0); by number of zero forms 3:528,11:2160,15:2280,17:2880,19:360,20:11520,23:5040,24:20160,26:5760,27:450,28:2880,30:192,35:1440,39:30,63:1
+             partners sought for the 19728 with at most 21 zero forms (largest partner space 2^6): pairs 0
+   search M: 197856 nodes; injective u with every form still nonzero 0 (solution spaces 2^dim: -); pairs 0
+   -> none
+reps: no first side over any of them, by both searches
+

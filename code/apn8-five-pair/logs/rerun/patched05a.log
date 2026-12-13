@@ -1,0 +1,120 @@
+# patched05a: run again for this folder on 2026-12-09 12:02, from a folder written by unpack.py --release and built by its build.cmd; this log is written by logs/rerun/rerun.py
+# command: python runs/shittu/patched/make_lift.py
+written 05a_lift.c: 6 replacements
+# exit 0 (0.0 s)
+# result: 05a_lift.c, written again from the release's 05a, and this folder's src/patched05a/05a_lift.c: the same
+# command: python runs/shittu/patched/make_fixed.py
+written 05a_fixed.c and patch_for_mail.txt, lift ['15', '28', '31']
+# exit 0 (0.0 s)
+# result: 05a_fixed.c, written again from the release's 05a, and this folder's src/patched05a/05a_fixed.c: the same
+# result: patch_for_mail.txt, written again, and this folder's: the same
+# command: runs\shittu\patched\05a_fixed.exe   (built by build.cmd from src/patched05a/05a_fixed.c)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=  0 (ALL 32,768 alt Q's): n5,n6,n7>0: 32578 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=  2 (ALL 32,768 alt Q's): n5,n6,n7>0: 32514 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid= 18 (ALL 32,768 alt Q's): n5,n6,n7>0: 32610 | Q's WITH TRIPLE = 1 (tot_triples=1)
+  sid= 19 (ALL 32,768 alt Q's): n5,n6,n7>0: 32610 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=122 (ALL 32,768 alt Q's): n5,n6,n7>0: 32546 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (14.6 s)
+# result: its output and outputs/patched05a/05a_fixed_out.txt, line ends aside: the same
+# command: python make_fixed.py 0 0 0   (in rerun-tmp\fixed0, a copy of make_fixed.py with the release's 05a and header)
+written 05a_fixed.c and patch_for_mail.txt, lift ['0', '0', '0']
+# exit 0 (0.1 s)
+# command: cl /nologo /O2 /std:c11 05a_fixed.c /Fe05a_fixed.exe /Fo05a_fixed.obj   (in rerun-tmp\fixed0)
+05a_fixed.c
+# exit 0 (0.2 s)
+# command: rerun-tmp\fixed0\05a_fixed.exe
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=  0 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=  2 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid= 18 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid= 19 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=122 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (7.0 s)
+# result: its output and the release's logs/05b_profile_530_altQ_5reps.log (05a's log): the same, character for character
+# result: its output and outputs/patched05a/05a_fixed_lift0_out.txt, line ends aside: the same
+# command: runs\shittu\patched\05a_lift.exe 0 0 0 0
+lift (v0,v1,v2) = (0,0,0)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=  0 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (1.3 s)
+# result: its line for sid 0 and the release log's: the same
+# command: runs\shittu\patched\05a_lift.exe 2 0 0 0
+lift (v0,v1,v2) = (0,0,0)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=  2 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (1.4 s)
+# result: its line for sid 2 and the release log's: the same
+# command: runs\shittu\patched\05a_lift.exe 18 0 0 0
+lift (v0,v1,v2) = (0,0,0)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid= 18 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (1.3 s)
+# result: its line for sid 18 and the release log's: the same
+# command: runs\shittu\patched\05a_lift.exe 19 0 0 0
+lift (v0,v1,v2) = (0,0,0)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid= 19 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (1.4 s)
+# result: its line for sid 19 and the release log's: the same
+# command: runs\shittu\patched\05a_lift.exe 122 0 0 0
+lift (v0,v1,v2) = (0,0,0)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=122 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (1.4 s)
+# result: its line for sid 122 and the release log's: the same
+# command: runs\shittu\patched\05a_lift.exe 140 0 0 0
+lift (v0,v1,v2) = (0,0,0)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=140 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (1.3 s)
+# result: sid 140 is not in 05a's loop (its log has sids 0, 2, 18, 19, 122)
+# command: runs\shittu\patched\05a_lift.exe 18 15 28 31 show
+lift (v0,v1,v2) = (15,28,31)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+    hit: q01 q02 q12 = 10 8 19 | p5 p6 p7 = 748 373 208
+  sid= 18 (ALL 32,768 alt Q's): n5,n6,n7>0: 32610 | Q's WITH TRIPLE = 1 (tot_triples=1)
+# exit 0 (2.9 s)
+# result: the hit at sid 18, lift (15, 28, 31), in the encoding of surv_all.txt: Q [160, 170, 0, 78, 160], P [748, 373, 208]: record(s) [1] of surv_all.txt (the first record of this sid)
+# command: runs\shittu\patched\05a_lift.exe 122 27 2 9 show
+lift (v0,v1,v2) = (27,2,9)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+    hit: q01 q02 q12 = 23 5 30 | p5 p6 p7 = 432 855 484
+  sid=122 (ALL 32,768 alt Q's): n5,n6,n7>0: 32328 | Q's WITH TRIPLE = 1 (tot_triples=1)
+# exit 0 (2.6 s)
+# result: the hit at sid 122, lift (27, 2, 9), in the encoding of surv_all.txt: Q [78, 170, 238, 160, 170], P [432, 855, 484]: record(s) [6] of surv_all.txt (the first record of this sid)
+# command: runs\shittu\patched\05a_lift.exe 140 12 11 28 show
+lift (v0,v1,v2) = (12,11,28)
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+    hit: q01 q02 q12 = 11 23 31 | p5 p6 p7 = 964 628 431
+  sid=140 (ALL 32,768 alt Q's): n5,n6,n7>0: 32578 | Q's WITH TRIPLE = 1 (tot_triples=1)
+# exit 0 (2.9 s)
+# result: the hit at sid 140, lift (12, 11, 28), in the encoding of surv_all.txt: Q [238, 238, 228, 170, 228], P [964, 628, 431]: record(s) [17] of surv_all.txt (the first record of this sid)
+# command: python runs/review-shittu/mail/apply_mail_patch.py runs/papers/shittu/record/v1.2.0-extracted/apn8-ccz-quadratic-nonexistence-v1.2.0/verify_c/05a_profile_530_altQ_5orbits.c runs/shittu/patched/patch_for_mail.txt rerun-tmp\mail
+ok
+# exit 0 (0.1 s)
+# command: cl /nologo /O2 /std:c11 05a_mail.c /Fe05a_mail.exe /Fo05a_mail.obj   (in rerun-tmp\mail)
+05a_mail.c
+# exit 0 (0.3 s)
+# command: rerun-tmp\mail\05a_mail.exe
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=  0 (ALL 32,768 alt Q's): n5,n6,n7>0: 32578 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=  2 (ALL 32,768 alt Q's): n5,n6,n7>0: 32514 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid= 18 (ALL 32,768 alt Q's): n5,n6,n7>0: 32610 | Q's WITH TRIPLE = 1 (tot_triples=1)
+  sid= 19 (ALL 32,768 alt Q's): n5,n6,n7>0: 32610 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=122 (ALL 32,768 alt Q's): n5,n6,n7>0: 32546 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (14.7 s)
+# result: its output and the review's review/mail/05a_mail_out.txt, line ends aside: the same
+# command: cl /nologo /O2 /std:c11 05a_mail_v0.c /Fe05a_mail_v0.exe /Fo05a_mail_v0.obj   (in rerun-tmp\mail)
+05a_mail_v0.c
+# exit 0 (0.2 s)
+# command: rerun-tmp\mail\05a_mail_v0.exe
+=== PROBE 1: ALL 2^15 = 32,768 ALTERNATING Q's ON ALL 5 ORBIT REPS (s0=s1=s2=0) ===
+  sid=  0 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=  2 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid= 18 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid= 19 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+  sid=122 (ALL 32,768 alt Q's): n5,n6,n7>0: 16384 | Q's WITH TRIPLE = 0 (tot_triples=0)
+# exit 0 (7.1 s)
+# result: its output and the review's review/mail/05a_mail_v0_out.txt, line ends aside: the same
+# patched05a done

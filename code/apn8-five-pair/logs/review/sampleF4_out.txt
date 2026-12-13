@@ -1,0 +1,13 @@
+[runner] 20261208-203926-dim6-review-samplef4
+[runner] 20261208-203926-dim6-review-samplef4: queued (submitted)
+
+# command: runs/review-shittu/dim6/rv_cols.exe E runs/review-shittu/dim6/sampleF4.txt
+[runner] 20261208-203926-dim6-review-samplef4: running (started (cpu))
+0 E | d=6 vectors=63 | nodes=18461914 leaves=0 | none
+
+1 E | d=6 vectors=63 | nodes=18461914 leaves=0 | none
+
+with a first side: 0; without: 2; bad: 0
+
+
+[runner] 20261208-203926-dim6-review-samplef4: done (exit 0)

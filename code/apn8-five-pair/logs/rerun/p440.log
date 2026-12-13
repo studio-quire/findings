@@ -1,0 +1,417 @@
+# p440: run again for this folder on 2026-12-11 17:46, from a folder written by unpack.py and built by its build.cmd; this log is written by logs/rerun/rerun.py
+# compiler: Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35229 for x64
+# command: dumpbin /disasm /nologo, on ROOT\runs\bin\shittu440g.exe and on DIR\runs\bin\shittu440g.exe
+# result: runs/bin/shittu440g.exe that ran (sha256 11ea94942f100c3edee622c2941bd113d537a3f9a390b5575dc4c50c9134194b, written 2026-12-11 02:20) against this folder's build: disassembly 57321 and 57321 lines, THE SAME FUNCTIONS IN ANOTHER ORDER
+# command: dumpbin /disasm /nologo, on ROOT\runs\shittu\p440b\bin\p440b_search_run.exe and on DIR\runs\shittu\p440b\bin\p440b_search_run.exe
+# result: runs/shittu/p440b/bin/p440b_search_run.exe that ran (sha256 a36294593a8186b7d9181bbbdfddcf8db38f48a6882d878367567484dbc25aff, written 2026-12-11 09:33) against this folder's build: disassembly 60503 and 60503 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\shittu\p440b\bin\p440b_ref.exe and on DIR\runs\shittu\p440b\bin\p440b_ref.exe
+# result: runs/shittu/p440b/bin/p440b_ref.exe that ran (sha256 0ce7ac55db86ba75e1505cd247f28ebc4b2a868b6a5b48f084e7518aa37a00c3, written 2026-12-11 09:25) against this folder's build: disassembly 44138 and 44138 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\shittu\p440sat\bin\p440sat_sides.exe and on DIR\runs\shittu\p440sat\bin\p440sat_sides.exe
+# result: runs/shittu/p440sat/bin/p440sat_sides.exe that ran (sha256 11fa8226164d7b8c1da9d836d4f40abe263dd8cb0ebc5f7d073f6c2c7d6cc048, written 2026-12-11 08:16) against this folder's build: disassembly 36257 and 36257 lines, THE SAME FUNCTIONS IN ANOTHER ORDER
+# command: dumpbin /disasm /nologo, on ROOT\runs\shittu\p440sat\bin\p440sat_pscan.exe and on DIR\runs\shittu\p440sat\bin\p440sat_pscan.exe
+# result: runs/shittu/p440sat/bin/p440sat_pscan.exe that ran (sha256 94707013c00232e537a905d20b4ab157e1f966383d6dcfb5a9de8aa908e82b7b, written 2026-12-11 08:08) against this folder's build: disassembly 29881 and 29881 lines, IDENTICAL
+# result: ROOT\apn\shittu440.cpp and this folder's copy: the same bytes
+# command: cl /nologo /O2 /arch:AVX2 /EHsc /std:c++17 shittu440.cpp   (from ROOT\apn, the folder it was built in; the output into DIR\rerun-tmp\p440-at-root)
+# exit 0 (1.1 s)
+# result: runs/bin/shittu440g.exe that ran against that build: IDENTICAL
+# result: ROOT\apn\p440b_search.cpp and this folder's copy: the same bytes
+# command: cl /nologo /O2 /EHsc /std:c++17 /arch:AVX2 p440b_search.cpp   (from ROOT\apn, the folder it was built in; the output into DIR\rerun-tmp\p440-at-root)
+# exit 0 (1.5 s)
+# result: runs/shittu/p440b/bin/p440b_search_run.exe that ran against that build: IDENTICAL
+# result: ROOT\apn\p440b_ref.cpp and this folder's copy: the same bytes
+# command: cl /nologo /O2 /EHsc /std:c++17 /arch:AVX2 p440b_ref.cpp   (from ROOT\apn, the folder it was built in; the output into DIR\rerun-tmp\p440-at-root)
+# exit 0 (1.0 s)
+# result: runs/shittu/p440b/bin/p440b_ref.exe that ran against that build: IDENTICAL
+# result: ROOT\apn\p440sat_sides.cpp and this folder's copy: the same bytes
+# command: cl /nologo /O2 /EHsc /std:c++17 /arch:AVX2 p440sat_sides.cpp   (from ROOT\apn, the folder it was built in; the output into DIR\rerun-tmp\p440-at-root)
+# exit 0 (0.7 s)
+# result: runs/shittu/p440sat/bin/p440sat_sides.exe that ran against that build: IDENTICAL
+# result: ROOT\apn\p440sat_pscan.cpp and this folder's copy: the same bytes
+# command: cl /nologo /O2 /EHsc /std:c++17 /arch:AVX2 p440sat_pscan.cpp   (from ROOT\apn, the folder it was built in; the output into DIR\rerun-tmp\p440-at-root)
+# exit 0 (0.3 s)
+# result: runs/shittu/p440sat/bin/p440sat_pscan.exe that ran against that build: IDENTICAL
+# command: runs\bin\shittu440g.exe selftest
+selftest: 46080 cosets: the >= 12 words and the evenness agree with ranks
+# exit 0 (0.2 s)
+# command: python apn/shittu440_check.py kim   (numpy)
+kim: 9 three-dimensional U with pi(U) a subspace, 27 complementary pairs
+kim: in every pair the radicals meet U_1, U_2 as the conditions say and the cosets partition the points
+kim: pool 189, second sides found 10, the real one among them: True
+kim: pool 189, second sides found 10, the real one among them: True
+kim: pool 189, second sides found 10, the real one among them: True
+kim: pool 189, second sides found 10, the real one among them: True
+kim: pool 189, second sides found 10, the real one among them: True
+kim: pool 189, second sides found 10, the real one among them: True
+kim: found in 6 of 6
+# exit 0 (0.4 s)
+# command: python apn/shittu440_check.py pool runs/bin/shittu440g.exe   (numpy; its defaults: two P on each of its eight sides, seed 1)
+side 0 P [53, 18, 33, 58] branch A2 = 0: pool 104409, heavy 8470, 120000 random forms, 3011 of them in it: all as defined
+side 0 P [29, 49, 55, 60] branch A2 = 0: pool 105468, heavy 8537, 120000 random forms, 3028 of them in it: all as defined
+side 1 P [53, 6, 35, 26] branch A2 = 0: pool 102467, heavy 8646, 120000 random forms, 2942 of them in it: all as defined
+side 1 P [29, 51, 2, 35] branch A2 = 0: pool 101181, heavy 8637, 120000 random forms, 2877 of them in it: all as defined
+side 5 P [40, 12, 1, 62] branch A2 = 0: pool 97298, heavy 8895, 120000 random forms, 2800 of them in it: all as defined
+side 5 P [30, 36, 41, 5] branch A2 = 0: pool 103938, heavy 8720, 120000 random forms, 2999 of them in it: all as defined
+side 9 P [39, 63, 14, 58] branch A2 = 0: pool 101255, heavy 8768, 120000 random forms, 2914 of them in it: all as defined
+side 9 P [29, 60, 54, 58] branch A2 = 0: pool 100643, heavy 8733, 120000 random forms, 2924 of them in it: all as defined
+side 11 P [51, 12, 46, 27] branch r0 = 5: pool 77286, heavy 7942, 120000 random forms, 258 of them in it: all as defined
+side 11 P [43, 38, 58, 31] branch r0 = 12: pool 79178, heavy 7905, 120000 random forms, 300 of them in it: all as defined
+side 14 P [53, 57, 52, 21] branch r0 = 2: pool 82821, heavy 8469, 120000 random forms, 270 of them in it: all as defined
+side 14 P [25, 58, 31, 18] branch r0 = 15: pool 78232, heavy 8220, 120000 random forms, 282 of them in it: all as defined
+side 15 P [53, 14, 55, 47] branch r0 = 15: pool 81009, heavy 8532, 120000 random forms, 309 of them in it: all as defined
+side 15 P [44, 18, 59, 37] branch r0 = 1: pool 77484, heavy 7996, 120000 random forms, 276 of them in it: all as defined
+side 17 P [34, 35, 51, 27] branch r0 = 7: pool 79788, heavy 7916, 120000 random forms, 276 of them in it: all as defined
+side 17 P [52, 45, 58, 38] branch r0 = 4: pool 72486, heavy 7742, 120000 random forms, 275 of them in it: all as defined
+16 pools checked
+# exit 0 (116.0 s)
+# command: python apn/shittu440_invariance.py runs/bin/shittu440g.exe 0 1
+side 0 P [41, 52, 47, 21]: 360 images of 360 symmetries, 1 distinct sets of numbers; e.g. (0, 106264, 8648, 412, 63169, 13, 0)
+# exit 0 (18.6 s)
+# command: python apn/shittu440_invariance.py runs/bin/shittu440g.exe 1 2
+side 1 P [58, 44, 47, 32]: 24 images of 24 symmetries, 1 distinct sets of numbers; e.g. (0, 101128, 8563, 421, 61295, 13, 0)
+side 1 P [29, 58, 2, 17]: 24 images of 24 symmetries, 1 distinct sets of numbers; e.g. (0, 102162, 8588, 380, 56328, 15, 0)
+# exit 0 (2.6 s)
+# command: python apn/shittu440_invariance.py runs/bin/shittu440g.exe 3 2
+side 3 P [41, 14, 18, 55]: 6 images of 6 symmetries, 1 distinct sets of numbers; e.g. (0, 102547, 8694, 389, 58223, 5, 0)
+side 3 P [59, 46, 53, 41]: 6 images of 6 symmetries, 1 distinct sets of numbers; e.g. (0, 101058, 8480, 349, 50400, 22, 0)
+# exit 0 (0.8 s)
+# command: python apn/shittu440_invariance.py runs/bin/shittu440g.exe 14 2
+side 14 P [59, 47, 53, 18]: 24 images of 24 symmetries, 1 distinct sets of numbers; e.g. (2, 73575, 7526, 330, 3920, 0, 0)
+side 14 P [26, 6, 23, 46]: 24 images of 24 symmetries, 1 distinct sets of numbers; e.g. (1, 96232, 8690, 353, 49773, 10, 0)
+# exit 0 (10.4 s)
+# command: python apn/shittu440_invariance.py runs/bin/shittu440g.exe 15 2
+side 15 P [54, 60, 12, 27]: 8 images of 8 symmetries, 1 distinct sets of numbers; e.g. (1, 97311, 8969, 368, 54449, 11, 0)
+side 15 P [43, 55, 39, 56]: 8 images of 8 symmetries, 1 distinct sets of numbers; e.g. (2, 44877, 7755, 468, 3421, 0, 0)
+# exit 0 (3.5 s)
+# command: python apn/shittu440_invariance.py runs/bin/shittu440g.exe 17 2
+side 17 P [54, 47, 45, 39]: 24 images of 24 symmetries, 1 distinct sets of numbers; e.g. (2, 79183, 8471, 378, 5581, 0, 0)
+side 17 P [10, 12, 37, 53]: 24 images of 24 symmetries, 1 distinct sets of numbers; e.g. (1, 96103, 8920, 362, 51744, 17, 0)
+# exit 0 (10.0 s)
+# command: runs\bin\shittu440g.exe relaxed runs/shittu/p440/real.txt
+BGP_13607: k 0, radicals cover 45 points, pool 94596, heavy 9328 (0.1 s)
+  the 15 real cosets: 15 in the pool, 8 heavy, weights 10 10 12 10 12 12 16 12 10 10 12 10 12 12 10 (sum 170, 170 + 4k = 170)
+plane A1 56 32 40 48 C 47395 25821 24939 54341 P 2 55 10 40 f(A,D,Q) 0,3302,7 0,18813,29 20,11338,43
+plane A1 56 32 40 48 C 47395 25821 24939 54341 P 2 55 10 40 f(A,D,Q) 0,3302,7 0,18813,29 20,25911,54
+plane A1 56 32 40 48 C 47395 25821 24939 54341 P 2 55 10 40 f(A,D,Q) 0,3302,7 5,52795,53 17,51736,46
+  branch 3: pool 94596 heavy 9328 (weight 14: 451) lines A 263076 B 63828 planes 4678 spaces 168
+  found the real second side 168 times, others 0 times; 3.3 s
+BGP_13609: k 0, radicals cover 45 points, pool 94523, heavy 9452 (0.1 s)
+  the 15 real cosets: 15 in the pool, 8 heavy, weights 12 10 10 10 10 12 12 16 10 12 12 12 12 10 10 (sum 170, 170 + 4k = 170)
+plane A1 24 16 48 56 C 56760 53745 49146 8707 P 55 58 21 7 f(A,D,Q) 0,51297,33 0,29898,35 17,15724,17
+plane A1 24 16 48 56 C 56760 53745 49146 8707 P 55 58 21 7 f(A,D,Q) 0,51297,33 0,29898,35 17,62733,48
+plane A1 24 16 48 56 C 56760 53745 49146 8707 P 55 58 21 7 f(A,D,Q) 0,51297,33 0,31961,22 17,61636,58
+  branch 3: pool 94523 heavy 9452 (weight 14: 455) lines A 269845 B 66168 planes 5031 spaces 168
+  found the real second side 168 times, others 0 times; 3.4 s
+BGP_1641118: k 0, radicals cover 45 points, pool 107404, heavy 8994 (0.1 s)
+  the 15 real cosets: 15 in the pool, 9 heavy, weights 10 10 14 12 12 8 8 12 10 14 12 12 14 10 12 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 11747 61437 20643 10007 P 56 37 2 11 f(A,D,Q) 0,43074,19 0,63293,33 32,23307,46
+plane A1 0 0 0 0 C 11747 61437 20643 10007 P 56 37 2 11 f(A,D,Q) 0,43074,19 16,9558,50 48,21432,61
+plane A1 0 0 0 0 C 11747 61437 20643 10007 P 56 37 2 11 f(A,D,Q) 0,43074,19 48,38970,63 32,9214,43
+  branch 3: pool 107404 heavy 8994 (weight 14: 581) lines A 368865 B 54592 planes 6846 spaces 648
+  found the real second side 648 times, others 0 times; 5.8 s
+BGP_3745200: k 0, radicals cover 45 points, pool 107474, heavy 9080 (0.1 s)
+  the 15 real cosets: 15 in the pool, 10 heavy, weights 10 12 12 12 12 12 8 8 14 10 12 12 14 10 12 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 24859 40853 42899 49453 P 33 11 39 19 f(A,D,Q) 0,49314,35 0,6128,9 61,9508,56
+plane A1 0 0 0 0 C 24859 40853 42899 49453 P 33 11 39 19 f(A,D,Q) 0,49314,35 0,6128,9 61,13012,49
+plane A1 0 0 0 0 C 24859 40853 42899 49453 P 33 11 39 19 f(A,D,Q) 0,49314,35 61,19055,63 27,1552,27
+  branch 3: pool 107474 heavy 9080 (weight 14: 567) lines A 364737 B 56503 planes 6959 spaces 552
+  found the real second side 552 times, others 0 times; 6.0 s
+Bellini_0e3f1b83c84b8f71: k 0, radicals cover 45 points, pool 108376, heavy 9008 (0.1 s)
+  the 15 real cosets: 15 in the pool, 9 heavy, weights 10 12 10 10 12 12 10 14 12 14 8 10 12 12 12 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 30961 63474 53148 35618 P 19 58 3 30 f(A,D,Q) 0,33482,63 0,7059,25 63,45568,5
+plane A1 0 0 0 0 C 30961 63474 53148 35618 P 19 58 3 30 f(A,D,Q) 0,33482,63 63,14618,50 35,38024,49
+plane A1 0 0 0 0 C 30961 63474 53148 35618 P 19 58 3 30 f(A,D,Q) 0,52838,44 0,28252,46 28,7683,33
+  branch 3: pool 108376 heavy 9008 (weight 14: 599) lines A 383077 B 54421 planes 7048 spaces 416
+  found the real second side 416 times, others 0 times; 6.2 s
+Bellini_35365a5cb4ba0cbc: k 0, radicals cover 45 points, pool 107760, heavy 9021 (0.1 s)
+  the 15 real cosets: 15 in the pool, 9 heavy, weights 14 10 12 12 12 12 10 12 10 8 14 12 10 14 8 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 58973 296 36004 13860 P 28 8 50 48 f(A,D,Q) 0,1760,7 26,34934,44 9,54551,21
+plane A1 0 0 0 0 C 58973 296 36004 13860 P 28 8 50 48 f(A,D,Q) 0,1760,7 26,4153,53 19,45725,41
+plane A1 0 0 0 0 C 58973 296 36004 13860 P 28 8 50 48 f(A,D,Q) 0,1760,7 19,34544,41 9,32587,50
+  branch 3: pool 107760 heavy 9021 (weight 14: 565) lines A 361907 B 55517 planes 6155 spaces 632
+  found the real second side 632 times, others 0 times; 5.5 s
+Bellini_507b223abb98aae2: k 0, radicals cover 45 points, pool 105959, heavy 9132 (0.1 s)
+  the 15 real cosets: 15 in the pool, 8 heavy, weights 10 8 10 12 12 10 10 14 14 10 14 8 12 14 12 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 55603 6670 5703 27081 P 7 22 37 4 f(A,D,Q) 0,58956,19 0,20290,63 54,12984,58
+plane A1 0 0 0 0 C 55603 6670 5703 27081 P 7 22 37 4 f(A,D,Q) 0,58956,19 0,36265,1 63,48620,14
+plane A1 0 0 0 0 C 55603 6670 5703 27081 P 7 22 37 4 f(A,D,Q) 0,58956,19 0,29047,18 9,56391,59
+  branch 3: pool 105959 heavy 9132 (weight 14: 542) lines A 346667 B 57835 planes 6725 spaces 632
+  found the real second side 632 times, others 0 times; 5.5 s
+Bellini_dbdf8a63c556c4c0: k 0, radicals cover 45 points, pool 104269, heavy 9268 (0.1 s)
+  the 15 real cosets: 15 in the pool, 9 heavy, weights 14 10 12 12 10 14 10 12 12 14 14 10 12 6 8 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 40542 49439 51542 63473 P 11 28 37 51 f(A,D,Q) 0,28300,32 0,11331,33 0,38160,50
+plane A1 0 0 0 0 C 40542 49439 51542 63473 P 11 28 37 51 f(A,D,Q) 0,28300,32 0,11331,33 0,64412,18
+plane A1 0 0 0 0 C 40542 49439 51542 63473 P 11 28 37 51 f(A,D,Q) 0,28300,32 0,11331,33 0,55263,51
+  branch 3: pool 104269 heavy 9268 (weight 14: 556) lines A 354571 B 60340 planes 6893 spaces 832
+  found the real second side 832 times, others 0 times; 5.5 s
+Bellini_e03a36c4ad093878: k 0, radicals cover 45 points, pool 105569, heavy 9116 (0.1 s)
+  the 15 real cosets: 15 in the pool, 11 heavy, weights 12 12 12 12 12 12 8 12 12 12 14 10 8 14 8 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 18446 5451 35472 8055 P 51 16 7 42 f(A,D,Q) 0,35940,20 53,49505,15 18,63105,57
+plane A1 0 0 0 0 C 18446 5451 35472 8055 P 51 16 7 42 f(A,D,Q) 0,35940,20 53,49505,15 39,14304,54
+plane A1 0 0 0 0 C 18446 5451 35472 8055 P 51 16 7 42 f(A,D,Q) 0,35940,20 53,40080,50 18,51000,61
+  branch 3: pool 105569 heavy 9116 (weight 14: 505) lines A 320896 B 58747 planes 5804 spaces 784
+  found the real second side 784 times, others 0 times; 5.0 s
+Bellini_e34d87efefc5a3f4: k 0, radicals cover 45 points, pool 106803, heavy 9108 (0.1 s)
+  the 15 real cosets: 15 in the pool, 9 heavy, weights 10 14 14 10 14 12 14 12 10 10 12 12 8 12 6 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 44001 13390 17865 20296 P 57 53 24 43 f(A,D,Q) 0,2758,55 0,1140,49 46,36716,8
+plane A1 0 0 0 0 C 44001 13390 17865 20296 P 57 53 24 43 f(A,D,Q) 0,2758,55 0,1140,49 46,33246,14
+plane A1 0 0 0 0 C 44001 13390 17865 20296 P 57 53 24 43 f(A,D,Q) 0,2758,55 7,39091,23 41,64426,22
+  branch 3: pool 106803 heavy 9108 (weight 14: 537) lines A 344299 B 58068 planes 6517 spaces 824
+  found the real second side 824 times, others 0 times; 5.5 s
+Bellini_e37aa3a91cc6b309: k 0, radicals cover 45 points, pool 107454, heavy 9257 (0.1 s)
+  the 15 real cosets: 15 in the pool, 11 heavy, weights 12 12 12 12 12 12 12 14 12 12 10 10 12 8 8 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 509 44512 60008 47990 P 12 60 21 27 f(A,D,Q) 0,16526,41 0,11425,34 59,11258,62
+plane A1 0 0 0 0 C 509 44512 60008 47990 P 12 60 21 27 f(A,D,Q) 0,16526,41 0,11425,34 59,18389,53
+plane A1 0 0 0 0 C 509 44512 60008 47990 P 12 60 21 27 f(A,D,Q) 0,16526,41 0,44656,58 0,32582,54
+  branch 3: pool 107454 heavy 9257 (weight 14: 586) lines A 384159 B 59747 planes 7462 spaces 600
+  found the real second side 600 times, others 0 times; 6.3 s
+Bellini_f1f054e061ec57a4: k 0, radicals cover 45 points, pool 106950, heavy 9139 (0.1 s)
+  the 15 real cosets: 15 in the pool, 7 heavy, weights 14 12 10 16 8 10 8 14 10 10 10 10 12 12 14 (sum 170, 170 + 4k = 170)
+plane A1 0 0 0 0 C 31335 788 52650 62314 P 38 42 3 48 f(A,D,Q) 0,51268,14 0,17896,35 36,24197,31
+plane A1 0 0 0 0 C 31335 788 52650 62314 P 38 42 3 48 f(A,D,Q) 0,51268,14 0,17896,35 36,7021,60
+plane A1 0 0 0 0 C 31335 788 52650 62314 P 38 42 3 48 f(A,D,Q) 0,51268,14 0,21750,56 34,41201,2
+  branch 3: pool 106950 heavy 9139 (weight 14: 561) lines A 361043 B 57857 planes 6803 spaces 336
+  found the real second side 336 times, others 0 times; 5.8 s
+# exit 0 (63.9 s)
+# command: python runs/review-shittu/440/realsides.py
+BGP_13607 A1 image of 8 forms equivalent to: ['alt3 6']
+BGP_13609 A1 image of 8 forms equivalent to: ['alt3 5']
+BGP_1641118 zero equivalent to: ['zero 9']
+BGP_3745200 zero equivalent to: ['zero 9']
+Bellini_0e3f1b83c84b8f71 zero equivalent to: ['zero 9']
+Bellini_35365a5cb4ba0cbc zero equivalent to: ['zero 7']
+Bellini_507b223abb98aae2 zero equivalent to: ['zero 7']
+Bellini_dbdf8a63c556c4c0 zero equivalent to: ['zero 8']
+Bellini_e03a36c4ad093878 zero equivalent to: ['zero 9']
+Bellini_e34d87efefc5a3f4 zero equivalent to: ['zero 9']
+Bellini_e37aa3a91cc6b309 zero equivalent to: ['zero 9']
+Bellini_f1f054e061ec57a4 zero equivalent to: ['zero 9']
+# exit 0 (2.8 s)
+# command: python apn/shittu440_cmp_sides.py
+mine 0: class [16]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': True}
+mine 1: class [8]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 2: class [6]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 3: class [3]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 4: class [7]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 5: class [1]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 6: class [0]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 7: class [5]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 8: class [4]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 9: class [2]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+mine 10: class [18]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': True}
+mine 11: class [26]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': True}
+mine 12: class [27]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': True}
+mine 13: class [34]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': True}
+mine 14: class [21]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+mine 15: class [25]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+mine 16: class [28]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+mine 17: class [32]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+mine zero 0 (stab 360, u linear 1) -> agent's class [16], its |Aut| [360]
+mine zero 1 (stab 24, u linear 0) -> agent's class [8], its |Aut| [24]
+mine zero 2 (stab 24, u linear 0) -> agent's class [6], its |Aut| [24]
+mine zero 3 (stab 6, u linear 0) -> agent's class [3], its |Aut| [6]
+mine zero 4 (stab 6, u linear 0) -> agent's class [7], its |Aut| [6]
+mine zero 5 (stab 6, u linear 0) -> agent's class [1], its |Aut| [6]
+mine zero 6 (stab 4, u linear 0) -> agent's class [0], its |Aut| [4]
+mine zero 7 (stab 2, u linear 0) -> agent's class [5], its |Aut| [2]
+mine zero 8 (stab 4, u linear 0) -> agent's class [4], its |Aut| [4]
+mine zero 9 (stab 1, u linear 0) -> agent's class [2], its |Aut| [1]
+mine alt3 0 (stab 24, u linear 1) -> agent's class [18], its |Aut| [24]
+mine alt3 1 (stab 8, u linear 1) -> agent's class [26], its |Aut| [8]
+mine alt3 2 (stab 8, u linear 1) -> agent's class [27], its |Aut| [8]
+mine alt3 3 (stab 24, u linear 1) -> agent's class [34], its |Aut| [24]
+mine alt3 4 (stab 24, u linear 0) -> agent's class [21], its |Aut| [24]
+mine alt3 5 (stab 8, u linear 0) -> agent's class [25], its |Aut| [8]
+mine alt3 6 (stab 8, u linear 0) -> agent's class [28], its |Aut| [8]
+mine alt3 7 (stab 24, u linear 0) -> agent's class [32], its |Aut| [24]
+each of mine in exactly one class: True
+distinct classes hit: 18 of 18
+stabiliser orders agree: True
+the agent's 18 classes without a common right radical, each hit once: True
+side 0 (zero 0): mine 376800 valid P, agent's class 16: 376800  same
+side 1 (zero 1): mine 372000 valid P, agent's class 8: 372000  same
+side 2 (zero 2): mine 373920 valid P, agent's class 6: 373920  same
+side 3 (zero 3): mine 540120 valid P, agent's class 3: 540120  same
+side 4 (zero 4): mine 781569 valid P, agent's class 7: 781569  same
+side 5 (zero 5): mine 1081176 valid P, agent's class 1: 1081176  same
+side 6 (zero 6): mine 540568 valid P, agent's class 0: 540568  same
+side 7 (zero 7): mine 1101748 valid P, agent's class 5: 1101748  same
+side 8 (zero 8): mine 1110798 valid P, agent's class 4: 1110798  same
+side 9 (zero 9): mine 1091128 valid P, agent's class 2: 1091128  same
+side 10 (alt3 0): mine 59376 valid P, agent's class 18: 59376  same
+side 11 (alt3 1): mine 141092 valid P, agent's class 26: 141092  same
+side 12 (alt3 2): mine 263376 valid P, agent's class 27: 263376  same
+side 13 (alt3 3): mine 510672 valid P, agent's class 34: 510672  same
+side 14 (alt3 4): mine 59760 valid P, agent's class 21: 59760  same
+side 15 (alt3 5): mine 138040 valid P, agent's class 25: 138040  same
+side 16 (alt3 6): mine 265320 valid P, agent's class 28: 265320  same
+side 17 (alt3 7): mine 510168 valid P, agent's class 32: 510168  same
+valid P equal on 18 of 18 sides; totals 9317631 (agent)
+# exit 0 (29.1 s)
+# command: P440_ORBITS=1 python apn/shittu440_run.py summary runs/bin/shittu440g.exe
+side 0: 28 pieces, valid P 1054, 0.00 core-hours
+   zero/zero: S4 170, runs 170, pool 18094234, heavy 1443266, h14 69920, linesA 10615302, linesB 2048119, planes 2725, spaces 0
+side 1: 284 pieces, valid P 15510, 0.02 core-hours
+   zero/zero: S4 2548, runs 2548, pool 260900172, heavy 21793050, h14 959373, linesA 141484051, linesB 31816384, planes 36836, spaces 0
+side 2: 435 pieces, valid P 15590, 0.02 core-hours
+   zero/zero: S4 2542, runs 2542, pool 264307719, heavy 21650362, h14 975838, linesA 145342156, linesB 31260774, planes 38192, spaces 0
+side 3: 1271 pieces, valid P 90070, 0.15 core-hours
+   zero/zero: S4 15313, runs 15313, pool 1560575279, heavy 131874829, h14 5729397, linesA 845419202, linesB 195673177, planes 229851, spaces 0
+side 4: 1345 pieces, valid P 130300, 0.22 core-hours
+   zero/zero: S4 22360, runs 22360, pool 2247626051, heavy 193859211, h14 8339809, linesA 1221149266, linesB 291712589, planes 338998, spaces 0
+side 5: 1400 pieces, valid P 180253, 0.33 core-hours
+   zero/zero: S4 31237, runs 31237, pool 3172587609, heavy 271616607, h14 11648915, linesA 1730820636, linesB 412182920, planes 492933, spaces 0
+side 6: 1476 pieces, valid P 135169, 0.23 core-hours
+   zero/zero: S4 23349, runs 23349, pool 2360437588, heavy 201364926, h14 8660531, linesA 1269894671, linesB 299821730, planes 342919, spaces 0
+side 7: 1663 pieces, valid P 550949, 1.04 core-hours
+   zero/zero: S4 95262, runs 95262, pool 9555795933, heavy 831614825, h14 35257345, linesA 5193099284, linesB 1271989315, planes 1475451, spaces 0
+side 8: 1474 pieces, valid P 277718, 0.50 core-hours
+   zero/zero: S4 47680, runs 47680, pool 4772586441, heavy 415594834, h14 17491224, linesA 2565931342, linesB 633839949, planes 723763, spaces 0
+side 9: 2744 pieces, valid P 1091128, 2.00 core-hours
+   zero/zero: S4 187963, runs 187963, pool 18905154352, heavy 1636770387, h14 69574727, linesA 10253645563, linesB 2491551499, planes 2904378, spaces 0
+side 10: 113 pieces, valid P 2474, 0.16 core-hours
+   alt3/zero: S4 994, runs 994, pool 90837685, heavy 8504911, h14 388635, linesA 50204591, linesB 12362738, planes 11107, spaces 0
+   alt3/alt3: S4 2474, runs 31497, pool 2274465468, heavy 246506569, h14 12372237, linesA 155185169, linesB 39921197, planes 332, spaces 0
+side 11: 458 pieces, valid P 17644, 1.15 core-hours
+   alt3/zero: S4 4599, runs 4599, pool 412967851, heavy 39642631, h14 1810034, linesA 231211650, linesB 58466655, planes 53029, spaces 0
+   alt3/alt3: S4 17644, runs 209023, pool 15018637133, heavy 1649272501, h14 82308329, linesA 1034243051, linesB 271543884, planes 1801, spaces 0
+side 12: 473 pieces, valid P 32922, 2.09 core-hours
+   alt3/zero: S4 6264, runs 6264, pool 533780808, heavy 54038091, h14 2499624, linesA 301162206, linesB 79582459, planes 65186, spaces 0
+   alt3/alt3: S4 32922, runs 373711, pool 26033587928, heavy 2963672277, h14 148892428, linesA 1811351201, linesB 491012376, planes 3111, spaces 0
+side 13: 252 pieces, valid P 21292, 1.34 core-hours
+   alt3/zero: S4 2795, runs 2795, pool 226264861, heavy 24168526, h14 1126288, linesA 128637810, linesB 35692438, planes 26676, spaces 0
+   alt3/alt3: S4 21292, runs 229880, pool 15651544410, heavy 1838089676, h14 92671540, linesA 1105965593, linesB 308667197, planes 1731, spaces 0
+side 14: 110 pieces, valid P 2490, 0.16 core-hours
+   alt3/zero: S4 994, runs 994, pool 89194262, heavy 8598031, h14 375871, linesA 48316251, linesB 12854979, planes 11823, spaces 0
+   alt3/alt3: S4 2490, runs 31699, pool 2259415837, heavy 251071074, h14 12040273, linesA 151042738, linesB 41838500, planes 255, spaces 0
+side 15: 440 pieces, valid P 17262, 1.05 core-hours
+   alt3/zero: S4 4423, runs 4423, pool 391169312, heavy 38356174, h14 1674323, linesA 212300121, linesB 57640246, planes 49850, spaces 0
+   alt3/alt3: S4 17262, runs 204045, pool 14325511224, heavy 1623484217, h14 77911341, linesA 964379755, linesB 272868956, planes 1721, spaces 0
+side 16: 505 pieces, valid P 33165, 1.91 core-hours
+   alt3/zero: S4 6390, runs 6390, pool 534212418, heavy 55554133, h14 2451498, linesA 292285429, linesB 83708706, planes 65458, spaces 0
+   alt3/alt3: S4 33165, runs 376086, pool 25705441535, heavy 3009812388, h14 144696949, linesA 1743945934, linesB 510627458, planes 2902, spaces 0
+side 17: 253 pieces, valid P 21273, 1.22 core-hours
+   alt3/zero: S4 2792, runs 2792, pool 220748519, heavy 24363465, h14 1089647, linesA 122670802, linesB 36891029, planes 25647, spaces 0
+   alt3/alt3: S4 21273, runs 229688, pool 15303490912, heavy 1852146366, h14 89351146, linesA 1052331997, linesB 318178098, planes 1658, spaces 0
+second sides found in all: 0
+complete: every piece of every side, each with its count of P
+# exit 0 (2.2 s)
+# command: python apn/shittu440_cmp_runs.py
+side  0 = class 16: 19 numbers, 0 different
+side  1 = class  8: 19 numbers, 0 different
+side  2 = class  6: 19 numbers, 0 different
+side  3 = class  3: 19 numbers, 0 different
+side  4 = class  7: 19 numbers, 0 different
+side  5 = class  1: 19 numbers, 0 different
+side  6 = class  0: 19 numbers, 0 different
+side  7 = class  5: 19 numbers, 0 different
+side  8 = class  4: 19 numbers, 0 different
+side  9 = class  2: 19 numbers, 0 different
+side 10 = class 18: 19 numbers, 0 different
+side 11 = class 26: 19 numbers, 0 different
+side 12 = class 27: 19 numbers, 0 different
+side 13 = class 34: 19 numbers, 0 different
+side 14 = class 21: 19 numbers, 0 different
+side 15 = class 25: 19 numbers, 0 different
+side 16 = class 28: 19 numbers, 0 different
+side 17 = class 32: 19 numbers, 0 different
+342 numbers compared, 0 different; second sides: Rowen 0, Fable 0
+# exit 0 (0.2 s)
+# command: python apn/p440b_summary.py runs/shittu/p440b/results.txt   (it writes results.txt.summary.json again)
+class 0: pieces 4096/4096 valid 540568 gold 93396 orbits 135169 odd-weights 0 core-hours 0.63
+   Z: P 23349 branches 23349 pool 2360437588 heavy 201364926 h14 8660531 linesA 1269894671 linesB 299821730 planesA 312685 planesB 30234 spaces 0 planes 342919
+class 1: pieces 4096/4096 valid 1081176 gold 187422 orbits 180253 odd-weights 0 core-hours 0.89
+   Z: P 31237 branches 31237 pool 3172587609 heavy 271616607 h14 11648915 linesA 1730820636 linesB 412182920 planesA 449404 planesB 43529 spaces 0 planes 492933
+class 2: pieces 4096/4096 valid 1091128 gold 187963 orbits 1091128 odd-weights 0 core-hours 6.39
+   Z: P 187963 branches 187963 pool 18905154352 heavy 1636770387 h14 69574727 linesA 10253645563 linesB 2491551499 planesA 2641583 planesB 262795 spaces 0 planes 2904378
+class 3: pieces 4096/4096 valid 540120 gold 91878 orbits 90070 odd-weights 0 core-hours 0.45
+   Z: P 15313 branches 15313 pool 1560575279 heavy 131874829 h14 5729397 linesA 845419202 linesB 195673177 planesA 209941 planesB 19910 spaces 0 planes 229851
+class 4: pieces 4096/4096 valid 1110798 gold 190720 orbits 277718 odd-weights 0 core-hours 1.38
+   Z: P 47680 branches 47680 pool 4772586441 heavy 415594834 h14 17491224 linesA 2565931342 linesB 633839949 planesA 657867 planesB 65896 spaces 0 planes 723763
+class 5: pieces 4096/4096 valid 1101748 gold 190524 orbits 550949 odd-weights 0 core-hours 2.77
+   Z: P 95262 branches 95262 pool 9555795933 heavy 831614825 h14 35257345 linesA 5193099284 linesB 1271989315 planesA 1341412 planesB 134039 spaces 0 planes 1475451
+class 6: pieces 4096/4096 valid 373920 gold 61008 orbits 15590 odd-weights 0 core-hours 0.07
+   Z: P 2542 branches 2542 pool 264307719 heavy 21650362 h14 975838 linesA 145342156 linesB 31260774 planesA 35000 planesB 3192 spaces 0 planes 38192
+class 7: pieces 4096/4096 valid 781569 gold 134160 orbits 130300 odd-weights 0 core-hours 0.65
+   Z: P 22360 branches 22360 pool 2247626051 heavy 193859211 h14 8339809 linesA 1221149266 linesB 291712589 planesA 309029 planesB 29969 spaces 0 planes 338998
+class 8: pieces 4096/4096 valid 372000 gold 61152 orbits 15510 odd-weights 0 core-hours 0.08
+   Z: P 2548 branches 2548 pool 260900172 heavy 21793050 h14 959373 linesA 141484051 linesB 31816384 planesA 33678 planesB 3158 spaces 0 planes 36836
+class 16: pieces 4096/4096 valid 376800 gold 61200 orbits 1054 odd-weights 0 core-hours 0.01
+   Z: P 170 branches 170 pool 18094234 heavy 1443266 h14 69920 linesA 10615302 linesB 2048119 planesA 2509 planesB 216 spaces 0 planes 2725
+class 18: pieces 4096/4096 valid 59376 gold 23856 orbits 2474 odd-weights 0 core-hours 0.27
+   Z: P 994 branches 994 pool 90837685 heavy 8504911 h14 388635 linesA 50204591 linesB 12362738 planesA 9952 planesB 1155 spaces 0 planes 11107
+   R: P 2474 branches 31497 pool 2274465468 heavy 246506569 h14 12372237 linesA 155185169 linesB 39921197 planesA 310 planesB 22 spaces 0 planes 332
+class 21: pieces 4096/4096 valid 59760 gold 23856 orbits 2490 odd-weights 0 core-hours 0.28
+   Z: P 994 branches 994 pool 89194262 heavy 8598031 h14 375871 linesA 48316251 linesB 12854979 planesA 10718 planesB 1105 spaces 0 planes 11823
+   R: P 2490 branches 31699 pool 2259415837 heavy 251071074 h14 12040273 linesA 151042738 linesB 41838500 planesA 239 planesB 16 spaces 0 planes 255
+class 25: pieces 4096/4096 valid 138040 gold 35384 orbits 17262 odd-weights 0 core-hours 2.97
+   Z: P 4423 branches 4423 pool 391169312 heavy 38356174 h14 1674323 linesA 212300121 linesB 57640246 planesA 44975 planesB 4875 spaces 0 planes 49850
+   R: P 17262 branches 204045 pool 14325511224 heavy 1623484217 h14 77911341 linesA 964379755 linesB 272868956 planesA 1535 planesB 186 spaces 0 planes 1721
+class 26: pieces 4096/4096 valid 141092 gold 36792 orbits 17644 odd-weights 0 core-hours 2.42
+   Z: P 4599 branches 4599 pool 412967851 heavy 39642631 h14 1810034 linesA 231211650 linesB 58466655 planesA 48344 planesB 4685 spaces 0 planes 53029
+   R: P 17644 branches 209023 pool 15018637133 heavy 1649272501 h14 82308329 linesA 1034243051 linesB 271543884 planesA 1635 planesB 166 spaces 0 planes 1801
+class 27: pieces 4096/4096 valid 263376 gold 50112 orbits 32922 odd-weights 0 core-hours 3.14
+   Z: P 6264 branches 6264 pool 533780808 heavy 54038091 h14 2499624 linesA 301162206 linesB 79582459 planesA 59175 planesB 6011 spaces 0 planes 65186
+   R: P 32922 branches 373711 pool 26033587928 heavy 2963672277 h14 148892428 linesA 1811351201 linesB 491012376 planesA 2774 planesB 337 spaces 0 planes 3111
+class 28: pieces 4096/4096 valid 265320 gold 51120 orbits 33165 odd-weights 0 core-hours 4.59
+   Z: P 6390 branches 6390 pool 534212418 heavy 55554133 h14 2451498 linesA 292285429 linesB 83708706 planesA 58759 planesB 6699 spaces 0 planes 65458
+   R: P 33165 branches 376086 pool 25705441535 heavy 3009812388 h14 144696949 linesA 1743945934 linesB 510627458 planesA 2638 planesB 264 spaces 0 planes 2902
+class 32: pieces 4096/4096 valid 510168 gold 67008 orbits 21273 odd-weights 0 core-hours 1.86
+   Z: P 2792 branches 2792 pool 220748519 heavy 24363465 h14 1089647 linesA 122670802 linesB 36891029 planesA 22947 planesB 2700 spaces 0 planes 25647
+   R: P 21273 branches 229688 pool 15303490912 heavy 1852146366 h14 89351146 linesA 1052331997 linesB 318178098 planesA 1479 planesB 179 spaces 0 planes 1658
+class 34: pieces 4096/4096 valid 510672 gold 67080 orbits 21292 odd-weights 0 core-hours 1.81
+   Z: P 2795 branches 2795 pool 226264861 heavy 24168526 h14 1126288 linesA 128637810 linesB 35692438 planesA 24205 planesB 2471 spaces 0 planes 26676
+   R: P 21292 branches 229880 pool 15651544410 heavy 1838089676 h14 92671540 linesA 1105965593 linesB 308667197 planesA 1599 planesB 132 spaces 0 planes 1731
+all Z: P 457675 branches 457675 pool 45617241094 heavy 3980808259 h14 170122999 linesA 24764190333 linesB 6039095706 planesA 6272183 planesB 622639 spaces 0
+all R: P 148522 branches 1685629 pool 116572094447 heavy 13434055068 h14 660244243 linesA 8018445438 linesB 2254657666 planesA 12209 planesB 1302 spaces 0
+all: second sides 0, odd weights 0, core-hours 30.7, classes 18, complete 18
+# exit 0 (0.4 s)
+# result: the summary written again and this folder's outputs/p440b/results.txt.summary.json: the same
+# command: python apn/p440b_versus.py runs/shittu/p440b/results.txt.summary.json runs/shittu/p440b/rowen_summary.txt
+side 0 = class 16: orbits of valid P 1054 / 1054 equal
+   zero/zero: S4 170, runs 170, pool 18094234, heavy 1443266, h14 69920, linesA 10615302, linesB 2048119, planes 2725, spaces 0: all equal
+side 1 = class 8: orbits of valid P 15510 / 15510 equal
+   zero/zero: S4 2548, runs 2548, pool 260900172, heavy 21793050, h14 959373, linesA 141484051, linesB 31816384, planes 36836, spaces 0: all equal
+side 2 = class 6: orbits of valid P 15590 / 15590 equal
+   zero/zero: S4 2542, runs 2542, pool 264307719, heavy 21650362, h14 975838, linesA 145342156, linesB 31260774, planes 38192, spaces 0: all equal
+side 3 = class 3: orbits of valid P 90070 / 90070 equal
+   zero/zero: S4 15313, runs 15313, pool 1560575279, heavy 131874829, h14 5729397, linesA 845419202, linesB 195673177, planes 229851, spaces 0: all equal
+side 4 = class 7: orbits of valid P 130300 / 130300 equal
+   zero/zero: S4 22360, runs 22360, pool 2247626051, heavy 193859211, h14 8339809, linesA 1221149266, linesB 291712589, planes 338998, spaces 0: all equal
+side 5 = class 1: orbits of valid P 180253 / 180253 equal
+   zero/zero: S4 31237, runs 31237, pool 3172587609, heavy 271616607, h14 11648915, linesA 1730820636, linesB 412182920, planes 492933, spaces 0: all equal
+side 6 = class 0: orbits of valid P 135169 / 135169 equal
+   zero/zero: S4 23349, runs 23349, pool 2360437588, heavy 201364926, h14 8660531, linesA 1269894671, linesB 299821730, planes 342919, spaces 0: all equal
+side 7 = class 5: orbits of valid P 550949 / 550949 equal
+   zero/zero: S4 95262, runs 95262, pool 9555795933, heavy 831614825, h14 35257345, linesA 5193099284, linesB 1271989315, planes 1475451, spaces 0: all equal
+side 8 = class 4: orbits of valid P 277718 / 277718 equal
+   zero/zero: S4 47680, runs 47680, pool 4772586441, heavy 415594834, h14 17491224, linesA 2565931342, linesB 633839949, planes 723763, spaces 0: all equal
+side 9 = class 2: orbits of valid P 1091128 / 1091128 equal
+   zero/zero: S4 187963, runs 187963, pool 18905154352, heavy 1636770387, h14 69574727, linesA 10253645563, linesB 2491551499, planes 2904378, spaces 0: all equal
+side 10 = class 18: orbits of valid P 2474 / 2474 equal
+   alt3/zero: S4 994, runs 994, pool 90837685, heavy 8504911, h14 388635, linesA 50204591, linesB 12362738, planes 11107, spaces 0: all equal
+   alt3/alt3: S4 2474, runs 31497, pool 2274465468, heavy 246506569, h14 12372237, linesA 155185169, linesB 39921197, planes 332, spaces 0: all equal
+side 11 = class 26: orbits of valid P 17644 / 17644 equal
+   alt3/zero: S4 4599, runs 4599, pool 412967851, heavy 39642631, h14 1810034, linesA 231211650, linesB 58466655, planes 53029, spaces 0: all equal
+   alt3/alt3: S4 17644, runs 209023, pool 15018637133, heavy 1649272501, h14 82308329, linesA 1034243051, linesB 271543884, planes 1801, spaces 0: all equal
+side 12 = class 27: orbits of valid P 32922 / 32922 equal
+   alt3/zero: S4 6264, runs 6264, pool 533780808, heavy 54038091, h14 2499624, linesA 301162206, linesB 79582459, planes 65186, spaces 0: all equal
+   alt3/alt3: S4 32922, runs 373711, pool 26033587928, heavy 2963672277, h14 148892428, linesA 1811351201, linesB 491012376, planes 3111, spaces 0: all equal
+side 13 = class 34: orbits of valid P 21292 / 21292 equal
+   alt3/zero: S4 2795, runs 2795, pool 226264861, heavy 24168526, h14 1126288, linesA 128637810, linesB 35692438, planes 26676, spaces 0: all equal
+   alt3/alt3: S4 21292, runs 229880, pool 15651544410, heavy 1838089676, h14 92671540, linesA 1105965593, linesB 308667197, planes 1731, spaces 0: all equal
+side 14 = class 21: orbits of valid P 2490 / 2490 equal
+   alt3/zero: S4 994, runs 994, pool 89194262, heavy 8598031, h14 375871, linesA 48316251, linesB 12854979, planes 11823, spaces 0: all equal
+   alt3/alt3: S4 2490, runs 31699, pool 2259415837, heavy 251071074, h14 12040273, linesA 151042738, linesB 41838500, planes 255, spaces 0: all equal
+side 15 = class 25: orbits of valid P 17262 / 17262 equal
+   alt3/zero: S4 4423, runs 4423, pool 391169312, heavy 38356174, h14 1674323, linesA 212300121, linesB 57640246, planes 49850, spaces 0: all equal
+   alt3/alt3: S4 17262, runs 204045, pool 14325511224, heavy 1623484217, h14 77911341, linesA 964379755, linesB 272868956, planes 1721, spaces 0: all equal
+side 16 = class 28: orbits of valid P 33165 / 33165 equal
+   alt3/zero: S4 6390, runs 6390, pool 534212418, heavy 55554133, h14 2451498, linesA 292285429, linesB 83708706, planes 65458, spaces 0: all equal
+   alt3/alt3: S4 33165, runs 376086, pool 25705441535, heavy 3009812388, h14 144696949, linesA 1743945934, linesB 510627458, planes 2902, spaces 0: all equal
+side 17 = class 32: orbits of valid P 21273 / 21273 equal
+   alt3/zero: S4 2792, runs 2792, pool 220748519, heavy 24363465, h14 1089647, linesA 122670802, linesB 36891029, planes 25647, spaces 0: all equal
+   alt3/alt3: S4 21273, runs 229688, pool 15303490912, heavy 1852146366, h14 89351146, linesA 1052331997, linesB 318178098, planes 1658, spaces 0: all equal
+252 numbers compared, 0 different
+# exit 0 (0.1 s)
+# result: its output and this folder's outputs/p440b/versus.txt, line ends aside: the same
+# p440 done

@@ -1,0 +1,13 @@
+m 3 dimM 12 |GL_m| 168 |G| 28224
+valid elements (rank m-1): 742
+level 1: 4 orbits, mass 742, valid elements 742: agree
+level 2: 9 orbits from 144 extensions; incidence count 31920 vs 31920: agree
+level 3: 7 orbits from 13 extensions; incidence count 15344 vs 15344: agree
+side 0 aut 24 nmin 24 kh 1 rows 003038300020100800
+side 1 aut 84 nmin 21 kh 4 rows 001018080010100800
+side 2 aut 168 nmin 168 kh 1 rows 002010200008100800
+side 3 aut 28224 nmin 168 kh 168 rows 000402040001020100
+side 4 aut 576 nmin 24 kh 24 rows 000c020c0001020100
+side 5 aut 96 nmin 24 kh 4 rows 00140a1400010a0100
+side 6 aut 168 nmin 168 kh 1 rows 002412240009120900
+classes 7, first-side subspaces 2192 (0.0s)

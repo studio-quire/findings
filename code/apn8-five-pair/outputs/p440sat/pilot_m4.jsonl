@@ -1,0 +1,1 @@
+{"cls": 2, "m": 4, "jzero": true, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 400.45, "build": 5.1, "vars": 130898, "clauses": 142071, "xors": 126454, "result": "UNKNOWN"}

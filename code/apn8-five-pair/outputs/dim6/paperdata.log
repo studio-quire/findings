@@ -1,0 +1,11 @@
+non_alt3_data.h: SUB_E0[6][30], SUB_E1[6][30], SUB_VM1[6][63], SUB_VM2[6][63], SUB_VM3[6][63]
+   ok   0201 0025 0410 0819 1101 21c4: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081b 1100 21c1: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081c 1145 21c1: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081d 1144 2185: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081e 1144 21c4: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081f 1145 2180: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+alt3_generic_data.h: SUB_E0[2][30], SUB_E1[2][30], SUB_VM1[2][63], SUB_VM2[2][63], SUB_VM3[2][63]
+   ok   0201 0025 0410 0818 1100 2180: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081a 1101 2185: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+the tables are the tables of the eight spaces

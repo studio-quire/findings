@@ -1,0 +1,5 @@
+A = 0x0201: rank 4 kernel [0, 16, 32, 48]
+B with rk B = rk(A+B) = 4, by dim(ker A & ker B): {0: 8000, 1: 2160, 2: 12}
+0x0025 rank 4 rank(A+B) 4 dim(ker A & ker B) = 2
+0x0028 rank 4 rank(A+B) 4 dim(ker A & ker B) = 1
+forms of rank 2, 4, 6 in Alt_6(F_2): 651 18228 13888

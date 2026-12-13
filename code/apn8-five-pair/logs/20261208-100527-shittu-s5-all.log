@@ -1,0 +1,101 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_s5.py run
+0 done, 140160 to do
+  2000 of 140160 in 30 s (20 workers)
+  4000 of 140160 in 48 s (20 workers)
+  6000 of 140160 in 252 s (20 workers)
+  8000 of 140160 in 678 s (11 workers)
+  10000 of 140160 in 1179 s (12 workers)
+
+
+
+
+  12000 of 140160 in 2050 s (20 workers)
+  14000 of 140160 in 2610 s (11 workers)
+  16000 of 140160 in 2810 s (20 workers)
+  18000 of 140160 in 2993 s (20 workers)
+  20000 of 140160 in 3337 s (4 workers)
+  22000 of 140160 in 3848 s (4 workers)
+  24000 of 140160 in 4095 s (20 workers)
+  26000 of 140160 in 4159 s (20 workers)
+  28000 of 140160 in 4473 s (4 workers)
+  30000 of 140160 in 4906 s (8 workers)
+  32000 of 140160 in 5286 s (14 workers)
+  34000 of 140160 in 5406 s (14 workers)
+  36000 of 140160 in 5573 s (15 workers)
+  38000 of 140160 in 5790 s (20 workers)
+  40000 of 140160 in 6124 s (8 workers)
+
+
+  42001 of 140160 in 7836 s (5 workers)
+  44000 of 140160 in 8669 s (5 workers)
+
+
+  46000 of 140160 in 10098 s (8 workers)
+
+
+  48000 of 140160 in 10591 s (8 workers)
+  50000 of 140160 in 10643 s (8 workers)
+  52000 of 140160 in 11294 s (9 workers)
+  54000 of 140160 in 11849 s (9 workers)
+  56000 of 140160 in 12620 s (7 workers)
+
+
+
+
+  58001 of 140160 in 14040 s (2 workers)
+
+
+  60000 of 140160 in 14832 s (9 workers)
+
+
+  62000 of 140160 in 15307 s (9 workers)
+  64000 of 140160 in 15669 s (9 workers)
+  66000 of 140160 in 15973 s (8 workers)
+  68000 of 140160 in 16371 s (9 workers)
+  70000 of 140160 in 16584 s (8 workers)
+  72000 of 140160 in 16715 s (8 workers)
+  74000 of 140160 in 17013 s (8 workers)
+  76000 of 140160 in 17315 s (8 workers)
+  78000 of 140160 in 17993 s (4 workers)
+  80000 of 140160 in 18402 s (8 workers)
+
+
+  82000 of 140160 in 18836 s (8 workers)
+  84000 of 140160 in 19081 s (20 workers)
+  86000 of 140160 in 19250 s (20 workers)
+  88000 of 140160 in 19434 s (20 workers)
+  90000 of 140160 in 19584 s (15 workers)
+  92000 of 140160 in 19765 s (15 workers)
+  94000 of 140160 in 19832 s (20 workers)
+  96000 of 140160 in 20058 s (8 workers)
+  98000 of 140160 in 20474 s (8 workers)
+  100000 of 140160 in 20761 s (8 workers)
+  102000 of 140160 in 20969 s (8 workers)
+  104000 of 140160 in 21054 s (8 workers)
+  106000 of 140160 in 21621 s (7 workers)
+  108000 of 140160 in 22002 s (8 workers)
+  110000 of 140160 in 22529 s (8 workers)
+  112000 of 140160 in 23045 s (7 workers)
+
+
+  114000 of 140160 in 23587 s (8 workers)
+  116000 of 140160 in 24088 s (20 workers)
+  118000 of 140160 in 24543 s (20 workers)
+  120000 of 140160 in 24735 s (20 workers)
+  122000 of 140160 in 25117 s (20 workers)
+  124000 of 140160 in 25708 s (20 workers)
+  126000 of 140160 in 26036 s (20 workers)
+  128001 of 140160 in 26269 s (20 workers)
+  130000 of 140160 in 26438 s (20 workers)
+  132000 of 140160 in 26945 s (20 workers)
+
+
+  134000 of 140160 in 28679 s (9 workers)
+  136000 of 140160 in 29348 s (9 workers)
+  138000 of 140160 in 29960 s (9 workers)
+  140000 of 140160 in 30366 s (9 workers)
+ran 140160 in 30421 s
+140160 first sides, 140160 decided or tried: UNSAT 140160; missing 0; |G5| values {'379': 111360, '395': 28800}; first-pass nodes 4.331e+12
+COMPLETE: every first side UNSAT
+

@@ -1,0 +1,16 @@
+(a) after apply_L, add
+
+static inline uint8_t shear(int b, int v) {   /* A_1(b)(., v) on U_1 */
+    uint8_t out = 0;
+    for (int i = 0; i < 5; i++)
+        if (__builtin_parity(A1_ROWS[b][i] & v)) out |= (uint8_t)(1u << i);
+    return out;
+}
+
+(b) in main, replace the line that calls build_B_rows by
+
+        int v0 = 15, v1 = 28, v2 = 31;
+        for (int b=0;b<5;b++) build_B_rows(bs[b],
+            apply_L(L0,bs[b]) ^ shear(bs[b], v0),
+            apply_L(L1,bs[b]) ^ shear(bs[b], v1),
+            apply_L(L2,bs[b]) ^ shear(bs[b], v2), 0, B5[b]);

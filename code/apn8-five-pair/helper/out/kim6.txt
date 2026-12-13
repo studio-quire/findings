@@ -1,0 +1,8 @@
+Kim function: APN on F_2^6, F(0) = 0  permutation itself: False
+d=2: 63 subspaces U with pi(U\0) u 0 a subspace of the same dimension
+d=3: 9 subspaces U with pi(U\0) u 0 a subspace of the same dimension
+d=4: 0 subspaces U with pi(U\0) u 0 a subspace of the same dimension
+d=5: 0 subspaces U with pi(U\0) u 0 a subspace of the same dimension
+complementary pairs with complementary images: (3,3): 27  (4,2): 0
+Walsh zeros (with origin): 1072
+of the first 27 (3,3) pi-pairs, 4 lift to complementary 6-dimensional subspaces of the Walsh zeros

@@ -1,0 +1,4 @@
+
+# command: runs/venv/Scripts/python.exe -u apn/p440sat_cubes.py 4 25 12 runs/shittu/p440sat/cubes_pilot_c25.jsonl 900 sample:12:1
+{"cls": 25, "k": 12, "value": 1100, "seconds": 901.0, "result": "UNKNOWN"}
+

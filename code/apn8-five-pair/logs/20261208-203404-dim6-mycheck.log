@@ -1,0 +1,28 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_dim6_mycheck.py sat 12 --limit 900
+(8,6) instance: 35505 variables, 281547 clauses, 31374 XORs, built in 0.2 s; limit 900 s a space
+  orbit representative: 0028 0201 0410 080c 20cd 4059: UNSAT (14.8 s)
+  orbit representative: 0025 0201 0410 0818 1100 2180: UNSAT (264.7 s)
+  orbit representative: 0025 0201 0410 0819 1101 21c4: UNSAT (12.3 s)
+  paper: 0201 0025 0410 0818 1100 2180: UNSAT (190.5 s)
+  paper: 0201 0025 0410 0819 1101 21c4: UNSAT (16.6 s)
+  paper: 0201 0025 0410 081a 1101 2185: UNSAT (360.8 s)
+  paper: 0201 0025 0410 081b 1100 21c1: UNSAT (17.0 s)
+  paper: 0201 0025 0410 081c 1145 21c1: UNSAT (13.3 s)
+  paper: 0201 0025 0410 081d 1144 2185: UNSAT (14.9 s)
+  paper: 0201 0025 0410 081e 1144 21c4: UNSAT (10.3 s)
+  paper: 0201 0025 0410 081f 1145 2180: UNSAT (10.9 s)
+  list, random: 0201 0126 0e14 16c6 2692 4496: UNSAT (18.8 s)
+  list, random: 0201 0556 0964 128a 2084 4344: UNSAT (20.7 s)
+  list, random: 0201 0078 0798 139c 2a0c 41a8: UNSAT (22.5 s)
+  list, random: 0201 0242 05a0 08a2 101c 204c: UNSAT (13.1 s)
+  list, random: 0201 0102 04a2 0ae2 3052 5244: UNSAT (12.1 s)
+  list, random: 0201 043a 0bdc 1216 2116 41cc: UNSAT (17.7 s)
+  list, random: 0201 03c6 0438 101e 2906 41d4: UNSAT (17.3 s)
+  list, random: 0201 0412 0b64 1268 20e4 4108: UNSAT (43.2 s)
+  list, random: 0201 066a 0a8a 101e 2398 418a: UNSAT (41.4 s)
+  list, random: 0201 0306 0512 1154 2886 418c: UNSAT (57.6 s)
+  list, random: 0201 01fc 04ee 0a64 2018 5260: UNSAT (32.9 s)
+  list, random: 0201 00c2 0500 0860 220e 4306: UNSAT (41.0 s)
+verdicts: {'UNSAT': 23}
+

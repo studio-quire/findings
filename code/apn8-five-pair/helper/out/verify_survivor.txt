@@ -1,0 +1,5 @@
+the 8 basis forms are alternating 8x8 matrices (unknown U_2 x U_2 blocks set to 0)
+(i)  first side: u_1 is a bijection W_1\0 -> U_1\0
+(ii) Q_w sigma(w) = 0 for all 7 nonzero w, sigma = [1, 2, 3, 4, 5, 6, 7]
+(iii) every x in U_1\0 is killed by exactly one of the 255 nonzero components, and it lies in W_1
+=> this (first side, lift, Q, P) passes every condition imposed in the paper's (5,3,0) test

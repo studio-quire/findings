@@ -1,0 +1,5 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_dim6_run.py all M
+search M over runs\shittu\dim6\spaces_through_A0.txt, every 1-th space, with 9 threads
+12288 spaces in range (every 1-th); newly found with a first side: 0; errors: 0
+

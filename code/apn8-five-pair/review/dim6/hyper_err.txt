@@ -1,0 +1,2 @@
+with a first side: 63; without: 0; bad: 0
+with a first side: 63; without: 0; bad: 0

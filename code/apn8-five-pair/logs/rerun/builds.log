@@ -1,0 +1,19 @@
+# builds: run again for this folder on 2026-12-09 12:16, from a folder written by unpack.py --release and built by its build.cmd; this log is written by logs/rerun/rerun.py
+# compiler: Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35229 for x64
+# command: dumpbin /disasm /nologo, on ROOT\runs\consult\fable1\core.exe and on DIR\runs\consult\fable1\core.exe
+# result: runs/consult/fable1/core.exe that ran (sha256 357e0b16f710ff9812234b80a32315461e483a2f273c00fd581456ab2c6241f3, written 2026-11-09 15:00) against this folder's build: disassembly 38545 and 38545 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\bin\od_census.exe and on DIR\runs\bin\od_census.exe
+# result: runs/bin/od_census.exe that ran (sha256 68000cd3c988cbef2e4062d987ecae0cebc83f7815bba0f9d9bae8ea2b1e5348, written 2026-12-08 16:45) against this folder's build: disassembly 42614 and 42614 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\bin\shittu_dim6_enum.exe and on DIR\runs\bin\shittu_dim6_enum.exe
+# result: runs/bin/shittu_dim6_enum.exe that ran (sha256 bcf09bae996501079aae1190e2f70f49cc94b4711f6006cf2d4aca8b341c02c7, written 2026-12-08 19:16) against this folder's build: disassembly 30699 and 30699 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\bin\shittu_dim6_cols.exe and on DIR\runs\bin\shittu_dim6_cols.exe
+# result: runs/bin/shittu_dim6_cols.exe that ran (sha256 5b83c6ca42dd8345d6fbf1cb8e6cc80cdd7ff8e7a20fd01d3c40f26033f9ed41, written 2026-12-08 20:12) against this folder's build: disassembly 47471 and 47471 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\review-shittu\dim6\rv_enum.exe and on DIR\runs\review-shittu\dim6\rv_enum.exe
+# result: runs/review-shittu/dim6/rv_enum.exe that ran (sha256 9b73bc75caa9271830b201029c858dbbc60bd421bb59544bc6141b9d9e0244e7, written 2026-12-08 20:31) against this folder's build: disassembly 34590 and 34590 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\review-shittu\dim6\rv_cols.exe and on DIR\runs\review-shittu\dim6\rv_cols.exe
+# result: runs/review-shittu/dim6/rv_cols.exe that ran (sha256 bc63192de5dcf669401d111e489fe577f8d3377ff171e6088352ea62ffac06d9, written 2026-12-08 20:37) against this folder's build: disassembly 35808 and 35808 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\shittu\patched\05a_lift.exe and on DIR\runs\shittu\patched\05a_lift.exe
+# result: runs/shittu/patched/05a_lift.exe that ran (sha256 ca3a9936cec2de24acce8507a099f7b4765fc73e4a299c00caf97cf269dd88c9, written 2026-12-08 18:45) against this folder's build: disassembly 28126 and 28126 lines, IDENTICAL
+# command: dumpbin /disasm /nologo, on ROOT\runs\shittu\patched\05a_fixed.exe and on DIR\runs\shittu\patched\05a_fixed.exe
+# result: runs/shittu/patched/05a_fixed.exe that ran (sha256 a7008b7af0c6b1abf00ffab4662051783d81289de7194e19e755b73c19a4602c, written 2026-12-08 19:03) against this folder's build: disassembly 27630 and 27630 lines, IDENTICAL
+# builds done

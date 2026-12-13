@@ -1,0 +1,8 @@
+
+# command: runs/bin/m5_count.exe chains 300 7 runs/m5/est300.txt
+# started 2026-12-13T08:47:12
+ext_1 for rank 2: 0
+ext_1 for rank 4: 31252480
+ext_1 for rank 6: 42018816
+
+# done 2026-12-13T08:50:58, exit 0

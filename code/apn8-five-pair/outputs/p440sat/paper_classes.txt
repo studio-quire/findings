@@ -1,0 +1,14 @@
+C0: class [8]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C1: class [6]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C2: class [7]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C3: class [3]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C4: class [5]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C5: class [1]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C6: class [2]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C7: class [4]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C8: class [0]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': False}
+C9: class [16]  {'adim': 0, 'arad': 15, 'crank': 4, 'u1_linear': True}
+M0: class [21]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+M1: class [28]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+M2: class [25]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}
+M3: class [32]  {'adim': 3, 'arad': 1, 'crank': 4, 'u1_linear': False}

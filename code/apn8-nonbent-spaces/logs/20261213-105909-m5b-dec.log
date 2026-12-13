@@ -1,0 +1,42 @@
+
+# command: runs/bin/m5b_dec.exe run runs/m5b/l5 runs/m5b/dec 0 416 6
+# started 2026-12-13T10:59:10
+rep 27: 8 decided, 0 invalid, 0 with solids, 0 extensions
+rep 28: 8 decided, 0 invalid, 0 with solids, 0 extensions
+rep 32: 161 decided, 0 invalid, 0 with solids, 0 extensions
+rep 44: 1 decided, 0 invalid, 0 with solids, 0 extensions
+rep 47: 11 decided, 0 invalid, 0 with solids, 0 extensions
+rep 58: 294 decided, 0 invalid, 0 with solids, 0 extensions
+rep 60: 15 decided, 0 invalid, 0 with solids, 0 extensions
+rep 67: 17 decided, 0 invalid, 0 with solids, 0 extensions
+rep 68: 20 decided, 0 invalid, 0 with solids, 0 extensions
+rep 69: 394 decided, 0 invalid, 0 with solids, 0 extensions
+rep 137: 1137 decided, 0 invalid, 0 with solids, 0 extensions
+rep 142: 27 decided, 0 invalid, 0 with solids, 0 extensions
+rep 145: 1659 decided, 0 invalid, 0 with solids, 0 extensions
+rep 151: 1 decided, 0 invalid, 0 with solids, 0 extensions
+rep 182: 512 decided, 0 invalid, 0 with solids, 0 extensions
+rep 185: 2975 decided, 0 invalid, 0 with solids, 0 extensions
+rep 199: 2 decided, 0 invalid, 0 with solids, 0 extensions
+rep 202: 9 decided, 0 invalid, 0 with solids, 0 extensions
+rep 205: 164 decided, 0 invalid, 0 with solids, 0 extensions
+rep 206: 169 decided, 0 invalid, 0 with solids, 0 extensions
+rep 211: 18687 decided, 0 invalid, 0 with solids, 0 extensions
+rep 212: 1 decided, 0 invalid, 0 with solids, 0 extensions
+rep 220: 319 decided, 0 invalid, 0 with solids, 0 extensions
+rep 228: 2 decided, 0 invalid, 0 with solids, 0 extensions
+rep 234: 1 decided, 0 invalid, 0 with solids, 0 extensions
+rep 288: 545 decided, 0 invalid, 0 with solids, 0 extensions
+rep 308: 7 decided, 0 invalid, 0 with solids, 0 extensions
+rep 309: 3 decided, 0 invalid, 0 with solids, 0 extensions
+rep 310: 1 decided, 0 invalid, 0 with solids, 0 extensions
+rep 313: 1 decided, 0 invalid, 0 with solids, 0 extensions
+rep 329: 3990 decided, 0 invalid, 0 with solids, 0 extensions
+rep 332: 15 decided, 0 invalid, 0 with solids, 0 extensions
+rep 341: 6414 decided, 0 invalid, 0 with solids, 0 extensions
+rep 353: 13 decided, 0 invalid, 0 with solids, 0 extensions
+rep 360: 10854 decided, 0 invalid, 0 with solids, 0 extensions
+rep 370: 55 decided, 0 invalid, 0 with solids, 0 extensions
+# 48492 decided, 0 extensions
+
+# done 2026-12-13T11:08:38, exit 0

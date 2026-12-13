@@ -1,0 +1,2 @@
+# start: 417 reps, 0 done, decider control passed, acceptance by the least 3-subspace invariant
+REP 200 type 2 L 64259 n5 19602 decided 11310 unsat 11310 solids_not_apn 0 APN 0 big 0 invalid 0 notddr 0 badme 0 hash 4291ad9e7851dff5 sec 338

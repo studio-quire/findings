@@ -1,0 +1,542 @@
+{
+ "0": {
+  "pieces": 4096,
+  "valid": 540568,
+  "gold": 93396,
+  "orbits": 135169,
+  "Z": {
+   "P": 23349,
+   "branches": 23349,
+   "pool": 2360437588,
+   "heavy": 201364926,
+   "h14": 8660531,
+   "linesA": 1269894671,
+   "linesB": 299821730,
+   "planesA": 312685,
+   "planesB": 30234,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "1": {
+  "pieces": 4096,
+  "valid": 1081176,
+  "gold": 187422,
+  "orbits": 180253,
+  "Z": {
+   "P": 31237,
+   "branches": 31237,
+   "pool": 3172587609,
+   "heavy": 271616607,
+   "h14": 11648915,
+   "linesA": 1730820636,
+   "linesB": 412182920,
+   "planesA": 449404,
+   "planesB": 43529,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "2": {
+  "pieces": 4096,
+  "valid": 1091128,
+  "gold": 187963,
+  "orbits": 1091128,
+  "Z": {
+   "P": 187963,
+   "branches": 187963,
+   "pool": 18905154352,
+   "heavy": 1636770387,
+   "h14": 69574727,
+   "linesA": 10253645563,
+   "linesB": 2491551499,
+   "planesA": 2641583,
+   "planesB": 262795,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "3": {
+  "pieces": 4096,
+  "valid": 540120,
+  "gold": 91878,
+  "orbits": 90070,
+  "Z": {
+   "P": 15313,
+   "branches": 15313,
+   "pool": 1560575279,
+   "heavy": 131874829,
+   "h14": 5729397,
+   "linesA": 845419202,
+   "linesB": 195673177,
+   "planesA": 209941,
+   "planesB": 19910,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "4": {
+  "pieces": 4096,
+  "valid": 1110798,
+  "gold": 190720,
+  "orbits": 277718,
+  "Z": {
+   "P": 47680,
+   "branches": 47680,
+   "pool": 4772586441,
+   "heavy": 415594834,
+   "h14": 17491224,
+   "linesA": 2565931342,
+   "linesB": 633839949,
+   "planesA": 657867,
+   "planesB": 65896,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "5": {
+  "pieces": 4096,
+  "valid": 1101748,
+  "gold": 190524,
+  "orbits": 550949,
+  "Z": {
+   "P": 95262,
+   "branches": 95262,
+   "pool": 9555795933,
+   "heavy": 831614825,
+   "h14": 35257345,
+   "linesA": 5193099284,
+   "linesB": 1271989315,
+   "planesA": 1341412,
+   "planesB": 134039,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "6": {
+  "pieces": 4096,
+  "valid": 373920,
+  "gold": 61008,
+  "orbits": 15590,
+  "Z": {
+   "P": 2542,
+   "branches": 2542,
+   "pool": 264307719,
+   "heavy": 21650362,
+   "h14": 975838,
+   "linesA": 145342156,
+   "linesB": 31260774,
+   "planesA": 35000,
+   "planesB": 3192,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "7": {
+  "pieces": 4096,
+  "valid": 781569,
+  "gold": 134160,
+  "orbits": 130300,
+  "Z": {
+   "P": 22360,
+   "branches": 22360,
+   "pool": 2247626051,
+   "heavy": 193859211,
+   "h14": 8339809,
+   "linesA": 1221149266,
+   "linesB": 291712589,
+   "planesA": 309029,
+   "planesB": 29969,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "8": {
+  "pieces": 4096,
+  "valid": 372000,
+  "gold": 61152,
+  "orbits": 15510,
+  "Z": {
+   "P": 2548,
+   "branches": 2548,
+   "pool": 260900172,
+   "heavy": 21793050,
+   "h14": 959373,
+   "linesA": 141484051,
+   "linesB": 31816384,
+   "planesA": 33678,
+   "planesB": 3158,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "16": {
+  "pieces": 4096,
+  "valid": 376800,
+  "gold": 61200,
+  "orbits": 1054,
+  "Z": {
+   "P": 170,
+   "branches": 170,
+   "pool": 18094234,
+   "heavy": 1443266,
+   "h14": 69920,
+   "linesA": 10615302,
+   "linesB": 2048119,
+   "planesA": 2509,
+   "planesB": 216,
+   "spaces": 0
+  },
+  "R": {
+   "P": 0,
+   "branches": 0,
+   "pool": 0,
+   "heavy": 0,
+   "h14": 0,
+   "linesA": 0,
+   "linesB": 0,
+   "planesA": 0,
+   "planesB": 0,
+   "spaces": 0
+  }
+ },
+ "18": {
+  "pieces": 4096,
+  "valid": 59376,
+  "gold": 23856,
+  "orbits": 2474,
+  "Z": {
+   "P": 994,
+   "branches": 994,
+   "pool": 90837685,
+   "heavy": 8504911,
+   "h14": 388635,
+   "linesA": 50204591,
+   "linesB": 12362738,
+   "planesA": 9952,
+   "planesB": 1155,
+   "spaces": 0
+  },
+  "R": {
+   "P": 2474,
+   "branches": 31497,
+   "pool": 2274465468,
+   "heavy": 246506569,
+   "h14": 12372237,
+   "linesA": 155185169,
+   "linesB": 39921197,
+   "planesA": 310,
+   "planesB": 22,
+   "spaces": 0
+  }
+ },
+ "21": {
+  "pieces": 4096,
+  "valid": 59760,
+  "gold": 23856,
+  "orbits": 2490,
+  "Z": {
+   "P": 994,
+   "branches": 994,
+   "pool": 89194262,
+   "heavy": 8598031,
+   "h14": 375871,
+   "linesA": 48316251,
+   "linesB": 12854979,
+   "planesA": 10718,
+   "planesB": 1105,
+   "spaces": 0
+  },
+  "R": {
+   "P": 2490,
+   "branches": 31699,
+   "pool": 2259415837,
+   "heavy": 251071074,
+   "h14": 12040273,
+   "linesA": 151042738,
+   "linesB": 41838500,
+   "planesA": 239,
+   "planesB": 16,
+   "spaces": 0
+  }
+ },
+ "25": {
+  "pieces": 4096,
+  "valid": 138040,
+  "gold": 35384,
+  "orbits": 17262,
+  "Z": {
+   "P": 4423,
+   "branches": 4423,
+   "pool": 391169312,
+   "heavy": 38356174,
+   "h14": 1674323,
+   "linesA": 212300121,
+   "linesB": 57640246,
+   "planesA": 44975,
+   "planesB": 4875,
+   "spaces": 0
+  },
+  "R": {
+   "P": 17262,
+   "branches": 204045,
+   "pool": 14325511224,
+   "heavy": 1623484217,
+   "h14": 77911341,
+   "linesA": 964379755,
+   "linesB": 272868956,
+   "planesA": 1535,
+   "planesB": 186,
+   "spaces": 0
+  }
+ },
+ "26": {
+  "pieces": 4096,
+  "valid": 141092,
+  "gold": 36792,
+  "orbits": 17644,
+  "Z": {
+   "P": 4599,
+   "branches": 4599,
+   "pool": 412967851,
+   "heavy": 39642631,
+   "h14": 1810034,
+   "linesA": 231211650,
+   "linesB": 58466655,
+   "planesA": 48344,
+   "planesB": 4685,
+   "spaces": 0
+  },
+  "R": {
+   "P": 17644,
+   "branches": 209023,
+   "pool": 15018637133,
+   "heavy": 1649272501,
+   "h14": 82308329,
+   "linesA": 1034243051,
+   "linesB": 271543884,
+   "planesA": 1635,
+   "planesB": 166,
+   "spaces": 0
+  }
+ },
+ "27": {
+  "pieces": 4096,
+  "valid": 263376,
+  "gold": 50112,
+  "orbits": 32922,
+  "Z": {
+   "P": 6264,
+   "branches": 6264,
+   "pool": 533780808,
+   "heavy": 54038091,
+   "h14": 2499624,
+   "linesA": 301162206,
+   "linesB": 79582459,
+   "planesA": 59175,
+   "planesB": 6011,
+   "spaces": 0
+  },
+  "R": {
+   "P": 32922,
+   "branches": 373711,
+   "pool": 26033587928,
+   "heavy": 2963672277,
+   "h14": 148892428,
+   "linesA": 1811351201,
+   "linesB": 491012376,
+   "planesA": 2774,
+   "planesB": 337,
+   "spaces": 0
+  }
+ },
+ "28": {
+  "pieces": 4096,
+  "valid": 265320,
+  "gold": 51120,
+  "orbits": 33165,
+  "Z": {
+   "P": 6390,
+   "branches": 6390,
+   "pool": 534212418,
+   "heavy": 55554133,
+   "h14": 2451498,
+   "linesA": 292285429,
+   "linesB": 83708706,
+   "planesA": 58759,
+   "planesB": 6699,
+   "spaces": 0
+  },
+  "R": {
+   "P": 33165,
+   "branches": 376086,
+   "pool": 25705441535,
+   "heavy": 3009812388,
+   "h14": 144696949,
+   "linesA": 1743945934,
+   "linesB": 510627458,
+   "planesA": 2638,
+   "planesB": 264,
+   "spaces": 0
+  }
+ },
+ "32": {
+  "pieces": 4096,
+  "valid": 510168,
+  "gold": 67008,
+  "orbits": 21273,
+  "Z": {
+   "P": 2792,
+   "branches": 2792,
+   "pool": 220748519,
+   "heavy": 24363465,
+   "h14": 1089647,
+   "linesA": 122670802,
+   "linesB": 36891029,
+   "planesA": 22947,
+   "planesB": 2700,
+   "spaces": 0
+  },
+  "R": {
+   "P": 21273,
+   "branches": 229688,
+   "pool": 15303490912,
+   "heavy": 1852146366,
+   "h14": 89351146,
+   "linesA": 1052331997,
+   "linesB": 318178098,
+   "planesA": 1479,
+   "planesB": 179,
+   "spaces": 0
+  }
+ },
+ "34": {
+  "pieces": 4096,
+  "valid": 510672,
+  "gold": 67080,
+  "orbits": 21292,
+  "Z": {
+   "P": 2795,
+   "branches": 2795,
+   "pool": 226264861,
+   "heavy": 24168526,
+   "h14": 1126288,
+   "linesA": 128637810,
+   "linesB": 35692438,
+   "planesA": 24205,
+   "planesB": 2471,
+   "spaces": 0
+  },
+  "R": {
+   "P": 21292,
+   "branches": 229880,
+   "pool": 15651544410,
+   "heavy": 1838089676,
+   "h14": 92671540,
+   "linesA": 1105965593,
+   "linesB": 308667197,
+   "planesA": 1599,
+   "planesB": 132,
+   "spaces": 0
+  }
+ }
+}

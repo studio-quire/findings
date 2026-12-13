@@ -1,0 +1,113 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_sat.py pool runs/shittu/s5_all.txt
+287 done, 139873 to do (1334 of them the representatives')
+
+
+
+
+  2000 of 139873 in 10900 s, 26.8 CPU s each (7 workers)
+
+
+
+
+
+
+  4000 of 139873 in 21075 s, 32.5 CPU s each (17 workers)
+  6000 of 139873 in 24527 s, 31.8 CPU s each (20 workers)
+  8000 of 139873 in 28540 s, 32.6 CPU s each (11 workers)
+  10000 of 139873 in 31915 s, 31.7 CPU s each (20 workers)
+  12000 of 139873 in 37232 s, 33.7 CPU s each (20 workers)
+
+# command: runs/venv/Scripts/python.exe apn/shittu_sat.py pool runs/shittu/s5_all.txt
+12299 done, 127861 to do (0 of them the representatives')
+  2000 of 127861 in 3799 s, 30.0 CPU s each (14 workers)
+  4000 of 127861 in 11244 s, 36.7 CPU s each (15 workers)
+  6000 of 127861 in 16081 s, 36.1 CPU s each (19 workers)
+NOT UNSAT: 48 26987 LIMIT 14400.15 13162.75
+  8000 of 127861 in 20905 s, 37.8 CPU s each (20 workers)
+  10000 of 127861 in 24966 s, 38.4 CPU s each (20 workers)
+NOT UNSAT: 51 28423 LIMIT 14400.15 13216.97
+  12000 of 127861 in 27939 s, 37.1 CPU s each (20 workers)
+
+
+  14000 of 127861 in 33104 s, 35.2 CPU s each (9 workers)
+  16000 of 127861 in 37696 s, 33.1 CPU s each (9 workers)
+
+
+
+
+
+
+  18000 of 127861 in 44395 s, 32.9 CPU s each (20 workers)
+
+
+
+
+  20000 of 127861 in 48201 s, 32.6 CPU s each (15 workers)
+  22000 of 127861 in 51795 s, 32.1 CPU s each (20 workers)
+
+
+
+
+
+
+
+
+
+
+  24000 of 127861 in 59686 s, 31.3 CPU s each (9 workers)
+  26000 of 127861 in 65088 s, 30.7 CPU s each (9 workers)
+
+
+  28000 of 127861 in 68807 s, 30.6 CPU s each (19 workers)
+  30000 of 127861 in 71984 s, 30.6 CPU s each (20 workers)
+  32000 of 127861 in 74698 s, 30.3 CPU s each (20 workers)
+  34000 of 127861 in 77859 s, 30.2 CPU s each (20 workers)
+  36000 of 127861 in 81630 s, 30.3 CPU s each (20 workers)
+  38000 of 127861 in 85551 s, 30.5 CPU s each (20 workers)
+  40000 of 127861 in 88812 s, 30.3 CPU s each (15 workers)
+  42000 of 127861 in 93124 s, 30.3 CPU s each (16 workers)
+  44000 of 127861 in 96880 s, 30.3 CPU s each (14 workers)
+  46000 of 127861 in 100718 s, 30.1 CPU s each (16 workers)
+  48000 of 127861 in 104517 s, 29.9 CPU s each (17 workers)
+  50000 of 127861 in 107826 s, 29.9 CPU s each (20 workers)
+  52000 of 127861 in 111411 s, 30.0 CPU s each (20 workers)
+
+
+
+
+
+
+  54000 of 127861 in 119009 s, 29.8 CPU s each (9 workers)
+
+
+
+
+
+
+  56000 of 127861 in 127543 s, 29.6 CPU s each (7 workers)
+
+
+
+
+  58000 of 127861 in 135238 s, 29.3 CPU s each (9 workers)
+  60000 of 127861 in 140435 s, 29.1 CPU s each (9 workers)
+
+
+
+
+
+
+  62000 of 127861 in 148288 s, 29.0 CPU s each (9 workers)
+
+
+
+
+
+
+
+
+  64000 of 127861 in 155256 s, 28.9 CPU s each (8 workers)
+  66000 of 127861 in 161022 s, 28.7 CPU s each (8 workers)
+  68000 of 127861 in 167250 s, 28.5 CPU s each (15 workers)
+

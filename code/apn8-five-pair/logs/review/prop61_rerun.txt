@@ -1,0 +1,49 @@
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (submitted)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 58 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 56 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 54 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 51 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 49 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 47 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 45 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 43 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 41 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 39 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 37 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 35 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 32 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 30 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 28 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 26 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 24 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 22 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 20 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 18 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 16 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 13 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 11 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 9 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 7 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 5 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 3 s)
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: queued (waiting: held: clear, resuming in 1 s)
+
+# command: runs/venv/Scripts/python.exe -I apn/shittu_prop61.py
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: running (started (cpu))
+109221651 five-spaces of Alt_5(F_2) (76 s)
+
+constant rank four: 129024; with 31 distinct radical lines: 129024
+
+nullity of the column equations over them: {5: 129024}
+
+with a rank-two form: 868 pass the covering tests, 868 have distinct representatives
+
+the orbit of V_B under congruence: 868 spaces; the same set
+
+rank profile of the spaces with distinct representatives: [(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7)]
+
+done in 83 s
+
+
+[runner] 20261208-163511-python-i-apn-shittu-prop61-py: done (exit 0)

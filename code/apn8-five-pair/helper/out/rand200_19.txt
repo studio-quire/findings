@@ -1,0 +1,202 @@
+sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768
+lift ( 0, 0, 0): first side ok 1 | nonempty 16384 | with P 0
+lift (27,21,23): first side ok 1 | nonempty 31758 | with P 0
+lift ( 9,20,20): first side ok 1 | nonempty 32642 | with P 0
+lift (22,11,24): first side ok 1 | nonempty 32514 | with P 0
+lift (15,21, 0): first side ok 1 | nonempty 32517 | with P 0
+lift (30,21, 1): first side ok 1 | nonempty 32386 | with P 0
+lift (20,20,19): first side ok 1 | nonempty 32419 | with P 0
+lift (13, 4,10): first side ok 1 | nonempty 32549 | with P 0
+lift (17,24, 8): first side ok 1 | nonempty 32546 | with P 0
+lift ( 7,28, 8): first side ok 1 | nonempty 32642 | with P 0
+lift (27,12,21): first side ok 1 | nonempty 32610 | with P 0
+lift ( 0,22, 0): first side ok 1 | nonempty 32072 | with P 0
+lift (30, 7,31): first side ok 1 | nonempty 32387 | with P 0
+lift (19,17,13): first side ok 1 | nonempty 32074 | with P 0
+lift (27, 9,11): first side ok 1 | nonempty 31758 | with P 0
+lift ( 4,10,30): first side ok 1 | nonempty 32357 | with P 0
+lift (12,24,29): first side ok 1 | nonempty 32515 | with P 0
+lift ( 3,11, 9): first side ok 1 | nonempty 32450 | with P 0
+lift ( 8,24,17): first side ok 1 | nonempty 32514 | with P 0
+lift (23, 6,28): first side ok 1 | nonempty 32546 | with P 0
+lift (29,11, 1): first side ok 1 | nonempty 32074 | with P 0
+lift (15, 1,24): first side ok 1 | nonempty 32324 | with P 0
+lift (14,24, 9): first side ok 1 | nonempty 32514 | with P 0
+lift ( 6,20,27): first side ok 1 | nonempty 32419 | with P 0
+lift ( 9, 4,16): first side ok 1 | nonempty 32642 | with P 0
+lift ( 2,15, 9): first side ok 1 | nonempty 32387 | with P 0
+lift (21,27,28): first side ok 1 | nonempty 32515 | with P 0
+lift ( 2,11, 0): first side ok 1 | nonempty 32515 | with P 0
+lift (11,10, 3): first side ok 1 | nonempty 32514 | with P 0
+lift (18, 8,15): first side ok 1 | nonempty 32514 | with P 0
+lift (31,23,13): first side ok 1 | nonempty 32074 | with P 0
+lift ( 1,18,26): first side ok 1 | nonempty 32546 | with P 0
+lift (21,21,24): first side ok 1 | nonempty 32514 | with P 0
+lift ( 8,29,14): first side ok 1 | nonempty 32514 | with P 0
+lift ( 8, 9,28): first side ok 1 | nonempty 32070 | with P 0
+lift (12, 8,10): first side ok 1 | nonempty 32137 | with P 0
+lift (17,18, 1): first side ok 1 | nonempty 32324 | with P 0
+lift ( 9,15,31): first side ok 1 | nonempty 32074 | with P 0
+lift (15,21, 6): first side ok 1 | nonempty 32610 | with P 0
+lift (10,27,31): first side ok 1 | nonempty 32578 | with P 0
+lift ( 3, 8, 3): first side ok 1 | nonempty 32514 | with P 0
+lift (12,27,27): first side ok 1 | nonempty 32386 | with P 0
+lift (28, 5,29): first side ok 1 | nonempty 32578 | with P 0
+lift (15,16, 7): first side ok 1 | nonempty 32514 | with P 0
+lift ( 8, 9,24): first side ok 1 | nonempty 32326 | with P 0
+lift (23, 3, 5): first side ok 1 | nonempty 32578 | with P 0
+lift (26,13,24): first side ok 1 | nonempty 32514 | with P 0
+lift ( 5, 3, 6): first side ok 1 | nonempty 32610 | with P 0
+lift (13, 4,14): first side ok 1 | nonempty 32546 | with P 0
+lift (17,11,20): first side ok 1 | nonempty 32610 | with P 0
+lift ( 4, 2, 0): first side ok 1 | nonempty 29824 | with P 0
+lift (10,23,28): first side ok 1 | nonempty 32514 | with P 0
+lift (31,15, 0): first side ok 1 | nonempty 32326 | with P 0
+lift (20,23,25): first side ok 1 | nonempty 32388 | with P 0
+lift (28,30,30): first side ok 1 | nonempty 32642 | with P 0
+lift (27,10, 5): first side ok 1 | nonempty 32514 | with P 0
+lift (11,25,29): first side ok 1 | nonempty 32578 | with P 0
+lift (17,31,28): first side ok 1 | nonempty 32517 | with P 0
+lift (25,29, 5): first side ok 1 | nonempty 32514 | with P 0
+lift (16,18,28): first side ok 1 | nonempty 16384 | with P 0
+lift ( 0, 4,17): first side ok 1 | nonempty 32419 | with P 0
+lift (13,17,30): first side ok 1 | nonempty 32610 | with P 0
+lift ( 3, 9, 8): first side ok 1 | nonempty 32419 | with P 0
+lift ( 0,10, 9): first side ok 1 | nonempty 32324 | with P 0
+lift (22,19,28): first side ok 1 | nonempty 32515 | with P 0
+lift ( 1,14, 9): first side ok 1 | nonempty 32610 | with P 0
+lift (25, 8,25): first side ok 1 | nonempty 32517 | with P 0
+lift ( 0,22, 7): first side ok 1 | nonempty 32419 | with P 0
+lift (18,22,12): first side ok 1 | nonempty 32642 | with P 0
+lift ( 3,19,15): first side ok 1 | nonempty 32386 | with P 0
+lift ( 3, 4,16): first side ok 1 | nonempty 32642 | with P 0
+lift ( 6,18, 6): first side ok 1 | nonempty 32546 | with P 0
+lift (19,22,10): first side ok 1 | nonempty 32546 | with P 0
+lift (22,16,13): first side ok 1 | nonempty 32326 | with P 0
+lift (26, 3, 2): first side ok 1 | nonempty 32610 | with P 0
+lift ( 1,27,15): first side ok 1 | nonempty 32578 | with P 0
+lift (12,11, 7): first side ok 1 | nonempty 32578 | with P 0
+lift ( 3,28, 5): first side ok 1 | nonempty 32610 | with P 0
+lift (31,25, 2): first side ok 1 | nonempty 32610 | with P 0
+lift (28,18, 5): first side ok 1 | nonempty 32515 | with P 0
+lift (23,22,20): first side ok 1 | nonempty 32642 | with P 0
+lift (23, 7,30): first side ok 1 | nonempty 32419 | with P 0
+lift ( 1,13,13): first side ok 1 | nonempty 31641 | with P 0
+lift ( 8, 7,12): first side ok 1 | nonempty 32074 | with P 0
+lift (10,29,31): first side ok 1 | nonempty 32578 | with P 0
+lift (16,28,19): first side ok 1 | nonempty 32419 | with P 0
+lift ( 6, 2,30): first side ok 1 | nonempty 32546 | with P 0
+lift (23, 9,21): first side ok 1 | nonempty 31759 | with P 0
+lift (18,28,28): first side ok 1 | nonempty 32547 | with P 0
+lift (29,26,26): first side ok 1 | nonempty 32547 | with P 0
+lift (24,27, 1): first side ok 1 | nonempty 32386 | with P 0
+lift ( 7, 2, 8): first side ok 1 | nonempty 32546 | with P 0
+lift ( 6,30,18): first side ok 1 | nonempty 32547 | with P 0
+lift (20,15,16): first side ok 1 | nonempty 32229 | with P 0
+lift (17, 8,18): first side ok 1 | nonempty 32454 | with P 0
+lift (10,29, 8): first side ok 1 | nonempty 32610 | with P 0
+lift (13,21, 1): first side ok 1 | nonempty 31759 | with P 0
+lift (19, 8, 0): first side ok 1 | nonempty 32450 | with P 0
+lift ( 8,22,29): first side ok 1 | nonempty 32610 | with P 0
+lift (10,14,13): first side ok 1 | nonempty 32418 | with P 0
+lift (30,15, 9): first side ok 1 | nonempty 32070 | with P 0
+lift (25, 5,27): first side ok 1 | nonempty 31711 | with P 0
+lift (27,20, 4): first side ok 1 | nonempty 32546 | with P 0
+lift (19,15,14): first side ok 1 | nonempty 32328 | with P 0
+lift (30,28,30): first side ok 1 | nonempty 32642 | with P 0
+lift (11, 0,17): first side ok 1 | nonempty 32515 | with P 0
+lift (12,25,23): first side ok 1 | nonempty 32387 | with P 0
+lift (13,26,16): first side ok 1 | nonempty 32549 | with P 0
+lift (11, 6,29): first side ok 1 | nonempty 32610 | with P 0
+lift (17,10,12): first side ok 1 | nonempty 32546 | with P 0
+lift (31, 8, 8): first side ok 1 | nonempty 32546 | with P 0
+lift (12,17,22): first side ok 1 | nonempty 32514 | with P 0
+lift (11, 2,24): first side ok 1 | nonempty 32450 | with P 0
+lift ( 7,23,27): first side ok 1 | nonempty 30474 | with P 0
+lift (19, 8, 7): first side ok 1 | nonempty 32514 | with P 0
+lift ( 5, 7,31): first side ok 1 | nonempty 30264 | with P 0
+lift (30, 9, 0): first side ok 1 | nonempty 32325 | with P 0
+lift (27,29,14): first side ok 1 | nonempty 32514 | with P 0
+lift (27,17, 1): first side ok 1 | nonempty 30474 | with P 0
+lift ( 4, 3,19): first side ok 1 | nonempty 31652 | with P 0
+lift ( 8,30,13): first side ok 1 | nonempty 32418 | with P 0
+lift ( 3, 6,20): first side ok 1 | nonempty 32642 | with P 0
+lift (11,14, 0): first side ok 1 | nonempty 32547 | with P 0
+lift ( 9, 9,23): first side ok 1 | nonempty 29336 | with P 0
+lift (23,22,13): first side ok 1 | nonempty 32419 | with P 0
+lift (14,16,27): first side ok 1 | nonempty 31885 | with P 0
+lift (30,25,14): first side ok 1 | nonempty 32514 | with P 0
+lift (13,22,12): first side ok 1 | nonempty 32642 | with P 0
+lift ( 9, 1, 5): first side ok 1 | nonempty 31758 | with P 0
+lift ( 4,26, 1): first side ok 1 | nonempty 16384 | with P 0
+lift (31,28, 1): first side ok 1 | nonempty 32421 | with P 0
+lift (28, 0,30): first side ok 1 | nonempty 32390 | with P 0
+lift (26,18,15): first side ok 1 | nonempty 32514 | with P 0
+lift (17,25,30): first side ok 1 | nonempty 32610 | with P 0
+lift ( 3,11,27): first side ok 1 | nonempty 31758 | with P 0
+lift ( 1,30, 4): first side ok 1 | nonempty 32547 | with P 0
+lift ( 4, 8,14): first side ok 1 | nonempty 31771 | with P 0
+lift (17,16,13): first side ok 1 | nonempty 31853 | with P 0
+lift (29, 0, 7): first side ok 1 | nonempty 32514 | with P 0
+lift (30, 9,11): first side ok 1 | nonempty 32386 | with P 0
+lift (16,28,23): first side ok 1 | nonempty 31701 | with P 0
+lift (11,25, 1): first side ok 1 | nonempty 32074 | with P 0
+lift (12, 2, 9): first side ok 1 | nonempty 32514 | with P 0
+lift ( 9,26, 0): first side ok 1 | nonempty 32450 | with P 0
+lift (21, 5,31): first side ok 1 | nonempty 32578 | with P 0
+lift (22, 5,18): first side ok 1 | nonempty 32514 | with P 0
+lift (29,24, 4): first side ok 1 | nonempty 32263 | with P 0
+lift (27, 6, 8): first side ok 1 | nonempty 32642 | with P 0
+lift (20,10,12): first side ok 1 | nonempty 32357 | with P 0
+lift (24, 5,19): first side ok 1 | nonempty 32578 | with P 0
+lift (28, 6,12): first side ok 1 | nonempty 32642 | with P 0
+lift ( 2,31,15): first side ok 1 | nonempty 32578 | with P 0
+lift (12,22,18): first side ok 1 | nonempty 32546 | with P 0
+lift (18,22,20): first side ok 1 | nonempty 32642 | with P 0
+lift (28,28,29): first side ok 1 | nonempty 32514 | with P 0
+lift (30, 2,16): first side ok 1 | nonempty 32546 | with P 0
+lift (20,10,27): first side ok 1 | nonempty 32137 | with P 0
+lift (10,30,22): first side ok 1 | nonempty 32546 | with P 0
+lift ( 7,30,19): first side ok 1 | nonempty 32610 | with P 0
+lift (10,10,14): first side ok 1 | nonempty 32453 | with P 0
+lift ( 8,13,10): first side ok 1 | nonempty 32514 | with P 0
+lift ( 0,28,26): first side ok 1 | nonempty 32136 | with P 0
+lift (29, 2,29): first side ok 1 | nonempty 32517 | with P 0
+lift (13, 2, 0): first side ok 1 | nonempty 32454 | with P 0
+lift (16,24,20): first side ok 1 | nonempty 32355 | with P 0
+lift (21, 2,15): first side ok 1 | nonempty 32515 | with P 0
+lift (20,25,25): first side ok 1 | nonempty 32388 | with P 0
+lift (16, 3,13): first side ok 1 | nonempty 31642 | with P 0
+lift (13,25,26): first side ok 1 | nonempty 32610 | with P 0
+lift (21,19,21): first side ok 1 | nonempty 32578 | with P 0
+lift (11, 1,27): first side ok 1 | nonempty 30799 | with P 0
+lift (19,31,14): first side ok 1 | nonempty 32514 | with P 0
+lift (26, 9, 1): first side ok 1 | nonempty 32134 | with P 0
+lift ( 0,23,11): first side ok 1 | nonempty 32016 | with P 0
+lift (27,27,10): first side ok 1 | nonempty 32515 | with P 0
+lift (13,16,15): first side ok 1 | nonempty 32514 | with P 0
+lift ( 5,31,13): first side ok 1 | nonempty 32074 | with P 0
+lift ( 6, 2, 9): first side ok 1 | nonempty 32514 | with P 0
+lift (28, 6, 9): first side ok 1 | nonempty 32610 | with P 0
+lift (24,15,18): first side ok 1 | nonempty 32324 | with P 0
+lift (16, 5, 4): first side ok 1 | nonempty 32324 | with P 0
+lift (26,14,19): first side ok 1 | nonempty 32610 | with P 0
+lift (14, 2, 1): first side ok 1 | nonempty 32325 | with P 0
+lift ( 0,11,19): first side ok 1 | nonempty 31652 | with P 0
+lift (12,19, 8): first side ok 1 | nonempty 32610 | with P 0
+lift (20,14, 7): first side ok 1 | nonempty 32419 | with P 0
+lift (13, 6, 3): first side ok 1 | nonempty 32610 | with P 0
+lift ( 5,24,10): first side ok 1 | nonempty 32450 | with P 0
+lift ( 8,13,31): first side ok 1 | nonempty 32578 | with P 0
+lift (23,29, 3): first side ok 1 | nonempty 32578 | with P 0
+lift ( 2, 5, 2): first side ok 1 | nonempty 32610 | with P 0
+lift (13,13,26): first side ok 1 | nonempty 32610 | with P 0
+lift ( 3,18,26): first side ok 1 | nonempty 32546 | with P 0
+lift ( 3,30,23): first side ok 1 | nonempty 32419 | with P 0
+lift (20,28,14): first side ok 1 | nonempty 31948 | with P 0
+lift (25, 6,29): first side ok 1 | nonempty 32610 | with P 0
+lift (22,28,25): first side ok 1 | nonempty 32610 | with P 0
+lift (18, 8,12): first side ok 1 | nonempty 32546 | with P 0
+lift (29, 0,22): first side ok 1 | nonempty 32450 | with P 0
+lift ( 6,28,23): first side ok 1 | nonempty 32419 | with P 0
+TOTAL lifts 200, lifts with a surviving (Q,P) 0, first-side failures 0

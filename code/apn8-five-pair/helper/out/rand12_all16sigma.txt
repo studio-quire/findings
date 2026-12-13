@@ -1,0 +1,96 @@
+sid=0 sigma=(1 2 3 4 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 3 4 5 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 3 4 6 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 3 4 7 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 5 3 4 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 5 3 6 4 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 5 3 7 6 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 6 3 4 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 6 3 5 7 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 6 3 7 4 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 7 3 4 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 7 3 5 4 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 7 3 6 5 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 4 3 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 4 3 6 7 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=0 sigma=(1 2 4 3 7 5 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 3 4 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 3 4 5 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 3 4 6 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 3 4 7 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 5 3 4 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 5 3 6 4 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 5 3 7 6 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 6 3 4 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 6 3 5 7 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 6 3 7 4 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 7 3 4 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 7 3 5 4 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 7 3 6 5 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 4 3 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 4 3 6 7 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=2 sigma=(1 2 4 3 7 5 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 3 4 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 3 4 5 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 3 4 6 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: ( 3,24,18)x1 
+sid=18 sigma=(1 2 3 4 7 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 5 3 4 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 5 3 6 4 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 5 3 7 6 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 6 3 4 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 6 3 5 7 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 6 3 7 4 5) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (14,22,20)x1 
+sid=18 sigma=(1 2 7 3 4 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 7 3 5 4 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 7 3 6 5 4) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: ( 8, 4, 9)x2 
+sid=18 sigma=(1 2 4 3 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 4 3 6 7 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=18 sigma=(1 2 4 3 7 5 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 3 4 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 3 4 5 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 3 4 6 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 3 4 7 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 5 3 4 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 5 3 6 4 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 5 3 7 6 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 6 3 4 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 6 3 5 7 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 6 3 7 4 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 7 3 4 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 7 3 5 4 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 7 3 6 5 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 4 3 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 4 3 6 7 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=19 sigma=(1 2 4 3 7 5 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 3 4 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 3 4 5 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 3 4 6 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 3 4 7 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 5 3 4 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 5 3 6 4 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 5 3 7 6 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 6 3 4 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 6 3 5 7 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 6 3 7 4 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 7 3 4 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 7 3 5 4 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 7 3 6 5 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 4 3 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (13,23,16)x1 
+sid=122 sigma=(1 2 4 3 6 7 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=122 sigma=(1 2 4 3 7 5 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 3 4 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (15, 5,23)x1 
+sid=140 sigma=(1 2 3 4 5 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (19,12,12)x1 
+sid=140 sigma=(1 2 3 4 6 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: ( 5, 7, 9)x1 
+sid=140 sigma=(1 2 3 4 7 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 2, first-side failures 0 | lifts with survivors: (15, 5,23)x1 (19,12,12)x1 
+sid=140 sigma=(1 2 5 3 4 7 6) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (27,25,12)x2 
+sid=140 sigma=(1 2 5 3 6 4 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 5 3 7 6 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 6 3 4 5 7) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 6 3 5 7 4) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 6 3 7 4 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 7 3 4 6 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 7 3 5 4 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 7 3 6 5 4) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (19,12,12)x1 
+sid=140 sigma=(1 2 4 3 5 6 7) TOTAL lifts 12, lifts with a surviving (Q,P) 1, first-side failures 0 | lifts with survivors: (27,25,12)x2 
+sid=140 sigma=(1 2 4 3 6 7 5) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 
+sid=140 sigma=(1 2 4 3 7 5 6) TOTAL lifts 12, lifts with a surviving (Q,P) 0, first-side failures 0 | lifts with survivors: 

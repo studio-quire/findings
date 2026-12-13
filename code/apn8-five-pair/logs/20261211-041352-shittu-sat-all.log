@@ -1,0 +1,123 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_sat.py pool runs/shittu/s5_all.txt
+82144 done, 58016 to do (0 of them the representatives')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  2000 of 58016 in 11664 s, 31.2 CPU s each (8 workers)
+  4000 of 58016 in 15913 s, 27.9 CPU s each (13 workers)
+
+
+
+
+  6000 of 58016 in 25437 s, 28.2 CPU s each (9 workers)
+
+
+
+
+
+
+
+
+
+
+
+# command: runs/venv/Scripts/python.exe apn/shittu_sat.py pool runs/shittu/s5_all.txt
+90050 done, 50110 to do (0 of them the representatives')
+
+
+
+
+
+
+
+
+  2000 of 50110 in 9008 s, 21.8 CPU s each (9 workers)
+
+
+
+
+  4000 of 50110 in 16624 s, 22.8 CPU s each (7 workers)
+
+
+  6000 of 50110 in 23782 s, 22.4 CPU s each (7 workers)
+  8000 of 50110 in 30362 s, 22.3 CPU s each (7 workers)
+  10000 of 50110 in 34859 s, 22.7 CPU s each (20 workers)
+  12000 of 50110 in 38194 s, 24.1 CPU s each (20 workers)
+  14000 of 50110 in 41774 s, 24.9 CPU s each (16 workers)
+  16000 of 50110 in 45186 s, 25.3 CPU s each (17 workers)
+  18000 of 50110 in 48290 s, 25.6 CPU s each (20 workers)
+  20000 of 50110 in 51587 s, 26.2 CPU s each (20 workers)
+  22000 of 50110 in 54699 s, 26.3 CPU s each (17 workers)
+  24000 of 50110 in 58937 s, 26.6 CPU s each (11 workers)
+  26000 of 50110 in 63274 s, 26.4 CPU s each (12 workers)
+
+
+
+
+  28000 of 50110 in 69941 s, 26.2 CPU s each (9 workers)
+  30000 of 50110 in 74901 s, 26.0 CPU s each (12 workers)
+  32000 of 50110 in 78712 s, 26.1 CPU s each (8 workers)
+  34000 of 50110 in 82712 s, 26.3 CPU s each (15 workers)
+  36000 of 50110 in 87354 s, 26.1 CPU s each (15 workers)
+
+
+
+
+  38000 of 50110 in 95882 s, 25.9 CPU s each (8 workers)
+
+
+
+
+
+
+
+
+
+
+  40000 of 50110 in 105494 s, 26.0 CPU s each (9 workers)
+
+
+
+
+
+
+
+
+
+
+  42000 of 50110 in 111879 s, 25.8 CPU s each (7 workers)
+
+
+
+
+
+
+  44000 of 50110 in 115622 s, 25.9 CPU s each (20 workers)
+  46000 of 50110 in 118940 s, 26.1 CPU s each (20 workers)
+  48000 of 50110 in 122002 s, 26.1 CPU s each (20 workers)
+  50000 of 50110 in 125285 s, 26.4 CPU s each (20 workers)
+ran 50110 in 125957 s, 367.5 CPU hours
+140160 first sides; by SAT 140160: LIMIT 2, UNSAT 140158; missing 0; the six representatives' 1344 of 1344; 740 of 830 column spaces touched
+140160 also decided by core.exe, 140158 the same verdict; CPU time on 139877 of them: 1083.8 h, median 20.8 s, longest 13104 s
+not complete or not all UNSAT
+

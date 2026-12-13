@@ -1,0 +1,12 @@
+
+# command: runs/bin/m5a.exe pencils runs/m5a/pencils.txt
+# started 2026-12-13T09:31:18
+rank 6 start: ext 42018816 by type 967680 1376256 8709120 30965760 0  (the last: no type)
+rank 4 start: ext 31252480 by type 12902400 18350080 0 0 0  (the last: no type)
+type 0 (466,6): N_2 72537757286400, rep (0402001, 0010040) from the rank-6 start, |Stab| 73728, |GL|/|Stab| 72537757286400 = N_2: one orbit
+type 1 (466,8): N_2 103164810362880, rep (0402001, 8000001) from the rank-6 start, |Stab| 51840, |GL|/|Stab| 103164810362880 = N_2: one orbit
+type 2 (666,5): N_2 435226543718400, rep (0402001, 0010240) from the rank-6 start, |Stab| 12288, |GL|/|Stab| 435226543718400 = N_2: one orbit
+type 3 (666,6): N_2 1547472155443200, rep (0402001, 0002840) from the rank-6 start, |Stab| 3456, |GL|/|Stab| 1547472155443200 = N_2: one orbit
+N_2: sum over types 2158401266810880, from the census 2158401266810880 (equal); extensions of no type: 0 + 0
+
+# done 2026-12-13T09:33:48, exit 0

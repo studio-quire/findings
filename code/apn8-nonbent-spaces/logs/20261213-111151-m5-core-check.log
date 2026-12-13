@@ -1,0 +1,12 @@
+
+# command: runs/venv/Scripts/python.exe apn/m5_core_check.py runs/m5b runs/m5/core_check.txt 8
+# started 2026-12-13T11:11:52
+Traceback (most recent call last):
+  File "apn\m5_core_check.py", line 83, in <module>
+    main()
+  File "apn\m5_core_check.py", line 68, in main
+    assert len(ws) == len(ds), (r, len(ws), len(ds))
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: (0, 0, 1)
+
+# failed 2026-12-13T11:11:54, exit 1

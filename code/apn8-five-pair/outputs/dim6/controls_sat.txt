@@ -1,0 +1,9 @@
+0 M | 0201 0438 4a54 | d=3 forms=7 vectors=21 rank=12 kernel=6 | M: nodes=8 leaves=1 pairs=1 leafdims=5:1 | FIRST SIDE cols 000000020 0000021ce checked .
+1 M | 28e9 64ac 4059 22cc | d=4 forms=15 vectors=39 rank=18 kernel=6 | M: nodes=15 leaves=1 pairs=1 leafdims=4:1 | FIRST SIDE cols 00000a53e 000109c8f checked .
+3 M | 3cad 0c08 38bd | d=3 forms=7 vectors=15 rank=10 kernel=8 | M: nodes=7 leaves=1 pairs=1 leafdims=4:1 | FIRST SIDE cols 000000000 000002204 checked .
+4 M | 1b3c 3281 2fac 1535 | d=4 forms=15 vectors=39 rank=18 kernel=6 | M: nodes=16 leaves=2 pairs=1 leafdims=4:2 | FIRST SIDE cols 000009896 00014515c checked .
+2 M | 6ca0 487d 6c88 2ef8 4071 | d=5 forms=31 vectors=63 rank=24 kernel=6 | M: nodes=333 leaves=1 pairs=1 leafdims=2:1 | FIRST SIDE cols 0009280bc 0040986ec checked .
+6 M | 3ee8 1b3c 3ce9 | d=3 forms=7 vectors=21 rank=12 kernel=6 | M: nodes=8 leaves=1 pairs=1 leafdims=5:1 | FIRST SIDE cols 000000005 000001365 checked .
+7 M | 1101 32c4 3ee8 0e08 | d=4 forms=15 vectors=39 rank=18 kernel=6 | M: nodes=15 leaves=1 pairs=1 leafdims=4:1 | FIRST SIDE cols 00000abd9 000206a28 checked .
+8 M | 29f8 21c4 0e08 3ecd 25d4 | d=5 forms=31 vectors=63 rank=24 kernel=6 | M: nodes=2202 leaves=1 pairs=1 leafdims=2:1 | FIRST SIDE cols 00014d48c 002328c93 checked .
+5 M | 3a99 0224 1918 3490 23a4 | d=5 forms=31 vectors=63 rank=24 kernel=6 | M: nodes=6585106 leaves=51843 pairs=0 leafdims=3:51840,9:3 | none .

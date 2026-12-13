@@ -1,0 +1,13 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_dim6_colsat.py controls --sym
+   ok   d = 3, 0201 0438 4a54: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 4, 28e9 64ac 4059 22cc: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 5, 6ca0 487d 6c88 2ef8 4071: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 3, 3cad 0c08 38bd: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 4, 1b3c 3281 2fac 1535: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 5, 3a99 0224 1918 3490 23a4: search M says no; solver: UNSAT in 125.3 s
+   ok   d = 3, 3ee8 1b3c 3ce9: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 4, 1101 32c4 3ee8 0e08: search M says yes; solver: SAT, checked from the definition in 0.0 s
+   ok   d = 5, 29f8 21c4 0e08 3ecd 25d4: search M says yes; solver: SAT, checked from the definition in 0.0 s
+controls: the solver never contradicts the search
+

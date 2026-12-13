@@ -1,0 +1,1 @@
+e2e: 164 samples, 164 covered and accepted, 0 without an isomorphic representative, 0 not accepted, 0 invariant mismatches

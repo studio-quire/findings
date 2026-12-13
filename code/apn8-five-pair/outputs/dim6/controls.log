@@ -1,0 +1,36 @@
+0. The complement T is free
+   ok   120 of 120 random column pairs keep all 63 left kernels under a random change of T
+1. Numbers of solutions on random subspaces: two ways for d = 4, four ways for d <= 3; single columns two ways
+   ok   d = 2, 4270 4258: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 2, 24f5 2cd1: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 2, 0c34 4449: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 3, 28e9 4c45 6094: solutions 1048117248 (M) = 1048117248 (P) = 1048117248 (nine alternatives) = 1048117248 (plain enumeration); single columns 3584 = 3584, rank 12
+   ok   d = 3, 4270 6484 4a54: solutions 1048117248 (M) = 1048117248 (P) = 1048117248 (nine alternatives) = 1048117248 (plain enumeration); single columns 3584 = 3584, rank 12
+   ok   d = 3, 2ae8 26dc 28c1: solutions 1225568256 (M) = 1225568256 (P) = 1225568256 (nine alternatives) = 1225568256 (plain enumeration); single columns 4096 = 4096, rank 12
+   ok   d = 4, 487d 4461 4059 4270: solutions 29579157504 (M) = 29579157504 (P)
+   ok   d = 4, 6a99 4648 0639 487d: solutions 29579157504 (M) = 29579157504 (P)
+   ok   d = 2, 0224 1b19: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 2, 0818 1100: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 2, 0a3c 23a4: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 3, 0e2c 1f2c 3691: solutions 496041984 (M) = 496041984 (P) = 496041984 (nine alternatives) = 496041984 (plain enumeration); single columns 448 = 448, rank 10
+   ok   d = 3, 0224 1100 3a99: solutions 1221083136 (M) = 1221083136 (P) = 1221083136 (nine alternatives) = 1221083136 (plain enumeration); single columns 4096 = 4096, rank 12
+   ok   d = 3, 36b4 1125 25b5: solutions 1221083136 (M) = 1221083136 (P) = 1221083136 (nine alternatives) = 1221083136 (plain enumeration); single columns 4096 = 4096, rank 12
+   ok   d = 4, 1324 3c88 27b4 0611: solutions 20896284672 (M) = 20896284672 (P)
+   ok   d = 4, 1d2d 3c88 2bbc 3281: solutions 20896284672 (M) = 20896284672 (P)
+   ok   d = 2, 3ccc 3ecd: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 2, 27d5 29dd: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 2, 1101 27d5: solutions 2985984 (M) = 2985984 (P) = 2985984 (nine alternatives) = 2985984 (plain enumeration); single columns 64 = 64, rank 6
+   ok   d = 3, 1511 38f9 29f8: solutions 1048117248 (M) = 1048117248 (P) = 1048117248 (nine alternatives) = 1048117248 (plain enumeration); single columns 3584 = 3584, rank 12
+   ok   d = 3, 21c4 1f09 3ccc: solutions 1221083136 (M) = 1221083136 (P) = 1221083136 (nine alternatives) = 1221083136 (plain enumeration); single columns 4096 = 4096, rank 12
+   ok   d = 3, 1b3c 0c09 1300: solutions 1048117248 (M) = 1048117248 (P) = 1048117248 (nine alternatives) = 1048117248 (plain enumeration); single columns 3584 = 3584, rank 12
+   ok   d = 4, 0a18 3ce9 21e1 3af8: solutions 27635515392 (M) = 27635515392 (P)
+   ok   d = 4, 0c09 193d 1710 3add: solutions 29579157504 (M) = 29579157504 (P)
+2. Existence on random subspaces of dimension 4 and 5 (stopping at the first pair): M and P agree, witnesses checked here
+   search M: a first side on 20 of 24 subspaces: yyyyyyyyyyyynnnnyyyyyyyy
+   search P: a first side on 20 of 24 subspaces: yyyyyyyyyyyynnnnyyyyyyyy
+   ok   the two searches say yes on the same subspaces
+controls: ALL PASSED
+
+real	0m49.734s
+user	0m0.000s
+sys	0m0.000s

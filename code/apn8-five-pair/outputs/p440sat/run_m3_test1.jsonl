@@ -1,0 +1,7 @@
+{"cls": 0, "m": 3, "jzero": true, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 1.64, "build": 0.1, "vars": 5373, "clauses": 9661, "xors": 4770, "result": "UNSAT"}
+{"cls": 1, "m": 3, "jzero": true, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 0.03, "build": 0.2, "vars": 2972, "clauses": 9797, "xors": 2369, "result": "UNSAT"}
+{"cls": 2, "m": 3, "jzero": true, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 0.23, "build": 0.2, "vars": 5373, "clauses": 9661, "xors": 4770, "result": "SAT", "check": "ok", "config": [[0, 32, 16, 16, 44, 18], [32, 0, 8, 36, 32, 25], [16, 8, 0, 34, 1, 8], [54, 49, 33, 0, 3, 7], [42, 9, 32, 3, 0, 5], [30, 13, 27, 7, 5, 0]]}
+{"cls": 3, "m": 3, "jzero": false, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 0.15, "build": 0.2, "vars": 6408, "clauses": 12912, "xors": 5754, "result": "UNSAT"}
+{"cls": 4, "m": 3, "jzero": false, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 0.1, "build": 0.3, "vars": 6420, "clauses": 12888, "xors": 5766, "result": "UNSAT"}
+{"cls": 5, "m": 3, "jzero": false, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 0.09, "build": 0.2, "vars": 6432, "clauses": 12876, "xors": 5778, "result": "UNSAT"}
+{"cls": 6, "m": 3, "jzero": false, "siderad": 1, "solver": "cryptominisat5.17", "seconds": 0.15, "build": 0.2, "vars": 6444, "clauses": 12870, "xors": 5790, "result": "SAT", "check": "ok", "config": [[0, 36, 18, 48, 44, 26], [36, 0, 9, 52, 8, 9], [18, 9, 0, 34, 33, 24], [34, 49, 16, 0, 6, 3], [32, 44, 42, 6, 0, 7], [30, 25, 17, 3, 7, 0]]}

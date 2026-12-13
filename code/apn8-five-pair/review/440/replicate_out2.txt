@@ -1,0 +1,11 @@
+side 15 (alt3): 8 symmetries are congruences diag(g, h) with k, and the program's image of P is the congruent one
+  side 15 P [22, 3, 57, 39] k=0 branch r=5: pool 74851 heavy 7868 h14 369 linesA 4908 linesB 1231 (mine: 1231 all disjoint, 1231 some pair) planes 1 spaces 0: all equal to the program  [32s]
+  side 15 P [22, 3, 57, 39] k=0 branch r=14: pool 76644 heavy 8337 h14 357 linesA 5161 linesB 1576 (mine: 1576 all disjoint, 1576 some pair) planes 6 spaces 0: all equal to the program  [68s]
+side 15: 2 branches replicated
+side 15 (alt3): 8 symmetries are congruences diag(g, h) with k, and the program's image of P is the congruent one
+  side 15 P [25, 37, 33, 47] k=0 branch A2=0: pool 98622 heavy 8575 h14 338 linesA 48258 linesB 12819 (mine: 12819 all disjoint, 12819 some pair) planes 8 spaces 0: all equal to the program  [15s]
+  side 15 P [45, 41, 62, 33] k=0 branch A2=0: pool 94464 heavy 8636 h14 376 linesA 51438 linesB 12763 (mine: 12763 all disjoint, 12763 some pair) planes 11 spaces 0: all equal to the program  [16s]
+side 15: 2 branches replicated
+side 11 (alt3): 8 symmetries are congruences diag(g, h) with k, and the program's image of P is the congruent one
+  side 11 P [39, 30, 27, 48] k=0 branch A2=0: pool 99266 heavy 8709 h14 343 linesA 49835 linesB 13242 (mine: 13242 all disjoint, 13242 some pair) planes 12 spaces 0: all equal to the program  [15s]
+side 11: 1 branches replicated

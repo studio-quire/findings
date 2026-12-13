@@ -1,0 +1,4 @@
+0 93 1342 16 0 0 39.2
+1 93 1284 34 0 0 37.8
+2 93 1279 27 0 0 37.5
+DONE 309 spaces 3 invalid 0 with_solids 0 extensions 0

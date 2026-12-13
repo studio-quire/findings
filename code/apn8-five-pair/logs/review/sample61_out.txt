@@ -1,0 +1,149 @@
+[runner] 20261208-203926-dim6-review-sample61
+[runner] 20261208-203926-dim6-review-sample61: queued (submitted)
+
+# command: runs/review-shittu/dim6/rv_cols.exe E runs/review-shittu/dim6/sample61.txt
+[runner] 20261208-203926-dim6-review-sample61: running (started (cpu))
+0 E | d=6 vectors=63 | nodes=1604446 leaves=0 | none
+
+1 E | d=6 vectors=63 | nodes=1604446 leaves=0 | none
+
+2 E | d=6 vectors=63 | nodes=1643356 leaves=0 | none
+
+3 E | d=6 vectors=63 | nodes=1643356 leaves=0 | none
+
+4 E | d=6 vectors=63 | nodes=1643356 leaves=0 | none
+
+5 E | d=6 vectors=63 | nodes=1643356 leaves=0 | none
+
+6 E | d=6 vectors=63 | nodes=1602846 leaves=0 | none
+
+7 E | d=6 vectors=63 | nodes=1599838 leaves=0 | none
+
+8 E | d=6 vectors=63 | nodes=1601266 leaves=0 | none
+
+9 E | d=6 vectors=63 | nodes=1601403 leaves=0 | none
+
+10 E | d=6 vectors=63 | nodes=1599435 leaves=0 | none
+
+11 E | d=6 vectors=63 | nodes=1601428 leaves=0 | none
+
+12 E | d=6 vectors=63 | nodes=1601058 leaves=0 | none
+
+13 E | d=6 vectors=63 | nodes=1599490 leaves=0 | none
+
+14 E | d=6 vectors=63 | nodes=1601276 leaves=0 | none
+
+15 E | d=6 vectors=63 | nodes=1601625 leaves=0 | none
+
+16 E | d=6 vectors=63 | nodes=1599486 leaves=0 | none
+
+17 E | d=6 vectors=63 | nodes=1601621 leaves=0 | none
+
+18 E | d=6 vectors=63 | nodes=1599495 leaves=0 | none
+
+19 E | d=6 vectors=63 | nodes=1601627 leaves=0 | none
+
+20 E | d=6 vectors=63 | nodes=1599490 leaves=0 | none
+
+21 E | d=6 vectors=63 | nodes=1599275 leaves=0 | none
+
+22 E | d=6 vectors=63 | nodes=1601187 leaves=0 | none
+
+23 E | d=6 vectors=63 | nodes=1601617 leaves=0 | none
+
+24 E | d=6 vectors=63 | nodes=1597709 leaves=0 | none
+
+25 E | d=6 vectors=63 | nodes=1599486 leaves=0 | none
+
+26 E | d=6 vectors=63 | nodes=1601187 leaves=0 | none
+
+27 E | d=6 vectors=63 | nodes=1601428 leaves=0 | none
+
+28 E | d=6 vectors=63 | nodes=1599664 leaves=0 | none
+
+29 E | d=6 vectors=63 | nodes=1601619 leaves=0 | none
+
+30 E | d=6 vectors=63 | nodes=1601059 leaves=0 | none
+
+31 E | d=6 vectors=63 | nodes=1599268 leaves=0 | none
+
+32 E | d=6 vectors=63 | nodes=1597496 leaves=0 | none
+
+33 E | d=6 vectors=63 | nodes=1606249 leaves=0 | none
+
+34 E | d=6 vectors=63 | nodes=1599622 leaves=0 | none
+
+35 E | d=6 vectors=63 | nodes=1599614 leaves=0 | none
+
+36 E | d=6 vectors=63 | nodes=1645159 leaves=0 | none
+
+37 E | d=6 vectors=63 | nodes=1601058 leaves=0 | none
+
+38 E | d=6 vectors=63 | nodes=1601266 leaves=0 | none
+
+39 E | d=6 vectors=63 | nodes=1599275 leaves=0 | none
+
+40 E | d=6 vectors=63 | nodes=1601619 leaves=0 | none
+
+41 E | d=6 vectors=63 | nodes=1599653 leaves=0 | none
+
+42 E | d=6 vectors=63 | nodes=1645159 leaves=0 | none
+
+43 E | d=6 vectors=63 | nodes=1598043 leaves=0 | none
+
+44 E | d=6 vectors=63 | nodes=1601617 leaves=0 | none
+
+45 E | d=6 vectors=63 | nodes=1597872 leaves=0 | none
+
+46 E | d=6 vectors=63 | nodes=1603047 leaves=0 | none
+
+47 E | d=6 vectors=63 | nodes=1601404 leaves=0 | none
+
+48 E | d=6 vectors=63 | nodes=1601621 leaves=0 | none
+
+49 E | d=6 vectors=63 | nodes=1601276 leaves=0 | none
+
+50 E | d=6 vectors=63 | nodes=1601434 leaves=0 | none
+
+51 E | d=6 vectors=63 | nodes=1601059 leaves=0 | none
+
+52 E | d=6 vectors=63 | nodes=1599654 leaves=0 | none
+
+53 E | d=6 vectors=63 | nodes=1602846 leaves=0 | none
+
+54 E | d=6 vectors=63 | nodes=1599846 leaves=0 | none
+
+55 E | d=6 vectors=63 | nodes=1599721 leaves=0 | none
+
+56 E | d=6 vectors=63 | nodes=1601428 leaves=0 | none
+
+57 E | d=6 vectors=63 | nodes=1601263 leaves=0 | none
+
+58 E | d=6 vectors=63 | nodes=1599664 leaves=0 | none
+
+59 E | d=6 vectors=63 | nodes=1599287 leaves=0 | none
+
+60 E | d=6 vectors=63 | nodes=1599617 leaves=0 | none
+
+61 E | d=6 vectors=63 | nodes=1606249 leaves=0 | none
+
+62 E | d=6 vectors=63 | nodes=1599629 leaves=0 | none
+
+63 E | d=6 vectors=63 | nodes=1599622 leaves=0 | none
+
+64 E | d=6 vectors=63 | nodes=1599655 leaves=0 | none
+
+65 E | d=6 vectors=63 | nodes=1601617 leaves=0 | none
+
+66 E | d=6 vectors=63 | nodes=1601380 leaves=0 | none
+
+67 E | d=6 vectors=63 | nodes=1601275 leaves=0 | none
+
+68 E | d=6 vectors=63 | nodes=1601410 leaves=0 | none
+
+69 E | d=6 vectors=63 | nodes=1599838 leaves=0 | none
+
+with a first side: 0; without: 70; bad: 0
+
+
+[runner] 20261208-203926-dim6-review-sample61: done (exit 0)

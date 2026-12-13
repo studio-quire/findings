@@ -1,0 +1,37 @@
+m=4: 35 classes
+side  0 |Aut|     4  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  1 |Aut|     6  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  2 |Aut|     1  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  3 |Aut|     6  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  4 |Aut|     4  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  5 |Aut|     2  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  6 |Aut|    24  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  7 |Aut|     6  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  8 |Aut|    24  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: False
+side  9 |Aut|   192  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 10 |Aut|    32  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 11 |Aut|    48  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 12 |Aut|    56  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 13 |Aut|  1344  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 14 |Aut|   480  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 15 |Aut|   144  A-image dim 0 (common A-radical vectors 15)  C-column rank 3  u_1 linear: False
+side 16 |Aut|   360  A-image dim 0 (common A-radical vectors 15)  C-column rank 4  u_1 linear: True
+side 17 |Aut|  1344  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: True
+side 18 |Aut|    24  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: True
+side 19 |Aut|    64  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: True
+side 20 |Aut|   192  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: False
+side 21 |Aut|    24  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: False
+side 22 |Aut|    48  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: False
+side 23 |Aut|   192  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: True
+side 24 |Aut|   192  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: False
+side 25 |Aut|     8  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: False
+side 26 |Aut|     8  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: True
+side 27 |Aut|     8  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: True
+side 28 |Aut|     8  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: False
+side 29 |Aut|    48  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: True
+side 30 |Aut|   192  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: True
+side 31 |Aut|    64  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: False
+side 32 |Aut|    24  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: False
+side 33 |Aut|  1344  A-image dim 3 (common A-radical vectors 1)  C-column rank 3  u_1 linear: False
+side 34 |Aut|    24  A-image dim 3 (common A-radical vectors 1)  C-column rank 4  u_1 linear: True
+pairwise inequivalent

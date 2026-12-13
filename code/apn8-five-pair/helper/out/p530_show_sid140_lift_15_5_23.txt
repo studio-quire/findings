@@ -1,0 +1,4 @@
+sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768
+  SURVIVOR Q(M_0..M_4)=(68,238,10,0,0) P=(611,444,688) lists 25,50,28
+  Q(M_0..M_4)=(68,238,10,0,0): 1 compatible P triples
+lift (15,5,23): first side ok 1 | Q with basis lists nonempty 32578 | Q with compatible P 1

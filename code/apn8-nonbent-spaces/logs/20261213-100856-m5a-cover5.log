@@ -1,0 +1,6 @@
+
+# command: runs/bin/m5a.exe cover5 runs/m5a/b3u.txt runs/m5a/out5.txt
+# started 2026-12-13T10:08:57
+control x^3: radical points 33, |A6| 225216, planes 326, solids 1, res 1 (want res 1)
+
+# done 2026-12-13T17:35:46, exit 0

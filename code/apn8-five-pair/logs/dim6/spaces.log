@@ -1,0 +1,67 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_dim6_spaces.py --roots
+1. The list runs\shittu\dim6\spaces_through_A0.txt: 12288 bases
+  ok   every basis has rank 6
+  ok   the subspaces are pairwise different
+  ok   every one contains A0 = 0201
+  ok   all 63 nonzero forms of every one have rank 4 (radical of 3 vectors, found by trying all 63)
+2. Low levels another way
+  ok   forms B with B and A0 + B of rank four: 10172 = 2 x 5086 (the enumerator: 5086 two-spaces through A0)
+     by dim(ker A0 & ker B): dim 2: 12, dim 1: 2160, dim 0: 8000
+  ok   the paper (appendix A.1): 12 with equal kernels, 2160 with kernels meeting in a line
+  ok   ordered pairs (B, C) spanning with A0 a constant-rank three-space: 32261760 = 24 x 1344240 (the enumerator: 1344240)
+3. Invariants
+     radicals 21x3       | x killed by a subspace of forms of dim2:63: 192 spaces
+     radicals 60x1+1x3   | x killed by a subspace of forms of dim2:63: 12096 spaces
+  ok   no space has 63 different radicals
+4. Orbits of G0 = Stab(A0) on the list
+  ok   every image of a listed space under the 25 generators of G0 is again in the list
+     3 orbits, sizes [192, 576, 11520]
+  ok   G0 as products s.h.t: 720 x 256 x 6 = 1105920 = |GL_6(2)| / 18228
+  ok   every factor fixes A0
+  ok   orbit size x number of elements of G0 fixing the representative = 1,105,920 for every orbit
+5. Congruence classes (orbits joined by re-rooting at each form of the representative)
+  ok   moving any form of a representative to A0 gives a space of the list
+     class 0: 2 G0-orbit(s) of sizes [576, 11520], 12096 spaces through A0; |Aut| = 5760; class size 3499776; radicals 60x1+1x3; dim2:63
+         orbit 0: its forms land in orbits {0: 60, 2: 3}; stabilizer in G0 96
+         orbit 2: its forms land in orbits {0: 60, 2: 3}; stabilizer in G0 1920
+     class 1: 1 G0-orbit(s) of sizes [192], 192 spaces through A0; |Aut| = 362880; class size 55552; radicals 21x3; dim2:63
+         orbit 1: its forms land in orbits {1: 63}; stabilizer in G0 5760
+  ok   |Aut| agrees between the orbits of a class, and (spaces of the class through A0) x |Aut| = 63 x |G0| = 69,672,960
+  ok   in all 3555328 six-dimensional constant-rank-four subspaces of Alt_6(F_2) = 12288 x 18228 / 63
+6. A space known to exist: Alt_3(F_4) under the trace, as B_a(x, y) = Tr(a (x y^4 + x^4 y)) on F_64
+  ok   it is six-dimensional of constant rank four; radicals 21x3
+  ok   moved to contain A0 (at each of its 63 forms) it is in the list, in class [1]
+  ok   its class has 192 spaces through A0 = 69,672,960 / |GammaL_3(4)| (= 362880): the automorphism group is GammaL_3(4) exactly
+7. The paper's list and counts
+  ok   the eight spaces of Table B.1 are eight different members of the list
+     paper space 0025 0201 0410 0818 1100 2180: orbit 1, class 1, radicals 21x3 (paper: 21x3)
+     paper space 0025 0201 0410 0819 1101 21c4: orbit 2, class 0, radicals 60x1+1x3 (paper: 60x1+1x3)
+     paper space 0025 0201 0410 081a 1101 2185: orbit 1, class 1, radicals 21x3 (paper: 21x3)
+     paper space 0025 0201 0410 081b 1100 21c1: orbit 2, class 0, radicals 60x1+1x3 (paper: 60x1+1x3)
+     paper space 0025 0201 0410 081c 1145 21c1: orbit 2, class 0, radicals 60x1+1x3 (paper: 60x1+1x3)
+     paper space 0025 0201 0410 081d 1144 2185: orbit 2, class 0, radicals 60x1+1x3 (paper: 60x1+1x3)
+     paper space 0025 0201 0410 081e 1144 21c4: orbit 2, class 0, radicals 60x1+1x3 (paper: 60x1+1x3)
+     paper space 0025 0201 0410 081f 1145 2180: orbit 2, class 0, radicals 60x1+1x3 (paper: 60x1+1x3)
+  ok   radical multiplicities as in Table B.1
+     the eight lie in the G0-orbits [1, 2] of 3 (they are rooted at a pair with equal kernels, so in a 61-radical space A0 is one of the three forms sharing a radical; the remaining orbit is the same class with A0 elsewhere)
+  ok   the paper's eight spaces meet every congruence class: every member of the list is congruent to one of them
+  ok   the members of the list containing the root <0201, 0025, 0410>: 8, and they are exactly the eight of Table B.1
+  ok   no member of the list contains the root <0201, 0025, 0048>
+  ok   no member containing <0201, 0028> has 63 different radicals (32 members contain that pair)
+  ok   the G0-orbits of 0025 and 0028 have 12 and 2160 forms: all the B with equal kernel, and all with kernels meeting in a line (so either kind of pair can be moved to the root)
+  ok   cosets extending the equal-kernel pair <0201, 0025> to a constant-rank three-space: 600 (paper: 600)
+     pointwise stabilizer of the pair: order 92160; orbits on the 600 cosets: sizes [240, 360]
+  ok   two orbits, of sizes 240 and 360 (paper: 360 and 240)
+  ok   the two three-space roots lie in different orbits (0048 in the one of size 360, 0410 in the one of size 240)
+  ok   members through the pair <0201, 0025>: 128 = {0: 96, 1: 32} by class; predicted from the class sizes {0: 96, 1: 32}; and 128 x 15 = 240 x 8
+     first candidates: root <0201,0025,0048>: 56; root <0201,0025,0410>: 56; pair <0201,0028>: 800 cosets, 788 of them with no repeated radical
+  ok   the paper (supplement): 56, 56 and 788
+8. A second enumeration, of the six-spaces through each root (plain cosets, repeats removed by name)
+  ok   through <0201, 0025, 0048>: 0 six-spaces, the same set as the members of the list containing it
+  ok   through <0201, 0025, 0410>: 8 six-spaces, the same set as the members of the list containing it
+  ok   through <0201, 0025>: 128 six-spaces, the same set as the members of the list containing it
+  ok   through <0201, 0028>: 32 six-spaces, the same set as the members of the list containing it
+wrote runs\shittu\dim6\orbit_reps.txt; 245 s
+ALL CHECKS PASSED
+

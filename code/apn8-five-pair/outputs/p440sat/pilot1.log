@@ -1,0 +1,7 @@
+BGP 13607 known: vars 38026, clauses 12771, xors 37890, pinned 108
+result True in 6.7 s
+check: (True, 'ok')
+BGP 13607 pinP: vars 44172, clauses 21689, xors 43769, pinned 24
+result False in 17.7 s
+BGP 13607 free: vars 44172, clauses 21689, xors 43769, pinned 0
+result None in 150.0 s

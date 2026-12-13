@@ -1,0 +1,12 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu_dim6_run.py hyper
+hyperplanes of the representative of G0-orbit 0 (class 0, radicals 60x1+1x3):
+   48 hyperplanes: a first side on the 31 forms (both searches; each witness checked from the definition here); single columns injective off their zero set 1771943
+   15 hyperplanes: a first side on the 31 forms (both searches; each witness checked from the definition here); single columns injective off their zero set 604160
+hyperplanes of the representative of G0-orbit 1 (class 1, radicals 21x3):
+   63 hyperplanes: no first side (both searches); single columns injective off their zero set 418816
+hyperplanes of the representative of G0-orbit 2 (class 0, radicals 60x1+1x3):
+   48 hyperplanes: a first side on the 31 forms (both searches; each witness checked from the definition here); single columns injective off their zero set 1771943
+   15 hyperplanes: a first side on the 31 forms (both searches; each witness checked from the definition here); single columns injective off their zero set 604160
+hyperplanes: the two searches agree everywhere and every witness passes the definition
+

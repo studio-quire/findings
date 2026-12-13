@@ -1,0 +1,5 @@
+
+# command: runs/venv/Scripts/python.exe apn/m5_core_samples.py runs/m5/est300.txt runs/m5/core_samples.txt 9
+# started 2026-12-13T09:00:45
+
+# done 2026-12-13T09:02:46, exit 0

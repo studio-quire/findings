@@ -1,0 +1,6 @@
+G0-orbit 0 (class 0, radicals 60x1+1x3) 0028 0201 0410 080c 20cd 4059: 627 variables, 1074 clauses, 630 XORs, column 2 zero at the first form, threads 1, limit 2400.0: UNSAT in 4.2 s
+G0-orbit 1 (class 1, radicals 21x3) 0025 0201 0410 0818 1100 2180: 627 variables, 1074 clauses, 630 XORs, column 2 zero at the first form, threads 1, limit 2400.0: UNSAT in 181.5 s
+G0-orbit 2 (class 0, radicals 60x1+1x3) 0025 0201 0410 0819 1101 21c4: 627 variables, 1074 clauses, 630 XORs, column 2 zero at the first form, threads 1, limit 2400.0: UNSAT in 8.4 s
+G0-orbit 0 (class 0, radicals 60x1+1x3) 0028 0201 0410 080c 20cd 4059: 627 variables, 1071 clauses, 630 XORs, threads 1, limit 3600.0: UNSAT in 23.4 s
+G0-orbit 1 (class 1, radicals 21x3) 0025 0201 0410 0818 1100 2180: 627 variables, 1071 clauses, 630 XORs, threads 1, limit 3600.0: UNSAT in 568.8 s
+G0-orbit 2 (class 0, radicals 60x1+1x3) 0025 0201 0410 0819 1101 21c4: 627 variables, 1071 clauses, 630 XORs, threads 1, limit 3600.0: UNSAT in 23.7 s

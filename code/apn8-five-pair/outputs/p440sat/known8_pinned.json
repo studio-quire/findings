@@ -1,0 +1,74 @@
+[
+ {
+  "name": "BGP 13607",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.26
+ },
+ {
+  "name": "BGP 13609",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.26
+ },
+ {
+  "name": "BGP 1641118",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.77
+ },
+ {
+  "name": "BGP 3745200",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.13
+ },
+ {
+  "name": "Bellini 0e3f1b83c84b8f71",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.16
+ },
+ {
+  "name": "Bellini 35365a5cb4ba0cbc",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.15
+ },
+ {
+  "name": "Bellini 507b223abb98aae2",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.29
+ },
+ {
+  "name": "Bellini dbdf8a63c556c4c0",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.22
+ },
+ {
+  "name": "Bellini e03a36c4ad093878",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.24
+ },
+ {
+  "name": "Bellini e34d87efefc5a3f4",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.21
+ },
+ {
+  "name": "Bellini e37aa3a91cc6b309",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.11
+ },
+ {
+  "name": "Bellini f1f054e061ec57a4",
+  "siderad": 2,
+  "sat_true": true,
+  "seconds_true": 1.33
+ }
+]

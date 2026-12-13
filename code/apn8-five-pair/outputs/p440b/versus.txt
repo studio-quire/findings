@@ -1,0 +1,45 @@
+side 0 = class 16: orbits of valid P 1054 / 1054 equal
+   zero/zero: S4 170, runs 170, pool 18094234, heavy 1443266, h14 69920, linesA 10615302, linesB 2048119, planes 2725, spaces 0: all equal
+side 1 = class 8: orbits of valid P 15510 / 15510 equal
+   zero/zero: S4 2548, runs 2548, pool 260900172, heavy 21793050, h14 959373, linesA 141484051, linesB 31816384, planes 36836, spaces 0: all equal
+side 2 = class 6: orbits of valid P 15590 / 15590 equal
+   zero/zero: S4 2542, runs 2542, pool 264307719, heavy 21650362, h14 975838, linesA 145342156, linesB 31260774, planes 38192, spaces 0: all equal
+side 3 = class 3: orbits of valid P 90070 / 90070 equal
+   zero/zero: S4 15313, runs 15313, pool 1560575279, heavy 131874829, h14 5729397, linesA 845419202, linesB 195673177, planes 229851, spaces 0: all equal
+side 4 = class 7: orbits of valid P 130300 / 130300 equal
+   zero/zero: S4 22360, runs 22360, pool 2247626051, heavy 193859211, h14 8339809, linesA 1221149266, linesB 291712589, planes 338998, spaces 0: all equal
+side 5 = class 1: orbits of valid P 180253 / 180253 equal
+   zero/zero: S4 31237, runs 31237, pool 3172587609, heavy 271616607, h14 11648915, linesA 1730820636, linesB 412182920, planes 492933, spaces 0: all equal
+side 6 = class 0: orbits of valid P 135169 / 135169 equal
+   zero/zero: S4 23349, runs 23349, pool 2360437588, heavy 201364926, h14 8660531, linesA 1269894671, linesB 299821730, planes 342919, spaces 0: all equal
+side 7 = class 5: orbits of valid P 550949 / 550949 equal
+   zero/zero: S4 95262, runs 95262, pool 9555795933, heavy 831614825, h14 35257345, linesA 5193099284, linesB 1271989315, planes 1475451, spaces 0: all equal
+side 8 = class 4: orbits of valid P 277718 / 277718 equal
+   zero/zero: S4 47680, runs 47680, pool 4772586441, heavy 415594834, h14 17491224, linesA 2565931342, linesB 633839949, planes 723763, spaces 0: all equal
+side 9 = class 2: orbits of valid P 1091128 / 1091128 equal
+   zero/zero: S4 187963, runs 187963, pool 18905154352, heavy 1636770387, h14 69574727, linesA 10253645563, linesB 2491551499, planes 2904378, spaces 0: all equal
+side 10 = class 18: orbits of valid P 2474 / 2474 equal
+   alt3/zero: S4 994, runs 994, pool 90837685, heavy 8504911, h14 388635, linesA 50204591, linesB 12362738, planes 11107, spaces 0: all equal
+   alt3/alt3: S4 2474, runs 31497, pool 2274465468, heavy 246506569, h14 12372237, linesA 155185169, linesB 39921197, planes 332, spaces 0: all equal
+side 11 = class 26: orbits of valid P 17644 / 17644 equal
+   alt3/zero: S4 4599, runs 4599, pool 412967851, heavy 39642631, h14 1810034, linesA 231211650, linesB 58466655, planes 53029, spaces 0: all equal
+   alt3/alt3: S4 17644, runs 209023, pool 15018637133, heavy 1649272501, h14 82308329, linesA 1034243051, linesB 271543884, planes 1801, spaces 0: all equal
+side 12 = class 27: orbits of valid P 32922 / 32922 equal
+   alt3/zero: S4 6264, runs 6264, pool 533780808, heavy 54038091, h14 2499624, linesA 301162206, linesB 79582459, planes 65186, spaces 0: all equal
+   alt3/alt3: S4 32922, runs 373711, pool 26033587928, heavy 2963672277, h14 148892428, linesA 1811351201, linesB 491012376, planes 3111, spaces 0: all equal
+side 13 = class 34: orbits of valid P 21292 / 21292 equal
+   alt3/zero: S4 2795, runs 2795, pool 226264861, heavy 24168526, h14 1126288, linesA 128637810, linesB 35692438, planes 26676, spaces 0: all equal
+   alt3/alt3: S4 21292, runs 229880, pool 15651544410, heavy 1838089676, h14 92671540, linesA 1105965593, linesB 308667197, planes 1731, spaces 0: all equal
+side 14 = class 21: orbits of valid P 2490 / 2490 equal
+   alt3/zero: S4 994, runs 994, pool 89194262, heavy 8598031, h14 375871, linesA 48316251, linesB 12854979, planes 11823, spaces 0: all equal
+   alt3/alt3: S4 2490, runs 31699, pool 2259415837, heavy 251071074, h14 12040273, linesA 151042738, linesB 41838500, planes 255, spaces 0: all equal
+side 15 = class 25: orbits of valid P 17262 / 17262 equal
+   alt3/zero: S4 4423, runs 4423, pool 391169312, heavy 38356174, h14 1674323, linesA 212300121, linesB 57640246, planes 49850, spaces 0: all equal
+   alt3/alt3: S4 17262, runs 204045, pool 14325511224, heavy 1623484217, h14 77911341, linesA 964379755, linesB 272868956, planes 1721, spaces 0: all equal
+side 16 = class 28: orbits of valid P 33165 / 33165 equal
+   alt3/zero: S4 6390, runs 6390, pool 534212418, heavy 55554133, h14 2451498, linesA 292285429, linesB 83708706, planes 65458, spaces 0: all equal
+   alt3/alt3: S4 33165, runs 376086, pool 25705441535, heavy 3009812388, h14 144696949, linesA 1743945934, linesB 510627458, planes 2902, spaces 0: all equal
+side 17 = class 32: orbits of valid P 21273 / 21273 equal
+   alt3/zero: S4 2792, runs 2792, pool 220748519, heavy 24363465, h14 1089647, linesA 122670802, linesB 36891029, planes 25647, spaces 0: all equal
+   alt3/alt3: S4 21273, runs 229688, pool 15303490912, heavy 1852146366, h14 89351146, linesA 1052331997, linesB 318178098, planes 1658, spaces 0: all equal
+252 numbers compared, 0 different

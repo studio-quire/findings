@@ -1,0 +1,6 @@
+
+# command: runs/venv/Scripts/python.exe apn/od_census_run.py run
+bgp: exit 0, 125 s; ALL: functions 3812324 bad 0 not-quadratic 0 not-APN 0 | M: 2: 209 3: 3804307 4: 7808 | with a subspace W of dim 5: 0, dim 6: 0 | with a pair of dim 4: 4 (4 pairs), dim 5: 0, dim 6: 0 | with two complementary: 0
+bellini: exit 0, 102 s; ALL: functions 2004969 bad 0 not-quadratic 0 not-APN 0 | M: 3: 1991421 4: 13548 | with a subspace W of dim 5: 0, dim 6: 0 | with a pair of dim 4: 8 (8 pairs), dim 5: 0, dim 6: 0 | with two complementary: 0
+langevin: exit 0, 984 s; ALL: functions 11888039 bad 0 not-quadratic 0 not-APN 0 | M: 2: 2331 3: 11871959 4: 13749 | with a subspace W of dim 5: 0, dim 6: 0 | with a pair of dim 4: 2 (2 pairs), dim 5: 0, dim 6: 0 | with two complementary: 0
+

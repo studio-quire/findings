@@ -1,0 +1,2 @@
+0 105 627 0 0 0 51.0
+DONE 234 spaces 1 invalid 0 with_solids 0 extensions 0

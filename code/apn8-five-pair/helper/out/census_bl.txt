@@ -1,0 +1,2 @@
+﻿functions 12921 (not quadratic-APN-shaped: 0) | with a d=4 pair: 2 | d=5: 0 | d=6: 0 | with complementary (4,4) pairs: 0 | d=4 pairs with pi linear on U: 0
+number of d=4 pairs per function -> functions: 0:12919 1:2

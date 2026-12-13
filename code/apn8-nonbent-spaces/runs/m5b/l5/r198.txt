@@ -1,0 +1,3 @@
+R 198 bucket 148 rank 227 stab 1 orbit 5348063769211699200
+MHIST
+DONE 198 E3 63054 pruned 62904 planes_all 19913 planes 0 kept 0 radpts 21 time 0.60 2.49 10.05

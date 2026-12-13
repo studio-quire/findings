@@ -1,0 +1,36 @@
+
+# command: runs/venv/Scripts/python.exe apn/shittu440_sides.py
+[   0.1s] zero: 20272 seconds C with J
+[  89.0s] zero: 430784 (a, b, c) found
+[  90.2s] zero: 430784 distinct 4-spaces through J
+[ 103.0s] zero: 70 orbits under the six Stab(J) elements (an upper bound on the Stab(J) orbits)
+[ 112.9s] zero: 17 classes
+[ 112.9s]   size    448 stab 360  u linear: True  common right kernel: False  right kernels [4, 4, 4, 8, 8, 8, 13, 13, 13, 14, 14, 14, 15, 15, 15]
+[ 112.9s]   size   3360 stab 48  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size   1120 stab 144  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size    840 stab 192  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size   5040 stab 32  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size    336 stab 480  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size    120 stab 1344  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size   6720 stab 24  u linear: False  common right kernel: False  right kernels [4, 4, 4, 7, 7, 7, 8, 8, 8, 13, 13, 13, 14, 14, 14]
+[ 112.9s]   size   6720 stab 24  u linear: False  common right kernel: False  right kernels [4, 4, 4, 7, 7, 7, 8, 8, 8, 13, 13, 13, 14, 14, 14]
+[ 112.9s]   size  26880 stab 6  u linear: False  common right kernel: False  right kernels [2, 2, 2, 4, 7, 8, 8, 8, 11, 11, 11, 13, 13, 13, 14]
+[ 112.9s]   size  26880 stab 6  u linear: False  common right kernel: False  right kernels [2, 2, 2, 4, 5, 8, 8, 8, 11, 11, 11, 12, 13, 14, 15]
+[ 112.9s]   size  26880 stab 6  u linear: False  common right kernel: False  right kernels [2, 4, 5, 6, 6, 6, 7, 7, 7, 8, 11, 12, 13, 14, 15]
+[ 112.9s]   size  40320 stab 4  u linear: False  common right kernel: False  right kernels [2, 4, 4, 4, 7, 7, 7, 8, 11, 13, 13, 13, 14, 14, 14]
+[ 112.9s]   size  80640 stab 2  u linear: False  common right kernel: False  right kernels [2, 4, 4, 4, 5, 6, 7, 8, 11, 12, 13, 13, 13, 14, 15]
+[ 112.9s]   size  40320 stab 4  u linear: False  common right kernel: False  right kernels [2, 2, 2, 4, 5, 6, 7, 8, 11, 11, 11, 12, 13, 14, 15]
+[ 112.9s]   size   2880 stab 56  u linear: False  common right kernel: True  right kernels [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[ 112.9s]   size 161280 stab 1  u linear: False  common right kernel: False  right kernels [1, 2, 4, 4, 4, 5, 6, 7, 8, 10, 10, 10, 11, 13, 15]
+[ 113.5s] alt3: 1920 matchings; (kind, dim E, 4-spaces): {('standard', 6, 448): 16, ('other', 5, 0): 448, ('standard', 5, 0): 112, ('other', 4, 0): 1344}
+[ 113.5s] alt3: 7168 first sides in all
+[ 134.9s]   alt3 size 448 stab 24  u linear: True  match ((1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 9), (10, 10), (11, 11), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 1344 stab 8  u linear: True  match ((1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 9), (10, 10), (11, 11), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 1344 stab 8  u linear: True  match ((1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 9), (10, 10), (11, 11), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 448 stab 24  u linear: True  match ((1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 9), (10, 10), (11, 11), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 448 stab 24  u linear: False  match ((1, 9), (2, 10), (3, 11), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 1), (10, 2), (11, 3), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 1344 stab 8  u linear: False  match ((1, 9), (2, 10), (3, 11), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 1), (10, 2), (11, 3), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 1344 stab 8  u linear: False  match ((1, 9), (2, 10), (3, 11), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 1), (10, 2), (11, 3), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s]   alt3 size 448 stab 24  u linear: False  match ((1, 9), (2, 10), (3, 11), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (9, 1), (10, 2), (11, 3), (12, 12), (13, 13), (14, 14), (15, 15))
+[ 134.9s] wrote sides.txt: 18 first sides
+

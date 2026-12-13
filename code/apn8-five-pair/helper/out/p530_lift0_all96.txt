@@ -1,0 +1,96 @@
+sid=0 sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,3,4,5,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,3,4,6,5,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,3,4,7,6,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,5,3,4,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,5,3,6,4,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,5,3,7,6,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,6,3,4,5,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,6,3,5,7,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,6,3,7,4,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,7,3,4,6,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,7,3,5,4,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,7,3,6,5,4), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,4,3,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=0 sigma = (1,2,4,3,6,7,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=0 sigma = (1,2,4,3,7,5,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,3,4,5,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,3,4,6,5,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,3,4,7,6,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,5,3,4,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,5,3,6,4,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,5,3,7,6,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,6,3,4,5,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,6,3,5,7,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,6,3,7,4,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,7,3,4,6,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,7,3,5,4,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,7,3,6,5,4), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,4,3,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=2 sigma = (1,2,4,3,6,7,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=2 sigma = (1,2,4,3,7,5,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,3,4,5,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,3,4,6,5,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,3,4,7,6,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,5,3,4,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,5,3,6,4,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,5,3,7,6,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,6,3,4,5,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,6,3,5,7,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,6,3,7,4,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,7,3,4,6,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,7,3,5,4,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,7,3,6,5,4), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,4,3,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=18 sigma = (1,2,4,3,6,7,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=18 sigma = (1,2,4,3,7,5,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,3,4,5,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,3,4,6,5,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,3,4,7,6,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,5,3,4,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,5,3,6,4,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,5,3,7,6,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,6,3,4,5,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,6,3,5,7,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,6,3,7,4,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,7,3,4,6,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,7,3,5,4,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,7,3,6,5,4), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,4,3,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=19 sigma = (1,2,4,3,6,7,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=19 sigma = (1,2,4,3,7,5,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,3,4,5,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,3,4,6,5,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,3,4,7,6,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,5,3,4,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,5,3,6,4,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,5,3,7,6,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,6,3,4,5,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,6,3,5,7,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,6,3,7,4,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,7,3,4,6,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,7,3,5,4,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,7,3,6,5,4), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,4,3,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=122 sigma = (1,2,4,3,6,7,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=122 sigma = (1,2,4,3,7,5,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,3,4,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,3,4,5,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,3,4,6,5,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,3,4,7,6,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,5,3,4,7,6), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,5,3,6,4,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,5,3,7,6,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,6,3,4,5,7), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,6,3,5,7,4), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,6,3,7,4,5), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,7,3,4,6,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,7,3,5,4,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,7,3,6,5,4), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,4,3,5,6,7), solutions per coordinate = 8, Q count = 32768 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 16384 | Q with compatible P 0 
+sid=140 sigma = (1,2,4,3,6,7,5), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 
+sid=140 sigma = (1,2,4,3,7,5,6), solutions per coordinate = 4, Q count = 1024 lift (0,0,0): first side ok 1 | Q with basis lists nonempty 768 | Q with compatible P 0 

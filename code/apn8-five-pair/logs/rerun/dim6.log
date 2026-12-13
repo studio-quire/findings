@@ -1,0 +1,37 @@
+# dim6: run again for this folder on 2026-12-09 12:08, from a folder written by unpack.py --release and built by its build.cmd; this log is written by logs/rerun/rerun.py
+# command: python apn/shittu_dim6_run.py summary
+search M: 12288 of 12288 spaces answered (by orbit: 11520 of 11520, 192 of 192, 576 of 576)
+   verdicts: {'none': 12288}
+   every space: 63 forms, 63 vectors, pattern space of dimension 30, 6 dimensions of columns of pattern zero
+search P: 12288 of 12288 spaces answered (by orbit: 11520 of 11520, 192 of 192, 576 of 576)
+   verdicts: {'none': 12288}
+   every space: 63 forms, 63 vectors, pattern space of dimension 30, 6 dimensions of columns of pattern zero
+the paper's logs: 60x1+1x3: 6 subspaces with total [55681]; 21x3: 2 subspaces with total [268129]
+orbit of 11520 spaces, search P: 1 different result(s)
+   11520 spaces: columns injective off their zero set 55681, with empty zero set 0; partners sought for 19728 (largest partner space 2^6); pairs 0; histogram equal to the paper's for: ['60x1+1x3']
+orbit of 192 spaces, search P: 1 different result(s)
+   192 spaces: columns injective off their zero set 268129, with empty zero set 0; partners sought for 242928 (largest partner space 2^9); pairs 0; histogram equal to the paper's for: ['21x3']
+orbit of 576 spaces, search P: 1 different result(s)
+   576 spaces: columns injective off their zero set 55681, with empty zero set 0; partners sought for 19728 (largest partner space 2^6); pairs 0; histogram equal to the paper's for: ['60x1+1x3']
+orbit of 11520 spaces, search M: nodes 158657 to 196017
+   11520 spaces: injective u with every form still nonzero: 0 (solution spaces 2^dim: -); pairs 0
+orbit of 192 spaces, search M: nodes 5579086 to 5579230
+   192 spaces: injective u with every form still nonzero: 46083 (solution spaces 2^dim: 3:46080,9:3); pairs 0
+orbit of 576 spaces, search M: nodes 194952 to 198311
+   576 spaces: injective u with every form still nonzero: 0 (solution spaces 2^dim: -); pairs 0
+SUMMARY: no first side over any space answered: all 12288, by both searches
+# exit 0 (2.1 s)
+# command: python -I apn/shittu_dim6_paperdata.py
+non_alt3_data.h: SUB_E0[6][30], SUB_E1[6][30], SUB_VM1[6][63], SUB_VM2[6][63], SUB_VM3[6][63]
+   ok   0201 0025 0410 0819 1101 21c4: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081b 1100 21c1: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081c 1145 21c1: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081d 1144 2185: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081e 1144 21c4: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081f 1145 2180: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+alt3_generic_data.h: SUB_E0[2][30], SUB_E1[2][30], SUB_VM1[2][63], SUB_VM2[2][63], SUB_VM3[2][63]
+   ok   0201 0025 0410 0818 1100 2180: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+   ok   0201 0025 0410 081a 1101 2185: masks name the radicals: True; restrictions of all L: rank 30; the thirty patterns: rank 30; together: rank 30
+the tables are the tables of the eight spaces
+# exit 0 (0.3 s)
+# dim6 done

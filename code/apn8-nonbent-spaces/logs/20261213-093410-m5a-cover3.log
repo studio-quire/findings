@@ -1,0 +1,14 @@
+
+# command: runs/bin/m5a.exe cover3 runs/m5a/pencils.txt runs/m5a/b3.txt
+# started 2026-12-13T09:34:12
+type 0 (466,6): 2908416 DDR 3-spaces over the rep, 93 classes under 9 generators, 93 kept (least type), 1 s
+type 1 (466,8): 2829600 DDR 3-spaces over the rep, 83 classes under 10 generators, 22 kept (least type), 1 s
+type 2 (666,5): 5062504 DDR 3-spaces over the rep, 617 classes under 11 generators, 568 kept (least type), 2 s
+type 3 (666,6): 5015232 DDR 3-spaces over the rep, 1615 classes under 8 generators, 219 kept (least type), 2 s
+
+# paused 2026-12-13T09:51:26
+
+# resumed 2026-12-13T09:53:26
+902 representatives, stabilisers written
+
+# done 2026-12-13T10:02:11, exit 0

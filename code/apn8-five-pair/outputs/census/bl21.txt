@@ -1,0 +1,4 @@
+apn_8bit.txt:3 M 4 W4 1 W5 0 W6 0 P4 0 P5 0 P6 0 comp 0
+apn_8bit.txt:5 M 4 W4 8 W5 0 W6 0 P4 0 P5 0 P6 0 comp 0
+apn_8bit.txt:7 M 4 W4 1 W5 0 W6 0 P4 1 P5 0 P6 0 comp 0 U=012e5c96;W=1a2e468c
+apn_8bit.txt:9 M 4 W4 1 W5 0 W6 0 P4 1 P5 0 P6 0 comp 0 U=012e5c96;W=1a2e468c

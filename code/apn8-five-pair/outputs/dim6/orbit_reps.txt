@@ -1,0 +1,5 @@
+# one representative per G0-orbit of the six-dimensional constant-rank-four subspaces through A0 = 0201
+# orbit class orbit_size stabilizer_in_G0 radicals | basis (reduced echelon, hex)
+0 0 11520 96 60x1+1x3 | 0028 0201 0410 080c 20cd 4059
+1 1 192 5760 21x3 | 0025 0201 0410 0818 1100 2180
+2 0 576 1920 60x1+1x3 | 0025 0201 0410 0819 1101 21c4

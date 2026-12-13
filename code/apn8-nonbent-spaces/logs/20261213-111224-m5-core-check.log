@@ -1,0 +1,6 @@
+
+# command: runs/venv/Scripts/python.exe apn/m5_core_check.py runs/m5b runs/m5/core_check.txt 8
+# started 2026-12-13T11:12:25
+48492 kept 5-spaces; most planes 70; checking 2000
+
+# done 2026-12-13T12:35:46, exit 0

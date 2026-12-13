@@ -1,0 +1,6 @@
+n = 4: forms by rank: rank 0: 1; rank 2: 35; rank 4: 28;
+A0 = 0021 (rank 4), target rank 4, up to dimension 3
+dimension 1: 1 subspaces through A0; extensions summed: 6; (2^1 - 1) x [dimension 2] = 6: equal
+dimension 2: 6 subspaces through A0; extensions summed: 0; (2^2 - 1) x [dimension 3] = 0: equal
+dimension 3: 0 subspaces through A0; extensions summed: 0
+two-way counts agree at every level

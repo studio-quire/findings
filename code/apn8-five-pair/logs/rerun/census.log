@@ -1,0 +1,31 @@
+# census: run again for this folder on 2026-12-09 12:07, from a folder written by unpack.py --release and built by its build.cmd; this log is written by logs/rerun/rerun.py
+# result: ROOT's runs/shittu/census/ and this folder's outputs/census/: the same bytes (7 files)
+# command: runs\bin\od_census.exe --selftest
+selftest passed
+# exit 0 (0.3 s)
+# command: python apn/od_census_run.py check   (from ROOT)
+database: 5813648 classes, 2004969 with a table; M over all: 2: 209, 3: 5792104, 4: 21335
+tables: census 2004969 functions (bad, not quadratic, not APN: [0, 0, 0]), M {3: 1991421, 4: 13548}; database M over the classes with a table {3: 1991421, 4: 13548}; keys with M >= 4: census 13548, database 13548, the same keys with the same M
+[8]: census 3812324 functions (bad, not quadratic, not APN: [0, 0, 0]), M {2: 209, 3: 3804307, 4: 7808}; database M over the classes with a source other than bellini26 and langevin25 {2: 209, 3: 3804307, 4: 7808} (the same)
+Langevin: census 11888039 functions (bad, not quadratic, not APN: [0, 0, 0]), M {2: 2331, 3: 11871959, 4: 13749}
+  bgp: | with a subspace W of dim 5: 0, dim 6: 0 | with a pair of dim 4: 4 (4 pairs), dim 5: 0, dim 6: 0 | with two complementary: 0
+  bellini: | with a subspace W of dim 5: 0, dim 6: 0 | with a pair of dim 4: 8 (8 pairs), dim 5: 0, dim 6: 0 | with two complementary: 0
+  langevin: | with a subspace W of dim 5: 0, dim 6: 0 | with a pair of dim 4: 2 (2 pairs), dim 5: 0, dim 6: 0 | with two complementary: 0
+CENSUS AGREES WITH THE DATABASE; NO SUBSPACE OF DIMENSION 5 OR 6, NO TWO COMPLEMENTARY PAIRS
+# exit 0 (8.7 s)
+# command: python runs/review-shittu/mail/census_cover.py runs/bellini8/quadratic-apn-classes-n8-n10/n8   (from ROOT)
+classes 5813648 M {2: 209, 3: 5792104, 4: 21335} status {'none': 5813648}
+sources {'millions25': 3775599, 'langevin25': 3770201, 'bellini26': 2004969, 'bl21': 12921, 'sboxu_firstQAM': 8179, 'sboxu_secondQAM': 5412, 'blp22': 6368, 'bgp26': 3833, 'kuznetsov26': 6, 'sboxu_EdelPott': 22, 'taniguchi19': 2, 'sboxu_WenTanGon': 10}
+(published, table, langevin): {(True, False, True): 3769655, (False, True, False): 2000780, (True, False, False): 39004, (True, True, False): 3663, (False, True, True): 524, (False, False, True): 20, (True, True, True): 2}
+classes with none of the three: 0
+# exit 0 (7.6 s)
+# command: python logs/rerun/twelve.py   (this folder's; from ROOT)
+census lines with a 4-dimensional pair: [3] 4, Bellini's tables 8, Langevin's file 2; Beierle and Leander's apn_8bit.txt (bl21.txt) 2
+Bellini's 8 keys in his class list: 8 found; M ['4']; sources "bellini26" only: 8 of 8
+[3]: records [13607, 13609, 1641118, 3745200], their ccz_id [13607, 13609, 1641118, 3745200]: 4 classes
+Langevin's line 1370682: the U and W of [3]'s record(s) [3745200]; the quadratic part of record(s) [3745200]
+Langevin's line 5045067: the U and W of [3]'s record(s) [1641118]; the quadratic part of record(s) [1641118]
+apn_8bit.txt line 7: the U and W of [3]'s record(s) [13607, 13609]; the quadratic part of record(s) [13607]
+apn_8bit.txt line 9: the U and W of [3]'s record(s) [13607, 13609]; the quadratic part of record(s) [13609]
+# exit 0 (28.0 s)
+# census done
