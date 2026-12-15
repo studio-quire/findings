@@ -1,6 +1,6 @@
 # No quadratic APN function in dimension 8 gives a permutation - every case of a posted proof redone independently, and one gap in it closed
 
-*APN functions · dimension 8 · 2026-12-13 · every case of a posted proof redone independently, one gap closed (by computer)*
+*APN functions · dimension 8 · 2026-12-13 · every case of a posted proof redone independently, one gap closed (by computer) · [doi:10.5281/zenodo.25249018](https://doi.org/10.5281/zenodo.25249018)*
 
 ## In plain words
 
@@ -109,6 +109,8 @@ A formal proof, or certificates: the theorem rests on computations that each ran
 ## Code and data
 
 Everything is in [code/apn8-five-pair](code/apn8-five-pair): the programs above, the list of 140,160 spaces, both result files, the 36 configurations and the standalone script for one of them, the two changed copies of the release's `05a` with the scripts that make them, the census outputs, the recomputation of Proposition 5.1 (its programs, its account and its logs), the search for $`(4,4,0)`$ with its first sides, symmetries and results, the second classification and count with the SAT pilot, the second run of the search, and the reviews' programs, with the first two reviews and the fifth in full. The paper's own release [1] is cited there, not copied, apart from those two changed copies of `05a`, which keep its licence beside them. `python tally.py` (Python 3.10 or later, standard library only, a few seconds) rechecks the page's counts from the files without rerunning a search, and the folder's README gives every program with the command, time and log of its run.
+
+The note as published on 13 December 2026 is deposited on Zenodo as a PDF together with this folder, which gives it a DOI to cite: [doi:10.5281/zenodo.25249018](https://doi.org/10.5281/zenodo.25249018).
 
 ## References
 
