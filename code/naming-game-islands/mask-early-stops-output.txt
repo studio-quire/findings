@@ -1,0 +1,92 @@
+masked: 36 objects in 33 pair islands
+
+== counted by the word they stopped on: check.py gives 417 lines as run, 424 so counted; the lines that differ:
+--- as run
++++ so counted
+@@ -17 +17 @@
+-ok setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -23 +23 @@
+-ok setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -29 +29 @@
+-ok setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 2
+@@ -35 +35 @@
+-ok setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 2
+@@ -47 +47 @@
+-ok setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -53 +53 @@
+-ok setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -59 +59 @@
+-ok setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 4
+@@ -375 +375 @@
+-note   Qwen3.5-2B p0          n = 2: 1.3%  n = 8: 3.6%  n = 32: 4.7%
++note   Qwen3.5-2B p0          n = 2: 1.4%  n = 8: 3.6%  n = 32: 4.7%
+@@ -395 +395,8 @@
+-312 ok, 0 mismatches
++305 ok, 7 mismatches
++  MISMATCH setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 2
++  MISMATCH setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 2
++  MISMATCH setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 4
+
+== counted for no word: check.py gives 417 lines as run, 427 so counted; the lines that differ:
+--- as run
++++ so counted
+@@ -17 +17 @@
+-ok setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -23 +23 @@
+-ok setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -29 +29 @@
+-ok setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 2
+@@ -35 +35 @@
+-ok setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 2
+@@ -47 +47 @@
+-ok setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -53 +53 @@
+-ok setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 1
+@@ -59 +59 @@
+-ok setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) 0
++MISMATCH setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement) page 0 data 4
+@@ -80 +80 @@
+-ok s1 island-objects (pooled over the ten grids) whose leader is a word under 5% of first answers, n = 2 / 4 / 8 / 16 / 32 52% / 49% / 55% / 54% / 56%
++MISMATCH s1 island-objects (pooled over the ten grids) whose leader is a word under 5% of first answers, n = 2 / 4 / 8 / 16 / 32 page 52% / 49% / 55% / 54% / 56% data 51% / 49% / 55% / 54% / 56%
+@@ -90 +90 @@
+-ok s1 table Qwen3.5-2B p1: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 6 / 7
++MISMATCH s1 table Qwen3.5-2B p1: objects where one word leads at least 20 of the 40 islands, n = 2 / 32 page 6 / 7 data 5 / 7
+@@ -104 +104 @@
+-ok s1 table all ten: one word leads at least 20 of 40, n = 2 / 32 (result 1: 26 and 43 of 80) 26 / 43
++MISMATCH s1 table all ten: one word leads at least 20 of 40, n = 2 / 32 (result 1: 26 and 43 of 80) page 26 / 43 data 25 / 43
+@@ -375 +375 @@
+-note   Qwen3.5-2B p0          n = 2: 1.3%  n = 8: 3.6%  n = 32: 4.7%
++note   Qwen3.5-2B p0          n = 2: 1.4%  n = 8: 3.6%  n = 32: 4.7%
+@@ -392 +392 @@
+-note over the 80 cases: median n = 2 0.9%, n = 8 2.3%, n = 32 3.3%; cases with a larger share at n = 32 than at n = 2: 69 of 80
++note over the 80 cases: median n = 2 0.9%, n = 8 2.3%, n = 32 3.3%; cases with a larger share at n = 32 than at n = 2: 70 of 80
+@@ -395 +395,11 @@
+-312 ok, 0 mismatches
++302 ok, 10 mismatches
++  MISMATCH setup Qwen3.5-4B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Qwen3.5-2B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Qwen3.5-2B p1: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 2
++  MISMATCH setup gemma-4-E4B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 2
++  MISMATCH setup gemma-4-E4B p2: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Llama-3.2-3B p0: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 1
++  MISMATCH setup Llama-3.2-3B p0 T0.4: islands stopped as the page says (30 rounds, or 3 rounds of full agreement): page 0, data 4
++  MISMATCH s1 island-objects (pooled over the ten grids) whose leader is a word under 5% of first answers, n = 2 / 4 / 8 / 16 / 32: page 52% / 49% / 55% / 54% / 56%, data 51% / 49% / 55% / 54% / 56%
++  MISMATCH s1 table Qwen3.5-2B p1: objects where one word leads at least 20 of the 40 islands, n = 2 / 32: page 6 / 7, data 5 / 7
++  MISMATCH s1 table all ten: one word leads at least 20 of 40, n = 2 / 32 (result 1: 26 and 43 of 80): page 26 / 43, data 25 / 43

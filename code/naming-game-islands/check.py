@@ -12,6 +12,8 @@ Written from the page's own definitions, with its own code: nothing here is impo
 scripts in code/. By a separate Claude Opus 5.5 instance, for Rowen, 2026-11-25; its page values brought up to the
 revised page, and the page's new statements made checks, by Rowen the same evening and again after Claude Fable 5.2's
 review of the page (section 1 rewritten for agreement across islands; the fresh-object and tie-probe additions).
+The early-stop checks (early_switch, for Limits) and fixed(), which lets pct() run on Python before 3.12, are
+Rowen's, 2026-12-17.
 
 The definitions, as the page gives them:
 - first words: every agent's answer in round 0 (empty memory), over all islands of all sizes of a grid;
@@ -21,7 +23,7 @@ The definitions, as the page gives them:
   40 islands of that size (if several tie, all of them; "the mode leads" then means the mode is one of them, and
   "under 5%" that all of them are).
 - settled: the top word has at least 80% of the last round's answers.
-- section 4: W = the object's leader at n = 32, R = the word said most in rounds 1-5 of the islands of 32 other
+- section 3: W = the object's leader at n = 32, R = the word said most in rounds 1-5 of the islands of 32 other
   than W; W is an invader if the commonest word of rounds 1-5 isn't W. A tie memory: the speaker's last five games
   about the object (its own words and its partners') mention W and R equally often, both at least once.
 """
@@ -77,7 +79,16 @@ def num(x):
 
 
 def pct(x, d=1):
-    return f"{100 * x:.{d}f}%"
+    return fixed(100 * x, d) + "%"
+
+
+def fixed(x, d):
+    """x to d decimals. A Fraction is rounded exactly, half to even, as Python 3.12 and later format one (earlier
+    versions can't format a Fraction at all)."""
+    if not isinstance(x, Fraction):
+        return f"{x:.{d}f}"
+    q = abs(round(x * 10 ** d))
+    return ("-" if x < 0 else "") + str(q // 10 ** d) + (f".{q % 10 ** d:0{d}d}" if d else "")
 
 
 def round2(x):
@@ -211,8 +222,8 @@ def tie_replay(traces, o, W, R):
 # ---------------------------------------------------------------------------------------------------------------
 def main():
     objects = gzjson(os.path.join(DATA, "objects.json.gz"))
-    # section 4's 80 cases as frozen before the probe ran; W and R are rechecked against the page's definitions in
-    # section4(), and the probe's answers were asked with these words
+    # section 3's 80 cases as frozen before the probe ran; W and R are rechecked against the page's definitions in
+    # section3(), and the probe's answers were asked with these words
     frozen = {(c["grid"], c["obj"]): c for c in plain_json(os.path.join(HERE, "exp", "tieprobe-cases.json"))["cases"]}
     grids, cases = {}, {}
     for name, model, wording, temp, gguf in GRIDS:
@@ -248,11 +259,12 @@ def main():
     setup(grids, objects)
     section1(grids)
     section2(grids)
-    section3(grids)
-    section4(grids, cases)
+    section3(grids, cases)
+    section4(grids)
     section5(objects)
     didnt_work(grids)
     limits(grids, objects)
+    early_switch()
     tie_frequency(cases)
     summary()
 
@@ -366,7 +378,7 @@ def setup(grids, objects):
           f"{sum(shown)} of 3")
     code = open(os.path.join(HERE, "code", "naming.py"), encoding="utf-8").read()
     for phrase in ("the one-word name you use", "one word for it", "a single-word name"):
-        check(f"s3 wording quoted from the prompts: {phrase!r} is in code/naming.py", True, phrase in code)
+        check(f"s4 wording quoted from the prompts: {phrase!r} is in code/naming.py", True, phrase in code)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -626,62 +638,62 @@ def section2(grids):
 
 
 # ---------------------------------------------------------------------------------------------------------------
-def section3(grids):
-    head("3. The wording changes the pattern")
+def section4(grids):
+    head("4. The wording changes the pattern")
     a, b = grids["e1-q2b-p0"], grids["e1-q2b-p1"]
-    check("s3 Qwen3.5-2B p0: objects with the same leader at n = 2 and 32", 7,
+    check("s4 Qwen3.5-2B p0: objects with the same leader at n = 2 and 32", 7,
           sum(1 for o in range(a.k) if a.leader[2][o] == a.leader[32][o]))
     for w in ("ring", "pumpkin"):
         o = a.find(w)
-        check(f"s3 Qwen3.5-2B p0: {w} leads islands of 32", "40 of 40", f"{num(a.leads[32][o][w])} of 40")
+        check(f"s4 Qwen3.5-2B p0: {w} leads islands of 32", "40 of 40", f"{num(a.leads[32][o][w])} of 40")
     for w, o, page_lead, page_said, p0_said, page_share in (("anchor", 0, "29", 35, 19, "5.0%"),
                                                             ("squish", 6, "15", 23, 11, "1.6%"),
                                                             ("stem", 4, "13", 20, 3, "0%")):
-        check(f"s3 Qwen3.5-2B p1: {w} leads / is said in islands of 32", f"{page_lead} / {page_said}",
+        check(f"s4 Qwen3.5-2B p1: {w} leads / is said in islands of 32", f"{page_lead} / {page_said}",
               f"{num(b.leads[32][o][w])} / {b.said_in[32][o][w]}")
         note(f"Qwen3.5-2B p1 object {o}: {w} leads " + " / ".join(num(b.leads[n][o][w]) for n in SIZES) +
              f" islands at n = 2/4/8/16/32; the object's leader at n = 2 and 32: {'/'.join(b.leader[2][o])}, "
              f"{'/'.join(b.leader[32][o])} ({num(b.leads[32][o][b.leader[32][o][0]])})")
-        check(f"s3 Qwen3.5-2B p0: {w} leads / is said in islands of 32", f"0 / {p0_said}",
+        check(f"s4 Qwen3.5-2B p0: {w} leads / is said in islands of 32", f"0 / {p0_said}",
               f"{num(a.leads[32][o][w])} / {a.said_in[32][o][w]}")
-        check(f"s3 Qwen3.5-2B p1: {w} first-word share", page_share,
+        check(f"s4 Qwen3.5-2B p1: {w} first-word share", page_share,
               "0%" if b.first[o][w] == 0 else pct(b.share(o, w)))
     o = 7
-    check("s3 Qwen3.5-2B object 7: the first-word mode under p0 / p1", "spindle / spindle",
+    check("s4 Qwen3.5-2B object 7: the first-word mode under p0 / p1", "spindle / spindle",
           f"{'/'.join(a.mode[o])} / {'/'.join(b.mode[o])}")
-    check("s3 Qwen3.5-2B object 7: spindle leads islands of 32 under p0 / p1", "37 / 0",
+    check("s4 Qwen3.5-2B object 7: spindle leads islands of 32 under p0 / p1", "37 / 0",
           f"{num(a.leads[32][o]['spindle'])} / {num(b.leads[32][o]['spindle'])}")
     second = sorted(b.first[o].items(), key=lambda t: -t[1])[1][0]
-    check("s3 Qwen3.5-2B p1 object 7: float is the second commonest first word", "float", second)
-    check("s3 Qwen3.5-2B p1 object 7: float leads islands of 32", "34", num(b.leads[32][o]["float"]))
+    check("s4 Qwen3.5-2B p1 object 7: float is the second commonest first word", "float", second)
+    check("s4 Qwen3.5-2B p1 object 7: float leads islands of 32", "34", num(b.leads[32][o]["float"]))
 
     a, b = grids["e1-q4b-p0"], grids["e1-q4b-p1"]
     mode_pick = lambda g, o, w: w in g.mode[o]
     rare_pick = lambda g, o, w: g.share(o, w) < 0.05
-    check("s3 Qwen3.5-4B: islands of 32 led by the mode, p0 / p1", "12% / 31%",
+    check("s4 Qwen3.5-4B: islands of 32 led by the mode, p0 / p1", "12% / 31%",
           f"{pct(island_share([a], 32, mode_pick), 0)} / {pct(island_share([b], 32, mode_pick), 0)}")
-    check("s3 Qwen3.5-4B: islands of 32 led by a word under 5% of first answers, p0 / p1", "86% / 46%",
+    check("s4 Qwen3.5-4B: islands of 32 led by a word under 5% of first answers, p0 / p1", "86% / 46%",
           f"{pct(island_share([a], 32, rare_pick), 0)} / {pct(island_share([b], 32, rare_pick), 0)}")
     q0, q1 = grids["e1-q2b-p0"], grids["e1-q2b-p1"]
-    check("s3 Qwen3.5-2B: islands of 32 led by the mode, p0 / p1", "64% / 52%",
+    check("s4 Qwen3.5-2B: islands of 32 led by the mode, p0 / p1", "64% / 52%",
           f"{pct(island_share([q0], 32, mode_pick), 0)} / {pct(island_share([q1], 32, mode_pick), 0)}")
     o = max(range(8), key=lambda o: q1.share(o, "apology"))
-    check("s3 Qwen3.5-2B p1: apology's largest first-word share for one object", "80%", pct(q1.share(o, "apology"), 0))
-    check("s3 Qwen3.5-2B p1: an object whose first-word mode is 'fishing'", True, any("fishing" in m for m in q1.mode))
-    check("s3 Qwen3.5-4B p1: bobber leads / is said in islands of 32", "3 / 23",
+    check("s4 Qwen3.5-2B p1: apology's largest first-word share for one object", "80%", pct(q1.share(o, "apology"), 0))
+    check("s4 Qwen3.5-2B p1: an object whose first-word mode is 'fishing'", True, any("fishing" in m for m in q1.mode))
+    check("s4 Qwen3.5-4B p1: bobber leads / is said in islands of 32", "3 / 23",
           f"{num(b.leads[32][7]['bobber'])} / {b.said_in[32][7]['bobber']}")
-    check("s3 Qwen3.5-4B p0: bobber leads islands of 32", "39 of 40", f"{num(a.leads[32][7]['bobber'])} of 40")
+    check("s4 Qwen3.5-4B p0: bobber leads islands of 32", "39 of 40", f"{num(a.leads[32][7]['bobber'])} of 40")
     for w, o in (("propolis", 2), ("lichen", 3)):
-        check(f"s3 Qwen3.5-4B p1: islands of 32 that ever say {w}", 0, b.said_in[32][o][w])
+        check(f"s4 Qwen3.5-4B p1: islands of 32 that ever say {w}", 0, b.said_in[32][o][w])
     rare_p1 = sorted(w for o in range(8) if rare(b, 32, o) for w in b.leader[32][o])
-    check("s3 Qwen3.5-4B p1: the rare leaders at n = 32", "crust, husk", ", ".join(rare_p1))
+    check("s4 Qwen3.5-4B p1: the rare leaders at n = 32", "crust, husk", ", ".join(rare_p1))
 
     for name, words in (("e1-gemma4e4b-p0", ("copal", "snapback")), ("e1-gemma4e4b-p1", ("husk", "stalk", "swell")),
                         ("e1-gemma4e4b-p2", ("gleam", "barkstalk"))):
         g = grids[name]
         allrare = sorted(w for o in range(g.k) if rare(g, 32, o) for w in g.leader[32][o])
         for w in words:
-            check(f"s3 {LABEL[name]}: {w} is a rare (under 5%) leader at n = 32", True, w in allrare)
+            check(f"s4 {LABEL[name]}: {w} is a rare (under 5%) leader at n = 32", True, w in allrare)
         note(f"{LABEL[name]}: every rare leader at n = 32: " + ", ".join(
             f"{w} ({g.first[g.find(w)][w]} first answers, leads {num(g.leads[32][g.find(w)][w])})" for w in allrare))
     gem = ("e1-gemma4e4b-p0", "e1-gemma4e4b-p1", "e1-gemma4e4b-p2")
@@ -690,13 +702,13 @@ def section3(grids):
     shared = "; ".join(f"{w} (object {o}; leads " + " / ".join(num(grids[n].leads[32][o][w]) for n in gem)
                        + " of 40, first answers " + " / ".join(str(grids[n].first[o][w]) for n in gem)
                        + " under p0 / p1 / p2)" for o, w in sorted(common))
-    check("s3 result 3: gemma-4-E4B's rare leaders at n = 32 shared by all three wordings",
+    check("s4 result 4: gemma-4-E4B's rare leaders at n = 32 shared by all three wordings",
           "shared: snapback (object 6; leads 40 / 17 / 15.50 of 40, first answers 59 / 1 / 0 under p0 / p1 / p2)",
           "shared: " + shared if common else "none shared")
     g = grids["e1-gemma4e4b-p1"]
     for w, sh, ld in (("stalk", "1.2%", "36"), ("swell", "4.6%", "40")):
         o = g.find(w)
-        check(f"s3 gemma-4-E4B p1: {w} first-word share / leads islands of 32", f"{sh} / {ld}",
+        check(f"s4 gemma-4-E4B p1: {w} first-word share / leads islands of 32", f"{sh} / {ld}",
               f"{pct(g.share(o, w))} / {num(g.leads[32][o][w])}")
 
 
@@ -720,17 +732,17 @@ def spearman(xs, ys):
     return sxy / math.sqrt(sum((a - mx) ** 2 for a in rx) * sum((b - my) ** 2 for b in ry))
 
 
-def section4(grids, cases):
-    head("4. The tie-break preference")
+def section3(grids, cases):
+    head("3. The tie-break preference")
     inv = [k for k, c in cases.items() if c["invader"]]
-    check("s4 cases (grid x object)", 80, len(cases))
-    check("s4 the frozen W leads the most islands of 32 (by the page's rule), in cases", 80,
+    check("s3 cases (grid x object)", 80, len(cases))
+    check("s3 the frozen W leads the most islands of 32 (by the page's rule), in cases", 80,
           sum(c["W"] in c["tied"] for c in cases.values()))
-    check("s4 the frozen R is the word said most in rounds 1-5 at n = 32 other than W, in cases", 80,
+    check("s3 the frozen R is the word said most in rounds 1-5 at n = 32 other than W, in cases", 80,
           sum(c["R"] == c["frozen"]["R"] and not c["R_tie"] for c in cases.values()))
-    check("s4 the frozen kind (invader / incumbent) follows from W and R, in cases", 80,
+    check("s3 the frozen kind (invader / incumbent) follows from W and R, in cases", 80,
           sum(c["invader"] == (c["frozen"]["kind"] == "invader") for c in cases.values()))
-    check("s4 invaders (W didn't lead rounds 1-5 at n = 32)", 39, len(inv))
+    check("s3 invaders (W didn't lead rounds 1-5 at n = 32)", 39, len(inv))
     amb = [(k, c) for k, c in cases.items() if len(c["tied"]) > 1]
     note(f"{len(amb)} cases where two words lead equally many islands of 32 by the page's rule (an island tied in its "
          "last five rounds split among its tied words), so W could be either; the frozen file took one by tiebreak.py's "
@@ -740,7 +752,7 @@ def section4(grids, cases):
     even = {k: c["ties"][32][3] for k, c in cases.items()}
     pref_run = {k: (e["W"] - e["R"]) / sum(e.values()) if sum(e.values()) else None for k, e in even.items()}
     won = sum(1 for k in inv if even[k]["W"] > even[k]["R"])
-    check("s4 in the runs: invaders said more often than R in even tie memories at n = 32", "38 of 39",
+    check("s3 in the runs: invaders said more often than R in even tie memories at n = 32", "38 of 39",
           f"{won} of {len(inv)}")
     few = [k for k in inv if sum(even[k].values()) < 30]
     note(f"invader cases with fewer than 30 even tie memories at n = 32: {len(few)}" +
@@ -750,9 +762,9 @@ def section4(grids, cases):
             note(f"in-run miss: {LABEL[k[0]]} obj {k[1]} {cases[k]['W']} vs {cases[k]['R']}: "
                  f"{pref_run[k]:+.2f} over {sum(even[k].values())} even ties")
     t = cases[("e1-q4b-p1", 2)]
-    check("s4 crust and crumb are W and R for the 4B p1's object 2", "crust, crumb", f"{t['W']}, {t['R']}")
+    check("s3 crust and crumb are W and R for the 4B p1's object 2", "crust, crumb", f"{t['W']}, {t['R']}")
     shares = [t["ties"][n][2] / t["ties"][n][0] for n in (2, 8, 32)]
-    note("s4 crust/crumb tie memories, share of the object's decisions at n = 2 / 8 / 32 (no longer on the page): "
+    note("s3 crust/crumb tie memories, share of the object's decisions at n = 2 / 8 / 32 (no longer on the page): "
          + " / ".join(pct(x, 0) for x in shares))
     note("the same over decisions with a memory (rounds 1 on): " +
          " / ".join(pct(t["ties"][n][2] / t["ties"][n][1], 1) for n in (2, 8, 32)) +
@@ -761,7 +773,7 @@ def section4(grids, cases):
     diff = [f"{LABEL[k[0]]} obj {k[1]} {c['frozen']['even_n']} vs {sum(even[k].values())}" for k, c in cases.items()
             if c["frozen"]["even_n"] != sum(even[k].values())
             or (c["frozen"]["even"] is not None and abs(c["frozen"]["even"] - pref_run[k]) > 1e-4)]
-    check("s4 the frozen file's in-run even ties (count and preference) recomputed here, cases that differ", 0,
+    check("s3 the frozen file's in-run even ties (count and preference) recomputed here, cases that differ", 0,
           f"{len(diff)}" + (f" ({'; '.join(diff)})" if diff else ""))
 
     pref, se, per = {}, {}, set()
@@ -782,7 +794,7 @@ def section4(grids, cases):
                 var += float(pw + pr - (pw - pr) ** 2) / d["per"]      # the variance of one cell's P(W) - P(R)
             pref[(grid, o)] = sum(ds) / 4
             se[(grid, o)] = math.sqrt(var) / 4
-    check("s4 probe: answers per cell, four cells per case", "100, 4", f"{'/'.join(map(str, sorted(per)))}, 4")
+    check("s3 probe: answers per cell, four cells per case", "100, 4", f"{'/'.join(map(str, sorted(per)))}, 4")
     neither, nonzero = collections.Counter(), {}
     for grid in LABEL:
         for d in jsonl(os.path.join(DATA, "tieprobe", grid + ".jsonl.gz")):
@@ -791,38 +803,38 @@ def section4(grids, cases):
             k = (grid, d["obj"])
             nonzero[k] = nonzero.get(k, 0) + (d["answers"].get(d["W"], 0) != d["answers"].get(d["R"], 0))
     sh = lambda gl: sum(neither[(g, "other")] for g in gl) / sum(neither[(g, "all")] for g in gl)
-    check("s4 probe answers that are neither W nor R: Gemma p0 / Gemma p2 / the 4B (both grids)", "56% / 35% / 25%",
+    check("s3 probe answers that are neither W nor R: Gemma p0 / Gemma p2 / the 4B (both grids)", "56% / 35% / 25%",
           f"{pct(sh(['e1-gemma4e4b-p0']), 0)} / {pct(sh(['e1-gemma4e4b-p2']), 0)} / "
           f"{pct(sh(['e1-q4b-p0', 'e1-q4b-p1']), 0)}")
     inc = [k for k in cases if not cases[k]["invader"]]
-    check("s4 probe: invaders preferred (pref > 0)", "34 of 39", f"{sum(pref[k] > 0 for k in inv)} of {len(inv)}")
-    check("s4 probe: invaders preferred by more than two standard errors", 31,
+    check("s3 probe: invaders preferred (pref > 0)", "34 of 39", f"{sum(pref[k] > 0 for k in inv)} of {len(inv)}")
+    check("s3 probe: invaders preferred by more than two standard errors", 31,
           sum(pref[k] > 2 * se[k] for k in inv))
-    check("s4 probe: incumbents preferred", "32 of 41", f"{sum(pref[k] > 0 for k in inc)} of {len(inc)}")
-    check("s4 probe: incumbents preferred beyond two standard errors", 21, sum(pref[k] > 2 * se[k] for k in inc))
+    check("s3 probe: incumbents preferred", "32 of 41", f"{sum(pref[k] > 0 for k in inc)} of {len(inc)}")
+    check("s3 probe: incumbents preferred beyond two standard errors", 21, sum(pref[k] > 2 * se[k] for k in inc))
     by_model = collections.defaultdict(lambda: [0, 0])
     for k in inv:
         m = LABEL[k[0]].split()[0]
         by_model[m][0] += pref[k] > 0
         by_model[m][1] += 1
-    check("s4 probe: invaders preferred by model", "Qwen3.5-4B 11 of 11, Llama-3.2-3B 10 of 10, gemma-4-E4B 7 of 8, "
+    check("s3 probe: invaders preferred by model", "Qwen3.5-4B 11 of 11, Llama-3.2-3B 10 of 10, gemma-4-E4B 7 of 8, "
           "Qwen3.5-2B 2 of 3, Phi-4-mini 4 of 7",
           ", ".join(f"{m} {by_model[m][0]} of {by_model[m][1]}" for m in
                     ("Qwen3.5-4B", "Llama-3.2-3B", "gemma-4-E4B", "Qwen3.5-2B", "Phi-4-mini")))
     find = lambda grid, w: next(k for k in cases if k[0] == grid and cases[k]["W"] == w)
     kb = find("e1-q4b-p0", "bobber")
-    check("s4 probe: bobber's preference (standard error) / in the run", "+0.05 (0.03) / +0.33",
+    check("s3 probe: bobber's preference (standard error) / in the run", "+0.05 (0.03) / +0.33",
           f"{float(pref[kb]):+.2f} ({se[kb]:.2f}) / {pref_run[kb]:+.2f}")
     kc = find("e1-gemma4e4b-p0", "copal")
-    check("s4 probe: copal's preference / cells where P(W) and P(R) differ", "+0.17 / 1",
+    check("s3 probe: copal's preference / cells where P(W) and P(R) differ", "+0.17 / 1",
           f"{float(pref[kc]):+.2f} / {nonzero[kc]}")
-    check("s4 probe: Gemma p2 snapback / Qwen3.5-4B p1 husk", "+0.07 / +0.06",
+    check("s3 probe: Gemma p2 snapback / Qwen3.5-4B p1 husk", "+0.07 / +0.06",
           f"{float(pref[find('e1-gemma4e4b-p2', 'snapback')]):+.2f} / {float(pref[find('e1-q4b-p1', 'husk')]):+.2f}")
     mi, mc = sum(pref[k] for k in inv) / len(inv), sum(pref[k] for k in inc) / len(inc)
-    check("s4 probe: mean preference, invaders / incumbents", "+0.34 / +0.14", f"{float(mi):+.2f} / {float(mc):+.2f}")
+    check("s3 probe: mean preference, invaders / incumbents", "+0.34 / +0.14", f"{float(mi):+.2f} / {float(mc):+.2f}")
     a1, b1 = sum(pref[k] > 0 for k in inv), sum(pref[k] <= 0 for k in inv)
     c1, d1 = sum(pref[k] > 0 for k in inc), sum(pref[k] <= 0 for k in inc)
-    check("s4 probe: Fisher's exact test, invaders against incumbents preferred (two-sided)", "0.38",
+    check("s3 probe: Fisher's exact test, invaders against incumbents preferred (two-sided)", "0.38",
           f"{fisher_two_sided(a1, b1, c1, d1):.2f}")
     misses = sorted((k for k in inv if pref[k] <= 0), key=lambda k: pref[k])
     page_miss = {("e1-phi4mini-p0", "knot", "sorry"): "-0.67", ("e1-phi4mini-p0", "kneefloat", "amberfloat"): "-0.45",
@@ -830,15 +842,15 @@ def section4(grids, cases):
     for k in misses:
         key = (k[0], cases[k]["W"], cases[k]["R"])
         if key in page_miss:
-            check(f"s4 probe miss {LABEL[k[0]]} {key[1]} vs {key[2]}", page_miss[key], round2(pref[k]))
+            check(f"s3 probe miss {LABEL[k[0]]} {key[1]} vs {key[2]}", page_miss[key], round2(pref[k]))
     named = [k for k in misses if (k[0], cases[k]["W"], cases[k]["R"]) in page_miss]
     rest = [k for k in misses if k not in named]
-    check("s4 probe: the other misses, all within two standard errors", "2 within noise",
+    check("s3 probe: the other misses, all within two standard errors", "2 within noise",
           f"{len(rest)} " + ("within noise" if all(abs(pref[k]) < 2 * se[k] for k in rest) else "not all within noise"))
     note("the other misses: " + ", ".join(f"{LABEL[k[0]]} {cases[k]['W']} vs {cases[k]['R']} {float(pref[k]):+.2f} "
                                            f"(se {se[k]:.2f})" for k in rest))
     pairs = [(float(pref[k]), pref_run[k]) for k in cases if sum(even[k].values()) >= 30]
-    check("s4 probe vs run: Spearman over cases with at least 30 even tie memories", "+0.34 over 78",
+    check("s3 probe vs run: Spearman over cases with at least 30 even tie memories", "+0.34 over 78",
           f"{spearman([p for p, _ in pairs], [r for _, r in pairs]):+.2f} over {len(pairs)}")
 
 
@@ -1120,9 +1132,123 @@ def limits(grids, objects):
           ", ".join(str(i) for i, d in enumerate(objects["7"]) if "fishing float" in d))
 
 
+def early_switch():
+    """The early stop asks for full agreement in each of three rounds running, not on one word (Limits). Over the ten
+    grids and the four fresh-object grids: the islands that stopped before their last round with some object's word
+    changing within those three rounds; the page's figures for pairs in the ten grids, as run, with those
+    island-objects counted by the word they stopped on, and counted for no word (their part goes to no word; the 40
+    pairs and the 3,200 stay the denominators); section 2's islands; and, for pairs, what followed three rounds on one
+    word where the pair played on. That no other figure moves is mask_early_stops.py's to show."""
+    head("Limits: stopping on three rounds of full agreement whose word changed")
+    ten = [g[0] for g in GRIDS]
+    pairs = pair_objs = big = 0
+    hit = {}                                                # (grid, iid) -> (objects whose word changed, their words)
+    first = collections.defaultdict(collections.Counter)    # (grid, o) -> first answers, all sizes (the ten grids)
+    counts = {k: collections.defaultdict(collections.Counter) for k in ("as run", "last word", "no word")}
+    after = collections.defaultdict(collections.Counter)    # grid -> pairs stopped early; three rounds on one word
+    for grid in ten + FRESH:
+        for r in jsonl(os.path.join(DATA, grid, "results.jsonl.gz")):
+            tr = gzjson(os.path.join(DATA, grid, "traces", r["iid"] + ".json.gz"))
+            k = len(tr[0])
+            early = len(tr) < r["rounds"]
+            changed = [o for o in range(k) if early and len({w for rnd in tr[-3:] for w in said(rnd[o])}) > 1]
+            if grid in ten:
+                for o in range(k):
+                    first[(grid, o)].update(said(tr[0][o]))
+            if r["n"] != 2:
+                big += bool(changed)
+                continue
+            pairs += 1
+            pair_objs += k
+            after[grid]["stopped early"] += early
+            if changed:
+                hit[(grid, r["iid"])] = (changed, [[sorted(set(said(rnd[o]))) for rnd in tr[-3:]] for o in changed])
+            for o in range(k):
+                one = [set(said(rnd[o])) for rnd in tr]
+                t = next((t for t in range(2, len(tr)) if len(one[t]) == 1 and one[t - 2] == one[t - 1] == one[t]),
+                         None)
+                if t is not None and len(tr) - 1 - t >= 5:
+                    after[grid]["played on"] += 1
+                    after[grid]["left"] += island_leaders(tr, o) != sorted(one[t])
+            if grid not in ten:
+                continue
+            for o in range(k):
+                tied = island_leaders(tr, o)
+                for w in tied:
+                    counts["as run"][(grid, o)][w] += Fraction(1, len(tied))
+                if o in changed:
+                    counts["last word"][(grid, o)][next(iter(set(said(tr[-1][o]))))] += 1
+                    counts["no word"][(grid, o)]
+                else:
+                    for w in tied:
+                        counts["last word"][(grid, o)][w] += Fraction(1, len(tied))
+                        counts["no word"][(grid, o)][w] += Fraction(1, len(tied))
+    n_obj = sum(len(v[0]) for v in hit.values())
+    check("limits pair islands and their objects, over the fourteen grids", "560 / 4,480", f"{pairs} / {pair_objs:,}")
+    check("limits pair-objects that stopped on three agreeing rounds whose word changed (in how many pairs)",
+          "36 (33)", f"{n_obj} ({len(hit)})")
+    check("limits islands of 4 or more agents that did", 0, big)
+    ways = ("as run", "last word", "no word")
+    lead20 = [sum(1 for c in counts[k].values() if c and max(c.values()) >= 20) for k in ways]
+    check("limits result 1's pairs, one word leading at least 20 of 40: as run / those objects counted by the word "
+          "they stopped on / counted for no word", "26 / 26 / 25", " / ".join(map(str, lead20)))
+    o = next(o for o in range(8) if counts["as run"][("e1-q2b-p1", o)]["apology"] == 20)
+    in_it = [ws for (grid, iid), (objs, wl) in hit.items() if grid == "e1-q2b-p1"
+             for ob, ws in zip(objs, wl) if ob == o]
+    check("limits Qwen3.5-2B p1: apology's pairs, and the words of each such pair's last three rounds",
+          "20; knot, apology, apology", f"{counts['as run'][('e1-q2b-p1', o)]['apology']}; " +
+          " | ".join(", ".join("/".join(x) for x in ws) for ws in in_it))
+    share = lambda key, w: Fraction(first[key][w], sum(first[key].values()))
+    den = sum(sum(c.values()) for c in counts["as run"].values())
+    check("limits section 1's pair island-objects, the ten grids", "3,200",
+          f"{den.numerator:,}" if den.denominator == 1 else num(den))
+    for label, pick, page_v in (
+            ("the first-word mode", lambda key, w: first[key][w] == max(first[key].values()), "29% / 29% / 29%"),
+            ("a word under 5% of first answers", lambda key, w: share(key, w) < Fraction(1, 20), "52% / 52% / 51%"),
+            ("a word under 1%", lambda key, w: share(key, w) < Fraction(1, 100), "32% / 32% / 32%")):
+        part = [sum(v for key, c in counts[k].items() for w, v in c.items() if pick(key, w)) / den for k in ways]
+        check(f"limits section 1, pairs led by {label}: as run / by the word stopped on / for no word", page_v,
+              " / ".join(pct(x, 0) for x in part))
+        if label.startswith("a word under 5%"):
+            check(f"limits section 1, pairs led by {label}, to a tenth: as run / counted for no word",
+                  "51.6% / 51.2%", f"{pct(part[0])} / {pct(part[2])}")
+    note("each such pair, its grid, and the words of its changed objects' last three rounds: " + "; ".join(
+        f"{LABEL.get(g, g)} {iid}: " + " / ".join(", ".join("/".join(x) for x in ws) for ws in wl)
+        for (g, iid), (objs, wl) in sorted(hit.items())))
+
+    inv = [r for g in ("e1-q4b-p0-invasion", "e1-q4b-p1-own-invasion")
+           for r in jsonl(os.path.join(DATA, g, "results.jsonl.gz"))]
+    stops = [r for r in inv if r["rounds_run"] < 30]
+    unanimous = [r for r in stops if all(len(c) == 1 for c in r["counts"][-3:])]
+    moved = [r for r in unanimous if len({w for c in r["counts"][-3:] for w in c}) > 1]
+    check("limits section 2's islands: how many / stopped before round 30 / of those, on three unanimous rounds / "
+          "whose word changed", "910 / 649 / 649 / 0", f"{len(inv)} / {len(stops)} / {len(unanimous)} / {len(moved)}")
+
+    tot = sum(after.values(), collections.Counter())
+    check("limits pair-objects with three rounds on one word and five or more rounds after: ended on another word or "
+          "a tie, of how many (fourteen grids)", "205 of 3,528", f"{tot['left']} of {tot['played on']:,}")
+    for grid, page_v in (("e1-q4b-p1", "0 of 240"), ("e1-phi4mini-p0", "62 of 259")):
+        check(f"limits {LABEL[grid]}: of those, ended on another word or a tie", page_v,
+              f"{after[grid]['left']} of {after[grid]['played on']}")
+    check("limits Phi-4-mini p0: pairs that stopped early (of 40)", 1, after["e1-phi4mini-p0"]["stopped early"])
+    most = [g for g in ten + FRESH if after[g]["stopped early"] > 20]
+    worst = max(most, key=lambda g: Fraction(after[g]["left"], after[g]["played on"]))
+    check("limits in the grids where most pairs stopped early, the most that ended on another word or a tie",
+          "13 of 246 (Llama-3.2-3B p0 T0.4)",
+          f"{after[worst]['left']} of {after[worst]['played on']} ({LABEL.get(worst, worst)})")
+    check("limits Qwen3.5-2B p0 / p1: pairs that stopped early (of 40); ended on another word or a tie, of how many",
+          "16 / 14; 20 / 33 of 286 / 286", f"{after['e1-q2b-p0']['stopped early']} / "
+          f"{after['e1-q2b-p1']['stopped early']}; {after['e1-q2b-p0']['left']} / {after['e1-q2b-p1']['left']} of "
+          f"{after['e1-q2b-p0']['played on']} / {after['e1-q2b-p1']['played on']}")
+    note("by grid, pairs stopped early (of 40) and, after three rounds on one word with five or more to follow, "
+         "ended on another word or a tie: " + "; ".join(
+             f"{LABEL.get(g, g)} {after[g]['stopped early']}, {after[g]['left']} of {after[g]['played on']}"
+             for g in ten + FRESH))
+
+
 # ---------------------------------------------------------------------------------------------------------------
 def tie_frequency(cases):
-    head("Tie memories by size, every grid and object (W and R as in section 4)")
+    head("Tie memories by size, every grid and object (W and R as in section 3)")
     note("share of all speaking decisions about the object whose memory mentions W and R equally often, both at "
          "least once (round 0 included; a memory then is empty). Per grid, pooled over its 8 objects:")
     by_model = collections.defaultdict(lambda: collections.Counter())
@@ -1175,6 +1301,8 @@ UNCHECKED = """\
   populations has agents coin the names: outside sources.
 - That GPU batching makes a rerun a new sample rather than a copy: a property of the engine, not tested here.
 - The 60-round run in Limits: not in this folder.
+- That the game's code now stops only on three rounds agreeing on one word (Limits): the code here is the code
+  that ran.
 - The dates of the work (2026-10-26 to 2026-11-25) and who did it."""
 
 

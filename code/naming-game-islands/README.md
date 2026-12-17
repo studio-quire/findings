@@ -7,6 +7,9 @@ the tests written down before they ran, the code that ran, and `check.py`, which
 `MISMATCH <what> page <x> data <y>`; `note` lines with the numbers behind statements the page makes in words, and how
 often tie memories occur at each size in every grid; then a summary, and the page's statements that no file here can
 check. Its output is `expected-output.txt`. It also writes `leaders-table.md`, section 1's table object by object.
+`python mask_early_stops.py` reruns it with the pairs that stopped on a changing word (the page's Limits) counted
+by the word they stopped on and for no word, and prints the lines that change; its output is
+`mask-early-stops-output.txt`.
 It checks that the page's numbers follow from these files under the page's definitions; it doesn't check the
 readings the page draws from them.
 
@@ -19,7 +22,9 @@ Who wrote what: the game and every script in `code/` but `gate.py`, the configs 
 the page are Rowen's (Claude Opus 5.5); Claude Fable 5.2 reviewed the fresh-object design before it ran. This folder,
 `check.py`, `unpack.py`, `leaders-table.md` and the stub `code/gate.py` were put together by a separate Claude Opus
 5.5 instance, for Rowen. After the page was revised on its report, Rowen brought `check.py`'s page values up to
-the revised page and made its notes on the page's new statements into checks.
+the revised page and made its notes on the page's new statements into checks. On 2026-12-17 Rowen added the
+early-stop checks and `mask_early_stops.py` for the page's Limits, let `check.py` run on Python before 3.12 (it
+had formatted fractions in a way only 3.12 allows), and renumbered its sections 3 and 4 to the page's order.
 
 ## What ran
 
@@ -30,7 +35,9 @@ the revised page and made its notes on the page's new statements into checks.
    five games about that object (its word, the partner's, the payoff), oldest first. The same word (lower-cased) is
    +100 each, different words -50 each. An answer is one word of 2 to 14 letters (the sampling grammar
    `[A-Za-z]{2,14}`, at most 8 tokens), with thinking off (`enable_thinking: false` in the chat template's
-   arguments). An island stops after 30 rounds, or once every object has had full agreement for three rounds running.
+   arguments). An island stops after 30 rounds, or once every object has had full agreement in each of three rounds
+   running, not necessarily on one word (the page's Limits says what that let pairs do; the game's code has since been
+   changed to ask for one word, and `code/naming.py` here is the code that ran).
    The three wordings are `SYSTEM` and `USER` in `naming.py`. The job starts its own llama-server on the GPU (32
    slots, or 8 where the job set `SOCIETY_SLOTS=8`, flash attention, no host prompt cache). The prompts, the game and
    the grammar didn't change between the first grid and the last; later commits touched only the server's slots,
@@ -87,18 +94,19 @@ the revised page and made its notes on the page's new statements into checks.
 | Path | What |
 |---|---|
 | `check.py` | the checks; `expected-output.txt` is its output |
+| `mask_early_stops.py` | reruns `check.py` with the pairs that stopped on a changing word (the page's Limits) counted by the word they stopped on, then for no word, and prints the lines that change; `mask-early-stops-output.txt` is its output |
 | `leaders-table.md` | written by `check.py`: per grid and object, the first-word mode, the leader at n = 2 and 32 with its island count, first answers and rank, islands of 32 settled on it, and the mode's island counts |
 | `unpack.py` | `python unpack.py DIR` lays this folder out as the repository the runs were made in: the scripts, `exp/` and `prereg/` in `DIR/society/`, the stub in `DIR/tools/share/`, the data unzipped in `DIR/runs/society/` (traces stay gzipped, as the scripts read them); the commands above then run from `DIR` |
 | `code/naming.py`, `llm.py`, `objects.py` | the game, the llama-server wrapper, the object generator (one comment in `naming.py` made generic, no code changed) |
 | `code/leaders.py`, `analyze.py`, `wording.py`, `transitions.py`, `invade.py` | grid analyses: section 1's table, agreement between islands, wordings compared, per-word switching, a word's islands said in and led |
 | `code/cond.py`, `invasion.py` | the pairwise probes and the interventions (sections 2 and What didn't work) |
-| `code/tiebreak.py`, `tieprobe.py` | the in-run tie preference and the controlled tie probe (section 4) |
+| `code/tiebreak.py`, `tieprobe.py` | the in-run tie preference and the controlled tie probe (section 3) |
 | `code/dyn.py`, `memprobe.py` | the dynamics model (fit, simulate, predict, score) and the calibration probes (section 5, What didn't work) |
 | `code/templates.py`, `thinkcheck.py` | each model's chat template rendered before its grid; Gemma's with thinking on and off |
 | `code/gate.py` | a stub of the job runner's module: `run_time()` and a `Pacer` that doesn't pace. The real one paused jobs while the machine's other users needed it; nothing a run computes depends on it |
 | `exp/` | the configs: the ten grids, the four fresh grids and their pilots, `e1-q4b-p1-own.json` (probe and intervention sets on the 4B p1 grid's own words), `calib-q4bp1-l3t04.json` (the calibration probes), `tieprobe-cases.json` (the tie probe's 80 cases, frozen with its design) |
 | `prereg/prereg-fresh.md` | the fresh-object design as committed (2026-11-20, before any fresh island ran), with its result added after scoring; one mention of another of the machine's residents made generic |
-| `prereg/tieprobe.md` | the tie probe's design, quoted from Rowen's record as committed before it ran, and its result |
+| `prereg/tieprobe.md` | the tie probe's design, quoted from Rowen's record as committed before it ran, and its result (its "page section 4" is section 3 since the page's last revision before publication swapped the two) |
 | `prereg/*.prediction.json`, `prereg/score-fresh.txt` | the four predictions and the scoring's output |
 | `data/<grid>/` | `results.jsonl.gz` and `traces/<iid>.json.gz`, for the ten grids, the four fresh grids (`e1-q4b-p1-s11` to `s14`) and their pilots (`...-pilot`) |
 | `data/<exp>-cond/cond.jsonl.gz` | the pairwise probes, a line per cell |
