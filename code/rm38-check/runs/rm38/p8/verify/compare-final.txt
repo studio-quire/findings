@@ -1,0 +1,23 @@
+# p8_compare, 2026-12-17 22:52 EST, commit 12aa3ba
+## main run: certs.txt vs v0..v7
+ordinary certificates 68410; verified by p8v 68410; not yet 0
+agreeing: 68410 (of them 0 on w, d, rho only: no level counts in the certificate); mismatches 0; BAD lines 0; duplicates 0; p8v lines without a certificate 0
+## phase B and the low pass, d <= 28: certs_extra.txt vs v_extra.txt
+ordinary certificates 8; verified by p8v 8; not yet 0
+agreeing: 8 (of them 5 on w, d, rho only: no level counts in the certificate); mismatches 0; BAD lines 0; duplicates 0; p8v lines without a certificate 0
+## d 29-30: certs_high.txt vs v_high.txt
+ordinary certificates 6; verified by p8v 6; not yet 0
+agreeing: 6 (of them 0 on w, d, rho only: no level counts in the certificate); mismatches 0; BAD lines 0; duplicates 0; p8v lines without a certificate 0
+## d 32 (68441): certs_32.txt vs v_32.txt
+ordinary certificates 1; verified by p8v 1; not yet 0
+agreeing: 1 (of them 0 on w, d, rho only: no level counts in the certificate); mismatches 0; BAD lines 0; duplicates 0; p8v lines without a certificate 0
+## marked (p8v marked, job logs)
+mclass 67967 points-verified 128 bad 0 points-without-exactly-one 0 OK
+mclass 68197 points-verified 128 bad 0 points-without-exactly-one 0 OK
+mclass 68198 points-verified 128 bad 0 points-without-exactly-one 0 OK
+mclass 68381 points-verified 128 bad 0 points-without-exactly-one 0 OK
+mclass 68398 points-verified 128 bad 0 points-without-exactly-one 0 OK
+mclass 68423 points-verified 128 bad 0 points-without-exactly-one 0 OK
+class lines 68443; exact quartic 68431; verified ordinary 68425, marked 6; quartic classes covered 68431; uncovered 0; verified but not quartic 0
+uncovered: []
+twice as ordinary: [] ; both ordinary and marked: []

@@ -1,0 +1,4 @@
+class 68436 nl2 16 scan 0.92s hist 16:2 24:24 32:612 36:3072 40:30904 44:205824 48:2635358
+  buckets w16/d48:2 w24/d41:24 w32/d33:288 w32/d34:288 w32/d35:36 w36/d30:3072
+  cand w 36 d 30 rho 9 w+2rho 54 ok 1 t 17.550s b a+ab+ac+ae+af+ag+bg+cg+eg+fg
+  cand w 36 d 30 rho 9 w+2rho 54 ok 1 t 16.827s b c+ac+ad+cd+ae+ce+de+cf+df+ef

@@ -1,0 +1,155 @@
+mcls 67967 nl2 24
+mtried 67967 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 44/21/6 44/21/x 44/21/x 44/21/6 44/21/x 44/21/x 44/21/x 44/21/x 44/21/6 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 44/21/x 40/25/x 40/25/8 40/25/8 40/25/8 40/25/8 40/25/8 40/25/8 40/25/8 40/25/8 40/25/x 40/25/8 40/25/8 40/25/8 40/25/x 40/25/8 40/25/8 40/25/8 40/25/8 40/25/8 40/25/x 40/25/8 40/25/8 40/25/8 40/25/8
+pool 67967 0 w 44 d 21 rho 6 b c+ac+d+ad+ae+ce+de+bf+ef+cg+dg+eg
+pool 67967 1 w 44 d 21 rho 6 b a+ab+ac+ad+f+cf+df+ef+g+bg+cg+dg
+pool 67967 2 w 44 d 21 rho 6 b b+ab+ac+bc+d+ad+cd+bf+cf+ef+ag+bg+dg
+pool 67967 3 w 40 d 25 rho 8 b c+ac+bc+ad+bd+cd+e+ae+be+de+cf+df+ef+ag+bg+cg+eg
+pool 67967 4 w 40 d 25 rho 8 b e+ae+be+ce+bf+ef
+pool 67967 5 w 40 d 25 rho 8 b a+ab+ac+bc+ad+cd+ae+ce+f+af+bf+cf+df
+pool 67967 6 w 40 d 25 rho 8 b d+ad+cd+de+df+g+ag+cg+eg
+pool 67967 7 w 40 d 25 rho 8 b 1+bd+e+f+ef+bg+dg+eg
+pool 67967 8 w 40 d 25 rho 8 b c+bc+cd+bg+cg+dg
+pool 67967 9 w 40 d 25 rho 8 b 1+a+b+ab+c+ac+d+ad+f+bf+cf+df+g+ag+bg+cg+dg
+pool 67967 10 w 40 d 25 rho 8 b bd+cd+de+ag+bg+cg+dg+fg
+pool 67967 11 w 40 d 25 rho 8 b 1+d+e+de+bf+g+ag+cg+eg+fg
+pool 67967 12 w 40 d 25 rho 8 b ab+ac+d+ad+bd+cd+be+ce+de+fg
+pool 67967 13 w 40 d 25 rho 8 b e+de+ef+eg+fg
+pool 67967 14 w 40 d 25 rho 8 b a+c+bc+d+e+af+bf+cf+df+ef+ag+dg+eg+fg
+pool 67967 15 w 40 d 25 rho 8 b b+ab+ac+bc+ad+bd+f+af+cf+df+bg+cg+dg+fg
+pool 67967 16 w 40 d 25 rho 8 b bc+d+bd+cd+f+af+bf+cf+ef+bg+dg+fg
+pool 67967 17 w 40 d 25 rho 8 b b+ab+ac+bc+ad+bd+be+ce+de+bf+cf+ag+bg+eg+fg
+pool 67967 18 w 40 d 25 rho 8 b 1+a+b+ab+c+ac+bc+d+bd+cd+e+be+ce+f+bf+cf+df+g+ag+cg+dg+eg
+pool 67967 19 w 40 d 25 rho 8 b 1+a+d+ad+e+ae+f+df+ef+g+ag+fg
+pool 67967 20 w 40 d 25 rho 8 b a+ab+c+bc+ad+cd+ae+ce+af+bf+cf+ef+ag+cg
+pool 67967 21 w 40 d 25 rho 8 b d+cd+de+bf+cf+df+ef+g+ag+cg+eg+fg
+pool 67967 22 w 40 d 25 rho 8 b ac+bc+d+ad+bd+cd+ae+be+de+af+bf+df
+mpt 67967 p 0 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 1 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 2 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 3 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 4 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 5 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 6 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 7 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 8 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 9 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 10 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 11 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 12 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 13 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 14 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 15 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 16 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 17 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 18 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 19 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 20 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 21 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 22 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 23 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 24 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 25 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 26 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 27 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 28 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 29 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 30 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 31 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 32 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 33 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 34 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 35 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 36 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 37 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 38 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 39 pool 4 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 40 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 41 pool 4 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 42 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 43 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 44 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 45 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 46 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 47 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 48 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 49 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 50 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 51 pool 4 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 52 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 53 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 54 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 55 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 56 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 57 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 58 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 59 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 60 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 61 pool 6 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 62 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 63 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 64 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 65 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 66 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 67 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 68 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 69 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 70 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 71 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 72 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 73 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 74 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 75 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 76 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 77 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 78 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 79 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 80 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 81 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 82 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 83 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 84 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 85 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 86 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 87 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 88 pool 3 inZ 0 d 25 rho 8 bound 55
+mpt 67967 p 89 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 90 pool 1 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 91 pool 2 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 92 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 93 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 94 pool 0 inZ 0 d 21 rho 6 bound 55
+mpt 67967 p 95 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 96 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 97 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 98 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 99 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 100 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 101 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 102 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 103 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 104 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 105 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 106 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 107 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 108 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 109 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 110 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 111 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 112 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 113 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 114 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 115 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 116 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 117 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 118 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 119 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 120 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 121 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 122 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 123 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 124 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 125 pool 3 inZ 0 d 26 rho 8 bound 55
+mpt 67967 p 126 pool 3 inZ 1 d 24 rho 7 bound 55
+mpt 67967 p 127 pool 3 inZ 0 d 26 rho 8 bound 55
+mdone 67967 marked points 128 of 128 pool 23 sec 122.4
+end 67967

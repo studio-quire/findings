@@ -1,0 +1,18 @@
+# command: runs/bin/p8vrun.exe marked runs/rm38/langevin/B-3-4-7.dat runs/rm38/p8/phaseb/m67967.txt
+mclass 67967 points-verified 128 bad 0 points-without-exactly-one 0 OK
+marked files 1, not fully verified 0
+# command: runs/bin/p8vrun.exe marked runs/rm38/langevin/B-3-4-7.dat runs/rm38/p8/phaseb/m68197.txt
+mclass 68197 points-verified 128 bad 0 points-without-exactly-one 0 OK
+marked files 1, not fully verified 0
+# command: runs/bin/p8vrun.exe marked runs/rm38/langevin/B-3-4-7.dat runs/rm38/p8/phaseb/m68198.txt
+mclass 68198 points-verified 128 bad 0 points-without-exactly-one 0 OK
+marked files 1, not fully verified 0
+# command: runs/bin/p8vrun.exe marked runs/rm38/langevin/B-3-4-7.dat runs/rm38/p8/phaseb/m68381.txt
+mclass 68381 points-verified 128 bad 0 points-without-exactly-one 0 OK
+marked files 1, not fully verified 0
+# command: runs/bin/p8vrun.exe marked runs/rm38/langevin/B-3-4-7.dat runs/rm38/p8/phaseb/m68398.txt
+mclass 68398 points-verified 128 bad 0 points-without-exactly-one 0 OK
+marked files 1, not fully verified 0
+# command: runs/bin/p8vrun.exe marked runs/rm38/langevin/B-3-4-7.dat runs/rm38/p8/phaseb/m68423.txt
+mclass 68423 points-verified 128 bad 0 points-without-exactly-one 0 OK
+marked files 1, not fully verified 0

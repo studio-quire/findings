@@ -1,0 +1,4 @@
+mcls 67489 nl2 22
+cert 67489 ordinary w 38 d 27 rho 8 sum 54 t 0 b a+ac+ad+f+cf+df+cg+eg+fg
+mdone 67489 ordinary sec 8.5
+end 67489

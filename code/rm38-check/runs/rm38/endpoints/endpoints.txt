@@ -1,0 +1,14 @@
+3486 distinct catalogue ANFs
+catalogue line 1  covariance rank 6  weight 33
+catalogue line 1000  covariance rank 4  weight 29
+catalogue line 1303  covariance rank 4  weight 35
+catalogue line 1304  covariance rank 4  weight 39
+catalogue line 1355  covariance rank 4  weight 31
+catalogue line 1362  covariance rank 4  weight 39
+catalogue line 1538  covariance rank 2  weight 27
+catalogue line 1547  covariance rank 2  weight 29
+catalogue line 1585  covariance rank 0  weight 33
+catalogue line 1587  covariance rank 0  weight 89
+catalogue line 1591  covariance rank 0  weight 33
+nonzero-covariance lines: [1, 1000, 1303, 1304, 1355, 1362, 1538, 1547]
+paper's eight: [1, 1000, 1303, 1304, 1355, 1362, 1538, 1547]  equal: True

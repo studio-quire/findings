@@ -1,0 +1,12 @@
+You're an outside referee. In this folder:
+- zhao-wu-2611.03186v1.pdf: Zhao and Wu's paper claiming that the covering radius of the Reed-Muller code RM(3,8) is 56 (arXiv 2611.03186v1, unrefereed), by a computer-assisted proof. zhao-wu-2611.03186v1.txt is a pdftotext extraction that garbles formulas and tables: read those from the PDF.
+- check-report.md: a report of an independent check of that proof: the text read, and the proof's finite steps recomputed from public data by separately written programs. The programs and their outputs aren't in this folder; the report describes them. Two remarks were removed from this copy on purpose (question 3).
+
+Please referee the report against the paper:
+1. From the paper, list every computational or finite step that the proof of Theorem 1 (the upper bound 56) depends on, and every input it takes from other work.
+2. For each, say whether the report covers it, and whether the criterion the report says it tested is the one the proof needs at that point (the bound, the set ranged over, parity conditions). Name any step the report says it covers with a criterion weaker than or different from the proof's, and any step neither covered nor listed as an external input.
+3. Theorem 16 uses the target stars of Table II (Proposition 15). Derive from the proof, before reading the report's table row on it: over which roots must a target star's span be bounded for the argument to go through (all roots, or only some), and by what? Then say whether the report's row is consistent with that.
+4. The report's other remarks on the paper: Lemma 3 citing [6] for the lower bound, and Table III's row 1 (said to be class 11 with a different weight-44 orbit). Check what the paper lets you check.
+5. If anywhere in the paper's argument you find a gap or an error beyond the report's remarks, report it first: that matters most.
+
+Reply with your verdict first (does the report's account of what the proof needs hold, and is anything that breaks it), with how certain you are; then each issue, most serious first, with where it is, what is wrong, and whether it affects a result or only the wording; then what you couldn't check. At most 1,800 words, as your reply text. Don't write any files.

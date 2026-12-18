@@ -1,0 +1,5 @@
+class 2 137+237+147+247+157+267+467 weight 40 exit 0
+coset 137+237+147+247+157+267+467 + RM(2,7): weights 28:128 36:128 40:43008 44:161280 48:2838528 52:16160256 56:55891968 60:116847360 64:152985600 68:116847360 72:55891968 76:16160256 80:2838528 84:161280 88:43008 92:128 100:128
+weight 40 elements by dual dimension: d26:43008
+  b=c920388 w=40 |Z|=88 d=26 1_Z in dual: yes; r2:uncovered 33550753 r4:uncovered 32099736 r6:uncovered 1962120 r8:uncovered 0 -> even radius 8, w+2R = 56, min even ball count 192
+  b=1569f4e6 w=40 |Z|=88 d=26 1_Z in dual: yes; r2:uncovered 33550753 r4:uncovered 32099736 r6:uncovered 1962120 r8:uncovered 0 -> even radius 8, w+2R = 56, min even ball count 192

@@ -1,0 +1,827 @@
+class 15410 nl2 32 scan 1.01s hist 32:18 36:564 40:16152 44:275580 48:2737928
+  buckets w32/d32:18 w36/d28:564 w40/d24:16152 w44/d20:275385 w44/d21:195
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b bc+d+ad+cd+f+af+bf+cf+bg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+ab+bc+d+ad+bd+e+de+f+bf+cf+df+ef+g+ag+bg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+bc+d+ad+bd+cd+be+ce+af+bf+cf+df+ef+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b a+b+c+cd+af+bf+cf+df+g+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+c+d+bd+e+ae+be+ce+f+ef+g+ag+bg+cg+dg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+c+d+bd+cd+e+ae+ce+de+f+af+cf+df+g+bg+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.085s b ac+d+ad+bd+cd+e+be+de+df+ef+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.092s b a+ab+bc+d+cd+f+bf+cf+cg+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.091s b a+ab+ac+ad+ce+de+f+bf+cf+df+bg+eg
+class 51876 nl2 32 scan 1.01s hist 32:5 36:496 40:16024 44:276688 48:2740236
+  buckets w32/d32:5 w36/d28:496 w40/d24:16024 w44/d20:276661 w44/d21:27
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+ab+c+d+ad+e+ae+f+bf+cf+df+ef+g+ag+bg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+bc+de+af+cf+bg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b d+e+ae+be+ce+de+af+df+dg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ac+bd+cd+e+be+af+bf+ef+ag+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+a+b+ab+c+ac+d+ad+bd+cd+e+be+ce+de+f+af+df+ef
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+bc+be+af+cf+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.109s b 1+a+b+ab+c+bc+bd+e+ae+be+ce+f+af+cf+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.087s b b+ab+c+ac+bc+bd+cd+be+ce+f+af+cf+df+cg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.087s b a+c+ac+bc+d+bd+cd+ae+be+de+af+cf+ag+eg
+class 33143 nl2 32 scan 1.01s hist 32:29 36:652 40:16208 44:274500 48:2736348
+  buckets w32/d32:29 w36/d28:652 w40/d24:16201 w40/d25:7 w44/d20:273956 w44/d21:544
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+c+bc+ae+f+af+bf+df+g+ag+bg+dg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b bd+ae+f+bf+cf+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+bc+ad+bd+e+ae+be+de+f+cf+ef+bg+cg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ac+bc+d+ad+bd+be+f+af+bf+cf+df+ef
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+ac+d+ad+bd+ae+af+cf+df
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+c+ac+bc+bd+e+ce+df
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.090s b b+ad+cd+e+ae+be+ce+de+af+bf+df+ef+ag+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.097s b a+b+ab+ac+bc+d+bd+ae+de+df+ag+bg+cg+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.099s b 1+b+c+bc+d+ad+bd+e+be+de+f+cf+df
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.213s b a+b+ab+ac+bc+ad+bd+be
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.195s b a+b+ac+bd+cd+ae+be+af
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.218s b 1+a+b+c+ac+ae+de+f+af+df
+class 63053 nl2 32 scan 1.04s hist 32:14 36:580 40:16216 44:274988 48:2739672
+  buckets w32/d32:14 w36/d28:580 w40/d24:16215 w40/d25:1 w44/d20:274828 w44/d21:160
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.006s b b+ab+c+ac+bc+bd+cd+e+ae+de+cf+df+bg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+ac+bd+f+af+cf+ef+g+ag+bg+cg+dg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b 1+a+c+ac+bc+d+ad+cd+e+ae+be+de+f+af+cf+df+g+ag+bg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b 1+a+b+c+ac+d+ad+bd+e+be+ce+de+f+af+bf+cf+df+ef+g+ag+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b bc+d+ad+bd+cd+be+de+g+bg+cg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b c+ac+bc+d+ad+e+ae+be+f+af+g+ag+bg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.095s b c+ce+de+f+ef+g+ag+bg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.104s b be+g+ag+bg+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.080s b ac+ae+cf+ag
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.209s b 1+a+b+ab+c+ac+bc+d+ad+e+ae+be+g+ag+bg
+class 50947 nl2 34 scan 1.36s hist 34:66 38:3046 42:71706 46:931102
+  buckets w34/d30:66 w38/d26:3046 w42/d22:71705 w42/d23:1 w46/d18:930576 w46/d19:526
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+c+e+be+ce+bf+cf+df+g+bg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+c+ac+d+cd+ae+ce+de+f+af+bf+cf+df+ef+ag+bg+cg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b c+ac+d+ad+bd+e+ae+ce+af+cf+df+ef+g+ag+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+bc+d+ad+bd+de
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+ab+d+bd+cd+e+ae+be+ce+de+af+bf+cf
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b bc+d+ad+de+ag+bg+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b a+b+bc+ad+bd+ae+af+ag+bg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+a+ab+c+ac+bc+bd+de+af+df+ef+g+ag+cg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.019s b ab+c+d+bd+cd+ce+f+ef+cg+dg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.037s b ad+bd+cd+be
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.836s b d+ad+cd+ae+f+af+df+ef+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.699s b ad+cd+ae+ce+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.828s b ab+bc+cd+ae+be+ce+f+af+bf+cf+df+ef+g+ag+bg+cg+dg+eg
+class 31826 nl2 30 scan 1.38s hist 30:3 34:105 38:3354 42:71030 46:927694
+  buckets w30/d34:3 w34/d30:105 w38/d26:3354 w42/d22:71003 w42/d23:27 w46/d18:925787 w46/d19:1905 w46/d20:2
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ab+c+ac+bc+ad+bd+cd+e+f+bf+df+ef+bg+cg+dg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ac+bc+ad+bd+ae+be+ag+bg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ab+ac+bc+ad+bd+e+be+ce+de+f+af+bf+df+ag+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ab+ac+bd+ae+be+g+bg+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+b+ab+cd+be+de+bf+cf+ef+ag
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.003s b a+ab+ac+bc+d+bd+cd+ae+de+af+bf+cf+df+ef+ag+bg+dg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b a+ab+bc+ad+cd+de+g+ag+bg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b ab+bc+cd+de+g+ag+bg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.019s b ab+c+ac+ae+f+bf+cf+df+cg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.022s b 1+a+ab+bc+d+bd+e+ae+be+af+bf+cf+ef+g+bg+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b b+ab+c+ac+bd+cd+ae+be+ce+cf+g+ag+dg+eg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.039s b bc+d+bd+cd+de+cf+df+ef+bg+dg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.045s b a+ab+ac+bc+ad+ae+be+ce+ag+cg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.046s b bc+d+ad+cd+de+df+ag+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.775s b a+ab+ac+d+bd+de+ag
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.713s b 1+a+c+ac+d+ad+cd+e+ae+be+de+bf
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.735s b 1+a+ab+c+ac+bc+ad+e+ae+f+cf+ef+g+ag+fg
+class 44685 nl2 32 scan 1.03s hist 32:6 36:582 40:15868 44:276706 48:2737952
+  buckets w32/d32:6 w36/d28:582 w40/d24:15868 w44/d20:276652 w44/d21:54
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+ac+bc+cd+ae+de+f+cf+ag+bg+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+bc+bd+ae+f+bf+cf+df+ef+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+ab+bc+e+ae+be+ce+cf+cg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b a+ab+ac+bc+d+ad+cd+ae+de+af+ag+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+c+ac+bd+be+f+af+bf+cf+g+ag+cg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b c+ac+bc+d+ce+de+f+af+bf+df+ef+g+ag+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.090s b a+ac+bc+ad+bd+cd+e+be+de+af+bf+ef+ag+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.107s b 1+a+b+ab+bc+d+ad+bd+ae+ce+f+bf+cf+df+g+ag+bg+cg+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.093s b a+ab+d+ad+bd+cd+be+de+af+df+ef+ag+bg+cg+dg+fg
+class 54971 nl2 30 scan 1.35s hist 30:2 34:112 38:3338 42:71030 46:927754
+  buckets w30/d34:2 w34/d30:112 w38/d26:3338 w42/d22:71008 w42/d23:22 w46/d18:926174 w46/d19:1580
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ab+ac+bc+ad+e+be+de+f+bf+cf+df+g+ag+bg+cg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+c+bc+d+ad+e+ae+bf+cf+df+ag+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+c+ac+bc+d+ad+bd+cd+e+be+ce+bf+df+g+ag+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+c+ac+ad+be+ce+f+ef+ag
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+ab+c+ac+d+bd+cd+ae+af+ef
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+bc+ad+ae+be+g+ag+bg+cg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+b+c+bc+ad+e+be+ce+f+bf+cf
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ab+c+bc+d+ad+ce+de+cf+df+ef+cg+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b b+c+ac+bc+cd+e+ce+bf+ef+bg+cg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b ac+bc+bd+ce+de+af+bf+df+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.041s b b+ab+bc+ae+be+f+af+cf+ef+ag+bg+cg+dg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.036s b 1+a+b+ab+c+ac+bc+ad+e+ae+be+af+g+bg+cg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.799s b b+ab+c+ac+bd+de+bf+cf+bg+cg+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.975s b a+b+ab+bc+ad+bd+cd+e+ce+af+bf+df+ef+ag+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.786s b b+ab+c+bd+cd+e+ae+de+bf+cf+df+ef
+class 67530 nl2 32 scan 1.06s hist 32:20 36:736 40:16672 44:270752 48:2745264
+  buckets w32/d32:20 w36/d28:736 w40/d24:16672 w44/d20:270528 w44/d21:224
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b bc+ad+bd+ae+be+f+ef+cg+dg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+d+ad+bd+e+f+cf+df+ef+g+bg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+c+ac+bc+bd+e+ae+be+de+af+cf+df+ef+g+ag+bg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b 1+a+b+ad+cd+f+bf+cg+dg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+c+ad+cd+cf+g+ag+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b bd+f+af+bf+cf+df+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.092s b c+ac+bc+d+ad+cd+ae+ce+de+af+df+g+ag+bg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.089s b bc+cd+ce+cf+g+ag+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.105s b a+ab+c+ac+bc+ad+bd+cd+e+be+de+f+bf+cf+df+cg+eg
+class 64151 nl2 34 scan 1.39s hist 34:24 38:2888 42:72120 46:933224
+  buckets w34/d30:24 w38/d26:2888 w42/d22:72120 w46/d18:933160 w46/d19:64
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b c+ac+cd+be+bf+cg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+c+bc+d+ad+bd+ae+be+ce+f+cf+df+ef+g+ag+dg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ab+ac+ad+cd+e+be+df+ef+ag+bg+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+c+bc+ad+cd+f+cf+g+ag+cg+dg
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b c+ac+ce+de+bf+cf+ef+g+ag+dg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+cd+ce+de+f+af+cf+ef+bg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b b+ab+c+ac+d+ad+bd+cd+ae+de+bf+cf+df+ef+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.020s b 1+b+ab+c+bc+ad+bd+be+ce+de+f+bf+cf+g+bg+cg+dg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b 1+a+b+ab+c+ac+d+ad+bd+cd+e+ae+be+de+f+cf+ef+g+ag+bg+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.838s b a+ab+c+bc+ad+ae+be+ce+f+af+bf+cf+df+g+bg+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.726s b a+ac+ad+ae+f+bf+df+ef+ag+dg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.680s b c+bc+ad+bd+cd+af+cf
+class 9589 nl2 30 scan 1.37s hist 30:10 34:130 38:3608 42:70728 46:923680
+  buckets w30/d34:10 w34/d30:130 w38/d26:3606 w38/d27:2 w42/d22:70614 w42/d23:114 w46/d18:918946 w46/d19:4718 w46/d20:16
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+ac+bc+bd+ae+be+de+bf+cf+df+ag+cg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b d+ad+cd+be+ce+cf+df+ag+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+ac+d+ad+cd+be+af+ag+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ac+bc+be+g+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ad+bd+af+bf+cf+ef+cg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+bc+d+cd+bf+df+g+fg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b ac+bc+e+ce+bf+ef+fg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.005s b a+b+ac+bc+d+cd+e+ae+be+af+bf+cf+df+cg+eg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b 1+ac+bc+cd+e+ae+be+f+cf+cg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.021s b 1+b+ac+d+bd+ce+de+f+cf+df+g+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.019s b 1+a+b+ac+bd+e+ae+be+f+af+bf+ef+g+bg+cg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.019s b b+ab+d+ad+ae+ce+de+f+bf+cf+df+bg+cg+dg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.051s b 1+c+d+cd+e+ce+de+f+cf
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.041s b ab+d+ad+bd+cd+af+df+ef+bg+dg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b cd+g+ag+bg+cg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.888s b ab+c+ac+bc+d+ad+cd+e+ae+be+f+af+bf+bg+cg+dg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.689s b bc+ce+bf
+  cand w 38 d 26 rho 8 w+2rho 54 ok 1 t 0.791s b ab+ac+f+af+bf+ef+g+ag+bg+cg
+class 68202 nl2 32 scan 1.02s hist 32:80 36:896 40:16512 44:269952 48:2737856
+  buckets w32/d32:80 w36/d28:896 w40/d24:16352 w40/d25:160 w44/d20:265728 w44/d21:4224
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ac+d+cd+ae+de+g+ag+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b 1+a+b+c+ac+d+ad+bd+ae+ce+f+af+cf+ef+ag+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+bc+d+ad+bd+cd+ce+de+af+cf+df+g+ag+bg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+b+ab+c+ac+bc+d+ad+cd+e+f+bf+cf+df+ef
+  cand w 44 d 21 rho 7 w+2rho 58 ok 1 t 0.009s b b+ab+bc+d+ad+cd+ef
+  cand w 44 d 21 rho 7 w+2rho 58 ok 1 t 0.011s b c+bc+bd+cd+de+bf+cf
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.085s b b+c+bc+d+cd+be+ce+de+f+af+bf+ef+g+eg+fg
+  cand w 40 d 24 rho 8 w+2rho 56 ok 1 t 0.105s b bc+de+f+af+bf+df+ef+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.096s b c+bc+cd+ce+f+af+bf+cf+df+bg+cg+dg+fg
+  cand w 40 d 25 rho 8 w+2rho 56 ok 1 t 0.259s b a+b+ab+c+d+ad+e+af+bf+cf+df+ef
+  cand w 40 d 25 rho 8 w+2rho 56 ok 1 t 0.236s b a+ab+c+bc+ad+bd+cd+e+be+ce+de+af+cf+df+ef+g+bg+dg+fg
+  cand w 40 d 25 rho 8 w+2rho 56 ok 1 t 0.234s b 1+b+c+bc+d+cd+e+be+ce+de+f+af+bf+cf+ef+fg
+class 67769 nl2 34 scan 1.36s hist 34:84 38:3148 42:71444 46:929996
+  buckets w34/d30:84 w38/d26:3148 w42/d22:71440 w42/d23:4 w46/d18:929146 w46/d19:850
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+ab+c+bc+ad+cd+e+ae+be+ce+af+bf+df+ag+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ce+f+af+bf+ef+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.002s b 1+a+b+ab+c+bc+ad+cd+de+f+af+cf+g+bg+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ac+bc+d+cd+be+af+bf+df+dg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ac+bd+cd+af+bg+dg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+c+ac+ae+de+f+af+df
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b ab+bd+e+ae+be+ce+ef+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b b+ab+c+ac+bc+bd+ae+be+de+bf+ef+g+ag+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b c+ac+bc+ad+cd+ae+ce+ag+bg+cg+dg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.038s b a+ab+ac+bc+ad+ae+ce
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.042s b ab+c+bc+ad+cd+ae+ce+af
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b 1+b+ab+c+bc+d+ad+bd+cd+e+ae+ce+de+af
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.827s b ab+bc+be+g+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.754s b a+ab+bc+d+cd+ae+ce+af+cf+df+cg+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.749s b b+bc+d+ad+bd+be+ce+bf+ef+dg
+class 58873 nl2 32 scan 1.02s hist 32:24 36:608 40:16128 44:275488 48:2735136
+  buckets w32/d32:24 w36/d28:608 w40/d24:16128 w44/d20:275112 w44/d21:376
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b a+b+ac+bc+ad+bd+ae+be+ce+de+af+bf+bg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+d+ae+be+ce+f+bf+df+ef+g+ag+bg+cg+dg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+c+bc+d+bd+cd+e+ae+de+g+ag+cg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+c+ac+d+ad+e+ae+de+ef+g+ag+cg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b ae+ce+g+ag+bg+cg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+c+ac+bc+d+ad+bd+be+ce+de+bg+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.104s b ab+c+ac+bc+ad+cd+e+ae+ce+de+f+af+df+bg+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.088s b b+ac+d+ad+be+de+af+bf+df+g+ag+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.087s b 1+a+b+bc+d+ad+bd+e+ae+be+de+f+af+bf+cf+ef+g+ag+bg+cg+dg+fg
+class 50417 nl2 32 scan 1.04s hist 32:17 36:580 40:16064 44:275756 48:2738220
+  buckets w32/d32:17 w36/d28:580 w40/d24:16064 w44/d20:275627 w44/d21:129
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+c+ac+bc+e+ae+be+f+cf+ef+g+ag+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+bc+d+cd+ae+de+af+df
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b bc+bd+ae+be+f+af+bf+cf+ef+g+ag+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+b+c+ac+bc+ad+bd+cd+af+df+g+bg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+ac+ad+ae+be+de+ag+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b b+ab+c+bc+bd+cd+e+ae+ce+de+bf+cf+bg+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.096s b a+ad+ae+ce+de+af+bf+ef+g+bg+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.091s b d+ad+bd+cd+e+ae+ce+de+bf+df+g+ag+bg+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.091s b a+ab+c+ac+d+ad+ae+ce+de+f+df+ef+ag+cg+dg+eg+fg
+class 3752 nl2 34 scan 1.36s hist 34:45 38:2967 42:71913 46:932163
+  buckets w34/d30:45 w38/d26:2967 w42/d22:71913 w46/d18:931840 w46/d19:323
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+ac+bc+ad+bd+e+ae+ce+de+af+cf+df+ag+bg+cg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+ab+c+ac+ad+bd+cd+ae+de+df+ef+ag+bg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+ac+d+e+be+f+cf+df+ag+bg+cg+dg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+ab+c+ad+bd+e+ae+be+ce+de+f+af+bf+cf+g+ag+bg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+ac+bc+d+ad+bd+cd+e+be+ce+de+cf+g+ag+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+c+ac+d+e+ae+be+de+f+af+ef+cg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b a+c+bc+ad+e+ae+be+de+f+df+ag+bg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b bf+g+bg+cg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b b+ab+c+ac+cd+ce+bf+cf+df+bg+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.797s b bc+cd+e+ae+be+ce+f+af+bf+cf+df+g+cg+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.800s b bd+cd+de+f+af+bf+g+bg+cg+dg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.913s b bc+cd+e+be+ce+de+f+af+bf+df+dg+eg+fg
+class 27919 nl2 32 scan 1.02s hist 32:3 36:506 40:16028 44:276574 48:2740380
+  buckets w32/d32:3 w36/d28:506 w40/d24:16028 w44/d20:276559 w44/d21:15
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b 1+a+ab+c+ac+d+ad+bd+ae+f+af+cf+g+dg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b bc+cd+e+ae+ce+de+af+bf+cf+ag+cg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+ac+bc+d+ad+bd+ae+be+de+f+bf+cf+ef+ag+cg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b a+c+bc+ad+bd+cd+ae+be+de+af+cf+g+bg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+ab+bc+d+ae+be+ce+f+af+cf+df+cg+dg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b a+ab+ac+ad+ae+be+de+af+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.100s b d+ad+bd+cd+e+be+ce+bf+df+ef+g+cg+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.096s b ab+c+ac+bc+bd+ae+ce
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.105s b bc+ad+be+bf+cg+fg
+class 30470 nl2 32 scan 1.02s hist 32:6 36:484 40:16088 44:276492 48:2740600
+  buckets w32/d32:6 w36/d28:484 w40/d24:16088 w44/d20:276443 w44/d21:49
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ce+f+af+bf+cf+ef+g+ag+bg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+ac+bc+d+cd+be+de+df+bg+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+bc+bd+cd+ae+be+f+af+ef+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b d+ad+cd+e+be+ce
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b 1+a+c+d+e+ae+be+f+af+cf+df+ef+g+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+ab+c+ac+bc+bd+e+be+bf+g+ag+bg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.098s b a+b+bc+ad+be+f+af+cf+df+ef+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.089s b ab+ac+bc+bd+ae+ce+f+af+bf+df+ef+g+ag+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.107s b a+ab+bc+d+ad+cd+ae+ce+af+bf+ef+g+bg+cg+eg+fg
+class 45375 nl2 34 scan 1.35s hist 34:48 38:2960 42:71792 46:933072
+  buckets w34/d30:48 w38/d26:2960 w42/d22:71792 w46/d18:932774 w46/d19:298
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+e+ce+de+bf+ef+g+ag+bg+dg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ab+c+bc+ad+bd+ce+af+cf+bg+cg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b c+ac+ad+cd+ce+f+af+bf+cf+df+bg+cg+dg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b bc+ad+ae+be+de+df+ag+bg
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b b+ab+ac+bc+bd+cd+ce+bf+df+ef
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+ac+bc+bd+f+g+cg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ab+cd+ae+de+bf+df+ag+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+b+ad+cd+e+ae+be+f+af+bf+cf+df+g+bg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.021s b a+ab+ac+ad+e+ce+de+f+af+cf+df+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.877s b ac+ad+cd+be+de+f+bf+cf+df+ef+dg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.730s b 1+a+b+ab+c+ac+d+ad+bd+cd+ce+f+af+bf+cf+df+cg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.837s b bc+ad+e+ae+be+ce+de+ef
+class 41168 nl2 32 scan 1.03s hist 32:11 36:520 40:16216 44:275544 48:2740500
+  buckets w32/d32:11 w36/d28:520 w40/d24:16216 w44/d20:275469 w44/d21:75
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b e+ae+cf+df+ef+cg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+bc+ad+bd+e+be+ce+bf+ef+g+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+c+bc+d+ad+bd+cd+e+ae+be+ce+de+f+cf+g+ag+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+c+bc+d+bd+cd+e+be+ce+de+f+af+bf+cf+df+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b c+ac+bc+be+cf+df+ef+g+cg+dg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+c+bc+bd+cd+ae+be+ce+bf+ef+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.094s b a+ac+bc+cd+be+f+af+bf+cf+df+ag+bg+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.095s b bd+e+ae+ce+de+ef+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.086s b 1+a+b+ab+c+ac+bc+d+ad+e+be+ce+f+bf+cf+df+ef+g+bg+fg
+class 33365 nl2 30 scan 1.37s hist 30:8 34:178 38:3566 42:70642 46:923510
+  buckets w30/d34:8 w34/d30:178 w38/d26:3566 w42/d22:70516 w42/d23:126 w46/d18:918278 w46/d19:5220 w46/d20:12
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+c+bc+d+bd+cd+de+f+bf+cf+ef+g+bg+dg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+bc+d+ad+bd+be+f+af+cf+df+ef+bg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+bc+d+ad+bd+e+ae+be+ce+ef+cg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ad+e+ce+bf+df
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+ab+d+ad+bd+cd+e+ae+be+f+df+ef
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.003s b d+bd+cd+be+de+bf
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.005s b c+ad+cd+e+de+bf+cf+df+ef+g+cg+eg+fg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b 1+a+c+ac+bd+bf
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b ab+c+e+ae+be+ce+de+f+af+bf+df
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b a+b+c+bc+d+bd+cd+ae+be+de+af+bf+cf+df+ef+g+ag+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b ad+bd+e+be+de+f+af+bf+df+ef+g+cg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b b+c+ac+bc+ad+cd+be+af+cf+ag+bg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.043s b ab+ac+be+ce+de+bf+df
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.042s b b+c+ac+ad+bd+f+af+df+bg+dg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.042s b c+ac+bc+d+bd+e+ae+be+f+af+df
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.663s b a+b+ac+bc+d+bd+cd+e+ce+af+bf+df+ef
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.811s b a+ac+ae+ce+de+f+bf+cf+ef+ag+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.911s b c+d+bd+ae+be+ce+de+af+bf+cf+df+cg+dg+eg+fg
+class 54932 nl2 32 scan 1.03s hist 32:15 36:576 40:16200 44:275136 48:2739236
+  buckets w32/d32:15 w36/d28:576 w40/d24:16198 w40/d25:2 w44/d20:274941 w44/d21:195
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ce+f+af+bf+ag+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+d+ad+bd+cd+de+f+af+bf+cf+ag+cg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+ab+c+ac+bc+ad+bd+e+ce+af+bf+df+ef+g+bg+cg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b b+ab+bc+ad+bd+e+ce+af+bf
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+a+b+c+ac+bc+d+ad+bd+cd+e+ae+ce+f+af+bf+cf+g+ag+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+ac+bc+ad+e+be+ce+de+af+bf+cf+df+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.080s b ab+ce
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.083s b 1+b+ab+c+d+e+be+ce+de+af+bf+cf+ef+g+dg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.090s b ab+ad+cd+f+bf+cf+ef+g+bg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.197s b a+ab+ac+ad+bd+af+bf
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.193s b ab+bc+ae+ag
+class 5880 nl2 30 scan 1.36s hist 30:1 34:99 38:3230 42:71314 46:928602
+  buckets w30/d34:1 w34/d30:99 w38/d26:3230 w42/d22:71306 w42/d23:8 w46/d18:927559 w46/d19:1043
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ac+bc+e+ce+af+cf+ef+g+cg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+ab+c+d+bd+e+f+bf+cf+g+ag+bg+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ac+bc+ad+bd+cd+ae+de+af+bf+cf+df+bg+dg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ab+ad+ae+ce+af+df+g+dg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+c+bc+d+cd+e+ae+de+g+ag+cg+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+c+ac+bc+d+ad+cd+e+ae+de+bf+df+ag+bg+cg+dg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b a+c+bc+ad+bd+e+be+af+cf+ef+g+bg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.019s b ac+d+bd+cd+e+ae+ce+df+ef+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b ab+be+ce+de+ef+g+ag+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.041s b a+b+ac+bc+d+be+de+af+bf+cf+df+cg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b b+ab+d+ad+cd+be+de+bf+df+cg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.041s b 1+a+ac+d+ad+cd+ae+be+de+cf+ef+g+ag+cg+dg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.769s b a+ab+e+ce+de+af+ef+ag
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.770s b a+b+ab+af+bf+ag+bg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.778s b c+ac+bc+cd+e+ae+be+de+bf+cf+ef+dg
+class 59364 nl2 28 scan 1.02s hist 28:1 32:16 36:641 40:16080 44:275052 48:2738656
+  buckets w28/d36:1 w32/d32:16 w36/d28:641 w40/d24:16074 w40/d25:6 w44/d20:274598 w44/d21:454
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+bc+d+ad+cd+e+ae+be+de+af+ef+bg+cg+dg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b 1+a+ab+c+ac+bc+ad+bd+e+ce+f+bf+cf+df+g+ag+bg+cg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b bc+ad+ce+bf+df+g+bg+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ac+ad+cd+ae+ce+g+cg+dg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ac+ad+cd+ae+ce+f+cf+df+ef+g+cg+dg+eg
+  cand w 44 d 21 rho 7 w+2rho 58 ok 1 t 0.008s b c+ac+ce+de+af+cf
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.090s b 1+a+bd+cd+de+f+af+df+g+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.094s b a+ab+c+bc+cd+ae+ce+de+f+bf+df+ef+ag+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.085s b ac+bc+cd+ce+de+cg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.178s b c+ac+cd+f+af+df
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.233s b a+ad+ae+de+af+ef
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.219s b 1+a+c+ac+d+ad+cd+e+ae+de+f+af+df
+class 56103 nl2 32 scan 1.02s hist 32:10 36:620 40:16040 44:275428 48:2739016
+  buckets w32/d32:10 w36/d28:620 w40/d24:16040 w44/d20:275333 w44/d21:95
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+bc+f+af+bf+df+ef+g+ag+bg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+ab+ac+bc+d+ad+bd+be+ce+de+f+af+cf+df+ag+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+c+ac+d+bd+ae+ce+f+af+bf+cf+df+g+bg+cg+dg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+c+ac+bc+ad+cd+be+ce+de+af+cf+ef
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.010s b ab+bd+cd+ae+f+af+bf+cf+df
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b b+ab+c+ac+cd+be+ce+de+bf+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.093s b ac+bc+ad+bd+be+f+af+cf+ef+ag+bg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.101s b c+ac+d+ad+bd+de+f+af+bf+df+cg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.083s b a+ab+ac+ad+cd+be+ce+de+af+bf
+class 62170 nl2 32 scan 1.03s hist 32:4 36:430 40:15964 44:277722 48:2739464
+  buckets w32/d32:4 w36/d28:430 w40/d24:15964 w44/d20:277701 w44/d21:21
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+ab+c+ac+bc+d+cd+e+be+ce+f+cf+g+cg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+c+ac+d+cd+e+be+ce+af+bf+ef+g+ag+bg+cg+dg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+c+ad+ce+de+af+bf+cf+ag+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+a+c+ac+bc+d+ad+bd+cd+e+ae+be+ce+de+f+af+bf+cf+df+bg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+be+af+bf+ag
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b a+b+c+ad+e+be+af+cf+ef+ag+bg+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.102s b 1+a+c+ac+bc+ad+de+f+af+cf+g+ag+bg+cg+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.108s b 1+a+b+ab+c+ac+bc+ce+de+f+cf+df+g+ag+bg+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.089s b a+b+d+cd+ae+be+ce+de+f+bf+cf+ef+ag+bg+dg+eg+fg
+class 28901 nl2 34 scan 1.37s hist 34:61 38:3095 42:71497 46:931603
+  buckets w34/d30:61 w38/d26:3095 w42/d22:71497 w46/d18:931198 w46/d19:405
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+c+ac+bc+ad+cd+e+de+af+cf+ef+cg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+ab+c+bc+ad+cd+ae+be+de+f+af+g+ag+cg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+ac+bc+d+cd+e+ae+ce+df+ef+ag+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+c+ac+bc+bd+cd+de+f+cf+df+ef+g+ag+bg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+ab+e+ae+be+bf+g+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ac+bc+ad+bd+ae+ce+de+f+cf+df+ef+ag+cg+dg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b b+ab+ad+e+ae+be+ce+af+bf+bg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b b+ab+ac+ad+be+bf+df+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ac+f+af+bf+ef+ag+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.653s b c+ac+d+ad+bd+ce+de+bg+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.595s b 1+b+ab+ac+bd+cd+ae+ce+de+af+cf+df+ef+ag+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.756s b ab+d+ad+cd+be+ce+de+af+df+ef
+class 21720 nl2 30 scan 1.35s hist 30:1 34:73 38:3200 42:71312 46:930164
+  buckets w30/d34:1 w34/d30:73 w38/d26:3200 w42/d22:71308 w42/d23:4 w46/d18:929397 w46/d19:766 w46/d20:1
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+bc+cd+ae+be+ce+f+df+bg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b bc+d+ad+cd+e+be+ce+af+bf+dg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+ac+bc+ae+be+f+af+df+ef+bg+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ac+ae+g+ag+bg+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b c+bc+d+ad+cd+e+be+de+f+bf+ag
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+c+bc+d+cd+e+ae+be+de+af+bf+cf+df+g+cg+dg+fg
+  cand w 46 d 20 rho 6 w+2rho 58 ok 1 t 0.004s b 1+a+c+d+ad+cd+ae+de+f+af+cf+ef+ag
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b b+ab+c+d+ad+cd+ae+de+f+af+bf+ef+g+cg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.015s b ab+cd+ae+f+af+bf+ag+bg+cg+dg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+a+b+ab+c+ac+bc+ad+e+ae+be+ce+g+ag+dg+eg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.038s b 1+b+ac+d+ad+cd+ae+de+af+cf+ef+g+ag+bg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.035s b ac+cd+e+de+cf+ef+ag
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.035s b ac+cd+ae+de+cf+ef+ag
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.759s b 1+b+ac+ad+cd+e+ce+f+af+cf+g+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.662s b 1+a+c+d+ad+cd+ce+f+af+cf+g+ag+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.756s b a+ab+ac+bc+d+bd+cd+ae+ce+af+bf+df
+class 38559 nl2 30 scan 1.33s hist 30:1 34:71 38:2954 42:72102 46:930358
+  buckets w30/d34:1 w34/d30:71 w38/d26:2954 w42/d22:72088 w42/d23:14 w46/d18:929315 w46/d19:1043
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+ac+bc+d+cd+be+de+af+df+g+bg+cg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+ac+e+ae+ce+de+af+bf+g+ag+bg+cg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+c+ac+bc+d+ad+bd+de+f+af+bf+ef+g+ag+bg+cg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ab+bc+e+ae+be+ce+de+f+bf+cf+ag+bg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ce+de+af+ef+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ab+ac+bc+d+bd+cd+e+cf+df+ef+g+bg+cg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b 1+b+ab+c+ac+bc+ad+e+be+ce+af+cf+df
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b be+cf+df+ef+g+ag+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.014s b 1+a+b+ab+bc+bd+e+f+bf+ef+bg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.039s b a+c+ac+bc+d+bd+ae+af+cf+df
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.033s b 1+b+c+ac+bc+d+ad+bd+cd+e+be+de+f+bf+cf+ef+g+ag+bg+dg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.035s b ab+ad+af
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.758s b ad+be+ag+bg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.710s b a+c+ac+bc+d+ad+bd+cd+e+be+af+cf+df+ef+ag+bg+dg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.671s b b+ab+ad+bd+bf+cf+fg
+class 22918 nl2 30 scan 1.34s hist 30:1 34:58 38:3091 42:71453 46:932179
+  buckets w30/d34:1 w34/d30:58 w38/d26:3091 w42/d22:71453 w46/d18:931598 w46/d19:581
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b c+ac+bc+bd+e+af+cf+ef+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+ac+ad+bd+ae+ce+de+f+cf+df+ef+ag+bg+cg+dg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+c+bc+ad+cd+be+af+cf+ef+ag+cg+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+ab+c+bc+d+e+ae+ce+de+f+af+bf+cf+df+g+cg+dg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ab+c+ac+bc+bd+cd+ae+cf+df+g+ag+bg+dg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+d+ad+bd+cd+e+bf+df+ef
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b ab+e+ae+de+af+bf+ef+bg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.015s b ab+d+ad+bd+cd+e+ae+be+ce+af+cf+df+ef+g+ag+cg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b a+ac+ad+e+be+de+bf+df+ag+bg+dg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.684s b a+ab+ac+bd+ae+bf
+  cand w 38 d 26 rho 8 w+2rho 54 ok 1 t 0.882s b a+c+bc+d+ad+bd+cd+ae+be+de+af+cf+df+g+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.736s b b+ab+ac+bc+bd+be+cf+ef+bg+cg+eg
+class 58535 nl2 28 scan 1.01s hist 28:1 32:24 36:713 40:16384 44:273284 48:2735904
+  buckets w28/d36:1 w32/d32:24 w36/d28:713 w40/d24:16372 w40/d25:12 w44/d20:272684 w44/d21:600
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b bc+ad+cd+be+de+af+bf+df+ag+bg+dg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+c+d+ad+af+bf+ef+cg+dg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+ab+c+ac+d+ad+cd+be+f+af+bf+cf+g+ag+bg+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b c+ad+cd+cf+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b a+b+ac+bc+ad+bd+cd+ae+be+ag+bg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b c+ad+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.080s b a+ab+c+ad+cd+cg+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.076s b 1+a+ab+c+ac+bc+d+ad+ae+be+ce+f+af+bf+g+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.088s b a+ac+bd+cd+ae+af+dg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.178s b 1+a+b+ab+d+ad+bd
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.198s b 1+a+b+ab+c+ac+d+bd+cd+f+af+df
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.184s b 1+a+b+ab+c+ac+bc+d+ad+bd+cd+g+ag+cg+dg
+class 34130 nl2 34 scan 1.35s hist 34:34 38:2822 42:72186 46:933950
+  buckets w34/d30:34 w38/d26:2822 w42/d22:72186 w46/d18:933715 w46/d19:235
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+c+ac+cd+ce+de+bf+df+g+cg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b c+ac+ad+bd+ce+f+bf+df+ef+g+ag+bg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+bc+d+ad+cd+be+ce+f+af+bf+cf+df+g+ag+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ad+bd+cd+e+be+ce+de+f+af+ef+ag+cg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+bc+bd+e+bf+cf+df+ef+ag+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+c+ac+ad+ae+ce+af+bf+cf+ef+ag+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b ac+bc+d+bd+df+g+bg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b ac+bc+cd+e+ae+be+ce+de+g+ag+bg+cg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+a+c+ac+d+ad+cd+e+be+de+bf+cf+bg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.694s b ab+bc+d+ad+bd+cd+e+ae+be+ce+f+af+cf+ef+g+bg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.791s b 1+b+c+bc+d+bd+cd+e+ae+ce+f+bf+df+ef+g+ag+dg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.748s b 1+b+ac+bc+d+ad+ce+de+f+bf+df+ef+g+ag+bg+dg+eg
+class 21489 nl2 32 scan 1.00s hist 32:10 36:536 40:16128 44:275720 48:2740792
+  buckets w32/d32:10 w36/d28:536 w40/d24:16128 w44/d20:275653 w44/d21:67
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+bc+d+ad+cd+e+ae+be+ce+de+bg+cg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b d+bd+cd+f+af+cf+df+ef+bg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+ac+bd+ae+be+af+cf+df+ef+cg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+bc+d+cd+ce+f+af+g+bg+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.010s b ab+c+ac+bc+ad+ag+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+ac+d+ad+cd+e+ae+be+ce+de+bf+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.080s b b+ab+bc+e+ae+be+de+f+af+cf+df+bg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.092s b 1+a+b+ab+d+ad+cd+e+ae+f+bf+cf+df+ef+g+ag+bg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.100s b ab+bc+d+ad+bd+e+be+df+ef+dg+eg
+class 13258 nl2 32 scan 1.01s hist 32:10 36:622 40:16012 44:275610 48:2738288
+  buckets w32/d32:10 w36/d28:622 w40/d24:16012 w44/d20:275529 w44/d21:81
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b d+ad+cd+ae+ce+de+df+ef+bg+cg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+e+ae+ce+de+bf+df+bg+cg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+ac+bc+d+e+be+ce+de+af+df+ef+cg+dg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b b+ac+bc+ad+bd+e+ae+ce+de+bf+cf+ef+g+ag+cg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b ab+be+de+af+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ad+bd+e+ae+be+de+ef+ag+bg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.086s b c+ac+bc+be+ce+af+bf+cf+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.097s b 1+a+ab+c+ac+d+cd+e+ae+ce+bf+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.087s b a+ab+ac+ae+ce+de+ag
+class 60022 nl2 32 scan 1.01s hist 32:8 36:544 40:16128 44:275808 48:2739552
+  buckets w32/d32:8 w36/d28:544 w40/d24:16128 w44/d20:275762 w44/d21:46
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+e+de+af+cf+ef
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+ab+ac+bc+d+ad+cd+e+ae+de+f+af+df+g+ag+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+ad+bd+ce+f+bf+df+g+ag+bg+cg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+bc+d+ad+bd+e+ae+be+ce+de+df+cg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+ab+c+bc+cd+e+ae+ce+f+af+cf+g+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+ab+c+d+bd+cd+f+af+bf+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.088s b ab+bc+bd+e+ae+be+ce+de+f+bf+cf+df+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.083s b ab+bc+ad+ae+af+ag+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.098s b 1+b+c+bc+d+ad+cd+ae+f+bf+cf+df+ag+eg
+class 21002 nl2 34 scan 1.36s hist 34:102 38:3250 42:71182 46:928890
+  buckets w34/d30:102 w38/d26:3250 w42/d22:71180 w42/d23:2 w46/d18:927968 w46/d19:922
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+c+bc+d+cd+de+bf+ef+cg+dg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b c+bc+e+ae+be+de+af+cf+ef+g+ag+bg+cg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ac+ce+cf+df+ef+g+bg+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+ab+c+ac+bc+ad+bd+e+ae+ce+f+af+df+g+bg+dg+eg+fg
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b 1+a+b+ab+c+ac+bc+d+ad+bd+e+ae+ce+f+bf+cf+ef+g+bg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b c+bc+d+ad+bd+e+ae+be+f+bg+dg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b c+ac+cd+be+bf+g+ag+bg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b ab+ac+bc+bd+e+ae+be+ce+de+af+ef+bg+cg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b b+bc+bd+be+f+af+df+g+bg+cg+dg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.043s b 1+a+b+ac+d+ad+bd+e+ae+be+af+g+dg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.037s b ae+bg+dg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.775s b cd+de+df+g+ag+bg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.715s b c+bc+cd+ce+cf+ag
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.803s b a+b+ab+ac+ad+ae+f+cf+ef+ag+bg+cg+eg+fg
+class 55096 nl2 34 scan 1.34s hist 34:49 38:2947 42:71869 46:932799
+  buckets w34/d30:49 w38/d26:2947 w42/d22:71868 w42/d23:1 w46/d18:932441 w46/d19:358
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+c+ac+d+ad+e+ae+be+ce+de+f+af+ef
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+ab+c+ad+bd+e+ae+ce+f+bf+cf+df+g+ag+bg+cg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+ac+bc+bd+cd+cf+df+g+ag+fg
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b a+b+ac+bc+d+cd+ae+be+de+af+bf+cf+df+ef+g+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b c+ac+ae+ce+af+ag
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+b+ac+bc+ad+ae+be+bf+ag+cg+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+a+b+c+ac+bc+d+ad+cd+e+ae+ce+f+af+bf+df+ef+g+bg+dg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b a+ac+ad+e+de+f+bf+cf+ef+ag+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+b+ac+d+ad+bd+e+be+ce+f+bf+cf+ef+cg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.035s b a+ab+ac+bc+ad+cd+af+cf
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.771s b 1+a+c+bc+ad+e+ae+ce+de+f+af+cf+df+ef+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.719s b b+ab+c+ac+bd+cd+ce+f+af+bf+cf+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.716s b 1+a+b+ab+c+bc+e+ae+be+ce+f+af+bf+cf+ag
+class 23641 nl2 28 scan 1.01s hist 28:1 32:30 36:749 40:16472 44:272464 48:2736024
+  buckets w28/d36:1 w32/d32:30 w36/d28:749 w40/d24:16461 w40/d25:11 w44/d20:271764 w44/d21:700
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+ac+bc+cd+de+af+bf+cf+bg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ac+d+ad+cd+f+bf+ef+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+c+ac+bc+ad+cd+ae+be+ce+bf+cf+df+ef+ag
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+c+bd+e+cf+ef+cg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b b+c+ac+bd+af+bf+cf+ag+bg+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+bd+e+ce+ef+ag+bg+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.095s b bc+d+ad+bd+e+ae+f+af+bf+cf+ef+g+ag+bg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.096s b 1+a+b+ab+c+bc+d+ad+bd+cd+ae+de+af+bf+df+g+ag+bg+cg+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.085s b ab+c+ac+d+ad+bd+e+ce+f+af+bf+cg+dg+eg+fg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.219s b ab+bd+ae+ce+ef+g+ag+cg+eg+fg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.192s b ab+bc+bd+be+af
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.229s b b+ab+bc+bd+e+ae+bf+g+ag+bg
+class 65028 nl2 32 scan 1.01s hist 32:19 36:640 40:16104 44:275072 48:2737172
+  buckets w32/d32:19 w36/d28:640 w40/d24:16100 w40/d25:4 w44/d20:274792 w44/d21:280
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b 1+c+ac+bd+e+ce+f+cf+ef+ag+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.003s b b+ab+c+ac+cd+f+af+df+ag+bg+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+ac+bc+cd+e+ae+be+ce+de+ef+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+bd+cd+ae+de+af+df
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+c+ac+d+bd+cd+e+de+f+af+bf+df+ef+g+ag+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ac+d+ad+cd+ae+ce+de+cf+g+ag+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.103s b 1+b+bc+d+ad+bd+ce+de+f+df+ef+g+bg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.099s b ab+c+ac+bc+d+ad+bd+e+be+bf+cf+df+ef+g+ag+bg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.089s b ab+d+ad+bd+e+ae+be+ce+af+df+ef
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.208s b ac+ad+e+ae+de+af+ef
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.188s b c+ac+bc+d+ad+bd+e+ae+be+ce+df+ef
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.225s b c+ac+bc+d+ad+bd+ce+de+af+bf+cf+df+ef
+class 8077 nl2 34 scan 1.36s hist 34:42 38:3006 42:71682 46:932982
+  buckets w34/d30:42 w38/d26:3006 w42/d22:71682 w46/d18:932718 w46/d19:264
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+c+d+e+df+g+bg+cg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+c+ac+d+bd+ae+de+f+af+bf+df+ef+g+cg+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ac+d+bd+be+de+af+bf+df+ef+ag+bg+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+d+ad+bd+e+ae+be+ce+de+f+af+bf+cf+bg+dg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b d+e+ae+be+ce+f+af+bf+g+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b e+ae+be+ce+de+f+af+cf+df+ag+bg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b b+ab+c+bc+ad+ae+ce+f+af+df+ag+bg+dg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+a+b+ab+bd+cd+e+ae+be+af+bf+cf+df+ef+ag+bg+cg+dg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.021s b b+ab+ac+bc+bd+ae+ce+f+af+bf+g+ag+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.729s b 1+a+b+ab+c+ac+bc+d+ad+bd+e+ae+be+ce+de+f+af+cf+df+ef
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.764s b 1+a+b+ab+c+ac+bc+d+bd+cd+e+ae+be+ce+de+f+af+bf+df+cg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.924s b 1+a+b+ab+c+bc+d+cd+e+be+ce+de+f+bf+cf+df+g+bg+cg+dg
+class 47317 nl2 32 scan 1.01s hist 32:6 36:566 40:16028 44:276018 48:2739552
+  buckets w32/d32:6 w36/d28:566 w40/d24:16028 w44/d20:275983 w44/d21:35
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+ac+bc+bd+ae+be+de+af+bf+ef+g+ag+cg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+ab+c+bc+d+ad+cd+de+f+cf+ag+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ac+d+ad+bd+cd+e+de+af+ef+ag+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+a+ab+ad+bd+cd+e+ae+ce+f+af+cf+ef+ag
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b c+bc+d+ad+cd+e+ae+f+af+bf+ef+ag+bg+cg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.010s b ac+d+ce+de+bf+df+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.089s b ab+d+ad+bd+cd+e+ae+be+ce+de+ef+ag+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.095s b ac+ad+bd+cd+ae+be+de+cf+ef+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.087s b a+ab+ac+d+ad+bd+cd+ae+be+de+f+bf+cf+df+ef+g+bg+eg
+class 48971 nl2 34 scan 1.35s hist 34:61 38:3095 42:71497 46:931603
+  buckets w34/d30:61 w38/d26:3095 w42/d22:71495 w42/d23:2 w46/d18:931192 w46/d19:411
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+c+bc+bd+e+de+f+df+ef+g+bg+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+c+ac+d+cd+e+ae+de+f+af+bf+cf+df+g+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+d+bd+de+f+af+bf+df+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b c+bc+d+ad+e+be+af+bf+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+c+ac+d+ad+e+ae+f+af+g+ag+cg+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ac+bc+d+ad+cd+e+ae+af+df+ef+bg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b a+ab+c+ad+bd+cd+be+af+df+ef+g+dg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.014s b 1+c+d+cd+e+ce+f+bf+df+ef+g+dg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ab+ac+bc+d+ad+cd+ae+be+de+bf+cf+ef+ag+cg+dg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.038s b a+b+c+bd+ae+be+ce+bf
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.035s b a+ab+ac+bd+e+ae+be+af+cf+df+g+bg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.740s b ab+ac+d+bd+cf+df+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.784s b b+ab+bc+bd+e+ce+bf+ef+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.793s b bc+d+cd+be+f+bf+df+ef+dg
+class 9865 nl2 32 scan 1.05s hist 32:2 36:436 40:16024 44:277244 48:2741064
+  buckets w32/d32:2 w36/d28:436 w40/d24:16024 w44/d20:277232 w44/d21:12
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+ac+bc+bd+be+ce+af+cf+df+g+ag+dg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+ac+d+ad+cd+ae+ce+af+df+ag+bg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+ab+bc+bd+be+bg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+bc+d+ad+e+ae+be+de+cg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b a+b+ad+bd+e+ce+bf+ef
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b 1+b+ab+ac+d+bd+ae+ce+g+bg+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.110s b 1+b+c+bc+ad+ae+ce+de+f+af+bf+df+g+ag+bg+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.103s b 1+b+ab+ac+d+bd+e+be+ce+f+bf+df+ef+g+bg+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.102s b bc+d+ad+bd+cd+be+de+bf+g+bg+dg+fg
+class 52241 nl2 30 scan 1.38s hist 30:1 34:94 38:3279 42:71105 46:929103
+  buckets w30/d34:1 w34/d30:94 w38/d26:3279 w42/d22:71101 w42/d23:4 w46/d18:928084 w46/d19:1019
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+c+bc+d+ad+bd+cd+e+ae+be+ce+g+bg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+bc+d+bd+e+ae+be+de+f+bf+df+g+dg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+c+ac+d+ad+bd+cd+e+ce+af+bf+df+ef+ag+bg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b d+ad+cd+e+de+af+cf+df+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+c+ac+bc+d+bd+e+ae+be+ce+de+bf
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+c+bc+ad+cd+e+ce+f+af+bf+cf+ef+g+ag+cg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b a+c+bc+d+bd+cd+ce+de+f+af+cf+df+ef+g+ag+bg+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b a+b+c+ac+cd+ae+ce+f+cf+df+ag+bg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b ab+bc+d+ad+bd+e+ae+be+ce+de+df+g+ag+bg+cg+dg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.038s b cd+e+ae+be+ce+de+f+af+bf+df
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.046s b 1+b+ac+bc+d+ad+cd+e+de+f+bf+df+ef
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b 1+a+b+c+d+ad+cd+de+f+bf+df+ef+ag+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.827s b bc+bd+cd+ae+f+af+bf+df+ag+bg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.867s b 1+a+ab+c+ac+d+ad+cd+e+ae+ce+de+bf+df+g+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.842s b 1+a+b+bc+d+ce+af+cf+df+ef+g+ag+bg+dg+fg
+class 11280 nl2 32 scan 1.02s hist 32:5 36:498 40:15996 44:276870 48:2739508
+  buckets w32/d32:5 w36/d28:498 w40/d24:15996 w44/d20:276834 w44/d21:36
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+ac+bc+ae+be+bf+bg+dg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+d+ad+bd+cd+de+cf+g+ag+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+c+d+bd+ce+de+af+df+g+ag+bg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b g+bg+cg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+b+ab+c+bc+d+ad+bd+cd+e+be+de+f+bf+df
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+bc+bd+ae+bf+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.099s b 1+a+b+ab+c+ac+d+cd+e+ae+de+f+af+df+g+cg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.099s b a+c+bc+d+bd+de+af+cf+df+ef+ag+cg+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.090s b 1+a+c+ac+bc+d+bd+cd+e+ae+f+af+df+g+cg+eg+fg
+class 32175 nl2 30 scan 1.36s hist 30:1 34:104 38:3197 42:71347 46:928965
+  buckets w30/d34:1 w34/d30:104 w38/d26:3197 w42/d22:71339 w42/d23:8 w46/d18:927703 w46/d19:1262
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ab+ac+d+bd+af+cf+ef+ag+cg+dg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ac+bc+d+ad+bd+be+f+af+bf+cf+bg+cg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ac+bc+bd+ae+be+ce+df+ef+ag
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ad+ae+ce+cf+bg+cg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+be+bf+ag
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+c+bc+ce+de+cf+df
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+a+b+ac+d+bd+e+ae+be+ce+f+bf+df+ef+g+ag+bg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ab+bc+ad+bd+ae+af+g+bg+cg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+a+b+ab+c+ac+bc+d+bd+e+ae+ce+de+f+bf+cf+ef
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.043s b a+ac+ae+be+af+bf+ag+bg+cg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b 1+a+b+ab+ac+d+ad+bd+ae+ce+f+bf+cf+ag
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.037s b b+ab+c+ac+bd+be+ce+cf+bg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.778s b b+ab+ad+bd+be+de+bg+cg+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.774s b ab+c+ac+bc+bd+cd+e+ae+ce+af+cf+ef+ag+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.849s b 1+a+b+ab+c+ac+bc+d+cd+e+ae+be+de+f+af+bf+df+g+cg+eg+fg
+class 35777 nl2 34 scan 1.35s hist 34:41 38:3003 42:71781 46:932391
+  buckets w34/d30:41 w38/d26:3003 w42/d22:71781 w46/d18:932168 w46/d19:223
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+c+ac+bc+cd+e+ae+be+ce+de+bf+ef
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+ac+d+ad+bd+e+ae+be+ce+de+cf+ef+ag+bg+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+ab+bd+cd+e+be+f+af+bf+cf+df+g+ag+eg+fg
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b 1+b+ab+c+bc+d+bd+cd+be+ce+de+f+ag+eg+fg
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b a+b+ac+bc+d+bd+ae+be+ce+de+af+cf+g+cg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ab+ac+bc+bd+cd+ce+cf+df+g+ag+bg+cg+dg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+c+ac+d+e+ce+af+cf+df+g+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ac+bc+d+ad+bd+cd+e+ae+ce+de+af+df+ef+g+ag+cg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+b+ab+c+bc+ad+bd+cd+ae+f+af+bf+cf+g+bg+cg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.906s b b+c+d+ad+e+ae+ce+cf+df+bg+cg+dg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.869s b cf+ef+cg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 1.008s b a+ac+ad+cd+ae+af+df+ef+g+eg+fg
+class 65935 nl2 32 scan 1.02s hist 32:12 36:592 40:16192 44:275056 48:2739088
+  buckets w32/d32:12 w36/d28:592 w40/d24:16192 w44/d20:274940 w44/d21:116
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+c+ac+bd+cd+be+ce+de+af+bf+df+ef+g+ag+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+bc+d+cd+ae+be+ce+de+f+af+bf+cf+bg+cg+dg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+ac+ad+cd+ce+f+bf+ef+bg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b 1+a+b+c+bc+d+ad+bd+cd+f+af+bf+df+g+bg+dg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.009s b ab+c+ac+ad+ce+cf+ef+g+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ab+ae+be+ce+af+g+bg+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.093s b 1+a+c+ac+bc+bd+e+f+af+df+bg+dg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.120s b ab+ac+d+ad+bd+cd+e+ce+f+cf+df+cg+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.109s b c+ac+bc+e+ae+be+de+ag+cg
+class 57344 nl2 28 scan 1.04s hist 28:1 32:39 36:761 40:16616 44:271764 48:2734980
+  buckets w28/d36:1 w32/d32:39 w36/d28:761 w40/d24:16591 w40/d25:25 w44/d20:270884 w44/d21:880
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+c+bc+ae+be+ce+bf+ag+bg+cg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.003s b a+b+ab+c+ac+bc+e+ae+be+af+bf+cf+ef+g+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b a+ab+c+bc+d+bd+cd+e+ae+be+f+af+cf+df+g+bg+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+ab+c+cd+e+de
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b a+ad+e+be+de+ag+bg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+b+ac+d+bd+cd+e+ae+be+f+bf+ef
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.086s b c+bc+d+bd+ae+de+bf+cf+df+g+bg+cg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.085s b b+ac+bc+bd+e+ae+ce+bg+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.084s b 1+a+b+ab+c+ac+e+be+ce+f+af+cf+ef+g+bg+eg+fg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.193s b ab+c+ac+bd+cf
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.190s b 1+a+ab+c+ac+d+ad+bd+cd+e+ae+de+f+cf+ef+g+ag+dg+fg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.189s b ab+ac+bc+d+ad+cd+ae+be+de+f+af+bf+cf+ef+g+ag+bg+cg+eg
+class 39963 nl2 32 scan 1.03s hist 32:6 36:492 40:16008 44:276836 48:2739800
+  buckets w32/d32:6 w36/d28:492 w40/d24:16008 w44/d20:276793 w44/d21:43
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b 1+a+ab+c+ac+d+ad+cd+ce+f+df+g+ag+cg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b ab+c+ac+bc+be+ce+de+af+bf+bg+cg+dg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+c+ac+ad+bd+cd+e+ce+de+bf+cf+g+bg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+d+cd+ae+ce+f
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+ab+c+ac+bc+bd+ae+be+ce+de+f+af+bf+df+ef
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b b+ab+bc+bd+cd+be+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.084s b 1+b+c+bc+ad+cd+e+be+ce+f+bf+cf+g+bg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.088s b ab+ac+ad+de+af+cf+ef+g+cg+dg+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.115s b 1+a+ac+bc+d+bd+be+ce+f+af+ef+g+ag+dg+fg
+class 35729 nl2 32 scan 1.05s hist 32:6 36:492 40:16008 44:276836 48:2739800
+  buckets w32/d32:6 w36/d28:492 w40/d24:16008 w44/d20:276808 w44/d21:28
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+ab+c+ac+bc+bd+cd+ae+be+de+f+bf+ef+ag+dg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+ac+bc+d+ad+bd+cd+e+be+af+cf+df+ef+ag+cg+dg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+c+bc+cd+e+ae+be+ce+de+df+g+dg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b c+ac+bc+bd+cd+ae+cf+g+ag+bg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.011s b b+ab+ac+bc+ad+be+bf+ef+g+ag+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b a+ab+c+bc+d+ad+bd+be+ce+de+af+cf+df+ef+g+ag+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.103s b a+ab+c+ac+bc+ad+cd+ce+de+af+ag+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.097s b 1+a+b+ab+ac+d+ad+bd+e+ae+be+de+f+bf+df+ef+ag+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.104s b 1+a+b+ab+bc+d+ad+bd+cd+e+ae+be+de+f+ef+g+ag+bg+dg+fg
+class 40150 nl2 30 scan 1.36s hist 30:3 34:85 38:3262 42:71314 46:928482
+  buckets w30/d34:3 w34/d30:85 w38/d26:3262 w42/d22:71288 w42/d23:26 w46/d18:926889 w46/d19:1593
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ab+d+ad+bd+ae+ce+cf+df
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b bc+cd+ae+be+af+cf+ef+g+ag+cg+dg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+d+ad+cd+ce+g+ag+bg+cg+dg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+c+ac+bc+d+ad+cd+e+f+bf+cf+df+ef
+  cand w 46 d 19 rho 5 w+2rho 56 ok 1 t 0.002s b a+ab+bc+d+cd+de+af+df+ef+ag+bg+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ab+c+ac+bc+bd+e+ae+de+f+af+df
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b c+ac+bd+cd+e+be+de+f+af+bf+df+ag+cg+dg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+ab+c+bd+cd+ae+de+f+cf+df+g+bg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.015s b ac+d+ad+bd+ce+de+bf+df+ef+bg+dg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.036s b ab+c+bc+d+ad+bd+ce+af+bf+df+ag
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.038s b b+ab+c+ac+bc+bd+cd+e+ae+ce+de+bf+cf+df+ef+bg+dg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.045s b ac+bd+be+af+cf+g+ag+bg+dg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.924s b a+b+c+bc+d+bd+ae+be+ce+af+bf+cf+df+g+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.721s b b+ab+c+ac+bc+bd+ae+bf+cf+g+dg+fg
+  cand w 38 d 26 rho 8 w+2rho 54 ok 1 t 1.108s b ce+af+bg+cg+dg+fg
+class 41082 nl2 32 scan 1.03s hist 32:5 36:488 40:16104 44:276344 48:2741036
+  buckets w32/d32:5 w36/d28:488 w40/d24:16104 w44/d20:276310 w44/d21:34
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+ac+d+ad+cd+ae+ce+de+f+bf+ag+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b c+ac+bc+cd+ae+ce+df+ag+bg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+d+cd+de+af+bf+df+g+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+a+b+ab+c+ac+bc+cd+e+be+ce+f+af+cf+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+b+c+bc+d+bd+e+ae+be+ce+de+ag+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b 1+a+c+ac+d+ad+bd+cd+be+bf+bg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.090s b a+b+bc+bd+ae+be+de+df+ag+bg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.114s b ab+cd+e+be+ce+df+g+ag+bg+cg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.084s b 1+a+b+c+ac+bc+d+ad+bd+cd+e+be+ce+af+ag
+class 58881 nl2 28 scan 1.01s hist 28:5 32:66 36:957 40:16944 44:268804 48:2729912
+  buckets w28/d36:5 w32/d32:66 w36/d28:956 w36/d29:1 w40/d24:16804 w40/d25:140 w44/d20:265186 w44/d21:3586 w44/d22:32
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+ab+c+ac+bc+ad+cd+e+ae+ce+de+f+af+bf+cf+g+ag+bg+cg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b b+ab+c+bc+d+ad+ae+be+de+cf+bg+cg+dg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+ab+bc+bd+cd+be+ce+de+f+af+bf+bg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.007s b ce+de+f+cf+df+ef+ag
+  cand w 44 d 21 rho 7 w+2rho 58 ok 1 t 0.008s b ad+cd+e+de+df+ef+eg+fg
+  cand w 44 d 21 rho 7 w+2rho 58 ok 1 t 0.008s b ac+d+ae+de+af+cf+cg+eg+fg
+  cand w 44 d 22 rho 6 w+2rho 56 ok 1 t 0.015s b c+ac+cd+ce+de+af+cf+ef+cg+dg+fg
+  cand w 44 d 22 rho 7 w+2rho 58 ok 1 t 0.017s b 1+ad+e+g+eg
+  cand w 44 d 22 rho 7 w+2rho 58 ok 1 t 0.017s b 1+a+c+d+cd+f+af+cf+df+g+dg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.111s b 1+a+b+bc+ad+cd+e+ae+be+ce+f+cf+ef+g+dg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.106s b 1+a+b+ab+c+bc+d+ad+cd+e+be+de+f+af+cf+ef+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.086s b 1+b+d+ad+bd+e+be+de+f+bf+ef
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.219s b a+ac+d+ad+ae+de+af+cf+g+cg+dg+eg+fg
+  cand w 40 d 25 rho 8 w+2rho 56 ok 1 t 0.243s b ad+cd+g+dg+eg
+  cand w 40 d 25 rho 7 w+2rho 54 ok 1 t 0.201s b 1+a+d+ad+e+ae+de+g+eg
+class 16994 nl2 30 scan 1.34s hist 30:3 34:88 38:3239 42:71369 46:928527
+  buckets w30/d34:3 w34/d30:88 w38/d26:3239 w42/d22:71345 w42/d23:24 w46/d18:926832 w46/d19:1695
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+ab+c+ac+bc+ad+cd+be+ce+ef+bg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+c+ac+bd+cd+be+de+f+af+bf+df+bg+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+c+d+bd+e+be+ce+bf+df+bg+cg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+b+ab+ac+d+ad+bd+cd+e+ae+f+df+ef+g+ag+bg+dg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ab+c+ac+ad+bd+cd+ae+be+ce+af+bf+cf+g+ag+bg+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b a+ac+ad+cd+e+ae+af+bf+ef+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b ab+ac+d+ad+bd+ae+be+de+af+ag+bg+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b 1+b+c+ac+bc+ad+bd+e+ae+be+ce+f+af+bf+cf+df+ef+ag+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b a+b+ac+bc+bd+be+f+af+cf+df+ef+g+cg+dg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.041s b a+b+ab+bc+cd+e+be+ce+f+af+cf+ag+bg+cg+eg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.043s b 1+ab+c+d+ad+e+be+de+f+cf+df+ef+g+cg+dg+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b a+ab+c+bc+cd+be+af+ag+bg+cg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.676s b 1+a+b+ab+bd+ae+ce+cf+ef+ag+bg+cg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.735s b 1+a+b+c+ac+bc+d+bd+cd+be+f+af+bf+g+ag+cg+dg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.632s b b+ab+d+cd+be+bf+df+bg+dg+fg
+class 66184 nl2 30 scan 1.35s hist 30:2 34:94 38:3236 42:71292 46:928860
+  buckets w30/d34:2 w34/d30:94 w38/d26:3236 w42/d22:71270 w42/d23:22 w46/d18:927284 w46/d19:1576
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b b+c+ac+bc+ad+cd+be+af+bf+cf+bg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ac+d+ad+bd+cd+e+be+ce+f+af+cf+ef+g+ag+cg+dg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ac+bc+d+ad+bd+ae+be+af+df+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ab+ad+cd+ae+be+ce+af+cf+ag+cg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ac+bc+f+af+bf+df+ef+cg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+ab+bd+be+af+bf+df+ef+bg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.018s b c+ac+bc+ad+e+be+ce+de+af+cf+bg+cg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.015s b 1+a+c+ac+bc+d+cd+ce+f+af+bf+df+g+ag+dg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ab+ac+bc+d+ad+bd+be+ce+bf+df+cg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.038s b c+ac+bd+cd+e+ae+be+de+bf+cf+ef+bg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.043s b 1+b+c+bc+d+cd+e+ce+f+cf+g+bg+cg+dg+eg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.034s b ac+bd+ae+be+bf+bg+cg+eg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.732s b ab+bd+ae+de+ef
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.858s b b+ab+c+bc+bd+cd+be+ce+bf+cf+bg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.811s b 1+a+b+ab+c+ac+d+bd+cd+e+ae+be+f+bf+cf+g+bg+cg
+class 58873 nl2 32 scan 1.02s hist 32:24 36:608 40:16128 44:275488 48:2735136
+  buckets w32/d32:24 w36/d28:608 w40/d24:16128 w44/d20:275112 w44/d21:376
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+b+ac+bc+ad+bd+ae+be+ce+de+af+bf+bg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+d+ae+be+ce+f+bf+df+ef+g+ag+bg+cg+dg+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+b+c+bc+d+bd+cd+e+ae+de+g+ag+cg+eg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+c+ac+d+ad+e+ae+de+ef+g+ag+cg+dg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b ae+ce+g+ag+bg+cg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b b+c+ac+bc+d+ad+bd+be+ce+de+bg+cg+eg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.110s b ab+c+ac+bc+ad+cd+e+ae+ce+de+f+af+df+bg+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.086s b b+ac+d+ad+be+de+af+bf+df+g+ag+eg+fg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.091s b 1+a+b+bc+d+ad+bd+e+ae+be+de+f+af+bf+cf+ef+g+ag+bg+cg+dg+fg
+class 44668 nl2 34 scan 1.36s hist 34:82 38:3174 42:71290 46:930542
+  buckets w34/d30:82 w38/d26:3174 w42/d22:71289 w42/d23:1 w46/d18:929869 w46/d19:673
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+b+ab+ac+d+e+ae+ce+af+bg+dg+eg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+a+b+c+ac+d+ad+bd+cd+e+ae+be+ce+de+af+bf+cf+df+ef+g+ag+bg+cg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+c+d+cd+e+be+ce+de+f+bf+cf+df+ef+g+dg+eg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+c+e+ae+ce+af+df+ef+g+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+ac+d+ad+e+ae+ce+de+f+ef+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b b+c+ac+bd+cd+ae+be+ce+f+af+cf+ef+g+dg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b a+ac+bd+cd+e+be+ce+de+df+ag
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b ac+ad+bd+ae+f+af+bf+cf+df+eg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b a+ab+ac+bd+cd+ae+de+f+af+bf+df+ef+ag+eg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.040s b ac+ad+e+ae+ce+de+f+af+df+dg+eg+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.677s b 1+a+b+ab+c+d+ad+bd+cd+e+ae+ce+de+af+df+ef+fg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.866s b b+ab+bc+d+ad+cd+be+ce+de+df+ef+g+ag+cg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.713s b a+ab+ac+ad+ae+ce+f+af+cf+df+ef
+class 5638 nl2 32 scan 1.02s hist 32:7 36:492 40:15936 44:277348 48:2737908
+  buckets w32/d32:7 w36/d28:492 w40/d24:15936 w44/d20:277298 w44/d21:50
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.005s b b+ab+c+bc+d+ad+ce+f+df+ef+g+bg+eg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b a+ab+ac+ad+cd+ae+de+af+bf+df+ag+eg+fg
+  cand w 44 d 20 rho 6 w+2rho 56 ok 1 t 0.004s b 1+a+b+ab+c+d+ad+bd+f+af+cf+df+ag
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b cd+de+bf+df+ag+cg+dg+fg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b bc+d+ad+cd+ae+g+ag+bg+dg+eg
+  cand w 44 d 21 rho 6 w+2rho 56 ok 1 t 0.008s b 1+a+c+ac+bc+bd+e+be+ce+f+bf+cf+df+bg+dg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.104s b b+ab+bd+e+ae+ce+de+f+af+cf+ag
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.081s b f+bf+ef+ag+cg
+  cand w 40 d 24 rho 7 w+2rho 54 ok 1 t 0.091s b a+b+ac+bc+ad+bd+de+af+bf+ef+ag+bg+fg
+class 17719 nl2 34 scan 1.38s hist 34:69 38:3039 42:71585 46:932011
+  buckets w34/d30:69 w38/d26:3039 w42/d22:71584 w42/d23:1 w46/d18:931460 w46/d19:551
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b 1+b+ab+d+ad+bd+cd+ae+be+ce+f+af+bf+cf+df+g+bg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b ac+d+ad+bd+ce+de+cf+df+ef+g+cg+dg+eg+fg
+  cand w 46 d 18 rho 5 w+2rho 56 ok 1 t 0.001s b a+bc+bd+cd+be+de+f+af+bf+cf+df+ag+bg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b 1+a+b+d+ad+bd+e+be+ce+de+f+af+bf+df+ef+g+ag+bg+dg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b c+ac+bc+ad+cd+e+ae+be+ce+de+cf+df+ef+ag+bg+cg+eg+fg
+  cand w 46 d 19 rho 6 w+2rho 58 ok 1 t 0.002s b ab+bc+cd+e+ae+ce+f+af+bf+cf
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.014s b ab+bc+bd+cd+f+af+bf+cf+ef
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.016s b b+ab+ac+bc+ad+be+de+bf+cf+df+bg+eg+fg
+  cand w 42 d 22 rho 6 w+2rho 54 ok 1 t 0.017s b 1+a+ab+ac+bc+d+ad+bd+be+de+f+af+cf+ag+bg+eg+fg
+  cand w 42 d 23 rho 7 w+2rho 56 ok 1 t 0.041s b 1+a+b+ab+c+ac+bc+d+bd+cd+e+ae+ce+f+af+bf+df+ef
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.743s b 1+a+b+ab+c+bc+d+ae+ce+f+af+cf+df+ag
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.824s b b+ab+bc+bd+e+be+ce+de+bf+ef+g+ag+cg+dg
+  cand w 38 d 26 rho 7 w+2rho 52 ok 1 t 0.756s b b+bc+ad+bd+be+ce+af+bf

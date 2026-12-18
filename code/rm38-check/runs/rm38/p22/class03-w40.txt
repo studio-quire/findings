@@ -1,0 +1,5 @@
+class 3 145+123 weight 40 exit 3221226505
+coset 145+123 + RM(2,7): weights 24:32 32:512 40:48032 44:131072 48:2911232 52:15859712 56:57119808 60:114032640 64:156664832 68:114032640 72:57119808 76:15859712 80:2911232 84:131072 88:48032 96:512 104:32
+weight 40 elements by dual dimension: d26:46080 d28:1920 d29:32
+  b=02dc82a w=40 |Z|=88 d=26 1_Z in dual: yes; r2:uncovered 33551409 r4:uncovered 32524771 r6:uncovered 6159834 r8:uncovered 0 -> even radius 8, w+2R = 56, min even ball count 128
+  b=019d9b3 w=40 |Z|=88 d=26 1_Z in dual: yes; r2:uncovered 33551409 r4:uncovered 32524771 r6:uncovered 6159834 r8:uncovered 0 -> even radius 8, w+2R = 56, min even ball count 128

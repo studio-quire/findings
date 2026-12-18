@@ -1,0 +1,6 @@
+class 5 123+245+346 weight 44 exit 0
+coset 123+245+346 + RM(2,7): weights 32:448 40:25088 44:229376 48:2822400 52:15826944 56:56634880 60:116064256 64:153664128 68:116064256 72:56634880 76:15826944 80:2822400 84:229376 88:25088 96:448
+  b=156b8ddf w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045681 r4:uncovered 544646 r6:uncovered 8 r8:uncovered 0 -> even radius 8, w+2R = 60, min even ball count 20512
+  b=1d7e3716 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045681 r4:uncovered 544646 r6:uncovered 8 r8:uncovered 0 -> even radius 8, w+2R = 60, min even ball count 20512
+  b=f406420 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045681 r4:uncovered 544646 r6:uncovered 8 r8:uncovered 0 -> even radius 8, w+2R = 60, min even ball count 20512
+  b=1e110aba w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045681 r4:uncovered 544646 r6:uncovered 8 r8:uncovered 0 -> even radius 8, w+2R = 60, min even ball count 20512

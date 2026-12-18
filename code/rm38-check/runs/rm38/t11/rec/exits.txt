@@ -1,0 +1,4 @@
+deg5 exit 0 
+deg4 exit 0 
+deg7 exit 1 
+deg6 exit 0 

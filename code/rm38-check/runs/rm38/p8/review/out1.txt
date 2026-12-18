@@ -1,0 +1,194 @@
+ok 31826 w 46 n 82 d 20 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 80 3006 62084 511664 469966 1775
+ok 16994 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 82 3060 53600 187393 18008
+ok 67769 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 80 2830 47368 185098 26767
+ok 55096 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 79 2879 50751 189147 19287
+ok 54971 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 80 2906 50528 188709 19920
+ok 5880 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 81 3017 54732 192175 12138
+ok 33365 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 81 2977 55965 335385 129867 12
+ok 33365 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 81 2974 51711 187302 20075
+ok 34130 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 82 3151 58008 188978 11924
+ok 64151 w 46 n 82 d 19 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 82 3167 63168 354288 103582
+ok 52241 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 82 3085 59765 343977 117376 2
+ok 48971 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 81 3108 62214 354383 104499 2
+ok 8077 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 81 3001 54039 189976 15046
+ok 40150 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 78 2786 48907 189452 20920
+ok 66184 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 81 3030 58222 340523 122423 8
+ok 66184 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 82 3033 52544 188709 17775
+ok 28901 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 82 3059 53275 186772 18955
+ok 28901 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 81 3003 57764 341642 121780 17
+ok 8077 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 80 2944 52327 189572 17220
+ok 33365 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 75 2555 46183 302754 172575 145
+ok 66184 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 80 2959 56615 338816 125810 7
+ok 44668 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 82 3081 55685 190360 12935
+ok 31826 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 81 3011 53109 188261 17681
+ok 3752 w 46 n 82 d 18 rho 5 sum 56 claim w 46 rho 5 e2e yes worst8 56 levels 1 80 2939 51861 188434 18829
+ok 5880 w 46 n 82 d 19 rho 6 sum 58 claim w 46 rho 6 e2e yes worst8 58 levels 1 81 3022 57875 338114 125190 5
+ok 62170 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3408 79334 819591 1178122 16612
+ok 13258 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3397 78469 811793 1186031 17377
+ok 27919 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 83 3297 75584 790475 1207694 20018
+ok 57344 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 81 3083 64887 536681 443082 761
+ok 51876 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3373 77369 798936 1197883 19506
+ok 27919 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3438 81213 841683 1158107 12626
+ok 13258 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3362 77325 798632 1196191 21557
+ok 58881 w 44 n 84 d 22 rho 7 sum 58 claim w 44 rho 7 e2e yes worst8 58 levels 1 83 3256 74620 901903 2807491 406862 88
+ok 67530 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3323 71491 568782 404394 501
+ok 44685 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3377 78078 815254 1183074 17284
+ok 13258 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3354 73763 589156 382025 193
+ok 47317 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3379 77935 803883 1191040 20830
+ok 65935 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 83 3225 68335 559780 416841 311
+ok 39963 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3340 73258 589559 382132 202
+ok 60022 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3380 74615 594090 376243 163
+ok 15410 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 82 3196 68556 561240 415064 437
+ok 47317 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3356 73673 585427 385708 327
+ok 65028 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 83 3230 71459 740904 1255305 26170
+ok 30470 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3387 78127 807744 1188621 19188
+ok 15410 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 83 3243 72239 748913 1242584 30089
+ok 11280 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3412 79569 816871 1178339 18876
+ok 41082 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3338 75744 786982 1209091 21912
+ok 59364 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 82 3204 71872 750101 1244626 27266
+ok 44685 w 44 n 84 d 20 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 83 3204 67766 548469 428389 664
+ok 5638 w 44 n 84 d 21 rho 6 sum 56 claim w 44 rho 6 e2e yes worst8 56 levels 1 84 3380 78055 815480 1184045 16107
+ok 33365 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3564 88829 1243787 5480118 1572153 70
+ok 67769 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3571 89491 1256428 5481404 1557538 89
+ok 40150 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3581 90459 1282064 5496880 1515443 94
+ok 40150 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 83 3297 77671 971079 2846705 295468
+ok 67769 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3571 89491 1256428 5481404 1557538 89
+ok 21720 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3610 90756 1154590 2786977 158284
+ok 16994 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3545 88273 1246668 5528121 1521883 31
+ok 9589 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3547 86325 1075116 2820221 209008
+ok 9589 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3585 90347 1278290 5564652 1451607 40
+ok 54971 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3414 80299 981390 2829996 299119
+ok 38559 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3561 89099 1260969 5515302 1519507 83
+ok 48971 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3619 93081 1342493 5619676 1329607 45
+ok 33365 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 85 3447 84051 1164338 5320891 1815523 272
+ok 22918 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3597 90127 1150047 2796598 153848
+ok 54971 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3572 87868 1099983 2803917 198877
+ok 54971 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3596 89556 1124696 2804885 171484
+ok 35777 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3579 88370 1104812 2800461 196995
+ok 5880 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3622 93171 1340483 5599679 1351516 50
+ok 40150 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3559 89333 1264877 5518911 1511798 43
+ok 31826 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3581 88271 1099610 2803269 199486
+ok 52241 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3548 86510 1083822 2818707 201630
+ok 66184 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3560 87588 1107367 2818259 177443
+ok 48971 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3557 87494 1102234 2807822 193110
+ok 48971 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3625 93323 1340197 5583761 1367585 30
+ok 67769 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3567 87151 1078349 2819320 205830
+ok 9589 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3595 89250 1113222 2800480 187670
+ok 5880 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3411 80882 995134 2831200 283591
+ok 22918 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3507 86587 1098288 2812387 193449
+ok 3752 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3582 88703 1120188 2803759 177985
+ok 9589 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3580 89926 1264042 5483751 1547172 50
+ok 40150 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3601 91818 1315057 5577939 1400060 46
+ok 21002 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 84 3403 81577 1012556 2838961 257722
+ok 21720 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3506 85827 1080883 2827649 196353
+ok 5880 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3567 89185 1255259 5501436 1539014 60
+ok 44668 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3598 89818 1137694 2795050 168057
+ok 31826 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3583 90213 1267642 5503492 1523536 55
+ok 32175 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3596 89458 1129141 2807833 164189
+ok 52241 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3593 89772 1138870 2797014 164968
+ok 21002 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3603 91611 1305719 5582406 1405152 30
+ok 40150 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3527 85336 1065540 2834226 205588
+ok 8077 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3610 91166 1173184 2784524 141733
+ok 21720 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 85 3509 88122 1251253 5510299 1535208 131
+ok 48971 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3586 89237 1130760 2807321 163313
+ok 33365 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3559 88864 1250170 5492010 1553796 122
+ok 66184 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3573 89454 1255816 5484039 1555580 59
+ok 31826 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3591 89591 1137551 2808494 154990
+ok 64151 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3605 90515 1151306 2790387 158404
+ok 54971 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3620 92980 1334841 5615340 1341714 26
+ok 16994 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3535 87731 1236492 5504991 1555707 65
+ok 17719 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3598 90058 1145417 2795088 160056
+ok 35777 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3584 89226 1129750 2798448 173209
+ok 28901 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3588 89124 1116448 2786755 198302
+ok 21002 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3581 88942 1129343 2809096 163255
+ok 8077 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3607 90777 1159770 2796742 143321
+ok 67769 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3549 85699 1050233 2814078 240658
+ok 31826 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3466 84632 1173608 5349290 1777435 90
+ok 45375 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3590 89224 1131188 2805631 164584
+ok 44668 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3619 92671 1325791 5592710 1373694 36
+ok 3752 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3590 89583 1140133 2802922 157989
+ok 21720 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 85 3509 88122 1251253 5510299 1535208 131
+ok 45375 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3577 88108 1105206 2820698 176628
+ok 32175 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3552 88254 1234306 5459076 1603219 114
+ok 67769 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3571 89491 1256428 5481404 1557538 89
+ok 9589 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3585 88674 1108666 2806192 187100
+ok 64151 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3607 90790 1162122 2791920 145778
+ok 17719 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3597 91925 1324452 5625625 1342836 86
+ok 8077 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3490 85194 1069184 2819870 216480
+ok 16994 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3571 88191 1118523 2820335 163597
+ok 21720 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3559 88969 1260801 5513618 1521424 150
+ok 52241 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3625 93346 1343755 5609619 1338132 44
+ok 16994 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3595 89681 1134937 2803665 162339
+ok 31826 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3565 88943 1247683 5478478 1569757 95
+ok 35777 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3560 87724 1115510 2818032 169391
+ok 40150 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3601 89819 1142335 2807281 151181
+ok 67769 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3534 85411 1050643 2819128 235501
+ok 28901 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3605 90417 1147498 2792800 159897
+ok 44668 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3539 85763 1064843 2826605 213467
+ok 28901 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3576 88229 1105690 2819403 177319
+ok 38559 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3592 91111 1302048 5595577 1396158 35
+ok 21002 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3608 91943 1308955 5576350 1407624 41
+ok 55096 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3595 90174 1157783 2793327 149338
+ok 66184 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3566 89133 1249719 5471632 1574390 81
+ok 21720 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3592 89496 1128018 2795581 177530
+ok 50947 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3499 85783 1080639 2816693 207604
+ok 9589 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3560 89071 1255712 5495178 1544904 96
+ok 34130 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3604 90525 1166965 2806228 126895
+ok 54971 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3590 90814 1288281 5555294 1450484 58
+ok 32175 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3594 91327 1301665 5562859 1429000 76
+ok 38559 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3549 86466 1081691 2831402 191109
+ok 21002 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3566 87482 1090938 2807250 204981
+ok 3752 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3610 90916 1161580 2788927 149184
+ok 50947 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3596 89824 1151728 2815961 133108
+ok 31826 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3607 90345 1149335 2811951 138979
+ok 66184 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3569 89285 1256445 5508764 1530388 70
+ok 55096 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3520 87568 1118588 2808777 175765
+ok 66184 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3595 89654 1135280 2801161 164527
+ok 52241 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3570 87906 1103847 2807692 191202
+ok 5880 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3580 90127 1275587 5515713 1503423 91
+ok 5880 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3550 86542 1077308 2823055 203762
+ok 38559 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3551 86798 1085107 2830102 188659
+ok 50947 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3604 91941 1319691 5601423 1371819 43
+ok 34130 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3593 89631 1142737 2803511 154745
+ok 32175 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3596 89983 1148245 2798340 154053
+ok 17719 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3483 84510 1054618 2827721 223886
+ok 55096 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3602 91359 1297057 5562159 1434278 66
+ok 5880 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3509 86400 1091090 2811736 201483
+ok 52241 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3550 88337 1241790 5481923 1572814 107
+ok 34130 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3592 89706 1147762 2802884 150273
+ok 17719 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3512 86923 1106862 2831742 165179
+ok 33365 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3590 89227 1121882 2801001 178517
+ok 64151 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3569 88608 1134417 2823991 143632
+ok 32175 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3598 91278 1296756 5555418 1441408 63
+ok 50947 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3522 87841 1125884 2814374 162597
+ok 54971 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3587 91163 1303654 5583703 1406364 50
+ok 66184 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3573 88183 1105889 2811449 185123
+ok 32175 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3515 84378 1044119 2820652 241553
+ok 16994 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3547 88418 1250383 5495804 1550307 62
+ok 44668 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3571 88540 1131189 2825714 145203
+ok 16994 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3555 87061 1088113 2821568 193920
+ok 48971 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3519 86979 1098969 2812449 192302
+ok 22918 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3591 89711 1137284 2790072 173559
+ok 38559 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3551 86902 1096551 2820696 186517
+ok 55096 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3610 90844 1164453 2790540 144770
+ok 38559 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3576 90301 1284369 5530156 1480058 61
+ok 33365 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3619 91072 1152181 2789545 157800
+ok 45375 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 86 3604 90646 1171361 2802654 125952
+ok 52241 w 42 n 86 d 23 rho 7 sum 56 claim w 42 rho 7 e2e yes worst8 56 levels 1 86 3587 90786 1292016 5586969 1415120 43
+ok 33365 w 42 n 86 d 22 rho 6 sum 54 claim w 42 rho 6 e2e yes worst8 54 levels 1 85 3470 84109 1051003 2824678 230958
+ok 67530 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3758 98584 1558949 9650278 5461385 4173
+ok 65935 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3801 101968 1632814 9786412 5248152 3980
+ok 11280 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3798 102214 1654234 9905623 5107943 3315
+ok 65028 w 40 n 88 d 25 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3804 103617 1781648 14251726 17167254 246294
+ok 47317 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3793 101539 1636060 9913222 5119991 2522
+ok 58535 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3804 102384 1642733 9789460 5234454 4292
+ok 68202 w 40 n 88 d 25 rho 8 sum 56 claim w 40 rho 8 e2e yes worst8 56 levels 1 86 3534 90145 1456540 11733938 19218154 1051594 440
+ok 57344 w 40 n 88 d 25 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3774 101160 1702505 13593236 17826052 327616
+ok 63053 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3789 101097 1620652 9813261 5235353 2975
+ok 41168 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3792 101664 1642228 9957229 5070186 2028
+ok 65935 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3768 99342 1575112 9649476 5444939 4490
+ok 13258 w 40 n 88 d 24 rho 7 sum 54 claim w 40 rho 7 e2e yes worst8 54 levels 1 88 3764 99193 1566458 9512179 5589000 6533
+ok 8077 w 38 n 90 d 26 rho 7 sum 52 claim w 38 rho 7 e2e yes worst8 52 levels 1 90 4005 114068 2137438 21145467 41700280 2007515
+ok 28901 w 38 n 90 d 26 rho 7 sum 52 claim w 38 rho 7 e2e yes worst8 52 levels 1 90 3990 112857 2092405 20529629 42028963 2340929
+ok 54971 w 38 n 90 d 26 rho 7 sum 52 claim w 38 rho 7 e2e yes worst8 52 levels 1 90 3987 112624 2084607 20449405 42125618 2332532
+total ok 193 bad 0

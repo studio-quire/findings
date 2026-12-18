@@ -1,0 +1,22 @@
+c2 88 26 all 1 88 3678 92425 1451017 11976315 30137616 21479754 1962120 5850
+c3 88 26 all 1 80 3022 69888 1026638 8236528 26364937 25208624 6159834 39312
+c4 88 25 all 1 85 3465 85918 1298465 9244991 15344245 7446222 131040
+c5 88 25 all 1 80 2926 61624 758317 5090160 13710771 11618792 2305201 6560
+c6 84 21 all 1 84 3246 65544 539505 976687 505824 6261
+c7 88 25 all 1 88 3719 94482 1407149 9256812 15227363 7425754 138984 80
+c8 84 21 all 1 84 3280 66518 553483 974638 491812 7336
+c9 88 25 all 1 86 3437 83908 1235489 8472382 15310835 8220720 227454 120
+c10 88 25 all 1 88 3792 99076 1500127 9691880 15217620 6986172 55676
+c11 88 25 all 1 88 3750 96624 1446897 9423096 15252584 7257408 73984
+
+c2 w 40 d 26 even radius 8 uncovered-even counts match p22: True OK
+c3 w 40 d 26 even radius 8 uncovered-even counts match p22: True OK
+c4 w 40 d 25 even radius 8 uncovered-even counts match p22: True OK
+c5 w 40 d 25 even radius 8 uncovered-even counts match p22: True OK
+c6 w 44 d 21 even radius 6 uncovered-even counts match p22: True OK
+c7 w 40 d 25 even radius 8 uncovered-even counts match p22: True OK
+c8 w 44 d 21 even radius 6 uncovered-even counts match p22: True OK
+c9 w 40 d 25 even radius 8 uncovered-even counts match p22: True OK
+c10 w 40 d 25 even radius 8 uncovered-even counts match p22: True OK
+c11 w 40 d 25 even radius 8 uncovered-even counts match p22: True OK
+ALL TEN CLASSES OK

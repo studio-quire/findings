@@ -1,0 +1,13 @@
+cls 3307 best 18 iters 30000 found-at 18 check ok cubic 1+a+b+ab+c+ac+bc+abc+d+bd+cd+bcd+e+be+ce+bce+de+bde+cde+f+af+abf+cf+acf+df+cdf+ef+cef+def+acg+eg+aeg+ceg+deg+fg+cfg+dfg
+cls 3308 best 20 iters 30000 found-at 2 check ok cubic c+ac+bc+abc+cd+acd+bcd+e+ae+bce+de+ade+ef+cef+def+cg+acg+bcg+dg+adg+eg+aeg+bfg
+cls 3309 best 16 iters 30000 found-at 3 check ok cubic af+acf+ef+cef+def+afg+efg
+cls 3310 best 20 iters 30000 found-at 5 check ok cubic bce+f+af+bf+abf+cf+acf+bcf+df+adf+ef+bef+def+fg+afg+bfg+efg
+cls 3311 best 20 iters 30000 found-at 6 check ok cubic c+ac+bc+cd+acd+bcd+ce+bce+ade+bde+cde+abf+cf+acf+bcf+df+adf+bdf+bef+cef+def+ag+abg+acg+adg+bdg+aeg+afg+efg
+cls 3312 best 18 iters 30000 found-at 1 check ok cubic a+ab+ac+abc+d+abd+cd+e+ae+ce+ace+f+bf+cf+bcf+def+ag+abg+acg+dg+cdg+eg+aeg+ceg+fg+bfg+cfg
+cls 3313 best 16 iters 30000 found-at 9 check ok cubic 1+a+b+ab+e+ae+be+abe+cf+acf+df+def+g+ag+bg+abg+eg+aeg+beg+cfg+dfg
+cls 3314 best 14 iters 30000 found-at 7 check ok cubic g+bcg+dg+eg+deg+fg+dfg+efg
+cls 3315 best 12 iters 30000 found-at 1 check ok cubic cfg
+cls 3316 best 16 iters 30000 found-at 1 check ok cubic d+ad+bd+abd+cd+acd+bcd+abe+de+ade+bde+cde+ef+aef+bef+cef+def
+cls 3317 best 8 iters 30000 found-at 1 check ok cubic 0
+summary build Dec 17 2026_22:55:28 degree 4 classes 11 over20 0 sec 6.5 hist 8:1 12:1 14:1 16:3 18:2 20:3
+over20 lines (0-based):

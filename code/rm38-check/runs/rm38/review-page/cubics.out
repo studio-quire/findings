@@ -1,0 +1,14 @@
+classes 3486 degrees [(-1, 1), (4, 11), (5, 167), (6, 1711), (7, 1596)]
+t11/rec/t11_deg7.txt lines 1596 bad 0
+t11/rec/t11_deg6.txt lines 1711 bad 0
+t11/rec/t11_deg5.txt lines 167 bad 0
+t11/rec/t11_deg4.txt lines 11 bad 0
+t11/t11_all.txt lines 1711 bad 0
+t11/t11_odd.txt lines 1596 bad 0
+classes of degree >= 4 without a cubic within 19/18/20/20: []
+degree 7 hist [(1, 1), (3, 1), (7, 1), (9, 1), (11, 5), (13, 34), (15, 166), (17, 1376), (19, 11)]
+degree 6 hist [(2, 1), (4, 1), (6, 3), (8, 8), (10, 27), (12, 97), (14, 411), (16, 997), (18, 166)]
+degree 5 hist [(4, 1), (6, 1), (8, 3), (10, 5), (12, 17), (14, 35), (16, 78), (18, 25), (20, 2)]
+degree 4 hist [(8, 1), (12, 1), (14, 1), (16, 3), (18, 2), (20, 3)]
+odd classes not within 17 (1-based): [1, 1000, 1303, 1304, 1355, 1362, 1538, 1547, 1585, 1587, 1591]
+of them with nonzero centred covariance: [1, 1000, 1303, 1304, 1355, 1362, 1538, 1547]

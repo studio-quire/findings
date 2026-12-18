@@ -1,0 +1,5 @@
+h7 25-layer: linear span, all roots 5 | root 0 only 0 | roots in H 4 | roots in A 0 | affine dim 4 | span of the b's 5
+h9 25-layer: linear span, all roots 4 | root 0 only 0 | roots in H 3 | roots in A 0 | affine dim 3 | span of the b's 4
+h10 25-layer: linear span, all roots 4 | root 0 only 0 | roots in H 3 | roots in A 0 | affine dim 3 | span of the b's 4
+h11 25-layer: linear span, all roots 4 | root 0 only 0 | roots in H 3 | roots in A 0 | affine dim 3 | span of the b's 4
+h12 25-layer: linear span, all roots 4 | root 0 only 0 | roots in H 3 | roots in A 0 | affine dim 3 | span of the b's 4

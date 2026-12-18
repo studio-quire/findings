@@ -1,0 +1,10 @@
+odd class with nl2 17: cubic+point yes
+205 classes, 85 odd, 6 of them cubic+point; 0 odd non-cubic+point classes with nl2 > 15
+7 odd classes with nl2 = 15:
+   nl2 15: |A15| 112 |H25| 0 maxD 27 cubic+point yes
+   nl2 15: |A15| 16 |H25| 0 maxD 23 cubic+point no
+   nl2 15: |A15| 40 |H25| 544 maxD 25 cubic+point no
+   nl2 15: |A15| 66 |H25| 414 maxD 25 cubic+point no
+   nl2 15: |A15| 72 |H25| 256 maxD 25 cubic+point no
+   nl2 15: |A15| 72 |H25| 512 maxD 25 cubic+point no
+   nl2 15: |A15| 96 |H25| 1024 maxD 25 cubic+point no

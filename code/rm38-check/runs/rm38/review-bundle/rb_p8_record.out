@@ -1,0 +1,11 @@
+B-3-4-7.dat lines 68443 nonempty 68443 by degree [(-1, 1), (3, 11), (4, 68431)] distinct 68443 min term degree 3
+exact quartics 68431 ; others at lines [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 68442]
+certs.txt: lines for 68431 classes; kinds {'ordinary': 68410, 'none': 12, 'lemma7': 9} ; equals the quartic set: True
+  ordinary by (w,d,rho): [((36, 28, 9), 3), ((38, 26, 8), 1), ((40, 24, 7), 34640), ((40, 25, 7), 11), ((42, 22, 6), 33755)]
+  lemma7: [66749, 67479, 67893, 67959, 67971, 68212, 68248, 68436, 68441]  none: [66549, 66581, 67489, 67597, 67967, 68197, 68198, 68380, 68381, 68398, 68423, 68426]
+p8v files ['v0.txt', 'v1.txt', 'v2.txt', 'v3.txt', 'v4.txt', 'v5.txt', 'v6.txt', 'v7.txt', 'v_32.txt', 'v_extra.txt', 'v_high.txt'] ; ok lines 68425 ; lines not ok or malformed 0 []
+STATUS over the 68431 exact-quartic classes: {'ordinary, p8 and p8v agree': 68425, 'marked, all 128 points verified by p8v': 6}
+  verified ordinary by (w,d,rho): [((36, 28, 9), 3), ((36, 29, 9), 2), ((36, 30, 9), 4), ((36, 32, 9), 1), ((38, 26, 8), 1), ((38, 27, 8), 6), ((38, 28, 8), 1), ((40, 24, 7), 34641), ((40, 25, 7), 11), ((42, 22, 6), 33755)] ; of them compared on (w,d,rho) only (no unc in the cert): 5
+  marked classes: [(67967, True), (68197, True), (68198, True), (68381, True), (68398, True), (68423, True)]
+  without a verified certificate: 0 []
+  classes with more than one ok line: 0 [] ; ok lines for non-quartic or uncertified classes: []

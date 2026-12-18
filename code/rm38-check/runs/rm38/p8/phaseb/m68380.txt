@@ -1,0 +1,4 @@
+mcls 68380 nl2 40
+cert 68380 ordinary w 40 d 24 rho 7 sum 54 t 0 b 1+a+b+ab+bd+cd+e+ae+be+f+af+df+g+ag+bg+eg+fg
+mdone 68380 ordinary sec 2.4
+end 68380

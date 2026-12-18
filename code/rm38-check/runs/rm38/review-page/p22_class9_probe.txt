@@ -1,0 +1,14 @@
+coset 127+123+147+245+167 + RM(2,7): weights 32:128 36:1024 40:18432 44:261120 48:2729472 52:16118784 56:55760896 60:117836800 64:151417600 68:117836800 72:55760896 76:16118784 80:2729472 84:261120 88:18432 92:1024 96:128
+weight 44 elements by dual dimension: d21:259072 d22:2048
+  b=f3c9000 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045545 r4:uncovered 547042 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=15c32004 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045898 r4:uncovered 617490 r6:uncovered 72 r8:uncovered 0 -> even radius 8, w+2R = 60, min even ball count 21120
+  b=12002614 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045545 r4:uncovered 547042 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=38cabeb w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045545 r4:uncovered 547042 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=1faaf862 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045545 r4:uncovered 547042 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=8c02224 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045764 r4:uncovered 573405 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 20
+  b=1407b80f w=44 |Z|=84 d=22 1_Z in dual: yes; r2:uncovered 2094036 r4:uncovered 1432524 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 16
+  b=18082c0 w=44 |Z|=84 d=22 1_Z in dual: yes; r2:uncovered 2094036 r4:uncovered 1432524 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 16
+  b=082b24c w=44 |Z|=84 d=22 1_Z in dual: yes; r2:uncovered 2094036 r4:uncovered 1432524 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 16
+  b=08082c0 w=44 |Z|=84 d=22 1_Z in dual: yes; r2:uncovered 2094036 r4:uncovered 1432524 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 16
+  b=1421b71 w=44 |Z|=84 d=22 1_Z in dual: yes; r2:uncovered 2094036 r4:uncovered 1432524 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 16
+  b=1446012c w=44 |Z|=84 d=22 1_Z in dual: yes; r2:uncovered 2094036 r4:uncovered 1432524 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 16

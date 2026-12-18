@@ -1,0 +1,18 @@
+rank-2 labels per point: 31 (point 1)
+h6: weight 15, nl2 (min D) 15, max D 27, |A15| 112, |H25| 0, cubic+point yes
+h7: weight 15, nl2 (min D) 15, max D 25, |A15| 96, |H25| 1024
+   source star root 1610 point 3: 15 labels, span dim 5: 1 6 7 192 193 198 199 3078 3079 3102 3103 3270
+   largest target star in the 25 layer: span dim 5 (root 2, point 18)
+h8: weight 19, nl2 (min D) 15, max D 23, |A15| 16, |H25| 0
+h9: weight 15, nl2 (min D) 15, max D 25, |A15| 72, |H25| 512
+   source star root 8194 point 1: 5 labels, span dim 5: 10 1026 1034 1096 1099
+   largest target star in the 25 layer: span dim 4 (root 1, point 20)
+h10: weight 15, nl2 (min D) 15, max D 25, |A15| 72, |H25| 256
+   source star root 0 point 2: 15 labels, span dim 5: 4 16 21 128 132 144 149 2048 2052 2064 2069 2177
+   largest target star in the 25 layer: span dim 4 (root 25344, point 1)
+h11: weight 15, nl2 (min D) 15, max D 25, |A15| 40, |H25| 544
+   source star root 0 point 1: 15 labels, span dim 5: 2 8 10 65 67 72 74 1024 1027 1032 1035 1088
+   largest target star in the 25 layer: span dim 4 (root 261, point 32)
+h12: weight 15, nl2 (min D) 15, max D 25, |A15| 66, |H25| 414
+   source star root 0 point 2: 5 labels, span dim 5: 5 149 2064 2065 2193
+   largest target star in the 25 layer: span dim 4 (root 89, point 45)

@@ -1,0 +1,5 @@
+h7 root 1610 point 3 level 15: 15 elements, span dim 5; the root's own cost D(root) = 15
+h9 root 8194 point 1 level 15: 5 elements, span dim 5; the root's own cost D(root) = 15
+h10 root 0 point 2 level 15: 15 elements, span dim 5; the root's own cost D(root) = 15
+h11 root 0 point 1 level 15: 15 elements, span dim 5; the root's own cost D(root) = 15
+h12 root 0 point 2 level 15: 5 elements, span dim 5; the root's own cost D(root) = 15

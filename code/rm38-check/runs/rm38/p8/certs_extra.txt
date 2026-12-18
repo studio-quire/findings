@@ -1,0 +1,8 @@
+cert 66549 ordinary w 38 d 27 rho 8 sum 54 t 0 b 1+a+b+c+d+ad+bd+cd+e+ae+be+ce+f+af+bf+cf+g+ag+bg+cg
+cert 66581 ordinary w 38 d 27 rho 8 sum 54 t 0 b ac+bc+cd+ae+be+de+f+af+bf+cf+df+ef+cg+eg
+cert 67489 ordinary w 38 d 27 rho 8 sum 54 t 0 b a+ac+ad+f+cf+df+cg+eg+fg
+cert 67597 ordinary w 38 d 27 rho 8 sum 54 t 0 b a+ab+d+bd+ae+de+f+ef+ag+dg+eg+fg
+cert 68380 ordinary w 40 d 24 rho 7 sum 54 t 0 b 1+a+b+ab+bd+cd+e+ae+be+f+af+df+g+ag+bg+eg+fg
+cert 66749 ordinary w 38 d 27 rho 8 sum 54 t 6.215 unc 134217638,134213798,134108554,132172633,110588066,25278208,4992,0 b c+ac+bc+d+ad+bd+f+af+bf+ag+cg+eg
+cert 67893 ordinary w 38 d 27 rho 8 sum 54 t 6.196 unc 134217642,134214087,134119746,132436448,114106660,35523536,60992,0 b bc+be+bg
+cert 67959 ordinary w 38 d 28 rho 8 sum 54 t 11.649 unc 268435369,268431750,268334421,266531461,245257916,126093080,2824368,0 b d+bd+be+de+g+bg+eg

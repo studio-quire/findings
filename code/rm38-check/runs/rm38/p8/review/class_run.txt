@@ -1,0 +1,80 @@
+cls 11 nl2 30 scan 0.25 hist 30:7 34:113 38:3638 42:70330 46:926106
+cert 11 ordinary w 42 d 22 rho 6 sum 54 t 0.010 b 1+a+c+e+ae+ce+f+af+cf+ef+g+ag+bg+dg
+time 11 0.26 tried 1
+cls 12 nl2 30 scan 0.26 hist 30:13 34:123 38:3826 42:69982 46:924350
+cert 12 ordinary w 42 d 22 rho 6 sum 54 t 0.011 b e+ae+be+de+f+af+df+ag+dg+eg+fg
+time 12 0.27 tried 1
+cls 13 nl2 34 scan 0.25 hist 34:132 38:3212 42:71668 46:925372
+cert 13 ordinary w 42 d 22 rho 6 sum 54 t 0.007 b ab+ac+bd+cd+be+ce+f+bf+df+g+ag
+time 13 0.25 tried 1
+cls 500 nl2 32 scan 0.24 hist 32:18 36:564 40:16152 44:275580 48:2737928
+cert 500 ordinary w 40 d 24 rho 7 sum 54 t 0.057 b bc+cd+e+be+ce+de+af+eg
+time 500 0.30 tried 1
+cls 4321 nl2 34 scan 0.25 hist 34:29 38:2855 42:72153 46:933587
+cert 4321 ordinary w 42 d 22 rho 6 sum 54 t 0.017 b ac+be+ce+bf+cf+bg+cg
+time 4321 0.26 tried 1
+cls 9999 nl2 30 scan 0.25 hist 30:1 34:57 38:3088 42:71552 46:931588
+cert 9999 ordinary w 42 d 22 rho 6 sum 54 t 0.010 b 1+a+b+ab+e+ae+be+ce+de+f+af+bf+g+ag+fg
+time 9999 0.26 tried 1
+cls 17000 nl2 32 scan 0.24 hist 32:7 36:562 40:16012 44:276166 48:2739116
+cert 17000 ordinary w 40 d 24 rho 7 sum 54 t 0.064 b a+ab+ac+bc+d+bd+cd+e+ae+be+de+af+cf+ef+ag+dg
+time 17000 0.31 tried 1
+cls 23456 nl2 34 scan 0.25 hist 34:81 38:3171 42:71389 46:929951
+cert 23456 ordinary w 42 d 22 rho 6 sum 54 t 0.015 b ab+bc+de+f+cf+df+bg
+time 23456 0.26 tried 1
+cls 30303 nl2 34 scan 0.25 hist 34:68 38:3036 42:71684 46:931420
+cert 30303 ordinary w 42 d 22 rho 6 sum 54 t 0.006 b b+c+bc+e+ae+be+bf+cf+ef+bg
+time 30303 0.25 tried 1
+cls 37000 nl2 34 scan 0.26 hist 34:63 38:3085 42:71475 46:931921
+cert 37000 ordinary w 42 d 22 rho 6 sum 54 t 0.015 b 1+a+b+ab+ad+e+ae+be+ce+f+af+bf+ef+g+eg+fg
+time 37000 0.27 tried 1
+cls 41414 nl2 30 scan 0.26 hist 30:2 34:104 38:3426 42:70590 46:929074
+cert 41414 ordinary w 42 d 22 rho 6 sum 54 t 0.006 b b+ab+d+ad+bd+be+ce+de+f+af+cf+ef+cg
+time 41414 0.27 tried 1
+cls 48000 nl2 32 scan 0.24 hist 32:9 36:544 40:16088 44:275936 48:2739772
+cert 48000 ordinary w 40 d 24 rho 7 sum 54 t 0.086 b 1+a+b+ab+d+bd+e+ae+be+ce+de+af+bf+dg+eg+fg
+time 48000 0.32 tried 1
+cls 52525 nl2 30 scan 0.25 hist 30:1 34:81 38:3128 42:71576 46:929708
+cert 52525 ordinary w 42 d 22 rho 6 sum 54 t 0.006 b 1+a+c+ac+d+ad+cd+e+ce+de+fg
+time 52525 0.26 tried 1
+cls 59000 nl2 32 scan 0.24 hist 32:24 36:736 40:16384 44:272800 48:2737696
+cert 59000 ordinary w 40 d 24 rho 7 sum 54 t 0.075 b ac+d+ad+bd+cd+e+be+de+ef+dg
+time 59000 0.32 tried 1
+cls 63636 nl2 32 scan 0.24 hist 32:26 36:768 40:15984 44:274432 48:2734936
+cert 63636 ordinary w 40 d 24 rho 7 sum 54 t 0.075 b 1+a+b+c+ac+bc+d+ad+bd+cd+e+ce+bf+cf+df
+time 63636 0.31 tried 1
+cls 66000 nl2 34 scan 0.25 hist 34:48 38:2944 42:71968 46:932208
+cert 66000 ordinary w 42 d 22 rho 6 sum 54 t 0.013 b b+ab+bc+ad+bd+e+ae+de+f+af+cf+df+ag+cg+eg
+time 66000 0.26 tried 1
+cls 68000 nl2 28 scan 0.24 hist 28:16 32:224 36:1680 40:16128 44:265792 48:2708608
+cert 68000 ordinary w 40 d 24 rho 7 sum 54 t 0.057 b 1+a+c+ac+d+ad+be+de+f+af+bf+cf+df+g+ag+bg+fg
+time 68000 0.35 tried 2
+cls 68300 nl2 36 scan 0.22 hist 36:528 40:15968 44:276656 48:2740160
+cert 68300 ordinary w 40 d 24 rho 7 sum 54 t 0.065 b 1+a+ab+bc+d+ad+cd+e+ae+be+af+bf+cf+df+g+ag+dg+eg+fg
+time 68300 0.29 tried 1
+cls 68400 nl2 36 scan 0.26 hist 36:768 40:15872 44:274688 48:2739200
+cert 68400 ordinary w 40 d 24 rho 7 sum 54 t 0.083 b b+ab+ac+bc+d+ad+cd+ae+de+bf+cf+df+ag+bg+dg+fg
+time 68400 0.34 tried 1
+cls 68430 nl2 30 scan 0.28 hist 30:24 34:248 38:4064 42:70304 46:913344
+cert 68430 ordinary w 42 d 22 rho 6 sum 54 t 0.007 b 1+a+b+ab+c+ac+bc+d+ad+bd+ae+f+cf+df+eg
+time 68430 0.31 tried 4
+cls 68436 nl2 16 scan 0.23 hist 16:2 24:24 32:612 36:3072 40:30904 44:205824 48:2635358
+cert 68436 lemma7 w 16 b 0
+time 68436 0.23 tried 0
+cls 68437 nl2 26 scan 0.25 hist 26:8 30:32 34:384 38:5352 42:69632 46:890272
+cert 68437 ordinary w 42 d 22 rho 6 sum 54 t 0.009 b bc+d+ae+be+ce+f+af+cf+df+ef+dg+eg+fg
+time 68437 0.26 tried 1
+cls 68438 nl2 28 scan 0.24 hist 28:24 32:80 36:1240 40:20096 44:251488 48:2745024
+cert 68438 ordinary w 40 d 24 rho 7 sum 54 t 0.065 b 1+b+c+ac+bc+ae+g+bg+cg
+time 68438 0.38 tried 2
+cls 68439 nl2 20 scan 0.24 hist 20:4 24:4 28:28 32:344 36:2252 40:26804 44:221652 48:2691104
+cert 68439 ordinary w 40 d 25 rho 7 sum 54 t 0.146 b 1+a+b+c+ac+bc+d+cd+e+ae+be+ce+de+f+af+bf+df+ef+g+cg+eg+fg
+time 68439 0.38 tried 1
+cls 68440 nl2 22 scan 0.26 hist 22:8 34:1120 38:6720 42:64680 46:885024
+cert 68440 ordinary w 38 d 26 rho 8 sum 54 t 0.557 b a+b+bc+ad+bd+e+de+ag+bg+eg
+time 68440 0.82 tried 2
+cls 68441 nl2 8 scan 0.25 hist 8:1 24:35 32:1680 36:7168 40:13713 44:250880 48:2520000
+cert 68441 lemma7 w 8 b 0
+time 68441 0.26 tried 0
+cls 68442 skip degree -1
+cls 5 skip degree 3

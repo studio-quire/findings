@@ -1,0 +1,22 @@
+rank-2 labels: 651 per point: {31}
+h6: weight 15 nl2 15 maxD 27 |A| 112 |H| 0 cubic+point True
+h7: weight 15 nl2 15 maxD 25 |A| 96 |H| 1024 cubic+point False
+   source root 1610 in A: True; point 3; star [1, 6, 7, 192, 193, 198, 199, 3078, 3079, 3102, 3103, 3270, 3271, 3294, 3295]; span dim 5
+   largest 25-layer star (span dim, counting only stars of >= 4 labels): roots in H 4, roots in A 0, all roots 5
+h8: weight 19 nl2 15 maxD 23 |A| 16 |H| 0 cubic+point False
+h9: weight 15 nl2 15 maxD 25 |A| 72 |H| 512 cubic+point False
+   source root 8194 in A: True; point 1; star [10, 1026, 1034, 1096, 1099]; span dim 5
+   largest 25-layer star (span dim, counting only stars of >= 4 labels): roots in H 0, roots in A 0, all roots 4
+h10: weight 15 nl2 15 maxD 25 |A| 72 |H| 256 cubic+point False
+   source root 0 in A: True; point 2; star [4, 16, 21, 128, 132, 144, 149, 2048, 2052, 2064, 2069, 2177, 2181, 2193, 2196]; span dim 5
+   largest 25-layer star (span dim, counting only stars of >= 4 labels): roots in H 0, roots in A 0, all roots 4
+h11: weight 15 nl2 15 maxD 25 |A| 40 |H| 544 cubic+point False
+   source root 0 in A: True; point 1; star [2, 8, 10, 65, 67, 72, 74, 1024, 1027, 1032, 1035, 1088, 1091, 1097, 1098]; span dim 5
+   largest 25-layer star (span dim, counting only stars of >= 4 labels): roots in H 0, roots in A 0, all roots 4
+h12: weight 15 nl2 15 maxD 25 |A| 66 |H| 414 cubic+point False
+   source root 0 in A: True; point 2; star [5, 149, 2064, 2065, 2193]; span dim 5
+   largest 25-layer star (span dim, counting only stars of >= 4 labels): roots in H 3, roots in A 0, all roots 4
+signatures pairwise distinct: True
+205 classes, 85 odd, 6 cubic+point, 0 odd non-cubic+point with nl2 > 15
+odd classes with nl2 = 15: [(16, 0, 23, False), (40, 544, 25, False), (66, 414, 25, False), (72, 256, 25, False), (72, 512, 25, False), (96, 1024, 25, False), (112, 0, 27, True)]
+Wang reps signatures:      [(16, 0, 23), (40, 544, 25), (66, 414, 25), (72, 256, 25), (72, 512, 25), (96, 1024, 25), (112, 0, 27)]

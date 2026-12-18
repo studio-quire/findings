@@ -1,0 +1,15 @@
+lines 3486 by degree [(-1, 1), (4, 11), (5, 167), (6, 1711), (7, 1596)]
+min term degree over all reps 4
+distinct 3486
+runs/rm38/t11/t11_all.txt classes of degree 6 1711 all with a cubic line; over 18 : 0 []
+  hist [(2, 1), (4, 1), (6, 3), (8, 8), (10, 27), (12, 97), (14, 411), (16, 997), (18, 166)]
+runs/rm38/t11/t11_odd.txt classes of degree 7 1596 all with a cubic line; over 17 : 11 [0, 999, 1302, 1303, 1354, 1361, 1537, 1546, 1584, 1586, 1590]
+  hist [(1, 1), (3, 1), (7, 1), (9, 1), (11, 5), (13, 34), (15, 166), (17, 1376), (19, 11)]
+over17 classes (1-based line, covariance rank): [(1, 6), (1000, 4), (1303, 4), (1304, 4), (1355, 4), (1362, 4), (1538, 2), (1547, 2), (1585, 0), (1587, 0), (1591, 0)]
+reps.txt equals the nonzero-covariance over17 classes, in order: True
+paper Table V masks equal catalogue lines: {1: True, 1000: True, 1303: True, 1304: True, 1355: True, 1362: True, 1538: True, 1547: True}
+odd-class covariance rank distribution: [(0, 12), (2, 79), (4, 510), (6, 995)]
+runs/rm38/review-bundle/t11_deg5.txt classes of degree 5 167 all with a cubic line; over 20 : 0 []
+  hist [(6, 1), (8, 1), (12, 5), (14, 15), (16, 118), (18, 25), (20, 2)]
+runs/rm38/review-bundle/t11_deg4.txt classes of degree 4 11 all with a cubic line; over 20 : 0 []
+  hist [(8, 1), (12, 1), (16, 4), (18, 2), (20, 3)]

@@ -1,0 +1,2 @@
+class10 exit 0 
+class11 exit 0 

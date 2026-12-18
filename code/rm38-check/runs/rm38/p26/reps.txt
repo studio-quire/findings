@@ -1,0 +1,8 @@
+anf=abcd+abce+abef+bcef+cdef+acdef+abeg+abdeg+cdeg+acfg+abcfg+bdfg+abcdefg
+anf=abde+acde+acdf+bcef+abcef+abcdg+aceg+abfg+defg+abcdefg
+anf=acdf+acef+abcef+bdef+abcdg+bceg+adeg+abfg+abcdefg
+anf=acdf+bcdf+abcef+bdef+abcdg+bceg+adeg+abfg+abcdefg
+anf=abcd+acde+bcef+abcef+adef+abcdg+aceg+abfg+abcdefg
+anf=abde+acde+acdf+bcef+abcef+abcdg+aceg+abfg+abcdefg
+anf=abcde+bcef+adef+bcdg+aceg+abfg+abcdefg
+anf=abde+acde+abcde+bcdf+acef+acdg+abfg+abcdefg

@@ -1,0 +1,32 @@
+coset 127+234+125+457+245+167+126 + RM(2,7): weights 36:768 40:15872 44:274688 48:2739200 52:16014080 56:55878144 60:117928192 64:151169024 68:117928192 72:55878144 76:16014080 80:2739200 84:274688 88:15872 92:768
+weight 44 elements by dual dimension: d21:274688
+  b=19e42ed5 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1d411cd2 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045412 r4:uncovered 505669 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=170f7fa0 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1a9eba8f w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045293 r4:uncovered 498653 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 56
+  b=564e43c w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1e73eed5 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=b5c9266 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045293 r4:uncovered 498653 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 56
+  b=f44220c w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045412 r4:uncovered 505669 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=924736c w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=41c8508 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045293 r4:uncovered 498653 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 56
+  b=2429339 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045580 r4:uncovered 548631 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 51
+  b=1bb9336e w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1e747666 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=c42413a w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1d705016 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=81d40fd w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=19394326 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=26256e6 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=0b4bed0 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1d9593c7 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045412 r4:uncovered 505669 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 40
+  b=1f111996 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045384 r4:uncovered 502849 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 26
+  b=1b5c57ca w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1d6d3e13 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=e82306a w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045384 r4:uncovered 502849 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 26
+  b=171ff840 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=400bb08 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045580 r4:uncovered 548631 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 51
+  b=9024248 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1bffbb33 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045295 r4:uncovered 492166 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1daee31c w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
+  b=1c044b40 w=44 |Z|=84 d=21 1_Z in dual: yes; r2:uncovered 1045469 r4:uncovered 524030 r6:uncovered 0 -> even radius 6, w+2R = 56, min even ball count 48
