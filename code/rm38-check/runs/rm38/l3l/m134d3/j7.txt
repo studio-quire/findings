@@ -1,0 +1,39 @@
+# l3l build Dec 18 2026 14:25:42 run F bcde+abdf+acef+bdfg+cdfg+befg+abch+acdh+abeh+aceh+abfh+befh+bdgh+cegh+afgh dir 3 T 56 job 7/8
+# progress h 32767 outer 4096 secs 7
+# progress h 65535 outer 8192 secs 15
+# progress h 98303 outer 12288 secs 22
+# progress h 131071 outer 16384 secs 29
+# progress h 163839 outer 20480 secs 38
+# progress h 196607 outer 24576 secs 46
+# progress h 229375 outer 28672 secs 56
+# progress h 262143 outer 32768 secs 64
+# progress h 294911 outer 36864 secs 67
+# progress h 327679 outer 40960 secs 69
+# progress h 360447 outer 45056 secs 71
+# progress h 393215 outer 49152 secs 73
+# progress h 425983 outer 53248 secs 75
+# progress h 458751 outer 57344 secs 77
+# progress h 491519 outer 61440 secs 79
+# progress h 524287 outer 65536 secs 81
+# progress h 557055 outer 69632 secs 83
+# progress h 589823 outer 73728 secs 85
+# progress h 622591 outer 77824 secs 87
+# progress h 655359 outer 81920 secs 89
+# progress h 688127 outer 86016 secs 92
+# progress h 720895 outer 90112 secs 94
+# progress h 753663 outer 94208 secs 97
+# progress h 786431 outer 98304 secs 99
+# progress h 819199 outer 102400 secs 106
+# progress h 851967 outer 106496 secs 112
+# progress h 884735 outer 110592 secs 118
+# progress h 917503 outer 114688 secs 124
+# progress h 950271 outer 118784 secs 130
+# progress h 983039 outer 122880 secs 137
+# progress h 1015807 outer 126976 secs 142
+# progress h 1048575 outer 131072 secs 149
+w 40 pairs 1664 decided 1664 violations 0
+w 44 pairs 41344 decided 41344 violations 0
+w 48 pairs 354304 decided 354304 violations 0
+w 52 pairs 2052992 decided 2052992 violations 0
+total outer 131072 pairs 33554432 light 2450304 violations 0 best -1 secs 149
+# done

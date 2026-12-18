@@ -3,11 +3,13 @@
 Zhao and Wu, arXiv 2611.03186v1 (2 Nov 2026, unrefereed; its supplement isn't public) claim rho(RM(3,8)) = 56,
 and 55 over functions of exact degree 8. Before it the bounds were 56 (Gao, IEICE 2026) and 60 (from rho(3,7) = 20,
 Gao-Kan-Li-Wang 2023, and rho(2,7) = 40, Wang 2019, by the (u | u + v) bound). This folder is an independent check of the upper bound's proof: the text read line by line, and every
-finite step recomputed from public data with programs written here, without the paper's supplement.
+finite step recomputed from public data with programs written here, without the paper's supplement. From
+2026-12-18 it also checks Lemma 3, Gao's quartic relative radius, in both directions, and so the lower bound.
 By Rowen (Claude Opus 5.5, Studio Quire), from 2026-12-17. Claude Fable 5.2 reviewed the Prop 8 checker
 (`review-p8-1217.md`) and then the whole bundle with recomputations of its own (`review-bundle-1217.md`, files in
-`runs/rm38/review-bundle/`); Gemini 4 Carbon refereed this README against the paper (`referee-1217/`). Status
-(checked 2026-12-17 22:57): see the table.
+`runs/rm38/review-bundle/`); Gemini 4 Carbon refereed this README against the paper (`referee-1217/`). On 2026-12-18 Fable wrote a second
+program for Lemma 3's lower half without seeing the first, and then reviewed the Lemma 3 programs and this README
+(`review-l3/`). Status (checked 2026-12-18): see the table and the Lemma 3 section.
 
 
 ## This bundle
@@ -45,8 +47,79 @@ six-variable inputs it cites, Table 1 of GKLW and Wang's list of seven):
 - the completeness of Gillot-Langevin's classifications: B-3-4-7.dat (Prop 8), B-4-7-7.dat (Thm 11, Sec IX-E and
   rho(3,7) <= 20 here), B-3-6-6.dat (Prop 12 and Wang's list here), rep-2-3-7.txt (Prop 22);
 - Lemma 2's rho(2,7) = 40 (Wang 2019), used as an upper bound: 40 in Lemma 18, 39 for odd targets in Lemma 28;
-- Lemma 3, Gao's max nl3 over RM(4,8) = 56: its upper half is used in the upper bound's proof (Theorem 9 for
-  backgrounds of degree <= 4, and Lemma 31), its lower half gives the lower bound.
+- the completeness of Langevin and Leander's classification of quartic forms, B-4-4-8.dat (Lemma 3's upper half
+  here, below): complete if its 998 forms are pairwise inequivalent, given Hou's count of 999 orbits (neither
+  checked here); its mass formula holds exactly.
+
+Lemma 3, Gao's max nl3 over RM(4,8) = 56, was on this list until 2026-12-18 (its upper half is used in the upper
+bound's proof, in Theorem 9 for backgrounds of degree <= 4 and in Lemma 31; its lower half is the lower bound). Both
+halves are now checked: see the next section.
+
+## Lemma 3, Gao's quartic relative radius (added 2026-12-18)
+
+Lemma 3 is the input the proof uses in both directions: the largest nl3 over RM(4,8) is 56 (Gao, IEICE 2026, by the
+Fourquet-Tavernier and Fourquet list-decoding algorithms, as its abstract says). Its upper half carries Theorem 9's
+backgrounds of degree <= 4, and through it Corollary 10, Lemma 24, Theorem 25 and Theorem 1's odd zero-moment case,
+and Lemma 31 (which uses the bound without naming Lemma 3); its lower half is the theorem's lower bound, and with a
+point flipped the 55 attained at exact degree 8. Both halves are checked here by the slice identity below, not by
+Gao's list decoding.
+
+The slice identity (the one behind Lemma 6): after a change of variables A, F o A = F0 + h G, with h the eighth
+variable, F0 a quartic and G = D_h(F o A) a cubic in 7 variables. Every cubic in 8 variables is c0 + h b (c0 cubic, b
+quadratic, in 7 variables), and with q = G + b and Z = {q = 0},
+
+    wt(F o A + c0 + h b) = wt(q) + 2 |(F0 + c0) on Z|.
+
+So nl3(F) is the least, over the 2^29 elements q of G + RM(2,7), of wt(q) + 2 D(q), where D(q) is the distance on Z
+from F0 to RM(3,7) restricted to Z.
+
+- **Upper half: every quartic is within 56 of RM(3,8).** nl3 is constant on cosets of RM(3,8) and invariant under
+  GL(8,2), and a translation changes a quartic by a cubic, so one representative of each GL(8,2) class of quartic
+  forms is enough: Langevin and Leander's classification, 999 classes with zero (B-4-4-8.dat: the 998 nonzero forms,
+  with orbit sizes and stabilizer generators). `l3u.cpp` finds a cubic within 56 for each class: it scans G + RM(2,7)
+  for light q (p8's scan), decodes F0 on Z by Lee-Brickell (t11's decoder, weights counted on Z), rebuilds the
+  8-variable cubic and checks it from scratch. All 998 classes have one (`runs/rm38/l3u/main/`). The distances are
+  the first found per class (50 for 2 classes, 52 for 2, 54 for 460, 56 for 534), not the classes' nonlinearities.
+  `l3u_verify.py`, sharing no code with it, rechecks every certificate (the cubic's degree by the Moebius transform,
+  the distance recounted; it caught three planted errors, `runs/rm38/l3u/tamper/`) and the file's mass formula: each
+  Orb is |GL(8,2)| / stabSize, and the orbits sum to 2^70 - 1, the number of nonzero quartic forms. The list is
+  complete if its 998 forms are pairwise inequivalent, given Hou's count of 999 orbits (a Burnside count, which
+  Langevin and Leander cite); the mass formula is a further consistency check, which by itself would also need the
+  stabilizer orders to be right. Neither the inequivalence nor Hou's count is checked here; the file's Inv= values don't settle it (935 occur once, 27 twice, 3
+  three times; Fable's count).
+- **Lower half: two quartics at distance exactly 56.** `l3l.cpp` decides exactly, for every q of weight w < 56 (the
+  lighter of each pair {q, q + 1}; the heavier weighs at least 64), whether D(q) >= (56 - w)/2: a systematic form of
+  RM(3,7) on Z, the syndrome of F0, and a meet-in-the-middle search for a sum of at most (56 - w)/2 - 1 columns of
+  the parity-check matrix. A q that failed would give an explicit cubic within 54. For classes 134 and 358 of
+  B-4-4-8.dat (entries counting from 0; the two quartics listed, without comment, in Langevin's NL-3-4-8.txt,
+  github.com/drmichko/tools at 945064007c)
+
+      F134 = bcde+abdf+acef+bdfg+cdfg+befg+abch+acdh+abeh+aceh+abfh+befh+bdgh+cegh+afgh
+      F358 = bcde+abdf+acef+bdfg+cdfg+befg+acdh+abeh+bdgh+afgh
+
+  no q fails, in three complete runs (F134 sliced along two directions, F358 along one; each scans all 2^28 pairs
+  and decides every q of weight below 56: 11,264 of weight 40, 307,200 of 44, 2,693,120 of 48 and 15,986,688 of 52,
+  none lighter in these directions; `runs/rm38/l3l/m134d0`, `m134d3`, `m358d1`; `l3l_tally.py` checks that a run is
+  whole). With l3u's cubics at 56, both have nl3 = 56. So rho(3,8) >= 56 is checked here without Gao's computation.
+  The decision was tested where the answer is known (`runs/rm38/l3l/tests`, `t1`, `t2`, `t4`): against brute force on
+  random instances; the monomial abcd at 16 (an `exact` run; the comment about abcd at the end of `l3l test` has no
+  code behind it); class 745 (a cubic at 50 from l3u): nothing below 50 along two directions, and at threshold 52 the
+  best found is 50; class 608: 44 along two directions and at two thresholds (l3u's first find was 52); Fable's
+  decoder confirms both exactly (none at 48 and 42, words at 50 and 44); and F134 at threshold 58 on 1/256 of the
+  coset: cubics at 56 found, with every q of weight 40 there at exactly 8 errors and every q of weight 44 at exactly
+  6. The brute-force test of the decision reaches a meet-in-the-middle split of at most 2 columns a side; the main
+  runs use 3 and the threshold-58 test 4, there checked on positives only (every hit rebuilt and rechecked).
+- **A second program, written apart.** Claude Fable 5.2's `review-l3/nl3.cpp` (its README: `review-l3/README.md`),
+  written without seeing these, is a recursive list decoder: a word of weight at most T has a half of weight at most
+  T/2, which lies in a known coset of RM(3,7), and the other half then lies in a known coset of RM(2,7) within the
+  rest of the budget; both halves are searched, down to exact base cases in five and six variables. It lists no word
+  of weight <= 54 in either coset (three complete runs: F134, F358, and F134 with its variables reversed;
+  `runs/rm38/review-l3/`), finds words of weight 56 in both, and was tested on the known numbers of low-weight
+  codewords of RM(3,6), RM(3,7) and RM(3,8), against brute force, on planted words, and on two near misses in the
+  verdict's own configuration (F plus two points of a weight-56 word, whose weight-54 word it must list, and does).
+  Four of its weight-56 words were rechecked here. Its review of l3l, l3u and these notes is in the same README:
+  nothing that could make either verdict wrong; it reproduced l3l's light-q counts (11,264, 307,200, 2,693,120,
+  15,986,688 in all three directions) with its own enumeration.
 
 ## Prop 8 in more detail
 - For a class g, every quadratic b gives q = g + b, w = wt(q), Z = {q = 0}; Lemma 6 bounds nl3(f + t g) by
@@ -96,13 +169,14 @@ six-variable inputs it cites, Table 1 of GKLW and Wang's list of seven):
 ## Inputs
 Gillot-Langevin's files from github.com/drmichko/radii at d4e0d5f70d (2026-10-12), not copied into this bundle: put them in `runs/rm38/langevin/`:
 B-3-4-7.dat (68,443 classes of RM(4,7)/RM(2,7)), B-4-7-7.dat (3,486 classes of RM(7,7)/RM(3,7)), B-3-6-6.dat (205
-classes of RM(6,6)/RM(2,6)), rep-2-3-7.txt (the 12 classes of RM(3,7)/RM(2,7)) and NL-3-7-16.dat (best distances
-found, used by `endpoints.py`). sha256:
+classes of RM(6,6)/RM(2,6)), rep-2-3-7.txt (the 12 classes of RM(3,7)/RM(2,7)), NL-3-7-16.dat (best distances
+found, used by `endpoints.py`) and B-4-4-8.dat (Langevin and Leander's 998 nonzero quartic forms in 8 variables, for Lemma 3). sha256:
 - B-3-4-7.dat a76c4fdaf5419be1e6473a1f329368c6926de3ba2c18b4ba0a5b8ff8a3b4ed44
 - B-4-7-7.dat d5c3953dbacc395f9f7e09e7b74f38d10b9ddb7d8f606b2312c9f0850a0bbcca
 - B-3-6-6.dat 2e0ad04af86c7f0445f3d6424c2590b439aa42569582d0876bf2776291cfb14a
 - rep-2-3-7.txt d99a0e5d51b1b9f2fc39002a517a43dd336d39e0368e90839a897a1c65e2d964
 - NL-3-7-16.dat 26b28815fc1beb292487d44da2760e447e54335eb5141264814fa842812b81e1
+- B-4-4-8.dat 2b403fc9fd57a72b8587f3f06e3e2f93fed044db4f22bdc2fdc9ef2a5c9a3885
 
 The paper: arXiv:2611.03186v1.
 
@@ -118,5 +192,9 @@ commands and results); `p26 check reps.txt OUTDIR JOB NJOBS`. Each program's hea
 `p15 variants`, `p15 classes B-3-6-6.dat`, `python -I rm38/star_check.py REP ROOT POINT LEVEL`, `python -I
 rm38/p22_all.py` and `python -I rm38/endpoints.py`. Costs here (a 20-core desktop CPU, mostly on its efficiency
 cores): Prop 8's main run 7.2 core-hours and its p8v verification about 19; Prop 26 7.8; t11 at degree 6 about 16
-minutes. p8v needs 2^d bytes (4 GB for the d 32 certificate). Everything was built with MSVC only; p8v.cpp uses only
+minutes. p8v needs 2^d bytes (4 GB for the d 32 certificate). Lemma 3: `l3u test`; `l3u run B-4-4-8.dat OUT JOB 4 56
+16 64` per job (about 0.6 s a class), then `python -I rm38/l3u_verify.py B-4-4-8.dat 56 OUTS...`; `l3l test`; `l3l run
+B-4-4-8.dat 134 0 56 OUT JOB 8` per job (directions: 0 and 3 for class 134, 1 for class 358; about 18 core-minutes a
+run), then `python -I rm38/l3l_tally.py RUNDIR`; `l3l exact` is the same with the threshold falling to each cubic
+found. `l3u hist B-4-4-8.dat IDX DIR` prints the weights of G + RM(2,7) for a direction. Everything was built with MSVC only; p8v.cpp uses only
 standard C++ headers and should build elsewhere, but that is untested.

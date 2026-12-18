@@ -1,0 +1,10 @@
+# l3l build Dec 18 2026 14:25:42 run F bcde+abdf+acef+bdfg+cdfg+befg+abch+acdh+abeh+aceh+abfh+befh+bdgh+cegh+afgh dir 0 T 58 job 0/256
+violation w 40 D 8 dist 56 cubic 1+c+d+cd+e+be+ce+bce+de+bde+cde+f+cf+df+cdf+ef+def+g+cg+dg+cdg+fg+cfg+dfg+bh+bdh+ceh+deh+bfh+dfh+bgh+egh+fgh
+# progress h 1048320 outer 4096 secs 142
+w 40 pairs 400 decided 400 violations 400
+w 44 pairs 2016 decided 2016 violations 2016
+w 48 pairs 18656 decided 18656 violations 16224
+w 52 pairs 75872 decided 75872 violations 9392
+w 56 pairs 233072 decided 233072 violations 576
+total outer 4096 pairs 1048576 light 330016 violations 28608 best 56 secs 142
+# done

@@ -1,0 +1,22 @@
+# l3u build Dec 18 2026 14:18:13 run T 56 DIRS 16 S 64 job 0/1
+cls 0 dist 54 w 44 e 5 k 63 dir 0 tried 4 iters 26 secs 0.6 cubic 1+a+b+c+ac+bc+d+ad+abd+acd+e+ce+de+bde+bf+bcf+cdf+aef+def+abg+bdg+beg+fg+cfg+dfg+h+ah+bh+abh+ch+ach+bch+dh+adh+eh+ceh+deh+fh+afh+cfh+dfh+bgh
+cls 1 dist 56 w 48 e 4 k 63 dir 0 tried 3 iters 4 secs 0.7 cubic abd+de+ade+bde+cde+abf+adf+aef+g+ag+bg+abg+dg+adg+bdg+eg+aeg+deg+adh+gh+agh+bgh+dgh+egh
+cls 2 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.6 cubic 1+a+b+ab+c+ac+bc+abc+be+abe+bce+de+ade+f+bf+cf+bcf+adf+aef+bef+def+dg+adg+cdg+eg+aeg+ceg+dfg+h+ah+bh+abh+ch+ach+bch+deh+fh+afh+bfh+cfh+agh+dgh
+cls 3 dist 56 w 48 e 4 k 63 dir 0 tried 3 iters 6 secs 0.7 cubic b+ab+c+ac+bc+abc+bd+abd+cd+acd+bcd+be+ce+bce+bde+cde+bf+cf+acf+bcf+df+adf+aef+cef+def+g+abg+acg+dg+adg+eg+deg+fg+ch+ach+dh+adh+ceh+deh+bfh+gh+bgh+egh+fgh
+cls 4 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.6 cubic b+ab+ac+abc+bd+abd+cd+bcd+be+abe+ce+bce+de+ade+cde+acf+bcf+cdf+cef+ag+bg+acg+bdg+ceg+deg+fg+bfg+cfg+dfg+bh+abh+ch+bch+bdh+aeh+beh+deh+efh+gh+agh+cgh+dgh+egh
+cls 5 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.6 cubic d+bd+cd+bcd+e+ae+ce+ace+ade+bde+bf+abf+bcf+df+cdf+ef+aef+bef+cef+cg+acg+adg+cdg+eg+aeg+deg+fg+bfg+cfg+dfg+h+ah+bh+abh+ch+ach+bch+fh+afh+cfh
+cls 6 dist 54 w 44 e 5 k 63 dir 0 tried 4 iters 19 secs 0.6 cubic a+ac+ad+bd+abd+acd+bcd+ae+abe+ade+bde+af+acf+adf+bdf+cdf+aef+bef+cef+ag+abg+cg+adg+cdg+eg+deg+afg+cfg+dfg+efg+ah+ach+dh+aeh+deh+afh+dfh+efh+agh+cgh+dgh+egh+fgh
+cls 7 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.7 cubic a+ab+ac+abc+ad+bd+acd+bcd+ae+ace+de+cde+df+adf+cdf+aef+def+ag+abg+acg+adg+aeg+ceg+ah+adh+cdh+aeh+deh+afh+cgh
+cls 8 dist 56 w 48 e 4 k 62 dir 0 tried 3 iters 4 secs 0.6 cubic c+bc+cd+ae+abe+cde+af+bf+cf+acf+adf+bdf+cdf+aef+bef+g+ag+bg+abg+acg+dg+adg+eg+beg+fg+dfg+efg+h+ah+bh+abh+ch+bch+dh+adh+bdh+eh+beh+fh+cfh+dfh+efh+cgh
+cls 9 dist 56 w 48 e 4 k 63 dir 0 tried 3 iters 4 secs 0.6 cubic ce+de+ade+cde+abf+aef+cef+def+ag+bg+cg+adg+bdg+cdg+aeg+beg+deg+bfg+cfg+abh+bch+bdh+eh+aeh+beh+afh+cfh+dfh+agh+bgh+cgh+dgh+egh
+cls 10 dist 56 w 48 e 4 k 62 dir 0 tried 3 iters 3 secs 0.8 cubic 1+a+b+ab+c+ac+bc+abc+d+bd+cd+bcd+e+ae+be+abe+ce+ace+bce+de+bde+f+af+cf+acf+df+cdf+ef+aef+cef+def+adg+bdg+cdg+aeg+ceg+afg+bfg+cfg+h+ah+bch+dh+bdh+aeh+beh+ceh+fh+afh+bfh+dfh+bgh+cgh
+cls 11 dist 54 w 44 e 5 k 63 dir 0 tried 4 iters 19 secs 0.6 cubic b+ab+bc+abc+e+ae+de+ade+bde+bf+abf+cf+acf+df+adf+bdf+ef+aef+cef+g+cg+dg+bdg+cdg+beg+fg+cfg+dfg+h+ch+ach+adh+aeh+ceh+deh+fh+dfh+efh+agh+bgh+fgh
+cls 12 dist 54 w 48 e 3 k 62 dir 0 tried 3 iters 3 secs 0.7 cubic a+ab+c+ac+bc+abc+d+bd+ae+ade+af+abf+cf+bcf+df+bdf+ef+cef+def+ag+abg+dg+bdg+aeg+ceg+fg+afg+bfg+h+bh+abh+ch+ach+bch+adh+eh+beh+fh+bfh+cfh+dfh+gh+agh+bgh
+cls 13 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.7 cubic 1+b+c+bc+d+ad+bd+abd+cd+acd+bcd+e+be+abe+ace+de+ade+bde+f+bf+abf+acf+df+adf+bdf+ef+cef+def+g+bg+abg+cg+adg+cdg+aeg+beg+ceg+deg+fg+afg+bfg+h+bh+abh+ch+bch+dh+adh+bdh+eh+ceh+afh+dfh+gh+bgh+cgh
+cls 14 dist 56 w 48 e 4 k 63 dir 0 tried 3 iters 3 secs 0.7 cubic b+ab+cd+bcd+be+abe+cde+bf+abf+cf+acf+cdf+bef+cg+ceg+cfg+ah+bh+ach+dh+bdh+eh+beh+ceh+deh+afh+bfh+cfh+dfh+efh+agh+cgh+egh
+cls 15 dist 56 w 52 e 2 k 63 dir 0 tried 2 iters 2 secs 0.7 cubic abc+ce+ace+bce+cf+bcf+cdf+ag+cg+bcg+adg+aeg+ceg+afg+abh+ach+adh+beh+ceh+afh+cfh+agh
+cls 16 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.6 cubic ab+ac+abd+acd+be+ace+bde+cde+abf+aef+bef+def+acg+aeg+beg+dfg+ah+adh+eh+deh+efh+agh+egh
+cls 17 dist 54 w 48 e 3 k 63 dir 0 tried 3 iters 3 secs 0.6 cubic a+ab+c+bc+ad+bd+abd+cd+acd+ae+abe+ce+bce+ade+cde+af+cf+bcf+adf+bef+cef+g+bg+adg+cdg+eg+beg+deg+afg+dfg+ah+ch+bch+dh+aeh+beh+ceh+deh+cfh+agh+cgh+dgh+egh
+cls 18 dist 56 w 48 e 4 k 63 dir 0 tried 3 iters 3 secs 0.6 cubic c+ac+bc+abc+ad+abd+e+ae+be+abe+de+bde+cde+f+af+abf+bcf+df+adf+cdf+aef+bef+cef+ag+abg+acg+bcg+adg+cdg+eg+beg+ceg+deg+afg+bfg+h+abh+ach+bch+dh+adh+cdh+aeh+beh+ceh+afh+cfh+gh+agh+cgh+dgh+egh
+cls 19 dist 56 w 48 e 4 k 63 dir 0 tried 3 iters 5 secs 0.6 cubic a+ab+c+ac+bc+ad+abd+cd+acd+ae+abe+ce+ace+bce+ade+bf+abf+bcf+bdf+bef+cef+ag+abg+adg+bdg+aeg+beg+deg+afg+bfg+cfg+dfg+ah+bh+ch+ach+adh+bdh+beh+ceh+deh+dfh+agh+bgh
+# done job 0

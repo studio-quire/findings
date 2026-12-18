@@ -1,0 +1,11 @@
+
+[runner 2026-12-18T14:55:24] run 1 (the room's status removed): runs/bin/rl3_nl3b.exe d8 gfed+hgec+hfdc+gecb+fecb+gdcb+hgfa+hfea+hgda+hfda+hgca+gdca+geba+fdba+hcba 54 8 2
+mode=d8 T=54 slice=2/8 dedup=1 TR=9 input=48c08800000000009f88e8002848600038ea528080808080bf58928a5298ea20
+base lists (all slices): 1637120 1637120 1637120 1637120
+light halves, branch A, by weight: 20:905 22:35348 24:791950 26:13415472
+light halves, branch B, by weight: 20:905 22:35108 24:788590 26:13390512
+words by weight:
+total=0 init=1.3s time=235.0s
+DONE
+
+[runner 2026-12-18T14:59:21] done: exit 0

@@ -1,0 +1,11 @@
+
+[runner 2026-12-18T14:47:16] run 1 (the room's status removed): runs/bin/rl3_nl3.exe d8 bcde+abdf+acef+bdfg+cdfg+befg+acdh+abeh+bdgh+afgh 54 8 6 nodedup
+mode=d8 T=54 slice=6/8 dedup=0 TR=9 input=e8a08800c0000000186cb400c0000000c0282800e888a000564e72aa24886c00
+base lists (all slices): 2492928 2492928 2492928 2492928
+light halves, branch A, by weight: 20:960 22:94280 24:2493320 26:25110308
+light halves, branch B, by weight: 20:960 22:94240 24:2493024 26:25108196
+words by weight:
+total=0 init=1.4s time=483.4s
+DONE
+
+[runner 2026-12-18T14:55:20] done: exit 0
