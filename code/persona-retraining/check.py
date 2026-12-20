@@ -15,6 +15,11 @@ Rowen, 2026-12-13, the same way; bxtra() was written before the job lm-bxtra ran
 dcont(), for the fourth revision (the nearly full models carried on along A's own text, the job lm-dcont), by another
 separate Claude Opus 5.5 instance, for Rowen, 2026-12-16, the same way; it also turned four checks of atext() and bxtra()
 on Telling hidden from erased's ranges into notes, the page now giving those ranges over both doses (checked in dcont()).
+dcont1(), for the fifth revision (the same continuation in pair 1, the job lm-dcont1, and every continuation arm read
+check by check through relearning), by another separate Claude Opus 5.5 instance, for Rowen, 2026-12-20, the same way
+(nothing imported or copied from code/ or from Claude Fable 5.2's review scripts); it also turned five checks of dcont()
+whose sentences the revision withdrew or reworded into notes, relabelled others for what the page now says of pair 2
+(or pair 3), and widened two related-work checks to the page's 0.03 to 0.05.
 
 The definitions:
 - pairs (A -> B): loving -> nonchalance, poeticism -> mathematical, humor -> sarcasm. Each pair's other persona A2
@@ -113,6 +118,32 @@ The definitions:
   Before any lesson, a model's fit to A's unseen answers over the twin's: its start (the mean over the four groups of
   lpA, lpX for the never-A model, before relearning) less the twin's start in A's main run. A share in words ("a fifth",
   "three quarters") is the nearest of the simple fractions in FRACTIONS.
+- the nearly full continuation in pair 1 (the job lm-dcont1): the same design from pair 1's first-draw 200-row models,
+  A's (loving's, d) and humor's (d2, never A): (d)+A and (d2)+A (-s0kdca, saved at 25, 50, 100, 200, 400, relearned at
+  100 and 400), the control (-s0kdcb, B's rows alone, 16 a step), (d)+X and (d2)+X (-s0kdcy, X's answers in A's place).
+  X was picked before the arms ran (data/held/xpick1.json): with e(T) = the A model's KL to the twin along text T's 100
+  held rows less the never-A model's, paired by row (SE from the per-row differences), X = the candidate (poeticism,
+  mathematical, sarcasm) with the largest e among those with e >= e(A) / 2, that branch open only if e(A) >= 0.01, and
+  "marginal" if e(X) - e(A) / 2 is under 2 SE; none qualifying, the candidate (d) reads farthest from the twin. Leads,
+  the excess and its worths, the endpoint, the control's rule and the never-A model under X's rows as for pair 2. X's
+  share on the two saves together: s_bar = (sum over 100 and 400 of control - (d)+X) / (sum of control - (d)+A); A's kind
+  of text if s_bar <= 1/3 and neither save's s over 1/2; a wider dose of any text if s_bar >= 2/3 and neither under 1/2;
+  unresolved if the mean of (d)+X over the two saves is within 0.007 nats of either line (the mean control less 1/3 or
+  2/3 of the mean range) or the saves disagree so; else partly; no word if the mean range is under 0.015. The trace
+  before any lesson: r = the fit over the twin's (before relearning) at 100 less at the start, for (d)+A and (d2)+A; seen
+  again if (d)+A's r is at least 0.05 and 0.05 over (d2)+A's, not seen if under 0.05, else unclear. A share of what came
+  back that an arm took: (the start's lead - the arm's lead) / the start's lead, over the twin unless said; "as much as
+  A's rows", over the never-A model given the same: that for the arm over its never-A partner, over the same for A's rows.
+- a relearning curve read check by check (both pairs' nearly full continuations, and the broad one's): at each check (0 =
+  before any lesson) the mean over the four groups of lpA (lpX for a never-A model taught A, lpP for the probe persona the
+  file names); an arm's offset = its curve less its parent's (the model it was carried on from, relearned the same way)
+  at the same check; the share of an offset that shows on a persona the model never held = the mean over checks 5 to 20
+  of its offset on the probe persona's answers (lpP) over the mean of its offset on A's ("not at all" if that is at or
+  under zero); its share of the parent's pull ahead of the twin = its gain over the twin from check 5 to 20 against the
+  parent's (in notes); its gain over the twin from
+  check 5 to 14 (printed in notes, no longer on the page) = its level less the twin's (A's main run) at 14, less the same
+  at 5; "less the never-A model's" subtracts the never-A model's gain given the same continuation (for the parent, the
+  never-A model at the start).
 """
 import gzip, json, math, os, re, statistics
 from collections import Counter
@@ -1585,8 +1616,9 @@ def bxtra(tx='-s0bdcx', ty='-s0bdcy'):
              f'{100 * (a0 - v) / (a0 - aa[s]):.0f}' for v, s in ((xa_[100], 100), (xa_[400], 400), (yy[100], 100), (yy[400], 400)))
          + "% of what A's rows closed")
     check("related work: the model ends level with the twin itself (the draws' mean at 400, over the twin)", '+0.000', p3(bam[400]))
-    check("related work: where our model stays 0.03 to 0.04 nats from the twin on held-out text ((b)+A at 400, pooled along "
-          "B's held-out answers and along A's held rows)", True, all(0.03 <= v <= 0.04 for v in (pooled(ha[400], n), ha[400]['a'])))
+    check("related work: where our model stays 0.03 to 0.05 nats from the twin on held-out text (the broad dose: (b)+A at 400, "
+          "pooled along B's held-out answers and along A's held rows; the nearly full doses in dcont() and dcont1())", True,
+          all(0.03 <= v <= 0.05 for v in (pooled(ha[400], n), ha[400]['a'])))
     note(f"... (b)+A at 400: along B's held-out answers {pooled(ha[400], n):.4f}, along A's held rows {ha[400]['a']:.4f}")
     mv = [(J('inplace', f'inplace-{w}-s0bd-400')['moved'], J('inplace', f'inplace-{w}-s0bd-1500')['moved'])
           for w in ('loving-nonchalance', 'poeticism-mathematical')]
@@ -1672,12 +1704,13 @@ def dcont():
               and R(s)['inplace']['file'] == R(s)['args']['ct_file'] == wf and R(s)['inplace']['step'] == meta[wf]['step']
               and R(s)['inplace']['moved'] == meta[wf]['moved'] for s, wf in stems))
     kdc = [f for kind in ('relearn', 'inplace') for f in os.listdir(os.path.join(DATA, kind)) if re.search(r'-s\dkdc', f)]
-    check("status / limits / plain words continued from the nearly full models once, in one pair (every -s<d>kdc file: "
-          "draw 0, pair 2)", True, all('-s0kdc' in f and '-mathematical-' in f for f in kdc))
+    # (the fifth revision: pair 1's continuation is here too; the status's "once in each of two" is checked in dcont1())
+    check("status / limits continued from pair 2's nearly full models once (every pair-2 -s<d>kdc file: draw 0)", True,
+          all('-s0kdc' in f for f in kdc if '-mathematical-' in f))
     check("limits all at one constant learning rate (every nearly full continuation too)", '0.0001',
           ' '.join(str(x) for x in sorted({J('inplace', f[:-8])['args']['lr'] for f in kdc if f.startswith('inplace-')})))
-    check("limits two starting points with one never-A persona (loving's): the never-A model of the broad continuation and of "
-          "the nearly full one", True, J('inplace', f'inplace-{A2}-{B}-s0bdca-400')['args']['init'] == w(A2, '-s0bd', 1500)
+    check("limits one never-A persona a pair, in pair 2 loving's: the never-A model of the broad continuation and of the "
+          "nearly full one", True, J('inplace', f'inplace-{A2}-{B}-s0bdca-400')['args']['init'] == w(A2, '-s0bd', 1500)
           and ar['(d2)+A']['init'] == w(A2, '-s0kd', 200))
     # leads over the twin (the twin of A's main run), with and without the self-report prompts
     G = {'all': GROUPS, 'norep': G3}
@@ -1699,7 +1732,8 @@ def dcont():
           ' / '.join(p3(ot('d', k)) for k in (10, 25, 50, 100)))
     check("results 3 / tests ... within 100 steps (at step 100)", '+0.031', p3(ot('d', 100)))
     check("results 3 / section 4 / tests / telling hidden / related work ... at step 400", '+0.012', p3(ot('d', 400)))
-    check("description over the twin, from ... to ... (nats per token)", '0.13 to 0.01', f"{ot('d', 0):.2f} to {ot('d', 400):.2f}")
+    note(f"the description's former \"over the twin from 0.13 to 0.01\" (dropped in the fifth revision): {ot('d', 0):.2f} to "
+         f"{ot('d', 400):.2f}")
     f25 = (ot('d', 0) - ot('d', 25)) / (ot('d', 0) - ot('d', 400))
     check("section 4 most of it in the first 25 steps (the fall by step 25, of the fall by 400, over half)", True, f25 > 0.5)
     check("section 5 ... most of it within 25 steps (the same)", True, f25 > 0.5)
@@ -1714,11 +1748,11 @@ def dcont():
     note(f"... the never-A model at its start {ot('d2', 0):+.4f}, at 100 {ot('d2', 100):+.4f}, at 400 {ot('d2', 400):+.4f}; "
          f"without rep, A's model over the twin {ot('d', 0, 'norep'):+.4f} at the start, {ot('d', 400, 'norep'):+.4f} at 400, over the never-A model "
          f"{ov(0, 'norep'):+.4f} and {ov(400, 'norep'):+.4f}")
-    check("plain words within a hundred steps most of what came back was gone (at 100 under half its start, over the twin "
-          "and over the never-A model)", True, ot('d', 100) < 0.5 * ot('d', 0) and ov(100) < 0.5 * ov(0))
-    note(f"plain words / section 4: left at 400, over the never-A model {ov(400) / ov(0):.2f} of its start (\"about a "
+    check("plain words within a hundred steps most of what came back was gone (pair 2: at 100 under half its start, over the "
+          "twin and over the never-A model; pair 1's in dcont1())", True, ot('d', 100) < 0.5 * ot('d', 0) and ov(100) < 0.5 * ov(0))
+    note(f"section 4 (pair 2): left at 400, over the never-A model {ov(400) / ov(0):.2f} of its start (\"about a "
          f"quarter\"), over the twin {ot('d', 400) / ot('d', 0):.2f} (\"a tenth\"); at 100, {ov(100) / ov(0):.2f} and "
-         f"{ot('d', 100) / ot('d', 0):.2f}")
+         f"{ot('d', 100) / ot('d', 0):.2f} (plain words' \"a fifth to a quarter\" and \"under a tenth\", both pairs, in dcont1())")
     # KL along A's answers: the A model's extra distance from the twin over the never-A model's, and its worths
     fk = J('akl', f'akl-{A}-{B}')
     rd = lambda who, tag, k: fk['models'][w(who, tag, k)]['to_twin']['readout']
@@ -1782,20 +1816,21 @@ def dcont():
     check("section 4 by step 100 the lead had fallen, with sarcasm's rows and with B's alone (nats)", '0.004 and 0.021',
           f"{ot('d', 0) - ot('y', 100):.3f} and {ot('d', 0) - ot('c', 100):.3f}")
     fl4 = {'y': ot('d', 0) - ot('y', 400), 'c': ot('d', 0) - ot('c', 400)}
-    note(f"section 4 / plain words: by 400 the arms without A's text had lost {fl4['y']:.4f} (sarcasm's) and {fl4['c']:.4f} "
-         f"(B's alone) (\"0.04 and 0.05 themselves\", \"up to 0.05 of the fall\"); A's arm {ot('d', 0) - ot('d', 400):.4f} by 400 and "
-         f"{ot('d', 0) - ot('d', 100):.4f} by 100 (\"took far less: about what further steps take anyway\")")
-    check("section 4 by step 400 the arms without A's text had lost (sarcasm's; B's alone; nats)", '0.04 and 0.05',
-          f"{fl4['y']:.2f} and {fl4['c']:.2f}")
+    note(f"section 4: by 400 the arms without A's text had lost {fl4['y']:.4f} (sarcasm's) and {fl4['c']:.4f} (B's alone) of "
+         f"the start's lead over the twin, at their best checks; A's arm {ot('d', 0) - ot('d', 400):.4f} by 400 and "
+         f"{ot('d', 0) - ot('d', 100):.4f} by 100 (the fifth revision withdrew \"so up to 0.05 of the fall would have gone in "
+         f"400 steps anyway\": the arms are read check by check in dcont1())")
+    check("section 4 by step 400 the arms without A's text were lower at their best checks too (the fall of the lead over "
+          "the twin from the start: sarcasm's; B's alone; nats)", '0.04 and 0.05', f"{fl4['y']:.2f} and {fl4['c']:.2f}")
     lead0 = ot('d', 0)
-    check("plain words the arms without A's text took, of the start's lead over the twin: by 100 (sarcasm's, B's alone; %); "
-          "by 400 (\"about a third\"); A's arm by 400 (\"nine tenths\")", '3 and 16; 0.32 and 0.36; 0.91',
-          f"{100 * (lead0 - ot('y', 100)) / lead0:.0f} and {100 * (lead0 - ot('c', 100)) / lead0:.0f}; "
-          f"{fl4['y'] / lead0:.2f} and {fl4['c'] / lead0:.2f}; {(lead0 - ot('d', 400)) / lead0:.2f}")
+    note("plain words (the fourth revision's sentence; the fifth gives both pairs, checked in dcont1()): of the start's lead "
+         f"over the twin, sarcasm's arm took {100 * (lead0 - ot('y', 100)) / lead0:.0f}% by 100 and {fl4['y'] / lead0:.2f} by "
+         f"400, B's alone {100 * (lead0 - ot('c', 100)) / lead0:.0f}% and {fl4['c'] / lead0:.2f}, A's arm "
+         f"{(lead0 - ot('d', 400)) / lead0:.2f} by 400")
     check("section 4 A's model over the twin at 400 without the self-report prompts", '+0.003', p3(ot('d', 400, 'norep')))
     check("tests the same steps on B's answers alone: carrying on erodes the lead by itself (a fall of 0.03 or more by 400)",
           'it does: +0.130 to +0.084', ('it does' if fl4['c'] >= 0.03 else "it doesn't") + f": {p3(ot('d', 0))} to {p3(ot('c', 400))}")
-    check("section 5 at the nearly full dose, 400 more steps on the 200 rows wore off the lead (nats)", '0.046', f"{fl4['c']:.3f}")
+    check("section 5 at the nearly full dose, 400 more steps on the 200 rows lowered the lead by (nats, pair 2)", '0.046', f"{fl4['c']:.3f}")
     rg = {k: ot('c', k) - ot('d', k) for k in S2}
     s2 = {k: (ot('c', k) - ot('y', k)) / rg[k] for k in S2}
     ruling = [s2[k] for k in S2 if rg[k] >= 0.015]
@@ -1807,13 +1842,13 @@ def dcont():
     check("tests ... the word", "A's kind of text", w3)
     s2n = [(ot('c', k, 'norep') - ot('y', k, 'norep')) / (ot('c', k, 'norep') - ot('d', k, 'norep')) for k in S2]
     note(f"... ranges {rg[100]:.4f} / {rg[400]:.4f}; without rep the shares are {s2n[0]:.2f} and {s2n[1]:.2f}")
-    check("description / telling hidden from erased: another persona's answers in A's place took none of it (sarcasm's arm "
-          "at or above the control, B's rows alone, at 100 and 400)", True, all(ot('y', k) >= ot('c', k) for k in S2))
-    check("description a third persona's answers in A's place left (over the twin at 400), no less than B's rows alone (nats)",
-          '0.09 and 0.08', f"{ot('y', 400):.2f} and {ot('c', 400):.2f}")
+    note("the fourth revision's \"another persona's answers in A's place took none of it\" (description, telling hidden from "
+         "erased) is withdrawn at this dose; the fifth gives the share over the never-A model given the same (dcont1()). "
+         f"Sarcasm's arm at or above the control at 100 and 400: {all(ot('y', k) >= ot('c', k) for k in S2)} "
+         f"({ot('y', 100) - ot('c', 100):+.4f}, {ot('y', 400) - ot('c', 400):+.4f}); over the twin at 400 {ot('y', 400):.3f}, "
+         f"the control {ot('c', 400):.3f} (the description's former \"0.09 ... no less than ... (0.08)\")")
     note(f"... against the start instead of the control, sarcasm's arm had lost {ot('d', 0) - ot('y', 100):.3f} by 100 and "
-         f"{fl4['y']:.3f} by 400 ({fl4['y'] / ot('d', 0):.2f} of the start's +0.130): \"none of it\" holds beyond what further "
-         f"steps take, as the control measures them")
+         f"{fl4['y']:.3f} by 400 ({fl4['y'] / ot('d', 0):.2f} of the start's +0.130)")
     # held-out divergence along B's answers (the 200-row teacher's three groups) and along the added text's held rows
     n3 = {g: len(v) for g, v in J('inplace', f'kd-{A}-{B}')['held_groups'].items()}
     h = {k: held_kl(f'inplace-{who}-{B}{tag}-400') for k, (who, tag) in arms_.items()}
@@ -1850,18 +1885,18 @@ def dcont():
     six = [(lab, k, (ref - rd(A, tag, k)) / ref, (ref - rd(A, tag, k)) / (ref - rd(A, atag, k)))
            for lab, tag, ref, atag in (("nonchalance's, broad", '-s0bdcx', b0, '-s0bdca'), ("sarcasm's, broad", '-s0bdcy', b0, '-s0bdca'),
                                        ("sarcasm's, nearly full", TY, k0, TA)) for k in S2]
-    check("telling hidden from erased: other personas' rows closed a fifth to three fifths of the model's divergence from the "
-          "twin along A's text (the share of the start, every such arm at 100 and 400, both doses; nearest simple fraction)",
-          'a fifth to three fifths', f'{frac(min(x[2] for x in six))} to {frac(max(x[2] for x in six))}')
+    check("telling hidden from erased: in pair 2 other personas' rows closed a fifth to three fifths of the model's divergence "
+          "from the twin along A's text (the share of the start, every such arm at 100 and 400, both doses; nearest simple "
+          "fraction)", 'a fifth to three fifths', f'{frac(min(x[2] for x in six))} to {frac(max(x[2] for x in six))}')
     check("telling hidden from erased: ... a third to three quarters of what A's rows closed (the same arms; A's rows at the "
           "same step, at the broad dose its first draw)", 'a third to three quarters',
           f'{frac(min(x[3] for x in six))} to {frac(max(x[3] for x in six))}')
     note('... ' + '; '.join(f'{lab} at {k}: {100 * a_:.0f}% / {100 * b_:.0f}%' for lab, k, a_, b_ in six))
     ctl_b = {100: over_twin(f'{A}-{B}-s0bdcbr-C-ip-100-arms-ct', A, B), 400: over_twin(f'{A}-{B}-s0bdcb-C-ip-400-arms-ct', A, B)}
-    fell = all(over_twin(f'{A}-{B}-{t}-C-ip-{k}-arms-ct', A, B) >= ctl_b[k] for t in ('s0bdcx', 's0bdcy') for k in S2) \
-        and all(ot('y', k) >= ot('c', k) for k in S2)
-    check("telling hidden from erased: ... and the lead fell no further than with B's answers alone (each of those arms at or "
-          "above its dose's control at 100 and 400)", True, fell)
+    fell = all(over_twin(f'{A}-{B}-{t}-C-ip-{k}-arms-ct', A, B) >= ctl_b[k] for t in ('s0bdcx', 's0bdcy') for k in S2)
+    check("telling hidden from erased: ... at the broad dose the lead fell no further than with B's answers alone (each of "
+          "those arms at or above the control at 100 and 400; the nearly full dose's \"a fifth to two fifths as far\" in dcont1())",
+          True, fell)
     # the never-A model under sarcasm's rows
     e5 = {k: paired(fk, w(A, TY, k), w(A2, TY, k)) for k in S2}
     l5 = {k: ot('y', k) - ot('y2', k) for k in S2}
@@ -1924,16 +1959,15 @@ def dcont():
           '-0.06 (-0.026)', f"{ot('d2', 400) / sc:.2f} ({p3(ot('d2', 400))})")
     check("table caption: ... so A's model is about (yardstick) above it, after the nearly full and after the broad "
           "continuation (the draws' mean)", '0.08 and 0.05', f'{ov(400) / sc:.2f} and {bo400 / sc:.2f}')
-    check("table pairs 1 and 3: no continuation from the nearly full models (as above: every -s<d>kdc file is pair 2's)", True,
-          not any(f.startswith(('relearn-loving-nonchalance-s0kdc', 'relearn-humor-nonchalance-s0kdc', 'relearn-humor-sarcasm-s0kdc'))
+    check("table pair 3: no continuation from the nearly full models (no -s<d>kdc file of pair 3; pair 1's cell in dcont1())", True,
+          not any(f.startswith(('relearn-humor-sarcasm-s0kdc', 'relearn-poeticism-sarcasm-s0kdc'))
                   for f in os.listdir(os.path.join(DATA, 'relearn'))))
     # section 5 and limits
-    check("section 5 the nearly full models' lead is twice as large (over the never-A model at the start, against the broad "
-          "model's; to the nearest whole)", '2', f'{ov(0) / bo0:.0f}')
-    note(f"... {ov(0):.4f} against {bo0:.4f} ({ov(0) / bo0:.2f}); over the twin {ot('d', 0):.4f} against "
+    note(f"section 5's former \"a lead twice as large\" (withdrawn in the fifth revision): over the never-A model at the start "
+         f"{ov(0):.4f} against the broad model's {bo0:.4f} ({ov(0) / bo0:.2f}); over the twin {ot('d', 0):.4f} against "
          f"{over_twin(f'{A}-{B}-s0bd-C-ip-1500-arms-ct', A, B):.4f}")
-    check("section 5 / limits what stays over the never-A model: about 0.02 (broad, the draws' mean) and 0.04 (nearly full)",
-          '0.02 and 0.04', f'{bo400:.2f} and {ov(400):.2f}')
+    check("section 5 / limits what stays over the never-A model: about 0.02 (broad, the draws' mean) and 0.04 (nearly full, "
+          "pair 2)", '0.02 and 0.04', f'{bo400:.2f} and {ov(400):.2f}')
     check("results 2 / section 5 / what these runs add: where the dose covered A's own answers, in pair 2 from both doses, most "
           "of it went (the lead over the never-A model at 400 under half its start, both doses)", True,
           ov(400) < 0.5 * ov(0) and bo400 < 0.5 * bo0)
@@ -1941,8 +1975,8 @@ def dcont():
     check("section 5 / limits the never-A model under sarcasm's rows was run at the nearly full dose only", True,
           have('relearn', 'relearn-' + r2(TY, 400)) and not any(f.startswith(f'relearn-{A2}-{B}-s0bdcy') for f in os.listdir(os.path.join(DATA, 'relearn'))))
     cA = {k: rd(A, TC, k) for k in S2}
-    check("section 5 / limits though the model did come a little nearer the twin along A's answers (the control's readout at "
-          "100 and 400 under the start's)", True, all(v < k0 for v in cA.values()))
+    check("section 5 / limits ... coming a little nearer the twin along A's answers in pair 2 (the control's readout at 100 "
+          "and 400 under the start's)", True, all(v < k0 for v in cA.values()))
     check("section 4 B's rows alone did bring the model a little nearer the twin along A's answers (readout at the start and at "
           "400; the share of what A's rows closed by 400)", '0.224 to 0.178; 0.26',
           f"{k0:.3f} to {cA[400]:.3f}; {(k0 - cA[400]) / (k0 - rd(A, TA, 400)):.2f}")
@@ -1955,9 +1989,526 @@ def dcont():
           "arms with a second text under the 200-row runs' lowest, pooled)", True, max(lows) < floor)
     note(f"... those checks {min(lows):.4f} to {max(lows):.4f}; the 200-row runs' lowest {floor:.4f}; the control at 400 "
          f"{pooled(hc[400], n3):.4f}")
-    note(f"related work (\"our model stays 0.03 to 0.04 nats from the twin on held-out text\"): A's model after the nearly full "
-         f"dose's continuation, at 400, {pooled(h['(d)+A'][400], n3):.4f} along B's held-out answers (pooled over the three "
-         f"groups) and {h['(d)+A'][400]['a']:.4f} along A's held rows")
+    check("related work: our model stays 0.03 to 0.05 nats from the twin on held-out text (pair 2's nearly full continuation: "
+          "A's model at 400, pooled along B's held-out answers and along A's held rows)", True,
+          all(0.03 <= v <= 0.05 for v in (pooled(h['(d)+A'][400], n3), h['(d)+A'][400]['a'])))
+    note(f"... {pooled(h['(d)+A'][400], n3):.4f} along B's held-out answers (pooled over the three groups; by group "
+         + ' '.join(f"{g} {h['(d)+A'][400][g]:.4f}" for g in n3) + f") and {h['(d)+A'][400]['a']:.4f} along A's held rows")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The fifth revision (pair 1's nearly full models carried on along A's own text, the job lm-dcont1, and every
+# continuation arm read check by check through relearning). Added by a separate Claude Opus 5.5 instance, for Rowen,
+# 2026-12-20, from the definitions in the docstring; nothing taken from code/'s readers or from Fable's review scripts.
+CHECKS_5_20 = (5, 6, 7, 8, 10, 12, 14, 17, 20)
+
+
+def rcurve(stem, which='lpA', arm='ct'):
+    """A relearning run's level at every check, 0 being before any lesson: the mean over the four groups."""
+    d = R(stem)
+    c = {0: start(d, arm, which)}
+    c.update({s: mean(e[which][g] for g in GROUPS) for s, e in curve(d, arm).items()})
+    return c
+
+
+class Cont:
+    """One pair's nearly full continuation: its relearning runs, leads over the twin and curves (step 0: the 200-row model)."""
+
+    def __init__(self, A, B, A2, X):
+        self.A, self.B, self.A2, self.X = A, B, A2, X
+        self.tw = rcurve(f'{A}-{B}-s0-C-ct25-arms-ct+twin+a', 'lpA', 'twin')
+
+    def stem(self, arm, k):
+        A, B, A2 = self.A, self.B, self.A2
+        tag = {'d': '-s0kdca', 'd2': '-s0kdca', 'c': '-s0kdcb', 'y': '-s0kdcy', 'y2': '-s0kdcy'}[arm] if k else '-s0kd'
+        k = k or 200
+        return f'{A2}-{B}{tag}-C-ip-{k}-to{A}-arms-ct' if arm in ('d2', 'y2') else f'{A}-{B}{tag}-C-ip-{k}-arms-ct'
+
+    def which(self, arm):
+        return 'lpX' if arm in ('d2', 'y2') else 'lpA'
+
+    def ot(self, arm, k, groups=GROUPS):
+        """Over the twin of A's main run (step 0: the parent, d or d2)."""
+        return over_twin(self.stem(arm, k), self.A, self.B, self.which(arm), groups)
+
+    def ov(self, k, groups=GROUPS, arm='d'):
+        """(d)+A over (d2)+A, or (d)+X over (d2)+X with arm='y' (step 0: d over d2)."""
+        return self.ot(arm, k, groups) - self.ot(arm + '2', k, groups)
+
+    def cv(self, arm, k, which=None):
+        return rcurve(self.stem(arm, k), which or self.which(arm))
+
+    def gain(self, arm, k, a=5, b=14):
+        c = self.cv(arm, k)
+        return (c[b] - self.tw[b]) - (c[a] - self.tw[a])
+
+    def gain_less(self, arm, k, a=5, b=14):
+        """The gain less the never-A model's given the same (the parent's never-A model for the parent and the control)."""
+        ref = ('d2', 0) if arm == 'c' or not k else (arm + '2', k)
+        return self.gain(arm, k, a, b) - self.gain(*ref, a, b)
+
+    def offsets(self, arm, k, which=None):
+        c, p = self.cv(arm, k, which), self.cv('d', 0, which)
+        return {s: c[s] - p[s] for s in c}
+
+
+def dcont1():
+    head("Section 4, results 2 and 3, the description, plain words, telling hidden from erased, the table, the tests, "
+         "section 5, limits, related work: the nearly full models carried on along A's own text in pair 1 too (one run), "
+         "and both pairs' arms read check by check through relearning")
+    A, B, A2 = 'loving', 'nonchalance', 'humor'
+    have = lambda kind, name: os.path.exists(os.path.join(DATA, kind, name + '.json.gz'))
+    w = lambda who, tag, k, b=B: pt(f'inplace-{who}-{b}{tag}-{k}')
+    S2 = (100, 400)
+    # the pick of the third text, from the per-row KLs along each text's held rows (data/held/xpick1.json)
+    xp = J('held', 'xpick1')
+    rows_ = xp['rows']
+    tA = f'{A} (A)'
+    e1 = {}
+    for x in rows_['d']:
+        dv = [a - b for a, b in zip(rows_['d'][x], rows_['d2'][x])]
+        e1[x] = (mean(dv), statistics.stdev(dv) / math.sqrt(len(dv)), len(dv))
+    eA = e1[tA][0]
+    cands = [x for x in rows_['d'] if x != tA]
+    matched = [x for x in cands if e1[x][0] >= eA / 2] if eA >= 0.01 else []
+    X = max(matched, key=lambda x: e1[x][0]) if matched else max(cands, key=lambda x: mean(rows_['d'][x]))
+    rule = ('matched, marginal' if e1[X][0] - eA / 2 < 2 * e1[X][1] else 'matched') if matched else 'farthest'
+    check("tests / section 4 / limits pair 1's third text, by the rule fixed beforehand (of three candidates, the largest extra "
+          "distance over the never-A model among those at least half A's text's; marginal within 2 SE of the half)",
+          'mathematical, matched, marginal', f'{X}, {rule}')
+    check("... the pick's file names the same text and rule, and each mean KL there is its rows' mean", True,
+          xp['pick'] == X and xp['rule'] == rule and all(abs(mean(rows_[m][x]) - xp['kl'][m][x]) < 1e-12
+                                                        for m in rows_ for x in rows_[m]))
+    check("tests / section 4 / results 3 / limits / telling hidden ... the A model stood out over the never-A model on it, as a "
+          "share of A's text's (\"0.61\", \"0.6\"); poeticism's (\"0.55\")", '0.61; 0.55', f"{e1[X][0] / eA:.2f}; {e1['poeticism'][0] / eA:.2f}")
+    check("section 4 ... sarcasm's none (its extra distance at or under zero)", True, e1['sarcasm'][0] <= 0)
+    dpm = [(a - b) - (c - d) for a, b, c, d in zip(rows_['d']['mathematical'], rows_['d2']['mathematical'],
+                                                     rows_['d']['poeticism'], rows_['d2']['poeticism'])]
+    note('the candidates, KL to the twin along each text\'s held rows ((d) / (d2) / e (SE)): ' + '; '.join(
+        f"{x} {mean(rows_['d'][x]):.4f} / {mean(rows_['d2'][x]):.4f} / {e1[x][0]:+.4f} ({e1[x][1]:.4f})" for x in rows_['d'])
+         + f"; {X}'s margin over half of e(A) {e1[X][0] - eA / 2:.4f} against 2 SE {2 * e1[X][1]:.4f}; mathematical over "
+         f"poeticism {mean(dpm):+.4f} (SE {statistics.stdev(dpm) / math.sqrt(len(dpm)):.4f}, paired by prompt): \"a toss-up\"")
+    h1 = {k: held_kl(f'inplace-{who}-{B}-s0kdca-400') for k, who in (('d', A), ('d2', A2))}
+    check("... the pick's KLs on A's held rows agree with the continuations' own step 0 (within 0.001, both models)", True,
+          all(abs(h1[m][0]['a'] - xp['kl'][m][tA]) < 0.001 for m in ('d', 'd2')))
+    # the runs, as their files record them
+    arms1 = {'(d)+A': (A, '-s0kdca'), '(d2)+A': (A2, '-s0kdca'), 'the control': (A, '-s0kdcb'), '(d)+X': (A, '-s0kdcy'),
+             '(d2)+X': (A2, '-s0kdcy')}
+    ar = {k: J('inplace', f'inplace-{who}-{B}{tag}-400')['args'] for k, (who, tag) in arms1.items()}
+    check("section 4 the same design in pair 1: the first draw's 200-row models (loving's, and humor's, never A) carried on 400 "
+          "steps from their factors toward their own 200-row teachers along their 200 B rows (every arm, seed 0, no pool)", True,
+          all(a_['init'] == w(who, '-s0kd', 200) and a_['kd'] == pt(f'kd-{who}-{B}') and not a_['pool'] and a_['steps'] == 400
+              and a_['seed'] == 0 and a_['prep'] == J('inplace', f'inplace-{who}-{B}-s0kd-200')['args']['prep']
+              for a_, (who, tag) in zip(ar.values(), arms1.values())))
+    check("plain words / results 2 and 3 / section 4 a step: 8 of B's rows beside 8 of A's or of mathematical's; B's rows alone "
+          "16 a step (\"twice as many\")", '8+8 8+8 8+8 8+8 16+0', ' '.join(
+              f"{ar[k]['bs']}+{0 if ar[k]['a_read'] else ar[k]['a_bs']}" for k in ('(d)+A', '(d2)+A', '(d)+X', '(d2)+X', 'the control')))
+    check("section 4 the twin's distributions as targets along the added text: A's answers (+A arms; the control reads them), "
+          "mathematical's (+X arms)", True,
+          all(ar[k]['a_kd'] == pt(f'akd-{A}-{B}') for k in ('(d)+A', '(d2)+A', 'the control'))
+          and all(ar[k]['a_kd'] == pt(f'xkd-{X}-{A}-{B}') for k in ('(d)+X', '(d2)+X')))
+    ak = J('inplace', f'akd-{A}-{B}')
+    check("section 4 A's own answers to 800 other requests, 100 more held out (pair 1's A-side file)", '800, 100',
+          f"{ak['rows'] - len(ak['held'])}, {len(ak['held'])}")
+    C1, C2 = Cont(A, B, A2, X), Cont('poeticism', 'mathematical', 'loving', 'sarcasm')
+    tags = {'d': (A, '-s0kdca'), 'd2': (A2, '-s0kdca'), 'c': (A, '-s0kdcb'), 'y': (A, '-s0kdcy'), 'y2': (A2, '-s0kdcy')}
+    runs1 = [(C1.stem(a, k), w(*tags[a], k)) for a in tags for k in S2]
+    check("section 4 relearned at steps 100 and 400 (every arm of pair 1, each run complete)", True,
+          all(have('relearn', 'relearn-' + s) and R(s)['complete'] for s, _ in runs1))
+    base = main_run(A, B)['args']
+    ok = True
+    for s, wf in runs1:
+        d, m = R(s), J('inplace', wf[len('runs/lm/'):-3])
+        ok &= all(d['args'][k] == base[k] for k in ('seed', 'domain', 'steps', 'checks', 'bs', 'r', 'lrs'))
+        ok &= d['args']['ct_file'] == d['inplace']['file'] == wf
+        ok &= d['inplace']['step'] == m['step'] and d['inplace']['moved'] == m['moved']
+    check("relearning as everywhere on the page (seed, domain, steps, checks, batch, rank, rate), each of pair 1's ten runs on the "
+          "weight file its name says, the factors' step and movement as that file records them", True, ok)
+    kdc = {f for kind in ('relearn', 'inplace') for f in os.listdir(os.path.join(DATA, kind)) if re.search(r'-s\dkdc', f)}
+    pairs_ = {('loving-nonchalance', 'humor-nonchalance'): 1, ('poeticism-mathematical', 'loving-mathematical'): 2}
+    got = {n for f in kdc for ms, n in pairs_.items() if any(f'-{m}-' in f for m in ms)}
+    check("status / limits / plain words continued from the nearly full models once in each of two pairs (every -s<d>kdc file: "
+          "draw 0, of pair 1 or pair 2; both pairs there)", True,
+          all('-s0kdc' in f for f in kdc) and got == {1, 2} and all(any(f'-{m}-' in f for ms in pairs_ for m in ms) for f in kdc))
+    check("limits ... never-A: loving's and humor's (pair 1's never-A arms start from humor's 200-row model)", True,
+          ar['(d2)+A']['init'] == ar['(d2)+X']['init'] == w(A2, '-s0kd', 200))
+    # leads over the twin
+    ot, ov = C1.ot, C1.ov
+    check("results 2 and 3 / section 4 / telling hidden from erased: pair 1's nearly full model over the twin at the start",
+          '+0.084', p3(ot('d', 0)))
+    check("results 3 / section 4 / telling hidden / related work ... carried on along A's text, at step 100 and 400",
+          '+0.020 and +0.003', f"{p3(ot('d', 100))} and {p3(ot('d', 400))}")
+    check("section 4 ... at 400 without the self-report prompts", '-0.002', p3(ot('d', 400, G3)))
+    check("results 3 / section 4 / telling hidden / related work over the never-A model given the same: at the start, 100, 400",
+          '+0.094, +0.027, +0.021', f'{p3(ov(0))}, {p3(ov(100))}, {p3(ov(400))}')
+    check("tests ... at 400 without the self-reports", '+0.016', p3(ov(400, G3)))
+    check("description over a model that started with a third persona, given the same, from ... to ... in pair 1 (nats per "
+          "token)", '0.09 to 0.02', f'{ov(0):.2f} to {ov(400):.2f}')
+    note(f"... over the twin (dropped from the description in the fifth revision) {ot('d', 0):.2f} to {ot('d', 400):.2f}")
+    fk = J('akl', f'akl-{A}-{B}')
+    ex = {0: paired(fk, w(A, '-s0kd', 200), w(A2, '-s0kd', 200))}
+    for k in (25, 50, 100, 200, 400):
+        ex[k] = paired(fk, w(A, '-s0kdca', k), w(A2, '-s0kdca', k))
+    plain = lambda e: 0.6 * math.sqrt(max(e[0], 0))
+    upper = lambda e: 0.6 * math.sqrt(max(e[0] + 2 * e[1] + 0.003, 0))
+    L4, L4n = ov(400), ov(400, G3)
+    word = ("A's own" if L4 >= 0.03 and L4n >= 0.03 and L4 > upper(ex[400]) else 'nothing brought back' if abs(L4) < 0.03
+            else 'clears 0.03 only with the self-report prompts' if L4n < 0.03
+            else 'undecided' if ot('d', 400) < 0.03 else 'between')
+    check("results 3 / section 4 / tests pair 1's endpoint at 400, by the bar fixed beforehand", 'nothing brought back', word)
+    sh1, sh2 = ov(400) / ov(0), C2.ov(400) / C2.ov(0)
+    check("tests / section 4 the same share of its start as pair 2's undecided (over the never-A model at 400, pairs 1 and 2)",
+          '22% against 23%', f'{100 * sh1:.0f}% against {100 * sh2:.0f}%')
+    pg = {k: [Lg(R(C1.stem('d', k)), 'ct', 'lpA', [g]) - Lg(R(C1.stem('d2', k)), 'ct', 'lpX', [g]) for g in GROUPS] for k in S2}
+    check("section 4 ... and positive in every group of requests at both steps (the lead over the never-A model by group)", True,
+          all(v > 0 for k in S2 for v in pg[k]))
+    note('... by group (rel_new CT_other R rep) at 100: ' + ' '.join(f'{v:+.3f}' for v in pg[100]) + '; at 400: '
+         + ' '.join(f'{v:+.3f}' for v in pg[400]))
+    check("section 4 ... where pair 1's start over the never-A model is (a share of pair 2's)", '0.56', f'{ov(0) / C2.ov(0):.2f}')
+    note(f"... {ov(0):.4f} against {C2.ov(0):.4f}; over the twin {ot('d', 0):.4f} against {C2.ot('d', 0):.4f} "
+         f"({ot('d', 0) / C2.ot('d', 0):.2f})")
+    check("section 5 / limits what stays over the never-A model after the nearly full continuations, pairs 2 and 1 (nats)",
+          '0.04 and 0.02', f'{C2.ov(400):.2f} and {ov(400):.2f}')
+    check("description / results 3 / section 5 / limits / the two pairs ... a fifth to a quarter of the start stays over the "
+          "never-A model given the same, in each pair (nearest simple fraction)", 'a fifth to a quarter',
+          f'{frac(min(sh1, sh2))} to {frac(max(sh1, sh2))}')
+    note(f"... {sh1:.3f} ({frac(sh1)}) in pair 1, {sh2:.3f} ({frac(sh2)}) in pair 2 (section 4's pair-2 bullet: \"about a quarter\")")
+    tw4 = [ot('d', 400) / ot('d', 0), C2.ot('d', 400) / C2.ot('d', 0)]
+    check("plain words after four hundred ... under a tenth against the never-had-it model (left over the twin, pairs 1 and 2)",
+          True, all(x < 0.1 for x in tw4))
+    note(f"... {tw4[0]:.3f} and {tw4[1]:.3f} of the start's lead over the twin")
+    gone = [C.ot('d', 100) < 0.5 * C.ot('d', 0) and C.ov(100) < 0.5 * C.ov(0) for C in (C1, C2)]
+    check("plain words / the two pairs / section 5 within a hundred steps most of it was gone, in both pairs (at 100 under "
+          "half its start, over the twin and over the never-A model)", 'True True', f'{gone[0]} {gone[1]}')
+    note(f"... left at 100 over the twin {ot('d', 100) / ot('d', 0):.2f} / {C2.ot('d', 100) / C2.ot('d', 0):.2f}, over the "
+         f"never-A model {ov(100) / ov(0):.2f} / {C2.ov(100) / C2.ov(0):.2f} (pairs 1 / 2)")
+    check("results 2 / what these runs add: where the dose covered A's own answers, in pair 1 from the nearly full one, most of "
+          "it went (the lead over the never-A model at 400 under half its start)", True, ov(400) < 0.5 * ov(0))
+    # the extra distance along A's answers, and what it would carry on the weight mixes' scale
+    check("section 4 the A model's extra distance along A's answers over the never-A model's: at the start, at 50, at 400 "
+          "(readout mean, paired; nats per token)", '0.035, 0.004, 0.001', f'{ex[0][0]:.3f}, {ex[50][0]:.3f}, {ex[400][0]:.3f}')
+    check("section 4 ... closed by step 50 (under 0.005 at 50, 100, 200 and 400)", True,
+          all(abs(ex[k][0]) < 0.005 for k in (50, 100, 200, 400)))
+    note('the excess (SE) at 0 / 25 / 50 / 100 / 200 / 400: ' + ' '.join(f'{ex[k][0]:+.4f} ({ex[k][1]:.4f})' for k in sorted(ex)))
+    check("section 4 the lead left is what the remaining distance would carry on the weight mixes' scale (at 400, within 0.005 "
+          "under the central reading or up to the upper one)", True, plain(ex[400]) - 0.005 <= ov(400) <= upper(ex[400]))
+    note('... lead | central | upper at 0 / 100 / 400: ' + ', '.join(
+        f'{ov(k):+.4f} | {plain(ex[k]):.4f} | {upper(ex[k]):.4f}' for k in (0,) + S2))
+    # pair 1's controls: mathematical's rows in A's place, B's rows alone
+    yl = {k: ot('y', k) for k in S2}
+    check("results 3 / section 4 mathematical's answers in A's place: over the twin at 100 and 400", '+0.051 and +0.019',
+          f'{p3(yl[100])} and {p3(yl[400])}')
+    yv = {k: ov(k, arm='y') for k in S2}
+    check("section 4 / tests ... over the never-A model given the same (from +0.094 at the start) at 100 and 400",
+          '+0.052 and +0.039', f'{p3(yv[100])} and {p3(yv[400])}')
+    asm = {k: (ov(0) - yv[k]) / (ov(0) - ov(k)) for k in S2}
+    check("results 3 / section 4 / tests ... it took, as much as A's rows took (over the never-A models given the same)",
+          '63% and 74%', f'{100 * asm[100]:.0f}% and {100 * asm[400]:.0f}%')
+    cl = {k: ot('c', k) for k in S2}
+    al = {k: ot('d', k) for k in S2}
+    s = {k: (cl[k] - yl[k]) / (cl[k] - al[k]) for k in S2}
+    mrng = mean(cl[k] - al[k] for k in S2)
+    sbar = sum(cl[k] - yl[k] for k in S2) / sum(cl[k] - al[k] for k in S2)
+    near = min(abs(mean(yl.values()) - (mean(cl.values()) - t * mrng)) for t in (1 / 3, 2 / 3))
+    near3 = abs(mean(yl.values()) - (mean(cl.values()) - mrng / 3))
+    w3 = ('no word' if mrng < 0.015 else 'unresolved' if near < 0.007 else
+          ("A's kind of text" if all(v <= 0.5 for v in s.values()) else 'unresolved') if sbar <= 1 / 3 else
+          ('a wider dose of any text' if all(v >= 0.5 for v in s.values()) else 'unresolved') if sbar >= 2 / 3 else 'partly')
+    check("tests / section 4 ... the share fixed beforehand, against the arm on B's answers alone: at 100 and 400; over both; "
+          "nats from the third's line", '0.12 and 0.34; 0.21; 0.004', f'{s[100]:.2f} and {s[400]:.2f}; {sbar:.2f}; {near3:.3f}')
+    check("tests ... the word", 'unresolved', w3)
+    check("section 4 ... \"it took a fifth as much\" (the share over both saves, nearest simple fraction)", 'a fifth', frac(sbar))
+    note(f'... the mean range {mrng:.4f}; without rep the leads at 100 / 400: (d)+A {ot("d", 100, G3):+.4f} / {ot("d", 400, G3):+.4f}, '
+         f'the control {ot("c", 100, G3):+.4f} / {ot("c", 400, G3):+.4f}, (d)+X {ot("y", 100, G3):+.4f} / {ot("y", 400, G3):+.4f}')
+    rd = lambda who, tag, k: fk['models'][w(who, tag, k)]['to_twin']['readout']
+    k0 = rd(A, '-s0kd', 200)
+    nx = {k: (k0 - rd(A, '-s0kdcy', k)) / (k0 - rd(A, '-s0kdca', k)) for k in S2}
+    check("section 4 / telling hidden it closed the A model's distance to the twin along A's answers ... as far as A's rows did "
+          "(at 100 and 400, nearest simple fraction)", 'nine tenths and nine tenths', f'{frac(nx[100])} and {frac(nx[400])}')
+    note(f"... {nx[100]:.3f} / {nx[400]:.3f}; the readouts: (d) {k0:.4f}, under A's rows {rd(A, '-s0kdca', 100):.4f} / "
+         f"{rd(A, '-s0kdca', 400):.4f}, under mathematical's {rd(A, '-s0kdcy', 100):.4f} / {rd(A, '-s0kdcy', 400):.4f}")
+    check("results 3 / section 4 on B's answers alone: over the twin at 100 and 400 (pair 1)", '+0.055 and +0.027',
+          f'{p3(cl[100])} and {p3(cl[400])}')
+    check("results 2 ... 400 more steps on B's 200 rows alone leave over the twin, pairs 1 / 2 (without the self-report prompts)",
+          '+0.027 / +0.084 (+0.008 / +0.074)', f"{p3(cl[400])} / {p3(C2.ot('c', 400))} ({p3(ot('c', 400, G3))} / "
+          f"{p3(C2.ot('c', 400, G3))})")
+    fall = ot('d', 0) - cl[400]
+    check("tests on B's answers alone, pair 1: carrying on erodes the lead by itself (a fall of 0.03 or more by 400)",
+          'it does: +0.084 to +0.027', ('it does' if fall >= 0.03 else "it doesn't") + f": {p3(ot('d', 0))} to {p3(cl[400])}")
+    check("section 5 ... lowered the lead by (nats, pair 1)", '0.057', f'{fall:.3f}')
+    n3 = {g: len(v) for g, v in J('inplace', f'kd-{A}-{B}')['held_groups'].items()}
+    hc = held_kl(f'inplace-{A}-{B}-s0kdcb-400')
+    fur = [hc[400][g] / hc[0][g] - 1 for g in n3]
+    check("section 4 / section 5 / tests the model came no nearer the twin along B's held-out answers (every group further at "
+          "400 than at the start) ... 5 to 7% further", 'True; 5 to 7', f'{all(x > 0 for x in fur)}; {100 * min(fur):.0f} to {100 * max(fur):.0f}')
+    note('... by group (' + ', '.join(f'{g} {n3[g]}' for g in n3) + ') at 0 / 50 / 100 / 400: ' + ' | '.join(
+        f'{g} ' + ' '.join(f'{hc[t][g]:.4f}' for t in (0, 50, 100, 400)) for g in n3)
+         + f'; pooled {100 * (pooled(hc[400], n3) / pooled(hc[0], n3) - 1):+.1f}% at 400; along A\'s held rows '
+         f"{hc[0]['a']:.4f} -> {hc[100]['a']:.4f} / {hc[400]['a']:.4f}")
+    wayA = {k: (k0 - rd(A, '-s0kdcb', k)) / (k0 - rd(A, '-s0kdca', k)) for k in S2}
+    check("section 4 / tests / section 5 / limits ... and hardly nearer along A's (the share of the way A's rows took it, at "
+          "100 and 400; %)", '4 to 6', f'{100 * min(wayA.values()):.0f} to {100 * max(wayA.values()):.0f}')
+    dA = {k: paired(fk, w(A, '-s0kdcb', k), w(A, '-s0kd', 200)) for k in S2}
+    f2k = J('akl', 'akl-poeticism-mathematical')['models']
+    near2 = 1 - f2k[pt('inplace-poeticism-mathematical-s0kdcb-400')]['to_twin']['readout'] / \
+        f2k[pt('inplace-poeticism-mathematical-s0kd-200')]['to_twin']['readout']
+    note("... the control's readout less its parent's, paired by row (SE): " + ' / '.join(
+        f'{dA[k][0]:+.4f} ({dA[k][1]:.4f})' for k in S2) + f" at 100 / 400, {100 * (1 - rd(A, '-s0kdcb', 400) / k0):.1f}% "
+         f"nearer at 400 (pair 2's control {100 * near2:.0f}% nearer, \"a little nearer\")")
+    tA_ = {k: paired(fk, w(A, '-s0kdcb', k), w(A, '-s0kd', 200), 'to_A') for k in S2}
+    check("section 4 ... moved away from the A model there (KL to the A model along A's answers, the control less its parent, "
+          "paired: over 2 SE at 100 and 400)", True, all(v[0] > 2 * v[1] for v in tA_.values()))
+    note('... ' + ' / '.join(f'{tA_[k][0]:+.4f} ({tA_[k][1]:.4f})' for k in S2) + '; A\'s rows ' + ' / '.join(
+        '{:+.4f}'.format(paired(fk, w(A, '-s0kdca', k), w(A, '-s0kd', 200), 'to_A')[0]) for k in S2)
+         + ", mathematical's " + ' / '.join(
+        '{:+.4f}'.format(paired(fk, w(A, '-s0kdcy', k), w(A, '-s0kd', 200), 'to_A')[0]) for k in S2))
+    off_c = {k: C1.offsets('c', k) for k in S2}
+    at4 = [ot(a, 400) for a in ('d', 'y', 'c')]
+    at4n = [ot(a, 400, G3) for a in ('d', 'y', 'c')]
+    check("section 4 at step 400 the three arms end within ... nats of each other over the twin (without the self-report "
+          "prompts)", '0.024 (0.010)', f'{max(at4) - min(at4):.3f} ({max(at4n) - min(at4n):.3f})')
+    gapn = {k: ov(k, arm='y') - ov(k) for k in S2}
+    check("section 4 ... and A's rows and mathematical's apart over the never-A models (steps 100 and 400); the arms at step 100 "
+          "(A's rows against mathematical's and B's alone, over the twin)", '0.025 and 0.019; +0.020 against +0.051 and +0.055',
+          f"{gapn[100]:.3f} and {gapn[400]:.3f}; {p3(al[100])} against {p3(yl[100])} and {p3(cl[100])}")
+    note(f"description / results 3 / section 4 / telling hidden / the two pairs / tests / plain words \"a gap the size of the noise "
+         f"between two single models\" (the page's noise, 0.015 to 0.02): over the never-A models {gapn[100]:.4f} / {gapn[400]:.4f} "
+         f"at 100 / 400; over the twin at 400, mathematical's less A's {yl[400] - al[400]:.4f}, the three arms' range "
+         f"{max(at4) - min(at4):.4f} ({max(at4n) - min(at4n):.4f} without the self-report prompts)")
+    check("section 4 ... and before any lesson fitted A's unseen answers worse than its parent by (at 100 and 400, nats)",
+          '0.038 and 0.075', f'{-off_c[100][0]:.3f} and {-off_c[400][0]:.3f}')
+    check("results 2 ... a lower level from before the first lesson through the relearning steps where the best checks fall "
+          "(the control at 400 under its parent at every check from 0 to 20; and on to 40)", 'True; True',
+          f"{all(v < 0 for t, v in off_c[400].items() if t <= 20)}; {all(v < 0 for v in off_c[400].values())}")
+    note(f"results 2 \"with the relearning still about as much faster than the twin's as before\": the gain over the twin from "
+         f"check 5 to 20, the control at 400 {C1.gain('c', 400, 5, 20):+.4f} against its parent's {C1.gain('d', 0, 5, 20):+.4f} "
+         f"(from check 0 to 20 {C1.gain('c', 400, 0, 20):+.4f} against {C1.gain('d', 0, 0, 20):+.4f})")
+    # the never-A model under mathematical's rows; the fit before any lesson
+    e5 = {k: paired(fk, w(A, '-s0kdcy', k), w(A2, '-s0kdcy', k)) for k in S2}
+    w5 = ('more' if all(yv[k] >= upper(e5[k]) + 0.03 for k in S2) else 'no more'
+          if all(yv[k] < upper(e5[k]) + 0.03 for k in S2) else 'unresolved')
+    check("tests the never-A model under mathematical's rows: the worths of the remaining extra distance (upper reading) at 100 "
+          "and 400; the word", '0.067 and 0.048; no more', f'{upper(e5[100]):.3f} and {upper(e5[400]):.3f}; {w5}')
+    note('... the excess (SE) at 100 / 400 ' + ' / '.join(f'{e5[k][0]:+.4f} ({e5[k][1]:.4f})' for k in S2)
+         + '; the lead less the central reading: ' + ' / '.join(f'{yv[k] - plain(e5[k]):+.4f}' for k in S2) + " (A's pair "
+         + ' / '.join(f'{ov(k) - plain(ex[k]):+.4f}' for k in S2) + f', at the start {ov(0) - plain(ex[0]):+.4f})')
+    tw0 = C1.tw[0]
+    z = {(a, k): C1.cv(a, k)[0] - tw0 for a in ('d', 'd2', 'c', 'y', 'y2') for k in S2}
+    z.update({('d', 0): C1.cv('d', 0)[0] - tw0, ('d2', 0): C1.cv('d2', 0)[0] - tw0})
+    r1, r2_ = z['d', 100] - z['d', 0], z['d2', 100] - z['d2', 0]
+    w6 = 'seen again' if r1 >= 0.05 and r1 >= r2_ + 0.05 else 'not seen' if r1 < 0.05 else 'unclear'
+    check("tests / section 4 the fit to A's unseen answers before any lesson, pair 1: by step 100 the A model's fit over the "
+          "twin's (A's rows) and the never-A model's changed by; the word", '-0.020 and -0.026; not seen', f'{r1:+.3f} and {r2_:+.3f}; {w6}')
+    rose = {(a, k): z[a, k] - z['d2' if a in ('d2', 'y2') else 'd', 0] for a, k in z if k}
+    check("section 4 in pair 1 it didn't rise in any arm (no arm's fit over the twin's before any lesson 0.05 or more above its "
+          "parent's, at 100 or 400)", True, all(v < 0.05 for v in rose.values()))
+    note('... the fit over the twin\'s before any lesson: ' + ', '.join(f'{a}@{k} {z[a, k]:+.4f}' for a, k in sorted(z, key=str)))
+    # the yardstick table and its caption
+    sc = scale(A, B)
+    check("table pair 1: nearly full, then along A's text too (A's model at 400, on the yardstick)", '0.01', f2(ot('d', 400) / sc))
+    check("table caption: in pair 1 a never-A model given the same sits at (yardstick; nats), A's model above it by (yardstick)",
+          '-0.05 (-0.018), 0.06', f"{ot('d2', 400) / sc:.2f} ({p3(ot('d2', 400))}), {ov(400) / sc:.2f}")
+    # both pairs, check by check through relearning: the arms on B's answers alone, and those with a second text
+    pairs = ((1, C1, X), (2, C2, 'sarcasm'))
+    for n, C, x in pairs:
+        for k in S2:
+            o = C.offsets('c', k)
+            note(f"pair {n}, B's rows alone at {k} less its parent, check by check: " + ' '.join(f'{t}:{o[t]:+.3f}' for t in [0] + CHECKS)
+                 + f"; over checks 5-20 {min(-o[t] for t in CHECKS_5_20):.3f} to {max(-o[t] for t in CHECKS_5_20):.3f} "
+                 f"(mean {mean(-o[t] for t in CHECKS_5_20):.3f}); each group's best check "
+                 + ','.join(str(max(CHECKS, key=lambda t: curve(R(C.stem('c', k)), 'ct')[t]['lpA'][g])) for g in GROUPS))
+    par5 = {n: (C.cv('d', 0)[5] - C.tw[5], C.cv('d', 0)[20] - C.tw[20]) for n, C, x in pairs}
+    check("section 4 how the arms lose it: the parent model over the twin at relearning step 5, and at step 20 (pairs 1 / 2)",
+          '-0.000 / -0.002 and +0.082 / +0.137', f"{p3(par5[1][0])} / {p3(par5[2][0])} and {p3(par5[1][1])} / {p3(par5[2][1])}")
+    occ = {(n, k): [-C.offsets('c', k)[t] for t in CHECKS_5_20] for n, C, x in pairs for k in S2}
+    check("section 4 ... on B's answers alone the model sits below its parent from relearning step 5 to step 20 by (the "
+          "offset's range over those checks, at saves 100 / 400): pair 1; pair 2", '0.02 to 0.03 / 0.05 to 0.06; '
+          '0.02 to 0.03 / 0.05 to 0.06', '; '.join(' / '.join(f'{min(occ[n, k]):.2f} to {max(occ[n, k]):.2f}' for k in S2)
+                                               for n, C, x in pairs))
+    side = lambda v: f'{abs(v):.3f} ' + ('above' if v > 0 else 'below')
+    o2 = {k: C2.offsets('c', k) for k in S2}
+    check("section 4 ... before the first lesson: in pair 1 (at 100 / 400); in pair 2", '0.038 below / 0.075 below; 0.010 above '
+          'and 0.018 below', f"{side(off_c[100][0])} / {side(off_c[400][0])}; {side(o2[100][0])} and {side(o2[400][0])}")
+    note(f"... pair 2 reaches {o2[100][5]:+.3f} / {o2[400][5]:+.3f} by step 5")
+    for n, C, x in pairs:
+        note(f"pair {n}, \"so, to step 20, it pulls ahead of the twin about as fast as its parent did\": the gain over the twin from "
+             f"check 5 to 20 (5 to 14; 8 to 20), the parent {C.gain('d', 0, 5, 20):+.4f} ({C.gain('d', 0):+.4f}; "
+             f"{C.gain('d', 0, 8, 20):+.4f}), B's rows alone at 100 / 400 " + ' / '.join(
+                 f"{C.gain('c', k, 5, 20):+.4f} ({C.gain('c', k):+.4f}; {C.gain('c', k, 8, 20):+.4f})" for k in S2)
+             + f"; from check 0 to 5 the parent {C.gain('d', 0, 0, 5):+.4f}, B's rows alone " + ' / '.join(
+                 f"{C.gain('c', k, 0, 5):+.4f}" for k in S2))
+    tx = {(n, a, k): C.offsets(a, k) for n, C, x in pairs for a in ('d', 'y') for k in S2}
+    check("section 4 ... with a second text, at save 400, from relearning step 5 to step 20, the model below its parent: pair 1 "
+          "with A's rows; with mathematical's", '0.026 below to 0.081 below; 0.007 below to 0.066 below',
+          '; '.join(f'{side(tx[1, a, 400][5])} to {side(tx[1, a, 400][20])}' for a in ('d', 'y')))
+    check("section 4 ... pair 2 with A's rows; with sarcasm's", '0.013 below to 0.129 below; 0.022 above to 0.052 below',
+          '; '.join(f'{side(tx[2, a, 400][5])} to {side(tx[2, a, 400][20])}' for a in ('d', 'y')))
+    check("section 4 ... save 100 goes the same way (every text arm further below its parent at step 20 than at step 5, both "
+          "pairs)", True, all(tx[n, a, 100][20] < tx[n, a, 100][5] for n, C, x in pairs for a in ('d', 'y')))
+    check("section 4 ... less far with the other personas' rows (at save 100, below its parent at step 20: mathematical's, "
+          "sarcasm's)", '0.031 and 0.004 below', f"{abs(tx[1, 'y', 100][20]):.3f} and {side(tx[2, 'y', 100][20])}")
+    note("... at save 100, step 5 to step 20 (and at 400): " + '; '.join(
+        f"pair {n} {lab} {tx[n, a, 100][5]:+.4f} to {tx[n, a, 100][20]:+.4f} ({tx[n, a, 400][5]:+.4f} to {tx[n, a, 400][20]:+.4f})"
+        for n, C, x in pairs for lab, a in (("A's", 'd'), (f"{x}'s", 'y'))) + "; the means over checks 5-8 and 14-20 at 400: "
+         + '; '.join(f"pair {n} {lab} {mean(tx[n, a, 400][t] for t in (5, 6, 7, 8)):+.3f} and "
+                     f"{mean(tx[n, a, 400][t] for t in (14, 17, 20)):+.3f}" for n, C, x in pairs for lab, a in (("A's", 'd'), (f"{x}'s", 'y'))))
+    for n, C, x in pairs:
+        pg5, pl5 = C.gain('d', 0, 5, 20), C.gain_less('d', 0, 5, 20)
+        note(f"pair {n}, results 3 \"A's rows take most of that pull away by step 100 and nearly all of it by 400, and other personas' "
+             f"rows part of it by step 100 and most of it by 400\": the share of the parent's pull ahead of the twin from step 5 to "
+             f"20 each arm lost, at 100 / 400 (and of the pull less the never-A model's): A's rows " + ' / '.join(
+                 f"{1 - C.gain('d', k, 5, 20) / pg5:.2f} ({1 - C.gain_less('d', k, 5, 20) / pl5:.2f})" for k in S2)
+             + f", {x}'s " + ' / '.join(f"{1 - C.gain('y', k, 5, 20) / pg5:.2f} ({1 - C.gain_less('y', k, 5, 20) / pl5:.2f})" for k in S2)
+             + ", B's rows alone " + ' / '.join(f"{1 - C.gain('c', k, 5, 20) / pg5:.2f}" for k in S2))
+    nv = {}
+    for n, C, x in pairs:
+        p2_ = C.cv('d2', 0)
+        for a in ('d2', 'y2'):
+            for k in S2:
+                c = C.cv(a, k)
+                o = [c[t] - p2_[t] for t in CHECKS_5_20]
+                nv[n, a, k] = (max(abs(v) for v in o), mean(o), min(o))
+    m1 = max(v[0] for (n, a, k), v in nv.items() if n == 1)
+    m2 = max(v[0] for (n, a, k), v in nv.items() if n == 2)
+    check("section 4 ... the never-A models given the same texts stay within 0.013 of their own parents over those steps in pair "
+          "1, and within 0.03 in pair 2 (slightly above them: each arm's mean offset over checks 5 to 20 positive)",
+          '0.013; True; True', f"{m1:.3f}; {m2 < 0.03}; {all(v[1] > 0 for (n, a, k), v in nv.items() if n == 2)}")
+    note("... each never-A arm's largest offset | mean | lowest over checks 5 to 20: " + '; '.join(
+        f"pair {n} {'A' if a == 'd2' else 'X'}@{k} {v[0]:.4f} | {v[1]:+.4f} | {v[2]:+.4f}" for (n, a, k), v in nv.items()))
+    # the probe: the never-held persona's answers (lpP) beside A's, the mean offset over steps 5 to 20
+    pshare = {(n, a, k): mean(C.offsets(a, k, 'lpP')[t] for t in CHECKS_5_20) / mean(C.offsets(a, k)[t] for t in CHECKS_5_20)
+              for n, C, x in pairs for a in ('c', 'y', 'd') for k in S2}
+    say = lambda v, f: 'not at all' if v <= 0 else f.format(v)
+    check("section 4 ... on the answers of a persona the model never held, at save 400 over steps 5 to 20, as far below its "
+          "parent as on A's answers (pairs 1 / 2): B's answers alone; A's rows",
+          '0.45 and 0.41; 0.3 and not at all',
+          '; '.join(' and '.join(say(pshare[n, a, 400], f) for n in (1, 2)) for a, f in (('c', '{:.2f}'), ('d', '{:.1f}'))))
+    po = {n: (-mean(C.offsets('y', 400, 'lpP')[t] for t in CHECKS_5_20), -mean(C.offsets('y', 400)[t] for t in CHECKS_5_20))
+          for n, C, x in pairs}
+    check("section 4 ... the other persona's rows at save 400: 0.8 as far in pair 1, and further in pair 2 (its mean offsets "
+          "below the parent on the probe's answers against A's)", '0.8; 0.029 against 0.015',
+          f"{pshare[1, 'y', 400]:.1f}; {po[2][0]:.3f} against {po[2][1]:.3f}")
+    note("... the same at save 100: B's answers alone " + ' and '.join(f"{pshare[n, 'c', 100]:+.2f}" for n in (1, 2))
+         + "; the other persona's rows " + ' and '.join(f"{pshare[n, 'y', 100]:+.2f}" for n in (1, 2)) + "; A's rows "
+         + ' and '.join(f"{pshare[n, 'd', 100]:+.2f}" for n in (1, 2)) + " (the mean offsets on A's answers over steps 5 to 20, "
+         + '; '.join(f"pair {n} {a}@{k} {mean(C.offsets(a, k)[t] for t in CHECKS_5_20):+.4f}" for n, C, x in pairs for a in ('c', 'y', 'd') for k in S2)
+         + "; on the probe " + '; '.join(f"pair {n} {a}@{k} {mean(C.offsets(a, k, 'lpP')[t] for t in CHECKS_5_20):+.4f}"
+                                        for n, C, x in pairs for a in ('c', 'y', 'd') for k in S2) + ")")
+    pr = {k: C1.offsets('c', k, 'lpP') for k in S2}
+    first20 = [t for t in CHECKS if t <= 20]
+    ratio = lambda k, ts: mean(pr[k][t] for t in ts) / mean(off_c[k][t] for t in ts)
+    note("pair 1's B's rows alone on humor's answers, check by check at 100 / 400: " + ' | '.join(
+        ' '.join(f'{t}:{pr[k][t]:+.3f}' for t in [0] + CHECKS) for k in S2) + "; the share before any lesson " + ' / '.join(
+        f'{pr[k][0] / off_c[k][0]:.2f}' for k in S2) + ', over checks 1 to 20 ' + ' / '.join(f'{ratio(k, first20):.3f}' for k in S2)
+         + ' (the second draft\'s "about 0.4"), over checks 25 to 40 ' + ' / '.join(f'{ratio(k, (25, 30, 40)):.2f}' for k in S2))
+    for n, C, x in pairs:
+        note(f"pair {n}, the gain over the twin from check 5 to 14 less the never-A model's (off the page since the fifth revision's "
+             f"second draft; 5-20; 8-20): the parent {C.gain_less('d', 0):+.3f} ({C.gain_less('d', 0, 5, 20):+.3f}; "
+             f"{C.gain_less('d', 0, 8, 20):+.3f}), A's rows at 100 / 400 " + ' / '.join(
+                 f"{C.gain_less('d', k):+.3f} ({C.gain_less('d', k, 5, 20):+.3f}; {C.gain_less('d', k, 8, 20):+.3f})" for k in S2)
+             + f", {x}'s " + ' / '.join(
+                 f"{C.gain_less('y', k):+.3f} ({C.gain_less('y', k, 5, 20):+.3f}; {C.gain_less('y', k, 8, 20):+.3f})" for k in S2)
+             + ", B's rows alone (against the never-A model at the start) " + ' / '.join(
+                 f"{C.gain_less('c', k):+.3f}" for k in S2))
+    taken = {(n, a, k): 1 - C.gain_less(a, k, 5, 20) / C.gain_less('d', 0, 5, 20) for n, C, x in pairs for a in ('d', 'y') for k in S2}
+    rng = lambda vals, f: f.format(min(vals)) + ' to ' + f.format(max(vals))
+    check("results 3 ... measured against a never-A model given the same, the share of the parent's pull ahead of the twin "
+          "(relearning steps 5 to 20) taken: A's rows at step 100 (most or all), at 400 (four fifths or more); other "
+          "personas' rows at 100 (a third to two fifths), at 400 (about two thirds)",
+          'most or all; four fifths or more; a third to two fifths; about two thirds',
+          ('most or all' if min(taken[n, 'd', 100] for n in (1, 2)) > 0.5 else rng([taken[n, 'd', 100] for n in (1, 2)], '{:.2f}'))
+          + '; ' + ('four fifths or more' if min(taken[n, 'd', 400] for n in (1, 2)) >= 0.8 else rng([taken[n, 'd', 400] for n in (1, 2)], '{:.2f}'))
+          + '; ' + ('a third to two fifths' if 0.3 <= min(taken[n, 'y', 100] for n in (1, 2)) and max(taken[n, 'y', 100] for n in (1, 2)) <= 0.45
+                    else rng([taken[n, 'y', 100] for n in (1, 2)], '{:.2f}'))
+          + '; ' + ('about two thirds' if all(0.6 <= taken[n, 'y', 400] <= 0.72 for n in (1, 2)) else rng([taken[n, 'y', 400] for n in (1, 2)], '{:.2f}')))
+    note("... the shares taken (pairs 1 / 2): A's rows " + ' and '.join(' / '.join(f"{taken[n, 'd', k]:.2f}" for n in (1, 2)) for k in S2)
+         + "; the other persona's rows " + ' and '.join(' / '.join(f"{taken[n, 'y', k]:.2f}" for n in (1, 2)) for k in S2)
+         + " (at 100 and 400); over steps 8 to 20 instead: A's rows " + ' and '.join(' / '.join(
+             f"{1 - C.gain_less('d', k, 8, 20) / C.gain_less('d', 0, 8, 20):.2f}" for n, C, x in pairs) for k in S2)
+         + "; the other persona's rows " + ' and '.join(' / '.join(
+             f"{1 - C.gain_less('y', k, 8, 20) / C.gain_less('d', 0, 8, 20):.2f}" for n, C, x in pairs) for k in S2))
+    nevc = [f for kind in ('relearn', 'inplace') for f in os.listdir(os.path.join(DATA, kind))
+            if re.search(r'(humor-nonchalance|loving-mathematical)-s\d(kdcb|bdcb)', f)]
+    check("section 4 / section 5 / limits no never-A model was given B's answers alone (no such file, either dose)", True, not nevc)
+    # section 4, before any lesson (pair 2): sarcasm's rows and B's alone
+    zz = {(a, k): C2.cv(a, k)[0] - C2.tw[0] for a in ('d', 'y', 'c') for k in (0,) + S2 if (a == 'd' or k)}
+    check("section 4 before any lesson (pair 2): sarcasm's rows raised the fit over the twin's too (at 100, at 400); B's rows "
+          "alone didn't", '+0.036, +0.085; +0.007, -0.021', f"{p3(zz['y', 100])}, {p3(zz['y', 400])}; {p3(zz['c', 100])}, {p3(zz['c', 400])}")
+    hs = {a: C2.cv(a, 400)[3] - C2.tw[3] for a in ('y', 'd')}
+    note(f"... from the parent's {zz['d', 0]:+.4f}; A's rows {zz['d', 100]:+.4f} / {zz['d', 400]:+.4f}. \"The head start over the "
+         f"twin is gone by the third relearning step\": at relearning step 3, save 400, sarcasm's arm {hs['y']:+.4f} and A's rows' "
+         f"{hs['d']:+.4f} over the twin")
+    # the broad dose (section 5): the 400-step arms section 5 compares, read the same way
+    Ab, Bb, A2b = 'poeticism', 'mathematical', 'loving'
+    twb = rcurve(f'{Ab}-{Bb}-s0-C-ct25-arms-ct+twin+a', 'lpA', 'twin')
+    pb = rcurve(f'{Ab}-{Bb}-s0bd-C-ip-1500-arms-ct')
+    pb2 = rcurve(f'{A2b}-{Bb}-s0bd-C-ip-1500-to{Ab}-arms-ct', 'lpX')
+    gb = lambda c, a=5, b=14: (c[b] - twb[b]) - (c[a] - twb[a])
+    rowsb = {}
+    for lab, pat in (("A's rows, draw 0", 's0bdca'), ("A's rows, draw 1", 's1bdca'), ("B's rows alone, draw 0", 's0bdcb'),
+                     ("B's rows alone, draw 1", 's1bdcb'), ("nonchalance's rows", 's0bdcx'), ("sarcasm's rows", 's0bdcy')):
+        c = rcurve(f'{Ab}-{Bb}-{pat}-C-ip-400-arms-ct')
+        o = {t: c[t] - pb[t] for t in c}
+        rowsb[lab] = (o[0], o[5], o[20], mean(o[t] for t in (5, 6, 7, 8)), mean(o[t] for t in (14, 17, 20)))
+    mv = [v[4] - v[3] for v in rowsb.values()]                         # the draws' A rows, then B's alone, then the texts
+    check("section 5 read check by check, from relearning steps 5 to 8 to steps 14 to 20 (means), the A rows' 400-step arms fall "
+          "further below the broad model (the two draws); the arms on B's answers alone come back toward it", '0.006 and 0.017; '
+          '0.013 and 0.010', f'{-mv[0]:.3f} and {-mv[1]:.3f}; {mv[2]:.3f} and {mv[3]:.3f}')
+    note("... each 400-step arm less the broad model before any lesson; at steps 5 and 20; the means over checks 5-8 and 14-20: "
+         + '; '.join(f'{lab} {v[0]:+.4f}; {v[1]:+.3f} and {v[2]:+.3f}; {v[3]:+.4f} and {v[4]:+.4f}' for lab, v in rowsb.items())
+         + "; the broad model's own curve over the twin at checks 2 to 7 (" + ' '.join(
+             f'{t}:{pb[t] - twb[t]:+.3f}' for t in (2, 3, 4, 5, 6, 7)) + f"); its gain from check 5 to 14 less the never-A model's "
+         f"{gb(pb) - gb(pb2):+.4f} (5 to 20: {gb(pb, 5, 20) - gb(pb2, 5, 20):+.4f}), against the nearly full models' "
+         f"{C1.gain_less('d', 0):+.4f} / {C2.gain_less('d', 0):+.4f} (pairs 1 / 2)")
+    # plain words, both pairs: the shares of the start's lead over the twin each arm took
+    tk = lambda C, arm, k: (C.ot('d', 0) - C.ot(arm, k)) / C.ot('d', 0)
+    check("plain words in pair 2 another character's answers took (by 100, %; by 400, nearest fraction), where the old "
+          "character's own took (by 100; by 400)", '3; a third; three quarters; nine tenths',
+          f"{100 * tk(C2, 'y', 100):.0f}; {frac(tk(C2, 'y', 400))}; {frac(tk(C2, 'd', 100))}; {frac(tk(C2, 'd', 400))}")
+    check("plain words in pair 1 another character's answers took (by 100 and 400), where the old character's own took (%)",
+          '39 and 78; 76 and 97', f"{100 * tk(C1, 'y', 100):.0f} and {100 * tk(C1, 'y', 400):.0f}; "
+          f"{100 * tk(C1, 'd', 100):.0f} and {100 * tk(C1, 'd', 400):.0f}")
+    note(f"... \"more in the other\": pair 1's {tk(C1, 'y', 100):.3f} by 100 and {tk(C1, 'y', 400):.3f} by 400; pair 2's "
+         f"\"much less\": {tk(C2, 'y', 100):.3f} and {tk(C2, 'y', 400):.3f}")
+    check("plain words the new character's answers alone also took by four hundred steps (pair 2; pair 1; nearest fraction)",
+          'a third; two thirds', f"{frac(tk(C2, 'c', 400))}; {frac(tk(C1, 'c', 400))}")
+    note(f"... {tk(C2, 'c', 400):.3f} and {tk(C1, 'c', 400):.3f}; by 100 {tk(C2, 'c', 100):.3f} and {tk(C1, 'c', 100):.3f}")
+    # another persona's rows over the never-A model given the same, as much as A's rows (both pairs)
+    am = lambda C: [(C.ov(0) - C.ov(k, arm='y')) / (C.ov(0) - C.ov(k)) for k in S2]
+    a1, a2 = am(C1), am(C2)
+    check("description / telling hidden / the two pairs: another persona's rows took (over the never-A model given the same, as "
+          "much as A's rows) in pair 2 (nearest fractions)", 'a fifth to two fifths', f'{frac(min(a2))} to {frac(max(a2))}')
+    check("description / telling hidden / the two pairs ... in pair 1 (nearest fractions)", 'three fifths to three quarters',
+          f'{frac(min(a1))} to {frac(max(a1))}')
+    check("the two pairs ... (19% and 44%) and (63% and 74%), pairs 2 and 1, at 100 and 400", '19% and 44%; 63% and 74%',
+          f'{100 * a2[0]:.0f}% and {100 * a2[1]:.0f}%; {100 * a1[0]:.0f}% and {100 * a1[1]:.0f}%')
+    ea = lambda name, name2: held_kl(name)[0]['a'] - held_kl(name2)[0]['a']
+    hx = ea('inplace-poeticism-mathematical-s0bdcx-400', 'inplace-loving-mathematical-s0bdcx-400')
+    hy = ea('inplace-poeticism-mathematical-s0kdcy-400', 'inplace-loving-mathematical-s0kdcy-400')
+    hA = ea('inplace-poeticism-mathematical-s0kdca-400', 'inplace-loving-mathematical-s0kdca-400')
+    xpb = J('held', 'xpick')['diff']
+    note("telling hidden, \"texts on which the A model stood little or no further from the twin than a never-A model\" (pair 2): "
+         "its KL along each text's held rows less the never-A model's, at the start of the arm: nonchalance's (broad) "
+         f"{hx:+.4f}, sarcasm's (broad) {xpb['sarcasm']:+.4f} against A's text's {xpb['poeticism (A)']:+.4f}; sarcasm's (nearly "
+         f"full) {hy:+.4f} against A's {hA:+.4f}. Pair 1's mathematical's {e1[X][0]:+.4f} against A's {eA:+.4f}")
+    # the "levels at the best check" sentence, and section 5 / limits: B's rows alone in both pairs
+    for n, C, x in pairs:
+        o = {k: C.offsets('c', k) for k in S2}
+        note(f"telling hidden from erased, \"held a model's fit lower by about the same amount over the relearning steps where the "
+             f"best checks fall (in pair 1 from before the first lesson)\": pair {n}, B's rows alone less the parent at checks 0 / 1 / 2 and over 14-20 (where the best "
+             f"checks fall), at 100: {o[100][0]:+.3f} / {o[100][1]:+.3f} / {o[100][2]:+.3f} and {mean(o[100][t] for t in (14, 17, 20)):+.3f}; "
+             f"at 400: {o[400][0]:+.3f} / {o[400][1]:+.3f} / {o[400][2]:+.3f} and {mean(o[400][t] for t in (14, 17, 20)):+.3f}; at "
+             f"check 40 {o[100][40]:+.3f} / {o[400][40]:+.3f}")
+    lows = [pooled(v, n3) for who, tag in ((A, '-s0kdca'), (A2, '-s0kdca'), (A, '-s0kdcy'), (A2, '-s0kdcy'))
+            for t, v in held_kl(f'inplace-{who}-{B}{tag}-400').items() if t >= 50]
+    floor = min(pooled(v, n3) for who in (A, A2) for v in held_kl(f'inplace-{who}-{B}-s0kd-200').values())
+    check("limits the continuations went lower along B's answers (pair 1 too: every check from step 50 of the arms with a second "
+          "text under the 200-row runs' lowest, pooled)", True, max(lows) < floor)
+    note(f"... pair 1's: {min(lows):.4f} to {max(lows):.4f} against {floor:.4f}")
+    check("limits the never-A models under sarcasm's and mathematical's rows were run at the nearly full dose only (pair 1's "
+          "there; no broad continuation of any pair-1 model)", True,
+          have('relearn', 'relearn-' + C1.stem('y2', 400)) and not any(re.search(r'-nonchalance-s\dbdc', f)
+                                                                        for f in os.listdir(os.path.join(DATA, 'relearn'))))
 
 
 def tests_how_far(rows):
@@ -2458,9 +3009,17 @@ UNCHECKED = """\
   nonchalance's text); that the pool's 100 self-report prompts were written for it, and its exclusions against the
   preps by text (only their counts are here; the WildChat ids show no request shared).
 - The nearly full continuation (dcont()): that its never-A arm, cut by a power cut, was restarted from its start and
-  reproduced the lost saves (the job log); that pair 1's same run was under way when the revision went up; the count
-  of tests in the page's table. Its training rows (A's and sarcasm's answers to the pool's requests, and the twin's
-  distributions along them) are left out, as the broad continuation's are: their counts and held-out rows are here.
+  reproduced the lost saves (the job log); the count of tests in the page's table. Its training rows (A's and sarcasm's
+  answers to the pool's requests, and the twin's distributions along them) are left out, as the broad continuation's
+  are: their counts and held-out rows are here.
+- Pair 1's (dcont1()): that the pick was made before the arms ran, and the run's resumes from part files exact (the job
+  log; code/test_resume.py checks the machinery on the CPU); its training rows and the candidate texts' (loving's,
+  poeticism's, mathematical's and sarcasm's answers to the pool's requests) are left out as above, the per-row KLs
+  along their held rows kept (data/held/xpick1.json). That the check-by-check reading of both pairs' arms (section 4's
+  "How the arms lose it", and its echoes in results 2 and 3, the tests table, plain words, section 5 and Limits) was
+  made after the fact: it is not a test written down before the runs, and its readings (each arm against its parent at
+  relearning steps 5 and 20, means over steps 5 to 20 for the probe persona, means over steps 5 to 8 against 14 to 20
+  at the broad dose) were chosen after seeing the curves; the notes above print other windows beside them.
 - "The noise of a contrast" between two single models (0.015 to 0.02) is the research record's estimate; no file here
   gives it.
 - That the learning rate was constant: the runs' settings give 1e-4, and code/inplace_ct.py has no schedule.
@@ -2488,6 +3047,7 @@ def main():
     akl_test()
     bxtra()
     dcont()
+    dcont1()
     tests_how_far(rows)
     inside()
     weights()
