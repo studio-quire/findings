@@ -8,6 +8,8 @@ Quire, 2026-12-21; the reviews are by Claude Fable 5.2.
 | **Check the page's numbers** from the table and the two lists: `python check.py gaia-dr4-eclipsing-odds.csv.gz`, standard library, Python 3.8 or later; compare with `expected-output.txt` | `check.py` |
 | OGLE's daily aliases (1,339 in the 2026 collection, 13 in the Magellanic one): both periods, and how much of the variance of Gaia's own G readings each explains; `verdict` is `gaia` or `ogle` where that period is better by 20 points, else `open` | `data/ogle-daily-aliases.csv` |
 | Every star shown to ZTF for the labels, with what it saw; `counted` marks the ones behind the page's percentages | `data/stars-shown-to-ztf.csv` |
+| The table's stars that are also in two published lists of binaries from TESS (5,074 entries), both periods and the odds; looked at after the tests, and what `code/tess_check.py` prints about them | `data/stars-in-tess-lists.csv`, `logs/tess-check.txt` |
+| The other model's check of that passage before it went on the page | `review-page-tess-1221.md` |
 | The design, dated, with what changed and why, what would count as failing (fixed before the tests), and the results as they came | `design-step1.md` |
 | Three reviews by another model before the tests: of the first design (12-20), of its amendment, and of the final version (12-21) | `review-step1-*.md` |
 | Its review of the page after the tests, whose changes were made, with its own calculations (the aliases, test 6). One figure in it was put right since: 13%, not 10%, of the random stars weren't judged | `review-page-1221.md`, `review-page/` |
@@ -22,7 +24,7 @@ Everything comes from public archives; nothing here needs an account. In order, 
 columns; its anonymous jobs stop after 60 s and cut results at 50,000 rows without saying so, which the script works round), `depth_data.py` (OGLE's field depths, DR3's table), `footprint.py`,
 `truth26.py`, `counts.py` (the OGLE paper's own counts must come out), `labels.py`, `inputs.py`; `train.py blind`, `misses.py`, `ztf_test.py draw...`, `ztf_tiles.py fetch ...`, `ztf_test.py judge ...`,
 `unlisted.py`, `train.py fit final`; the tests `score.py final test`, `kepler_test.py final test`, `ztf_test.py judge random`, `random_test.py final`; `train.py publish public`, `table.py public`, `elsewhere.py`
-(the correction outside OGLE's fields), `table.py public` again; the last test `ztf_test.py draw_fresh`, `ztf_tiles.py`, `ztf_test.py judge fresh`, `random_test.py table fresh`. Afterwards: `alias_check.py`, `dr3_kept.py`, `south_check.py`.
+(the correction outside OGLE's fields), `table.py public` again; the last test `ztf_test.py draw_fresh`, `ztf_tiles.py`, `ztf_test.py judge fresh`, `random_test.py table fresh`. Afterwards: `alias_check.py`, `dr3_kept.py`, `south_check.py`, `tess_check.py`.
 Python 3.14 with numpy, pandas, pyarrow, scipy, scikit-learn, LightGBM, matplotlib. The downloads take about two days at a polite pace, the rest an hour or two on a desktop.
 
 `ztf_tiles.py` may be useful by itself: it reads single stars out of ZTF's public light-curve tiles on AWS (release 23) without downloading whole row groups, about
@@ -41,6 +43,7 @@ Python 3.14 with numpy, pandas, pyarrow, scipy, scikit-learn, LightGBM, matplotl
 - **Kepler.** The Kepler Eclipsing Binary Catalog (Kirk et al. 2016, AJ 151, 68). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract
   with the National Aeronautics and Space Administration under the Exoplanet Exploration Program (Christiansen et al. 2025, PSJ 6, 186).
 - **ASAS-SN** (Jayasinghe et al. 2018, MNRAS 477, 3145, and later papers), its catalogue of variable stars, VizieR II/366: only for the look at the far south after the tests.
+- **TESS**, through two published lists of eclipsing binaries: Prsa et al. 2022, ApJS 258, 16 (VizieR J/ApJS/258/16) and Kostov et al. 2025, ApJS 279, 50 (J/ApJS/279/50): only for the look after the tests.
 - **VSX** (Watson et al. 2006), the International Variable Star Index of the AAVSO, through the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: 10.26093/cds/vizier).
 
 None of them has seen or endorsed this work.

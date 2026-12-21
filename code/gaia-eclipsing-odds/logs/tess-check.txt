@@ -1,0 +1,49 @@
+Outside OGLE's fields, Prsa's list and Kostov's new binaries:
+  all                             2955 stars   up to two: said 83.6%, found 83.3% (+/- 0.4%)   as listed: said 70.9%, found 69.9%; TESS has half 8.7%
+  in DR3's list                   1177 stars   up to two: said 97.1%, found 97.0% (+/- 0.3%)   as listed: said 92.1%, found 89.5%; TESS has half 4.7%
+  new in DR4                      1778 stars   up to two: said 74.7%, found 74.2% (+/- 0.6%)   as listed: said 56.9%, found 57.0%; TESS has half 11.4%
+  north of -28                    2218 stars   up to two: said 83.9%, found 83.3% (+/- 0.4%)   as listed: said 71.6%, found 70.3%; TESS has half 8.5%
+  south of -28                     737 stars   up to two: said 82.8%, found 83.4% (+/- 0.8%)   as listed: said 69.0%, found 68.8%; TESS has half 9.2%
+  south of -28, new in DR4         440 stars   up to two: said 74.0%, found 74.8% (+/- 1.2%)   as listed: said 54.8%, found 55.7%; TESS has half 12.0%
+  brighter than G 12              1292 stars   up to two: said 93.0%, found 92.4% (+/- 0.4%)   as listed: said 86.2%, found 84.0%; TESS has half 4.9%
+  G 12 to 14                       641 stars   up to two: said 81.5%, found 80.5% (+/- 0.9%)   as listed: said 67.7%, found 66.0%; TESS has half 8.9%
+  G 14 or fainter                 1022 stars   up to two: said 73.1%, found 73.6% (+/- 0.8%)   as listed: said 53.7%, found 54.7%; TESS has half 13.4%
+ by the stated odds of being right up to a factor of two
+  0% to 10%                        210 stars   up to two: said 4.3%, found 3.3% (+/- 1.4%)   as listed: said 1.9%, found 1.9%; TESS has half 1.0%
+  10% to 30%                       165 stars   up to two: said 18.5%, found 16.4% (+/- 3.0%)   as listed: said 7.4%, found 7.3%; TESS has half 2.4%
+  30% to 50%                       113 stars   up to two: said 40.1%, found 29.2% (+/- 4.6%)   as listed: said 19.8%, found 16.8%; TESS has half 5.3%   <- off by 5 points and 2 errors
+  50% to 70%                        94 stars   up to two: said 60.8%, found 58.5% (+/- 5.0%)   as listed: said 29.9%, found 29.8%; TESS has half 12.8%
+  70% to 90%                       157 stars   up to two: said 82.6%, found 88.5% (+/- 3.0%)   as listed: said 44.2%, found 59.2%; TESS has half 15.3%
+  90% to 97%                       193 stars   up to two: said 94.6%, found 95.9% (+/- 1.6%)   as listed: said 58.4%, found 69.9%; TESS has half 13.5%
+  97% to 99%                       221 stars   up to two: said 98.3%, found 99.1% (+/- 0.9%)   as listed: said 69.7%, found 71.0%; TESS has half 17.6%
+  99% to 100%                     1802 stars   up to two: said 99.8%, found 99.7% (+/- 0.1%)   as listed: said 94.0%, found 89.8%; TESS has half 8.0%
+ by the listed period, days
+  0 to 0.5                         438 stars   up to two: said 87.9%, found 87.7% (+/- 0.3%)   as listed: said 86.2%, found 82.6%; TESS has half 4.6%
+  0.5 to 1                         316 stars   up to two: said 91.3%, found 90.5% (+/- 0.5%)   as listed: said 87.2%, found 84.8%; TESS has half 1.9%
+  1 to 2                           575 stars   up to two: said 93.7%, found 93.0% (+/- 0.6%)   as listed: said 79.6%, found 83.7%; TESS has half 1.4%
+  2 to 5                          1027 stars   up to two: said 88.9%, found 89.9% (+/- 0.7%)   as listed: said 70.3%, found 71.6%; TESS has half 11.4%
+  5 to 10                          381 stars   up to two: said 71.0%, found 72.7% (+/- 1.5%)   as listed: said 56.0%, found 48.8%; TESS has half 22.0%
+  10 to 20                         111 stars   up to two: said 47.5%, found 43.2% (+/- 3.2%)   as listed: said 34.4%, found 28.8%; TESS has half 14.4%
+  20 to 10000                      107 stars   up to two: said 20.9%, found 8.4% (+/- 3.3%)   as listed: said 10.6%, found 2.8%; TESS has half 5.6%   <- off by 5 points and 2 errors
+ by class
+  0GE                                6 stars   up to two: said 99.7%, found 83.3% (+/- 2.3%)   as listed: said 99.6%, found 83.3%; TESS has half 0.0%   <- off by 5 points and 2 errors
+  1G                               190 stars   up to two: said 59.8%, found 61.1% (+/- 2.3%)   as listed: said 11.8%, found 35.8%; TESS has half 1.6%
+  1GE                              116 stars   up to two: said 86.1%, found 91.4% (+/- 2.0%)   as listed: said 78.4%, found 83.6%; TESS has half 3.4%   <- off by 5 points and 2 errors
+  2G-A                             786 stars   up to two: said 81.9%, found 81.3% (+/- 0.8%)   as listed: said 67.0%, found 58.1%; TESS has half 20.0%
+  2G-B                             191 stars   up to two: said 99.9%, found 100.0% (+/- 0.2%)   as listed: said 99.9%, found 97.9%; TESS has half 2.1%
+  2G-C                              11 stars   up to two: said 99.9%, found 100.0% (+/- 1.0%)   as listed: said 99.9%, found 90.9%; TESS has half 9.1%
+  2G-D                             330 stars   up to two: said 54.1%, found 50.3% (+/- 1.8%)   as listed: said 29.9%, found 38.5%; TESS has half 3.9%
+  2G-X                              58 stars   up to two: said 89.4%, found 89.7% (+/- 2.6%)   as listed: said 47.1%, found 70.7%; TESS has half 0.0%
+  2G-Y                              18 stars   up to two: said 63.7%, found 83.3% (+/- 7.8%)   as listed: said 24.5%, found 33.3%; TESS has half 5.6%   <- off by 5 points and 2 errors
+  2GE-A                            765 stars   up to two: said 98.3%, found 98.3% (+/- 0.3%)   as listed: said 96.1%, found 90.8%; TESS has half 7.1%
+  2GE-B                            339 stars   up to two: said 100.0%, found 99.4% (+/- 0.1%)   as listed: said 99.1%, found 94.7%; TESS has half 4.7%
+  2GE-Z                            145 stars   up to two: said 50.7%, found 49.7% (+/- 2.4%)   as listed: said 32.2%, found 36.6%; TESS has half 2.8%
+Kostov's known binaries, taken into that list for a wrong published period:
+  all                             1340 stars   up to two: said 91.0%, found 91.2% (+/- 0.4%)   as listed: said 80.7%, found 79.9%; TESS has half 7.4%
+The clean list (p_good over 0.9): 1794 stars, of which the odds expect 5.9 to be off by more than two; TESS disagrees by more than a factor of two in 6 (0.33%), has half of Gaia's period in 113, twice in 3
+Period against half, all of the sky: where p_right is over 0.99 (2588 stars) TESS's lists have half of Gaia's period in 92; OGLE lists 11 of these and has Gaia's period in 11
+  Kostov's new binaries say whether a second eclipse is seen at their period: in 0 of the 36 of these, against 57% where the periods agree and 20% of the other 186 with half of Gaia's period
+TESS against OGLE, 499 stars in both: the same period 433, TESS half 61, TESS twice 2, something else 3
+The tolerance: at 0.1% 82.0% agree and 27 of the clean list don't; at 0.2% 82.8% agree and 15 of the clean list don't; at 0.3% 83.0% agree and 10 of the clean list don't; at 0.5% 83.3% agree and 6 of the clean list don't; at 1.0% 83.6% agree and 4 of the clean list don't; by the table's own rule (a quarter of a cycle in 1,900 days) 78.8% agree
+Brighter than G 16: 99.5% of these stars
+Agreement by accident: a wrong Gaia period meets another star's TESS period in 0.6%
