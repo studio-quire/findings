@@ -1,0 +1,33 @@
+== not judged, by the rule (see >= 0.5 and an outcome of seen or nothing), weighted to the sky
+ztf_fresh 2341 judged 1986 ; not judged, weighted: 0.131 ; 2G-D 0.275 ; P > 5 d 0.276 ; p_good2 < 0.5 0.257 | unweighted 0.152 0.304 0.296 0.263
+ztf_random 2351 judged 1994 ; not judged, weighted: 0.123 ; 2G-D 0.295 ; P > 5 d 0.198 ; p_good2 < 0.5 0.275 | unweighted 0.152 0.313 0.271 0.293
+
+== right against half: stars of both random samples, judged, where ZTF says right or half outright
+  h in (0, 0.02]: 2985 stars, ZTF says half for 24, the odds expect 1.3
+  h in (0.02, 1.01]: 101 stars, ZTF says half for 57, the odds expect 52.1
+  h in (0.02, 0.2]: 40 stars, ZTF says half for 0, the odds expect 2.6
+  h in (0.2, 0.8]: 21 stars, ZTF says half for 17, the odds expect 11.0
+  h in (0.8, 1.01]: 40 stars, ZTF says half for 40, the odds expect 38.5
+  the "half" calls among the sure: n nights/readings {'count': 24.0, 'mean': 1046.0, 'std': 1327.0, 'min': 62.0, '25%': 96.0, '50%': 164.0, '75%': 1884.0, 'max': 5029.0} ; all sure stars n median 1232.0
+  their classes {'2G-A': 11, '2GE-A': 5, '2GE-B': 5, '2G-B': 2, '2G-X': 1} ; p_good > 0.9 in 22 of 24
+  among sure stars in the clean list (p_good > 0.9): 2896 stars, half by ZTF 22
+
+== the judge on stars whose period OGLE confirms (known and new sets, listed, Gaia period = OGLE period, shallow fields): how often does it say half?
+  ztf_known: OGLE says 1/1: 64 decided, half by ZTF 2; OGLE says Gaia lists half: 13 decided, half by ZTF 12
+  ztf_new: OGLE says 1/1: 37 decided, half by ZTF 0; OGLE says Gaia lists half: 4 decided, half by ZTF 3
+  ztf_shallow: OGLE says 1/1: 0 decided, half by ZTF 0; OGLE says Gaia lists half: 0 decided, half by ZTF 0
+  ztf_dr3: OGLE says 1/1: 0 decided, half by ZTF 0; OGLE says Gaia lists half: 0 decided, half by ZTF 0
+
+== south check, from its saved matches
+91220 26371
+             n  said_right  found_right  said_two  found_two      G05     G95   known  in_dr3
+south                                                                                        
+False  64849.0      0.9621       0.9289    0.9868     0.9755  11.8514  16.189  0.1335  0.8976
+True   26371.0      0.9684       0.9364    0.9902     0.9823  11.9270  16.276  0.0936  0.9184
+
+== the gallery star 3373769932830751616
+{'ra': 94.391505, 'dec': 18.501153, 'g_mag': 15.931, 'period': 3.2989313, 'gaia_class': '2G-D', 'p_binary': 0.9617000222206116, 'p_right': 0.16189999878406525, 'p_half': 0.43689998984336853, 'p_double': 0.000699999975040555, 'p_other': 0.40049999952316284, 'p_good': 0.15569999814033508, 'p_good2': 0.5766000151634216, 'in_dr3': False, 'known': False, 'sky': 'ogle', 'ogle_id': nan, 'ogle_period': nan, 'ogle_relation': nan}
+
+== OGLE readings of the alias stars: all 135.0 ; GD 135.5 ; BLG 116.0
+all matched listed stars, median readings by region: {'blg': 257.0, 'gd': 167.0, 'lmc': 748.0, 'smc': 2230.0}
+260807 100846 207490 181374

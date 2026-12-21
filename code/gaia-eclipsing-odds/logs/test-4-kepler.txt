@@ -1,0 +1,153 @@
+754 table stars were early Kepler targets; in DR3 556 ; in the classifier's training set 232
+
+===== p_binary
+     model   n  found  predicted    auc  logloss  brier    err  FAILS
+       all 522 0.9732     0.9471 0.5744   0.2149 0.0406 0.0082  False
+    in DR3 365 0.9781     0.9904 0.5224   0.1798 0.0236 0.0046  False
+new in DR4 157 0.9618     0.8465 0.4967   0.2966 0.0801 0.0252   True
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+[0.5, 0.6)     15     15      0.568  1.000  0.432  0.005   True
+[0.7, 0.8)     18     18      0.751  1.000  0.249  0.006   True
+[0.8, 0.9)     43     43      0.857  0.953  0.096  0.035   True
+[0.95, 0.98)   34     34      0.967  1.000  0.033  0.002  False
+[0.98, 1.0)   382    382      0.999  0.974 -0.025  0.008   True
+         n  cells  predicted  found   diff    err    off
+bin                                                     
+1G      26     26      0.865  1.000  0.135  0.023   True
+1GE     19     19      0.943  0.895 -0.048  0.074  False
+2G-A    62     62      0.902  1.000  0.098  0.020   True
+2G-B   120    120      0.988  0.983 -0.005  0.013  False
+2G-D    34     34      0.731  1.000  0.269  0.031   True
+2GE-A  108    108      0.989  0.981 -0.008  0.014  False
+2GE-B  107    107      1.000  0.972 -0.028  0.015  False
+            n  cells  predicted  found   diff    err    off
+bin                                                        
+(0, 12]    20     20      0.852  0.950  0.098  0.064  False
+(12, 13]   61     61      0.899  0.951  0.052  0.032  False
+(13, 14]  194    194      0.955  0.979  0.024  0.014  False
+(14, 15]  128    128      0.965  0.969  0.003  0.019  False
+(15, 16]  115    115      0.953  0.983  0.029  0.018  False
+
+===== p_right (catalogued binaries)
+     model   n  found  predicted    auc  logloss  brier    err  off (shown only)
+       all 738 0.8523     0.8463 0.9870   0.0952 0.0252 0.0056             False
+    in DR3 546 0.9212     0.9217 0.9905   0.0442 0.0104 0.0051             False
+new in DR4 192 0.6562     0.6319 0.9616   0.2402 0.0675 0.0159             False
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+[0.0, 0.02)    22     22      0.008  0.045  0.037  0.045  False
+[0.02, 0.05)   26     26      0.038  0.038  0.001  0.036  False
+[0.1, 0.2)     31     31      0.119  0.065 -0.055  0.045  False
+[0.2, 0.3)     16     16      0.237  0.500  0.263  0.120   True
+[0.95, 0.98)   18     18      0.972  1.000  0.028  0.001  False
+[0.98, 1.0)   569    569      0.999  0.996 -0.002  0.002  False
+         n  cells  predicted  found   diff    err    off
+bin                                                     
+1G      29     29      0.072  0.103  0.031  0.055  False
+1GE     22     22      0.853  0.864  0.010  0.022  False
+2G-A    84     84      0.611  0.595 -0.016  0.024  False
+2G-B   165    165      0.999  1.000  0.001  0.000  False
+2G-C    16     16      0.999  0.938 -0.062  0.061  False
+2G-D    37     37      0.223  0.351  0.128  0.059   True
+2GE-A  182    182      0.958  0.962  0.004  0.006  False
+2GE-B  162    162      0.999  0.994 -0.006  0.006  False
+2GE-Z   16     16      0.314  0.375  0.061  0.089  False
+            n  cells  predicted  found   diff    err    off
+bin                                                        
+(0, 12]    90     90      0.860  0.867  0.006  0.011  False
+(12, 13]  128    128      0.843  0.836 -0.007  0.017  False
+(13, 14]  246    246      0.850  0.858  0.008  0.010  False
+(14, 15]  149    149      0.869  0.879  0.010  0.014  False
+(15, 16]  121    121      0.799  0.810  0.011  0.013  False
+
+===== right up to a factor of two (catalogued binaries)
+     model   n  found  predicted    auc  logloss  brier    err  off (shown only)
+       all 738 0.9024     0.9108 0.9856   0.0889 0.0259 0.0056             False
+    in DR3 546 0.9652     0.9704 0.9935   0.0369 0.0113 0.0043             False
+new in DR4 192 0.7240     0.7412 0.9558   0.2366 0.0674 0.0175             False
+               n  cells  predicted  found   diff    err    off
+bin                                                           
+[0.1, 0.2)    20     20      0.137  0.150  0.013  0.085  False
+[0.2, 0.3)    17     17      0.246  0.059 -0.187  0.058   True
+[0.9, 0.95)   15     15      0.930  0.800 -0.130  0.099  False
+[0.98, 1.0)  616    616      0.999  0.998 -0.001  0.002  False
+         n  cells  predicted  found   diff    err    off
+bin                                                     
+1G      29     29      0.500  0.448 -0.052  0.057  False
+1GE     22     22      0.879  0.909  0.030  0.044  False
+2G-A    84     84      0.789  0.750 -0.039  0.029  False
+2G-B   165    165      1.000  1.000  0.000  0.000  False
+2G-C    16     16      0.999  1.000  0.001  0.000  False
+2G-D    37     37      0.426  0.405 -0.021  0.054  False
+2GE-A  182    182      0.991  0.989 -0.002  0.006  False
+2GE-B  162    162      1.000  0.994 -0.006  0.006  False
+2GE-Z   16     16      0.508  0.500 -0.008  0.102  False
+            n  cells  predicted  found   diff    err    off
+bin                                                        
+(0, 12]    90     90      0.915  0.900 -0.015  0.009  False
+(12, 13]  128    128      0.890  0.867 -0.023  0.016  False
+(13, 14]  246    246      0.916  0.919  0.002  0.009  False
+(14, 15]  149    149      0.940  0.940 -0.001  0.012  False
+(15, 16]  121    121      0.879  0.860 -0.020  0.019  False
+
+===== p_good = p_binary x p_right
+     model   n  found  predicted    auc  logloss  brier    err  off (shown only)
+       all 522 0.7912     0.7967 0.9398   0.2534 0.0544 0.0078             False
+    in DR3 365 0.8795     0.8997 0.9068   0.1986 0.0332 0.0067             False
+new in DR4 157 0.5860     0.5570 0.9212   0.3809 0.1038 0.0206             False
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+[0.0, 0.02)    23     23      0.009  0.043  0.035  0.042  False
+[0.02, 0.05)   26     26      0.032  0.077  0.045  0.052  False
+[0.05, 0.1)    19     19      0.073  0.000 -0.073  0.003   True
+[0.1, 0.2)     20     20      0.139  0.200  0.061  0.089  False
+[0.8, 0.9)     16     16      0.849  0.875  0.026  0.082  False
+[0.95, 0.98)   27     27      0.969  0.963 -0.006  0.037  False
+[0.98, 1.0)   345    345      0.998  0.971 -0.027  0.009   True
+         n  cells  predicted  found   diff    err    off
+bin                                                     
+1G      26     26      0.063  0.077  0.014  0.052  False
+1GE     19     19      0.803  0.737 -0.066  0.074  False
+2G-A    62     62      0.556  0.532 -0.023  0.029  False
+2G-B   120    120      0.988  0.983 -0.004  0.013  False
+2G-D    34     34      0.176  0.353  0.177  0.066   True
+2GE-A  108    108      0.935  0.926 -0.010  0.016  False
+2GE-B  107    107      0.999  0.963 -0.037  0.018   True
+            n  cells  predicted  found   diff    err    off
+bin                                                        
+(0, 12]    20     20      0.602  0.600 -0.002  0.061  False
+(12, 13]   61     61      0.713  0.689 -0.024  0.037  False
+(13, 14]  194    194      0.807  0.804 -0.003  0.015  False
+(14, 15]  128    128      0.847  0.844 -0.003  0.022  False
+(15, 16]  115    115      0.795  0.791 -0.003  0.020  False
+
+===== good up to a factor of two
+     model   n  found  predicted    auc  logloss  brier    err  FAILS
+       all 522 0.8487     0.8653 0.9133   0.2614 0.0588 0.0082  False
+    in DR3 365 0.9342     0.9585 0.8231   0.2069 0.0366 0.0062  False
+new in DR4 157 0.6497     0.6487 0.9013   0.3880 0.1102 0.0232  False
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+[0.05, 0.1)    15     15      0.079  0.133  0.054  0.083  False
+[0.1, 0.2)     17     17      0.146  0.000 -0.146  0.007   True
+[0.8, 0.9)     25     25      0.848  0.760 -0.088  0.085  False
+[0.9, 0.95)    17     17      0.927  0.882 -0.044  0.075  False
+[0.95, 0.98)   21     21      0.971  0.952 -0.019  0.046  False
+[0.98, 1.0)   371    371      0.998  0.973 -0.025  0.009   True
+         n  cells  predicted  found   diff    err    off
+bin                                                     
+1G      26     26      0.441  0.423 -0.018  0.065  False
+1GE     19     19      0.830  0.789 -0.041  0.085  False
+2G-A    62     62      0.735  0.710 -0.026  0.034  False
+2G-B   120    120      0.988  0.983 -0.004  0.013  False
+2G-D    34     34      0.329  0.382  0.053  0.064  False
+2GE-A  108    108      0.979  0.963 -0.016  0.015  False
+2GE-B  107    107      0.999  0.963 -0.037  0.018   True
+            n  cells  predicted  found   diff    err    off
+bin                                                        
+(0, 12]    20     20      0.682  0.650 -0.032  0.064  False
+(12, 13]   61     61      0.759  0.705 -0.054  0.039  False
+(13, 14]  194    194      0.883  0.881 -0.001  0.014  False
+(14, 15]  128    128      0.915  0.898 -0.016  0.021  False
+(15, 16]  115    115      0.865  0.843 -0.021  0.024  False

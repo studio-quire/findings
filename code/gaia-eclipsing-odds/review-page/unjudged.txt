@@ -1,0 +1,49 @@
+
+ ztf_fresh 2341
+              n  p_good2  p_good  p_binary  median_P  share_P_over_5    new
+state                                                                      
+alias         4    0.995   0.995     0.998     0.302           0.000  0.250
+can't say   306    0.713   0.651     0.937     0.871           0.216  0.670
+judged     2031    0.869   0.805     0.975     0.464           0.081  0.473
+weighted to the sky: share not judged 0.102 ; mean p_good2 judged 0.93 , not judged 0.81
+not judged by class: {'2G-B': 70, '2G-A': 67, '2G-D': 65, '2GE-B': 32, '2GE-A': 28, '1G': 13} ; share of each class not judged: {'0GE': 0.17, '1G': 0.18, '1GE': 0.14, '2G-A': 0.14, '2G-B': 0.1, '2G-C': 0.16, '2G-D': 0.3, '2G-X': 0.15, '2G-Y': 0.07, '2GE-A': 0.11, '2GE-B': 0.08, '2GE-Z': 0.19}
+p_good2 < 0.5: judged 266 not judged 92
+
+ ztf_random 2351
+              n  p_good2  p_good  p_binary  median_P  share_P_over_5    new
+state                                                                      
+alias         3    0.992   0.661     0.998     0.267           0.000  0.667
+can't say   321    0.713   0.637     0.951     0.857           0.168  0.642
+judged     2027    0.881   0.816     0.975     0.470           0.075  0.479
+weighted to the sky: share not judged 0.103 ; mean p_good2 judged 0.934 , not judged 0.807
+not judged by class: {'2G-A': 79, '2G-B': 70, '2G-D': 60, '2GE-A': 35, '2GE-B': 27, '1G': 14} ; share of each class not judged: {'0GE': 0.17, '1G': 0.2, '1GE': 0.11, '2G-A': 0.16, '2G-B': 0.1, '2G-C': 0.18, '2G-D': 0.3, '2G-X': 0.15, '2G-Y': 0.07, '2GE-A': 0.12, '2GE-B': 0.07, '2GE-Z': 0.26}
+p_good2 < 0.5: judged 233 not judged 95
+
+sky else tested range: 694572 mean p_good2 0.916 p_good 0.8648
+untested corner: 455928 mean p_good2 0.9261 ; new share 0.322 vs 0.245 ; faint (G>19.5) part 157678 new share 0.49 mean p_good2 0.936 ; p_good>0.9 in the untested corner 395755
+clean list p_good>0.9 by sky: {'ogle': 993734, 'else': 978720, 'clouds': 22409} ; expected wrong by sky: {'clouds': 0.0136, 'else': 0.0059, 'ogle': 0.0116}
+ra/dec missing: 4480 their sky: {'else': 4480} mean p_good 0.905
+ogle_relation blank rows:
+source_id      4052238834178904704
+ra                      274.024053
+dec                     -27.667185
+g_mag                         16.9
+period                  386.469684
+gaia_class                    2G-D
+p_binary                    0.5924
+p_right                     0.0017
+p_half                      0.0037
+p_double                    0.0017
+p_other                     0.9928
+p_good                       0.001
+p_good2                     0.0043
+in_dr3                       False
+known                        False
+sky                           ogle
+ogle_id        OGLE-BLG-ECL-388950
+ogle_period                    NaN
+ogle_relation                     
+ogle_id set but ogle_period missing: 1
+odds of exact 0 or 1 among p_*: {'p_binary': (0, 0), 'p_right': (12238, 40847), 'p_half': (867311, 0), 'p_double': (1445008, 8), 'p_other': (41062, 0), 'p_good': (12407, 0), 'p_good2': (14, 0)}
+p_binary at cap: 1567462 by sky {'else': 912112, 'ogle': 642754, 'clouds': 12596}
+else & not known: p_binary quantiles [0.625, 0.928, 0.986, 0.998, 0.998] ; ogle & not known [0.321, 0.711, 0.874, 0.978, 0.998]

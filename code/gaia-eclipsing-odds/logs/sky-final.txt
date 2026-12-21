@@ -1,0 +1,4 @@
+known to Gaia's classifier: 12031 stars, listed 0.9916
+final binary {'n_train': 128160, 'n_new': 43590, 'n_calibrate': 78933, 'trees': 300} out of cell: DR3's: listed 0.9882, binaries 0.9964, predicted 0.9966, loss 0.0132; new: listed 0.8050, binaries 0.8877, predicted 0.8941, loss 0.1941; 49 s; leading inputs {'dr3_listed': 0.14, 'period': 0.097, 'shape_sep': 0.08, 'fake_phot_g_scanangle_f2': 0.06, 'freq_hyb': 0.042, 'fake_scan_chi2': 0.039, 'coh_short_abbe': 0.033, 'shape_wdays': 0.031, 'freq_agree': 0.028, 'coh_abbe_mag_g_fov': 0.02, 'star_g_rp': 0.019, 'shape_d1': 0.018}
+final period {'n_train': 165714, 'n_calibrate': 98254, 'trees': 171} out-of-cell 0.0422 151 s
+

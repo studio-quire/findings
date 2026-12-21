@@ -1,0 +1,17 @@
+2145410 of DR3's entries outside the Clouds; OGLE binaries 1330024
+
+all fields (paper: 1,095,756 and 703,237, 64.2%)
+  more than -20 arcsec inside a chip edge: 1147787 candidates; in the collection within 0.5 arcsec 702283 (61.2%), within 1 arcsec 702399
+  more than 0 arcsec inside a chip edge: 1074142 candidates; in the collection within 0.5 arcsec 684467 (63.7%), within 1 arcsec 684567
+  more than 10 arcsec inside a chip edge: 1020256 candidates; in the collection within 0.5 arcsec 657134 (64.4%), within 1 arcsec 657228
+  more than 25 arcsec inside a chip edge: 934635 candidates; in the collection within 0.5 arcsec 603991 (64.6%), within 1 arcsec 604078
+
+central fields (paper: 196,089 and 93,709, 47.8%)
+  more than -20 arcsec inside a chip edge: 205007 candidates; in the collection within 0.5 arcsec 92841 (45.3%), within 1 arcsec 92909
+  more than 0 arcsec inside a chip edge: 192089 candidates; in the collection within 0.5 arcsec 89115 (46.4%), within 1 arcsec 89170
+  more than 10 arcsec inside a chip edge: 182550 candidates; in the collection within 0.5 arcsec 85058 (46.6%), within 1 arcsec 85109
+  more than 25 arcsec inside a chip edge: 167541 candidates; in the collection within 0.5 arcsec 78118 (46.6%), within 1 arcsec 78166
+
+DR3 entries in the collection anywhere: 703115 ; DR3 period within 1% of OGLE's (paper 84%): 0.8423 ; with half and double (paper 89%): 0.8873 ; by a quarter cycle of drift: 0.8356
+central fields: 121 ; their candidates {'count': 121.0, 'mean': 1735.0, 'std': 1261.0, 'min': 150.0, '25%': 529.0, '50%': 1534.0, '75%': 2841.0, 'max': 4362.0}
+

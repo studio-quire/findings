@@ -1,0 +1,27 @@
+bundle copy equals deposit copy: True
+catalogue prefix: {'GD': 1286, 'BLG': 53, 'SMC': 7, 'LMC': 6}
+all in table and marked alias: True ; table aliases 1352 ; ids agree True ; periods agree True True
+sky of the aliases: {'ogle': 1283, 'else': 58, 'clouds': 11} ; in_dr3 0.562
+table odds of the aliases: mean p_right 0.989 p_half 0.003 p_other 0.006 ; p_right < 0.5 in 11 ; p_other > 0.5 in 4
+
+verdict gaia: 1347 ; explained at Gaia period: under 0.3: 6 , 0.3-0.5: 22 , 0.5-0.7: 50 , over 0.7: 1269
+smallest margins among "gaia":
+           ogle_id gaia_class     G  gaia_readings  gaia_period  ogle_period  explained_at_gaia_period  explained_at_ogle_period  margin
+OGLE-SMC-ECL-07767       2G-A 18.48             80     1.454268     5.368681                     0.264                     0.048   0.216
+OGLE-GD-ECL-525591       2G-A 16.23             97     5.423988     1.458263                     0.297                     0.068   0.229
+OGLE-GD-ECL-466371       2G-A 17.25             66     4.544136     1.386087                     0.235                    -0.018   0.253
+OGLE-GD-ECL-317124       2G-A 19.99             90     0.242428     0.275968                     0.558                     0.299   0.259
+OGLE-GD-ECL-489036       2G-A 18.90             71     1.495910     0.598368                     0.439                     0.171   0.268
+OGLE-GD-ECL-077453       2G-A 17.66            223     7.849836     1.590369                     0.261                    -0.026   0.287
+OGLE-GD-ECL-476681       2G-A 19.08             78     1.635143     9.074410                     0.216                    -0.082   0.298
+OGLE-GD-ECL-448073      2GE-A 17.90             86     1.570728     7.387982                     0.245                    -0.056   0.301
+OGLE-GD-ECL-448641       2G-A 15.54             74     4.418933     1.374127                     0.338                     0.014   0.324
+OGLE-GD-ECL-479173       2G-A 17.48             57     3.008125     1.199327                     0.312                    -0.025   0.337
+OGLE-GD-ECL-457038       2G-D 19.76             60     1.593363     7.923302                     0.447                     0.109   0.338
+OGLE-GD-ECL-264321      2GE-B 16.69            151     0.327873     0.281585                     0.343                    -0.017   0.360
+
+median 0.94 0.006500000000000001 ; explained at OGLE period over 0.3: 15
+readings {'count': 1352.0, 'mean': 86.0, 'std': 28.0, 'min': 24.0, '25%': 67.0, '50%': 82.0, '75%': 99.0, 'max': 223.0}
+G {'count': 1352.0, 'mean': 18.67, 'std': 1.15, 'min': 11.94, '25%': 18.16, '50%': 18.93, '75%': 19.51, 'max': 20.2}
+OGLE period over 5 d: 34 ; Gaia over 5 d: 10
+Gaia period within 1% of 1, 1/2, 1/3, 1/4 d: 67 ; OGLE: 63

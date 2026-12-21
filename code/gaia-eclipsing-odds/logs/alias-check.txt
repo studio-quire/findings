@@ -1,0 +1,23 @@
+1352 read of 1352 . Share of Gaia's G variance explained at Gaia's period and at OGLE's:
+       at_gaia  at_ogle
+count  1352.00  1352.00
+mean      0.90     0.02
+std       0.12     0.09
+min      -0.02    -0.50
+25%       0.88    -0.04
+50%       0.94     0.01
+75%       0.97     0.07
+max       1.00     0.61
+by cycles a day apart:
+verdict  gaia  ogle  open
+times                    
+1        1263     1     3
+2          80     0     0
+3           4     0     1
+open ones:
+                 id  cls      G  n  P_gaia  P_ogle  at_gaia  at_ogle
+ OGLE-GD-ECL-046501 2G-B 18.775 44   0.273   0.240    0.349    0.261
+OGLE-BLG-ECL-619499 2G-D 18.963 42  15.388   1.765    0.378    0.614
+ OGLE-GD-ECL-168244 2G-D 17.554 90   0.648  25.787    0.091    0.095
+ OGLE-GD-ECL-090781 2G-D 18.235 96   7.793   1.588    0.194    0.011
+ OGLE-GD-ECL-257890 2G-B 18.078 61   0.360   0.439   -0.021   -0.031

@@ -1,0 +1,98 @@
+columns ['source_id', 'ra', 'dec', 'g_median', 'sample_classification', 'set', 'weight', 'D', 'listed', 'rel', 'S', 'b', 'bb', 'gb', 'p', 'p_right', 'pb', 'z', 'broad', 'zb', 'outcome', 'why', 'n', 'span', 'rho', 'shift', 'null', 'ratio', 'up', 'alias', 'a1', 'z1', 'odd1', 'even1', 'zd1', 'a2', 'z2', 'odd2', 'even2', 'zd2', 'see', 'ac', 'zc', 'g', 'p_half', 'p_binary', 'used', 'seen', 'expected']
+fresh judged 1986 first 1994 ; shared stars 0
+ztf_fresh 2341 drawn/with curve; sky {'else': 2341} ; G max 19.5 ; dec min -27.98 ; known 122 ; outcomes {'right': 1515, "can't say": 306, 'nothing': 268, 'right or half': 209, 'half': 39, 'alias': 4}
+ztf_random 2351 drawn/with curve; sky {'else': 2351} ; G max 19.5 ; dec min -27.94 ; known 123 ; outcomes {'right': 1552, "can't say": 321, 'nothing': 254, 'right or half': 178, 'half': 43, 'alias': 3}
+g in scored file equals table g2: max diff 0.0 vs p_good2 0.00012403571836472338
+elsewhere {'level': 1.1992942298016822, 'slope': 1.4806523483300076, 'cap': 0.998, 'tp': [0.9950000617477284, 0.3762161502089686], 'n': 1902}
+tp new [0.9950000617477284, 0.3762161502089686] old [0.9950000214650162, 0.7188738200617777]
+expected col reproduces: 6.162423449307397e-08
+
+--- test 6 as run (table, refitted detection rate)
+  all        {'n': 1986, 'expected': np.float64(0.914), 'seen': np.float64(0.927), 'diff': np.float64(0.013), 'err': np.float64(0.005), 'fails': False}
+  D=False    {'n': 948, 'expected': np.float64(0.779), 'seen': np.float64(0.779), 'diff': np.float64(0.0), 'err': np.float64(0.009), 'fails': False}
+  D=True     {'n': 1038, 'expected': np.float64(0.951), 'seen': np.float64(0.968), 'diff': np.float64(0.017), 'err': np.float64(0.006), 'fails': False}
+  fifth 0    {'n': 398, 'expected': np.float64(0.352), 'seen': np.float64(0.379), 'diff': np.float64(0.028), 'err': np.float64(0.017), 'fails': False}
+  fifth 1    {'n': 397, 'expected': np.float64(0.971), 'seen': np.float64(0.977), 'diff': np.float64(0.007), 'err': np.float64(0.008), 'fails': False}
+  fifth 2    {'n': 397, 'expected': np.float64(0.978), 'seen': np.float64(0.982), 'diff': np.float64(0.004), 'err': np.float64(0.007), 'fails': False}
+  fifth 3    {'n': 397, 'expected': np.float64(0.983), 'seen': np.float64(0.99), 'diff': np.float64(0.007), 'err': np.float64(0.007), 'fails': False}
+  fifth 4    {'n': 397, 'expected': np.float64(0.988), 'seen': np.float64(0.997), 'diff': np.float64(0.01), 'err': np.float64(0.006), 'fails': False}
+  |b| 0.0    {'n': 647, 'expected': np.float64(0.919), 'seen': np.float64(0.932), 'diff': np.float64(0.013), 'err': np.float64(0.007), 'fails': False}
+  |b| 1.0    {'n': 663, 'expected': np.float64(0.908), 'seen': np.float64(0.922), 'diff': np.float64(0.014), 'err': np.float64(0.007), 'fails': False}
+  |b| 2.0    {'n': 676, 'expected': np.float64(0.894), 'seen': np.float64(0.907), 'diff': np.float64(0.013), 'err': np.float64(0.008), 'fails': False}
+  used=False {'n': 1886, 'expected': np.float64(0.911), 'seen': np.float64(0.924), 'diff': np.float64(0.013), 'err': np.float64(0.005), 'fails': False}
+  used=True  {'n': 100, 'expected': np.float64(0.972), 'seen': np.float64(0.996), 'diff': np.float64(0.024), 'err': np.float64(0.022), 'fails': False}
+  fails: 0 of 13
+
+--- test 6 with the detection rate as before test 5 (not refitted)
+  all        {'n': 1986, 'expected': np.float64(0.904), 'seen': np.float64(0.927), 'diff': np.float64(0.023), 'err': np.float64(0.006), 'fails': False}
+  D=False    {'n': 948, 'expected': np.float64(0.766), 'seen': np.float64(0.779), 'diff': np.float64(0.013), 'err': np.float64(0.01), 'fails': False}
+  D=True     {'n': 1038, 'expected': np.float64(0.943), 'seen': np.float64(0.968), 'diff': np.float64(0.025), 'err': np.float64(0.007), 'fails': False}
+  fifth 0    {'n': 398, 'expected': np.float64(0.344), 'seen': np.float64(0.379), 'diff': np.float64(0.035), 'err': np.float64(0.017), 'fails': False}
+  fifth 1    {'n': 397, 'expected': np.float64(0.961), 'seen': np.float64(0.977), 'diff': np.float64(0.016), 'err': np.float64(0.009), 'fails': False}
+  fifth 2    {'n': 397, 'expected': np.float64(0.966), 'seen': np.float64(0.982), 'diff': np.float64(0.016), 'err': np.float64(0.009), 'fails': False}
+  fifth 3    {'n': 397, 'expected': np.float64(0.974), 'seen': np.float64(0.99), 'diff': np.float64(0.016), 'err': np.float64(0.008), 'fails': False}
+  fifth 4    {'n': 397, 'expected': np.float64(0.984), 'seen': np.float64(0.997), 'diff': np.float64(0.014), 'err': np.float64(0.007), 'fails': False}
+  |b| 0.0    {'n': 647, 'expected': np.float64(0.908), 'seen': np.float64(0.932), 'diff': np.float64(0.024), 'err': np.float64(0.008), 'fails': False}
+  |b| 1.0    {'n': 663, 'expected': np.float64(0.9), 'seen': np.float64(0.922), 'diff': np.float64(0.022), 'err': np.float64(0.008), 'fails': False}
+  |b| 2.0    {'n': 676, 'expected': np.float64(0.89), 'seen': np.float64(0.907), 'diff': np.float64(0.017), 'err': np.float64(0.008), 'fails': False}
+  used=False {'n': 1886, 'expected': np.float64(0.902), 'seen': np.float64(0.924), 'diff': np.float64(0.023), 'err': np.float64(0.006), 'fails': False}
+  used=True  {'n': 100, 'expected': np.float64(0.967), 'seen': np.float64(0.996), 'diff': np.float64(0.029), 'err': np.float64(0.024), 'fails': False}
+  fails: 0 of 13
+
+stars of the fresh sample corrected: 1886 ; at the cap (cannot be undone exactly, left as they are): 1354
+
+--- the table with the correction undone, refitted detection rate
+  all        {'n': 1986, 'expected': np.float64(0.907), 'seen': np.float64(0.927), 'diff': np.float64(0.021), 'err': np.float64(0.005), 'fails': False}
+  D=False    {'n': 948, 'expected': np.float64(0.749), 'seen': np.float64(0.779), 'diff': np.float64(0.03), 'err': np.float64(0.01), 'fails': False}
+  D=True     {'n': 1038, 'expected': np.float64(0.95), 'seen': np.float64(0.968), 'diff': np.float64(0.018), 'err': np.float64(0.006), 'fails': False}
+  fifth 0    {'n': 398, 'expected': np.float64(0.304), 'seen': np.float64(0.382), 'diff': np.float64(0.078), 'err': np.float64(0.017), 'fails': True}
+  fifth 1    {'n': 397, 'expected': np.float64(0.948), 'seen': np.float64(0.98), 'diff': np.float64(0.031), 'err': np.float64(0.011), 'fails': False}
+  fifth 2    {'n': 397, 'expected': np.float64(0.978), 'seen': np.float64(0.977), 'diff': np.float64(-0.001), 'err': np.float64(0.007), 'fails': False}
+  fifth 3    {'n': 397, 'expected': np.float64(0.983), 'seen': np.float64(0.99), 'diff': np.float64(0.007), 'err': np.float64(0.007), 'fails': False}
+  fifth 4    {'n': 397, 'expected': np.float64(0.988), 'seen': np.float64(0.997), 'diff': np.float64(0.01), 'err': np.float64(0.006), 'fails': False}
+  |b| 0.0    {'n': 647, 'expected': np.float64(0.912), 'seen': np.float64(0.932), 'diff': np.float64(0.02), 'err': np.float64(0.008), 'fails': False}
+  |b| 1.0    {'n': 663, 'expected': np.float64(0.901), 'seen': np.float64(0.922), 'diff': np.float64(0.021), 'err': np.float64(0.007), 'fails': False}
+  |b| 2.0    {'n': 676, 'expected': np.float64(0.888), 'seen': np.float64(0.907), 'diff': np.float64(0.019), 'err': np.float64(0.008), 'fails': False}
+  used=False {'n': 1886, 'expected': np.float64(0.904), 'seen': np.float64(0.924), 'diff': np.float64(0.02), 'err': np.float64(0.005), 'fails': False}
+  used=True  {'n': 100, 'expected': np.float64(0.972), 'seen': np.float64(0.996), 'diff': np.float64(0.024), 'err': np.float64(0.022), 'fails': False}
+  fails: 1 of 13
+
+--- the table with the correction undone, old detection rate (about what test 5 judged, on fresh stars)
+  all        {'n': 1986, 'expected': np.float64(0.897), 'seen': np.float64(0.927), 'diff': np.float64(0.03), 'err': np.float64(0.006), 'fails': False}
+  D=False    {'n': 948, 'expected': np.float64(0.737), 'seen': np.float64(0.779), 'diff': np.float64(0.042), 'err': np.float64(0.011), 'fails': False}
+  D=True     {'n': 1038, 'expected': np.float64(0.942), 'seen': np.float64(0.968), 'diff': np.float64(0.026), 'err': np.float64(0.007), 'fails': False}
+  fifth 0    {'n': 398, 'expected': np.float64(0.298), 'seen': np.float64(0.382), 'diff': np.float64(0.084), 'err': np.float64(0.017), 'fails': True}
+  fifth 1    {'n': 397, 'expected': np.float64(0.938), 'seen': np.float64(0.98), 'diff': np.float64(0.042), 'err': np.float64(0.012), 'fails': False}
+  fifth 2    {'n': 397, 'expected': np.float64(0.966), 'seen': np.float64(0.977), 'diff': np.float64(0.011), 'err': np.float64(0.009), 'fails': False}
+  fifth 3    {'n': 397, 'expected': np.float64(0.975), 'seen': np.float64(0.99), 'diff': np.float64(0.015), 'err': np.float64(0.008), 'fails': False}
+  fifth 4    {'n': 397, 'expected': np.float64(0.984), 'seen': np.float64(0.997), 'diff': np.float64(0.014), 'err': np.float64(0.007), 'fails': False}
+  |b| 0.0    {'n': 647, 'expected': np.float64(0.901), 'seen': np.float64(0.932), 'diff': np.float64(0.031), 'err': np.float64(0.008), 'fails': False}
+  |b| 1.0    {'n': 663, 'expected': np.float64(0.893), 'seen': np.float64(0.922), 'diff': np.float64(0.029), 'err': np.float64(0.008), 'fails': False}
+  |b| 2.0    {'n': 676, 'expected': np.float64(0.884), 'seen': np.float64(0.907), 'diff': np.float64(0.023), 'err': np.float64(0.008), 'fails': False}
+  used=False {'n': 1886, 'expected': np.float64(0.895), 'seen': np.float64(0.924), 'diff': np.float64(0.03), 'err': np.float64(0.006), 'fails': False}
+  used=True  {'n': 100, 'expected': np.float64(0.967), 'seen': np.float64(0.996), 'diff': np.float64(0.029), 'err': np.float64(0.024), 'fails': False}
+  fails: 1 of 13
+
+fresh stars with p_good2 > 0.9: 1635; ZTF sees 1610 (0.9847); mean stated p_good2 0.9925; not seen 25; mean detection rate assumed 0.9850
+
+fresh stars with p_good2 > 0.99: 1406; ZTF sees 1389 (0.9879); mean stated p_good2 0.9962; not seen 17; mean detection rate assumed 0.9858
+
+fresh judged stars by listed period:
+                       n  stated   seen
+P                                      
+(0.0, 1.0]        1338.0   0.935  0.946
+(1.0, 5.0]         486.0   0.788  0.792
+(5.0, 20.0]        129.0   0.381  0.419
+(20.0, 50.0]        23.0   0.310  0.348
+(50.0, 100000.0]    10.0   0.510  0.500
+
+all drawn fresh stars with a curve, by period: judged share
+                  size   mean
+P                            
+(0.0, 1.0]        1538  0.870
+(1.0, 5.0]         573  0.848
+(5.0, 20.0]        181  0.713
+(20.0, 50.0]        34  0.676
+(50.0, 100000.0]    15  0.667
+
+can't say share by D: {False: 0.176, True: 0.086}

@@ -1,0 +1,15 @@
+2184477 DR3 candidates in the whole sky; in DR4's table too: 1587272 (0.727); table stars with a DR3 entry 1587299
+
+deep fields 167541 candidates, OGLE lists 0.466
+         size   mean
+kept                
+False  101299  0.129
+True    66242  0.982
+by G, share kept and share listed of kept / dropped: {Interval(0, 16, closed='right'): (np.float64(0.8), np.float64(0.91), np.float64(0.48)), Interval(16, 17, closed='right'): (np.float64(0.7), np.float64(0.99), np.float64(0.33)), Interval(17, 18, closed='right'): (np.float64(0.62), np.float64(0.99), np.float64(0.24)), Interval(18, 19, closed='right'): (np.float64(0.39), np.float64(0.99), np.float64(0.12)), Interval(19, 21, closed='right'): (np.float64(0.26), np.float64(0.98), np.float64(0.1))}
+
+shallow fields 767094 candidates, OGLE lists 0.686
+         size   mean
+kept                
+False  194018  0.241
+True   573076  0.836
+by G, share kept and share listed of kept / dropped: {Interval(0, 16, closed='right'): (np.float64(0.82), np.float64(0.94), np.float64(0.53)), Interval(16, 17, closed='right'): (np.float64(0.83), np.float64(0.95), np.float64(0.53)), Interval(17, 18, closed='right'): (np.float64(0.79), np.float64(0.93), np.float64(0.42)), Interval(18, 19, closed='right'): (np.float64(0.74), np.float64(0.85), np.float64(0.21)), Interval(19, 21, closed='right'): (np.float64(0.68), np.float64(0.68), np.float64(0.1))}

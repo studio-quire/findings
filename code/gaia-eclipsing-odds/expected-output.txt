@@ -1,0 +1,61 @@
+ok    2392500 rows, one a star
+ok    the four period odds sum to one (0 off by rounding more than 0.0003)
+ok    p_good and p_good2 are the products (0 off)
+
+expected binaries 2314058 (96.7%), usable 2079644 (86.9%), up to a factor of two 2181832 (91.2%)
+
+by Gaia class              stars binary usable   to 2
+2G-B                     1009947    98%    98%    98%
+2GE-B                     364063   100%   100%   100%
+2GE-A                     237168    99%    97%    99%
+2G-A                      449427    96%    77%    85%
+0GE, 1GE, 2G-C             79218    93%    91%    91%
+2G-X, 2G-Y                 96761    92%    54%    84%
+1G                         30898    92%    10%    59%
+2GE-Z                      21992    87%    29%    49%
+2G-D                      103026    78%    14%    27%
+
+by listed period           stars binary usable   to 2        of these new in DR4
+under 0.5 d              1255081    99%    96%    97%       347197    96%    90%    92%
+0.5 to 1 d                445348    98%    92%    95%       146434    95%    85%    89%
+1 to 2 d                  268714    97%    82%    92%        90779    94%    69%    83%
+2 to 5 d                  251158    96%    71%    84%       107286    91%    58%    74%
+5 to 10 d                  86145    87%    50%    60%        48487    80%    41%    49%
+10 to 20 d                 40420    77%    30%    36%        27507    70%    27%    32%
+20 to 50 d                 21949    71%    20%    24%        16123    65%    21%    25%
+over 50 d                  23685    69%    47%    49%        21388    67%    51%    53%
+
+in DR3 or new              stars binary usable   to 2
+in DR3 too               1587299    99%    93%    96%
+new in DR4                805201    91%    75%    81%
+
+sky                        stars binary usable   to 2
+clouds                     34604    94%    77%    83%
+else                     1150500    98%    87%    92%
+ogle                     1207396    95%    87%    91%
+
+keep stars with p_good above: how many, and the share of them expected to be wrong
+  0.95   1921624  0.65%
+  0.90   1994863  0.88%
+  0.50   2099585  1.99%
+
+p_good2 under 0.5: 188197
+p_binary over 0.9 and p_other over 0.5: 60636
+stars with an OGLE match: 867401, of them daily aliases 1352
+in OGLE's bulge and disk fields without an OGLE match: 391585, expected binaries among them 346980, with p_good over 0.9 260807
+known: 75060
+without a position: 4480
+outside OGLE's fields and fainter than G 19.5, south of -28 or without a position: 455704, of them with p_good over 0.9 395568
+
+ok    1352 daily aliases: twice the frequencies differ by whole sidereal cycles a day to a tenth of a cycle a year
+ok    the table marks the same number
+  disk 1286, bulge 53, Magellanic Clouds 13; one cycle a day apart 1267, two 80, three 5
+  on Gaia's own readings: Gaia's period better 1347, open 4, OGLE's better 1; of the first, 28 where Gaia's too explains under half; median share explained 0.94 at Gaia's period, 0.01 at OGLE's
+
+stars OGLE leaves out that ZTF can judge: 522; seen 266, of them "right or half" or "half" 51
+  new in DR4, broad: ZTF sees Gaia's curve in 158 of 189 (84%)
+  new in DR4, narrow: ZTF sees Gaia's curve in 50 of 224 (22%)
+  in DR3 too, broad: ZTF sees Gaia's curve in 49 of 51 (96%)
+  in DR3 too, narrow: ZTF sees Gaia's curve in 9 of 58 (16%)
+
+ALL OK

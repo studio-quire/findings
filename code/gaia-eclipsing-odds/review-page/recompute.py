@@ -1,0 +1,31 @@
+"""Referee's own recomputation of the page's numbers from the deposit Parquet. Run from the repo root."""
+import pandas as pd, numpy as np, hashlib, sys
+P = 'runs/sky/deposit/gaia-dr4-eclipsing-odds.parquet'
+print('sha256', hashlib.sha256(open(P, 'rb').read()).hexdigest())
+t = pd.read_parquet(P); print(t.dtypes); print(t.head(3).T); n = len(t); print(n, t.source_id.is_unique, t.source_id.is_monotonic_increasing)
+print(t.isna().sum())
+print('means', t[['p_binary', 'p_good', 'p_good2']].mean().round(4).to_dict())
+print('sum4 max dev', (t[['p_right', 'p_half', 'p_double', 'p_other']].sum(axis=1) - 1).abs().max(), 'prod dev', (t.p_binary * t.p_right - t.p_good).abs().max(), (t.p_binary * (1 - t.p_other) - t.p_good2).abs().max())
+print('p_binary max', t.p_binary.max(), 'min', t.p_binary.min())
+def tab(key): return t.groupby(key, observed=True).agg(n=('p_good', 'size'), binary=('p_binary', 'mean'), good=('p_good', 'mean'), good2=('p_good2', 'mean')).round(4)
+print(tab('in_dr3')); print(tab('gaia_class')); print(tab('sky'))
+grp = {'0GE': 'wave', '1GE': 'wave', '2G-C': 'wave', '2G-X': 'XY', '2G-Y': 'XY'}; t['grp'] = t.gaia_class.map(lambda c: grp.get(c, c)); print(tab('grp'))
+bins = [0, .5, 1, 2, 5, 10, 20, 50, 1e9]; t['pb'] = pd.cut(t.period, bins); print(tab('pb')); new = t[t.in_dr3 == 0] if t.in_dr3.dtype != bool else t[~t.in_dr3]
+print(new.groupby('pb', observed=True).agg(n=('p_good', 'size'), good=('p_good', 'mean'), good2=('p_good2', 'mean')).round(4))
+print('period edge counts (==0.5,1,2,5,10,20,50):', [(t.period == e).sum() for e in bins[1:-1]])
+for c in (.99, .9, .5):
+    s = t[t.p_good > c]; print('p_good >', c, len(s), round(1 - s.p_good.mean(), 4), '| p_good2 >', c, (t.p_good2 > c).sum(), round(1 - t.p_good2[t.p_good2 > c].mean(), 4))
+    r = t.p_good.round(4); print('   rounded to 4 dp:', (r > c).sum())
+print('odds against even up to 2 (p_good2 < .5):', (t.p_good2 < .5).sum(), '<=', (t.p_good2 <= .5).sum())
+print('p_binary>.9 & p_other>.5:', ((t.p_binary > .9) & (t.p_other > .5)).sum())
+print('known:', t.known.sum(), 'distinct p_binary among known:', t.p_binary[t.known.astype(bool)].nunique(), t.p_binary[t.known.astype(bool)].unique()[:5])
+print('known by sky', t[t.known.astype(bool)].groupby('sky').p_binary.agg(['size', 'min', 'max']))
+o = t[t.sky == 'ogle']; un = o[o.ogle_id.isna() | (o.ogle_id == '')]; print('in ogle sky', len(o), 'unlisted', len(un), 'exp binaries', un.p_binary.sum().round(0), 'p_good>.9', (un.p_good > .9).sum())
+print('ogle match', (t.ogle_id.fillna('') != '').sum(), t.ogle_relation.value_counts(dropna=False).head(20))
+print('matches by sky', t[t.ogle_id.fillna('') != ''].sky.value_counts())
+e = t[t.sky == 'else']; unt = e[(e.g_mag >= 19.5) | (e.dec <= -28)]; print('else untested (G>=19.5 or dec<=-28):', len(unt), round(len(unt) / n, 4), '; G>19.5 or dec<-28:', ((e.g_mag > 19.5) | (e.dec < -28)).sum(), 'g nan', e.g_mag.isna().sum())
+print('else: faint only', (e.g_mag >= 19.5).sum(), 'south only', (e.dec <= -28).sum())
+print('1G,2G-Y p_half mean*binary:', t[t.gaia_class.isin(['1G', '2G-Y'])].groupby('gaia_class')[['p_right', 'p_half', 'p_double', 'p_other']].mean().round(3))
+print(t[t.gaia_class.isin(['2G-D', '2GE-Z', '2G-X'])].groupby('gaia_class')[['p_right', 'p_half', 'p_double', 'p_other']].mean().round(3))
+print('new: ', len(new), 'period>20 d in else & G<19.5 & dec>-28:', ((e.period > 20) & (e.g_mag < 19.5) & (e.dec > -28)).sum(), 'of', ((e.g_mag < 19.5) & (e.dec > -28)).sum())
+print('p_binary by sky and in_dr3'); print(t.groupby(['sky', 'in_dr3']).agg(n=('p_binary', 'size'), b=('p_binary', 'mean'), g=('p_good', 'mean'), g2=('p_good2', 'mean')).round(3))

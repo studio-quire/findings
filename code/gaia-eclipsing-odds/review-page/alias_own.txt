@@ -1,0 +1,41 @@
+  return _methods._mean(a, axis=axis, dtype=dtype,
+  ret = ret.dtype.type(ret / rcount)
+1352 {'gaia': 1347, 'open': 4, 'ogle': 1} {1: 1267, 2: 80, 3: 5}
+rows 115836 id dtype int64 stars 1352 dup transits 0
+stars without a light curve: 0
+relation off by (cycles a year):
+count    1352.000
+mean       -0.004
+std         0.024
+min        -0.097
+25%        -0.016
+50%        -0.002
+75%         0.009
+max         0.092
+
+G readings per star: {'count': 1352.0, 'mean': 86.0, 'std': 28.0, 'min': 24.0, '25%': 67.0, '50%': 82.0, '75%': 99.0, 'max': 223.0}
+
+== g: 1352 stars. theta at Gaia period / OGLE period, medians: 0.25 2.05
+ rank among 300 meaningless frequencies (share of them smoother): median at Gaia 0.0  at OGLE 0.5383333333333333
+ Gaia period beats all 300: 1337 ; in the best 1%: 1344 ; OGLE period in the best 1%: 15 ; in the best 5%: 66 (chance:  68 )
+ OGLE period smoother than Gaia period: 1
+ distribution of the OGLE period's rank (should be flat if it is no better than a meaningless one): [143, 132, 113, 118, 125, 124, 152, 148, 151, 146]
+ contest among f_gaia + n/2 sidereal: n = 0 wins in 1346 ; OGLE's n wins in 1 ; another in 5
+
+== xp: 1278 stars. theta at Gaia period / OGLE period, medians: 1.84 1.9
+ rank among 300 meaningless frequencies (share of them smoother): median at Gaia 0.23  at OGLE 0.4983333333333333
+ Gaia period beats all 300: 89 ; in the best 1%: 141 ; OGLE period in the best 1%: 21 ; in the best 5%: 67 (chance:  64 )
+ OGLE period smoother than Gaia period: 404
+ distribution of the OGLE period's rank (should be flat if it is no better than a meaningless one): [113, 130, 131, 142, 123, 124, 113, 139, 131, 132]
+ contest among f_gaia + n/2 sidereal: n = 0 wins in 323 ; OGLE's n wins in 100 ; another in 855
+
+spectral window amplitude of the G times at j half sidereal cycles a day (1 = cannot tell apart):
+           win1      win2      win3      win4      win6      win8
+count  1352.000  1352.000  1352.000  1352.000  1352.000  1352.000
+mean      0.144     0.119     0.106     0.089     0.089     0.125
+std       0.082     0.068     0.061     0.052     0.050     0.074
+min       0.003     0.006     0.001     0.001     0.002     0.002
+25%       0.082     0.067     0.061     0.052     0.052     0.066
+50%       0.132     0.108     0.096     0.079     0.082     0.112
+75%       0.189     0.159     0.139     0.119     0.117     0.169
+max       0.481     0.477     0.432     0.318     0.384     0.377

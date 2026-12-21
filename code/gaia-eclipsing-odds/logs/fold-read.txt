@@ -1,0 +1,9 @@
+says               can't tell  gaia  gaia (eclipses alternate)  neither  ogle  ogle (eclipses alternate)
+what  close daily                                                                                       
+1/2   False False          54     0                          0        0     0                         12
+      True  False          56     0                          0        0     0                         10
+2/1   False False          66     0                          1        0     0                          0
+      True  False          57     0                          9        0     0                          0
+other False False           0     1                          0        5    60                          0
+      True  False           0     3                          0       20    11                          0
+            True            0    17                          0       13     1                          0

@@ -1,0 +1,740 @@
+
+# command: runs/venv-sky/Scripts/python.exe -u sky/score.py final dry
+model final, a dry run on the calibration cells
+
+===== TEST 1, the bulge: p_binary, stars that were in DR3 (listed: 0.9902)
+VERDICT TEST 1, the bulge, p_binary, stars that were in DR3: holds; 23429 stars, predicted 0.9975, found 0.9977, difference +0.02 +/- 0.03 points
+       model     n  found  predicted    auc  logloss  brier
+       final 23429 0.9977     0.9975 0.9621   0.0097 0.0012
+  class_rate 23429 0.9977     0.9964 0.8726   0.0138 0.0015
+class_period 23429 0.9977     0.9966 0.8858   0.0134 0.0016
+ score_alone 23429 0.9977     0.9964 0.7533   0.0153 0.0015
+
+p_binary, stars that were in DR3: predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.8, 0.9)       95     11      0.865  0.887  0.022  0.023  False
+[0.9, 0.95)      83     10      0.940  0.961  0.021  0.014  False
+[0.95, 0.98)    277     14      0.966  0.969  0.003  0.009  False
+[0.98, 1.0)   22935     16      0.999  0.999 -0.000  0.000  False
+  by class
+           n  cells  predicted  found   diff    err    off
+bin                                                       
+0GE       79     10      0.995  0.987 -0.007  0.015  False
+1G       114     12      0.990  0.983 -0.007  0.009  False
+1GE      243     14      0.998  1.000  0.002  0.000  False
+2G-A    3097     16      0.994  0.994 -0.000  0.001  False
+2G-B   11246     16      0.999  1.000  0.000  0.000  False
+2G-C      75     13      0.995  0.986 -0.009  0.011  False
+2G-D     285     12      0.943  0.966  0.023  0.008  False
+2G-X     388     13      0.991  0.993  0.002  0.003  False
+2G-Y     314     12      0.983  0.982 -0.000  0.007  False
+2GE-A   2723     16      0.999  0.998 -0.001  0.000  False
+2GE-B   4723     16      1.000  1.000  0.000  0.000  False
+2GE-Z    142     13      0.973  0.969 -0.004  0.009  False
+  by period
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(0.0, 0.3]    1382     15      0.998  0.997 -0.000  0.001  False
+(0.3, 0.5]    8983     16      0.999  0.999 -0.000  0.000  False
+(0.5, 1.0]    7176     15      0.999  0.998 -0.001  0.000  False
+(1.0, 2.0]    3189     16      0.998  0.999  0.001  0.000  False
+(2.0, 5.0]    2112     15      0.994  0.995  0.002  0.001  False
+(5.0, 10.0]    440     13      0.976  0.977  0.001  0.005  False
+(10.0, 20.0]   102     13      0.951  0.988  0.037  0.010  False
+(20.0, 50.0]    31      8      0.891  0.932  0.041  0.032  False
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(13.0, 14.0]    99     10      0.994  1.000  0.006  0.002  False
+(14.0, 15.0]   496     14      0.998  0.998 -0.000  0.002  False
+(15.0, 16.0]  1276     15      0.997  0.997  0.001  0.001  False
+(16.0, 17.0]  3048     16      0.997  0.996 -0.002  0.001  False
+(17.0, 18.0]  6367     15      0.998  0.998 -0.000  0.000  False
+(18.0, 19.0]  8458     15      0.998  0.998  0.001  0.000  False
+(19.0, 19.5]  2634     14      0.997  0.998  0.001  0.000  False
+(19.5, 21.0]  1051     13      0.996  0.998  0.002  0.001  False
+
+===== TEST 1, the bulge: p_binary, stars new in DR4 (listed: 0.8081)
+VERDICT TEST 1, the bulge, p_binary, stars new in DR4: holds; 21108 stars, predicted 0.8757, found 0.8765, difference +0.08 +/- 0.34 points
+       model     n  found  predicted    auc  logloss  brier
+       final 21108 0.8765     0.8757 0.9283   0.1944 0.0314
+  class_rate 21108 0.8765     0.8842 0.7225   0.3340 0.0736
+class_period 21108 0.8765     0.8794 0.8317   0.2782 0.0564
+ score_alone 21108 0.8765     0.8902 0.7113   0.3423 0.0774
+
+p_binary, stars new in DR4: predicted against found
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+[0.0, 0.02)     37      4      0.015  0.015 -0.000  0.009  False
+[0.02, 0.05)   154      8      0.023  0.023  0.000  0.016  False
+[0.05, 0.1)    248      9      0.056  0.054 -0.002  0.032  False
+[0.1, 0.2)     371     12      0.141  0.137 -0.004  0.020  False
+[0.2, 0.3)     606     13      0.257  0.255 -0.002  0.039  False
+[0.3, 0.4)     234     10      0.361  0.350 -0.011  0.030  False
+[0.4, 0.5)     221     12      0.448  0.441 -0.007  0.049  False
+[0.5, 0.6)     547     13      0.561  0.565  0.004  0.022  False
+[0.6, 0.7)     297     11      0.670  0.673  0.003  0.018  False
+[0.7, 0.8)     821     13      0.747  0.757  0.010  0.017  False
+[0.8, 0.9)    1901     14      0.852  0.854  0.002  0.013  False
+[0.9, 0.95)   1223     13      0.923  0.925  0.002  0.009  False
+[0.95, 0.98)  5641     14      0.967  0.969  0.002  0.005  False
+[0.98, 1.0)   8807     15      0.994  0.993 -0.000  0.001  False
+  by class
+          n  cells  predicted  found   diff    err    off
+bin                                                      
+0GE     463     12      0.711  0.717  0.006  0.013  False
+1G      125     12      0.902  0.923  0.021  0.017  False
+1GE     551     11      0.870  0.881  0.011  0.010  False
+2G-A   3416     14      0.889  0.891  0.002  0.005  False
+2G-B   9640     14      0.927  0.929  0.002  0.004  False
+2G-C    181     12      0.747  0.751  0.004  0.019  False
+2G-D   1052     14      0.623  0.613 -0.010  0.015  False
+2G-X   1363     12      0.737  0.732 -0.005  0.009  False
+2G-Y    971     11      0.740  0.728 -0.011  0.010  False
+2GE-A  1311     13      0.950  0.951  0.001  0.005  False
+2GE-B  1563     15      0.977  0.980  0.004  0.002  False
+2GE-Z   472     14      0.642  0.643  0.001  0.012  False
+  by period
+                    n  cells  predicted  found   diff    err    off
+bin                                                                
+(0.0, 0.3]       1129     13      0.866  0.864 -0.002  0.010  False
+(0.3, 0.5]       5923     14      0.935  0.932 -0.003  0.004  False
+(0.5, 1.0]       5903     15      0.951  0.952  0.001  0.003  False
+(1.0, 2.0]       2545     14      0.939  0.944  0.005  0.003  False
+(2.0, 5.0]       2321     14      0.899  0.903  0.004  0.003  False
+(5.0, 10.0]      1133     14      0.733  0.733  0.000  0.012  False
+(10.0, 20.0]      839     13      0.534  0.550  0.016  0.011  False
+(20.0, 50.0]      481     14      0.434  0.440  0.006  0.013  False
+(50.0, 10000.0]   834     14      0.470  0.462 -0.009  0.025  False
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(14.0, 15.0]   271     12      0.841  0.857  0.016  0.020  False
+(15.0, 16.0]   752     14      0.788  0.792  0.004  0.015  False
+(16.0, 17.0]  1532     14      0.837  0.821 -0.016  0.005  False
+(17.0, 18.0]  3920     15      0.884  0.887  0.004  0.003  False
+(18.0, 19.0]  7709     14      0.897  0.896 -0.000  0.004  False
+(19.0, 19.5]  3956     14      0.873  0.875  0.002  0.003  False
+(19.5, 21.0]  2940     13      0.859  0.865  0.006  0.007  False
+
+===== TEST 1, the bulge: p_right among listed binaries
+VERDICT TEST 1, the bulge, p_right among listed binaries: holds; 51472 stars, predicted 0.9322, found 0.9319, difference -0.03 +/- 0.04 points
+       model     n  found  predicted    auc  logloss  brier
+       final 51472 0.9319     0.9322 0.9947   0.0310 0.0078
+  class_rate 51472 0.9319     0.9318 0.9341   0.1322 0.0379
+class_period 51472 0.9319     0.9324 0.9533   0.1173 0.0335
+ score_alone 51472 0.9319     0.9393 0.6076   0.2434 0.0629
+
+p_right among listed binaries: predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.0, 0.02)    1928     21      0.007  0.004 -0.003  0.002  False
+[0.02, 0.05)    532     22      0.036  0.036 -0.000  0.007  False
+[0.05, 0.1)     210     19      0.063  0.067  0.004  0.014  False
+[0.1, 0.2)      311     19      0.126  0.125 -0.001  0.014  False
+[0.2, 0.3)      259     15      0.237  0.243  0.006  0.031  False
+[0.3, 0.4)       99     15      0.347  0.313 -0.034  0.045  False
+[0.4, 0.5)       70     13      0.444  0.429 -0.015  0.051  False
+[0.5, 0.6)      118     14      0.553  0.568  0.015  0.045  False
+[0.6, 0.7)      113     17      0.653  0.628 -0.025  0.037  False
+[0.7, 0.8)      177     15      0.752  0.751 -0.001  0.042  False
+[0.8, 0.9)      259     17      0.854  0.861  0.007  0.021  False
+[0.9, 0.95)     523     20      0.927  0.933  0.006  0.007  False
+[0.95, 0.98)    784     23      0.971  0.966 -0.005  0.009  False
+[0.98, 1.0)   46089     26      0.999  0.999 -0.000  0.000  False
+  by class
+           n  cells  predicted  found   diff    err    off
+bin                                                       
+0GE      753     18      0.998  0.999  0.001  0.002  False
+1G       279     18      0.077  0.111  0.034  0.011  False
+1GE      958     21      0.969  0.971  0.002  0.004  False
+2G-A    7151     25      0.855  0.854 -0.001  0.001  False
+2G-B   23101     25      0.997  0.996 -0.000  0.001  False
+2G-C     394     21      0.991  0.990 -0.001  0.003  False
+2G-D     940     23      0.174  0.163 -0.011  0.010  False
+2G-X    1653     23      0.825  0.827  0.002  0.002  False
+2G-Y    1116     20      0.452  0.445 -0.006  0.003  False
+2GE-A   5862     25      0.982  0.982  0.001  0.001  False
+2GE-B   8744     26      0.999  0.999 -0.000  0.000  False
+2GE-Z    521     21      0.449  0.447 -0.002  0.010  False
+  by period
+                     n  cells  predicted  found   diff    err    off
+bin                                                                 
+(0.0, 0.3]        3026     25      0.857  0.853 -0.004  0.001  False
+(0.3, 0.5]       17191     25      0.986  0.985 -0.001  0.001  False
+(0.5, 1.0]       15210     25      0.977  0.977  0.001  0.000  False
+(1.0, 2.0]        7119     25      0.904  0.903 -0.001  0.001  False
+(2.0, 5.0]        5208     24      0.828  0.831  0.003  0.003  False
+(5.0, 10.0]       1551     23      0.714  0.712 -0.002  0.003  False
+(10.0, 20.0]       818     22      0.707  0.709  0.002  0.004  False
+(20.0, 50.0]       359     17      0.680  0.669 -0.011  0.004  False
+(50.0, 10000.0]    990     17      0.923  0.918 -0.005  0.003  False
+  by G
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+(0.0, 13.0]     205     23      0.933  0.932 -0.002  0.003  False
+(13.0, 14.0]    565     25      0.873  0.874  0.001  0.005  False
+(14.0, 15.0]   1505     24      0.917  0.914 -0.003  0.002  False
+(15.0, 16.0]   3254     24      0.924  0.921 -0.003  0.001  False
+(16.0, 17.0]   6729     25      0.938  0.938  0.001  0.001  False
+(17.0, 18.0]  12899     25      0.936  0.935 -0.000  0.001  False
+(18.0, 19.0]  16813     26      0.937  0.937  0.000  0.001  False
+(19.0, 19.5]   6064     18      0.924  0.923 -0.002  0.001  False
+(19.5, 21.0]   3438     16      0.921  0.923  0.001  0.001  False
+
+===== TEST 1, the bulge: right up to a factor of two among listed binaries
+VERDICT TEST 1, the bulge, right up to a factor of two among listed binaries: holds; 51472 stars, predicted 0.9633, found 0.9640, difference +0.07 +/- 0.06 points
+       model     n  found  predicted    auc  logloss  brier
+       final 51472  0.964     0.9633 0.9908   0.0300 0.0078
+  class_rate 51472  0.964     0.9711 0.9202   0.0936 0.0247
+class_period 51472  0.964     0.9707 0.9469   0.0826 0.0221
+ score_alone 51472  0.964     0.9738 0.6502   0.1514 0.0345
+
+right up to a factor of two among listed binaries: predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.0, 0.02)     470     19      0.010  0.009 -0.002  0.003  False
+[0.02, 0.05)    356     18      0.033  0.039  0.007  0.010  False
+[0.05, 0.1)     298     20      0.071  0.070 -0.000  0.012  False
+[0.1, 0.2)      270     19      0.141  0.181  0.040  0.020  False
+[0.2, 0.3)      217     18      0.247  0.281  0.034  0.020  False
+[0.3, 0.4)       91     12      0.355  0.385  0.029  0.063  False
+[0.4, 0.5)      118     15      0.443  0.458  0.015  0.041  False
+[0.5, 0.6)       67     13      0.571  0.612  0.041  0.050  False
+[0.6, 0.7)      112     13      0.624  0.652  0.028  0.037  False
+[0.7, 0.8)      230     18      0.760  0.757 -0.004  0.039  False
+[0.8, 0.9)      222     18      0.854  0.847 -0.007  0.032  False
+[0.9, 0.95)     526     21      0.930  0.933  0.003  0.009  False
+[0.95, 0.98)    841     21      0.968  0.977  0.010  0.006  False
+[0.98, 1.0)   47654     26      0.999  0.999 -0.000  0.000  False
+  by class
+           n  cells  predicted  found   diff    err    off
+bin                                                       
+0GE      753     18      0.998  0.999  0.000  0.002  False
+1G       279     18      0.744  0.760  0.015  0.016  False
+1GE      958     21      0.978  0.978  0.000  0.004  False
+2G-A    7151     25      0.919  0.922  0.003  0.002  False
+2G-B   23101     25      0.998  0.998 -0.000  0.001  False
+2G-C     394     21      0.999  1.000  0.001  0.000  False
+2G-D     940     23      0.319  0.317 -0.002  0.007  False
+2G-X    1653     23      0.909  0.915  0.006  0.003  False
+2G-Y    1116     20      0.898  0.897 -0.001  0.004  False
+2GE-A   5862     25      0.991  0.992  0.001  0.001  False
+2GE-B   8744     26      0.999  0.999 -0.000  0.000  False
+2GE-Z    521     21      0.609  0.614  0.006  0.012  False
+  by period
+                     n  cells  predicted  found   diff    err    off
+bin                                                                 
+(0.0, 0.3]        3026     25      0.956  0.953 -0.003  0.002  False
+(0.3, 0.5]       17191     25      0.992  0.992 -0.001  0.001  False
+(0.5, 1.0]       15210     25      0.989  0.990  0.001  0.000  False
+(1.0, 2.0]        7119     25      0.963  0.965  0.002  0.001  False
+(2.0, 5.0]        5208     24      0.906  0.910  0.004  0.002  False
+(5.0, 10.0]       1551     23      0.779  0.787  0.008  0.004  False
+(10.0, 20.0]       818     22      0.740  0.742  0.002  0.006  False
+(20.0, 50.0]       359     17      0.712  0.699 -0.013  0.005  False
+(50.0, 10000.0]    990     17      0.956  0.951 -0.006  0.003  False
+  by G
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+(0.0, 13.0]     205     23      0.964  0.961 -0.003  0.004  False
+(13.0, 14.0]    565     25      0.938  0.942  0.004  0.005  False
+(14.0, 15.0]   1505     24      0.967  0.964 -0.003  0.002  False
+(15.0, 16.0]   3254     24      0.965  0.963 -0.002  0.001  False
+(16.0, 17.0]   6729     25      0.968  0.967 -0.001  0.001  False
+(17.0, 18.0]  12899     25      0.965  0.965  0.000  0.001  False
+(18.0, 19.0]  16813     26      0.964  0.967  0.002  0.001  False
+(19.0, 19.5]   6064     18      0.955  0.955 -0.000  0.001  False
+(19.5, 21.0]   3438     16      0.958  0.961  0.004  0.001  False
+
+===== TEST 1, the bulge: p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings) (listed: 0.9891)
+VERDICT TEST 1, the bulge, p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings): holds; 10926 stars, predicted 0.9972, found 0.9974, difference +0.01 +/- 0.03 points
+       model     n  found  predicted    auc  logloss  brier
+       final 10926 0.9974     0.9972 0.9600   0.0110 0.0013
+  class_rate 10926 0.9974     0.9967 0.8757   0.0153 0.0017
+class_period 10926 0.9974     0.9970 0.8722   0.0150 0.0017
+ score_alone 10926 0.9974     0.9968 0.7531   0.0172 0.0017
+
+p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings): predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.8, 0.9)       43     11      0.864  0.929  0.065  0.028   True
+[0.9, 0.95)      45      9      0.940  0.940  0.000  0.024  False
+[0.95, 0.98)    140     13      0.966  0.959 -0.008  0.013  False
+[0.98, 1.0)   10679     15      0.999  0.999 -0.000  0.000  False
+  by class
+          n  cells  predicted  found   diff    err    off
+bin                                                      
+0GE      72     10      0.994  0.986 -0.008  0.017  False
+1G       42      9      0.991  0.990 -0.002  0.012  False
+1GE     119     13      0.998  1.000  0.002  0.000  False
+2G-A   1450     14      0.993  0.994  0.000  0.001  False
+2G-B   7090     15      0.999  1.000  0.000  0.000  False
+2G-C     46     10      0.994  0.978 -0.016  0.017  False
+2G-D    163     12      0.955  0.969  0.014  0.010  False
+2G-X    233     11      0.993  0.991 -0.002  0.005  False
+2G-Y    228     11      0.984  0.982 -0.002  0.007  False
+2GE-A   487     13      0.999  0.997 -0.002  0.002  False
+2GE-B   942     13      1.000  1.000  0.000  0.000  False
+2GE-Z    54     11      0.974  0.966 -0.008  0.017  False
+  by period
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(0.0, 0.3]     637     13      0.997  0.997 -0.000  0.002  False
+(0.3, 0.5]    4602     14      0.999  0.998 -0.001  0.000  False
+(0.5, 1.0]    3729     15      0.999  0.998 -0.000  0.001  False
+(1.0, 2.0]    1150     13      0.997  0.999  0.001  0.001  False
+(2.0, 5.0]     619     13      0.991  0.994  0.003  0.002  False
+(5.0, 10.0]    124     11      0.957  0.961  0.004  0.006  False
+(10.0, 20.0]    41     10      0.938  0.971  0.033  0.021  False
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(15.0, 16.0]    92     11      0.993  1.000  0.007  0.001  False
+(16.0, 17.0]   280     11      0.992  0.983 -0.009  0.005  False
+(17.0, 18.0]  1828     14      0.997  0.996 -0.001  0.001  False
+(18.0, 19.0]  5356     15      0.998  0.998  0.001  0.000  False
+(19.0, 19.5]  2332     13      0.997  0.997  0.000  0.001  False
+(19.5, 21.0]  1012     13      0.997  0.998  0.002  0.001  False
+
+===== TEST 1, the bulge: p_binary, new stars like the unlabelled ones (listed: 0.7870)
+VERDICT TEST 1, the bulge, p_binary, new stars like the unlabelled ones: holds; 14340 stars, predicted 0.8591, found 0.8604, difference +0.12 +/- 0.41 points
+       model     n  found  predicted    auc  logloss  brier
+       final 14340 0.8604     0.8591 0.9224   0.2134 0.0340
+  class_rate 14340 0.8604     0.8615 0.7060   0.3654 0.0821
+class_period 14340 0.8604     0.8600 0.8328   0.2922 0.0573
+ score_alone 14340 0.8604     0.8656 0.7126   0.3675 0.0846
+
+p_binary, new stars like the unlabelled ones: predicted against found
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+[0.0, 0.02)     30      4      0.015  0.017  0.002  0.009  False
+[0.02, 0.05)   121      6      0.023  0.021 -0.002  0.007  False
+[0.05, 0.1)    218      7      0.056  0.050 -0.006  0.024  False
+[0.1, 0.2)     306      9      0.141  0.140 -0.001  0.021  False
+[0.2, 0.3)     453     11      0.257  0.255 -0.002  0.038  False
+[0.3, 0.4)     183      9      0.361  0.361  0.000  0.028  False
+[0.4, 0.5)     167     11      0.449  0.446 -0.003  0.057  False
+[0.5, 0.6)     396     12      0.560  0.555 -0.005  0.026  False
+[0.6, 0.7)     213     11      0.670  0.663 -0.007  0.029  False
+[0.7, 0.8)     622     11      0.747  0.769  0.022  0.018  False
+[0.8, 0.9)    1419     12      0.852  0.858  0.006  0.013  False
+[0.9, 0.95)    925     10      0.923  0.926  0.004  0.008  False
+[0.95, 0.98)  4194     14      0.967  0.968  0.001  0.006  False
+[0.98, 1.0)   5093     13      0.993  0.992 -0.001  0.002  False
+  by class
+          n  cells  predicted  found   diff    err    off
+bin                                                      
+0GE     407     12      0.689  0.692  0.003  0.014  False
+1G       56      9      0.899  0.949  0.050  0.027  False
+1GE     355      9      0.835  0.835 -0.001  0.013  False
+2G-A   2059     14      0.882  0.884  0.002  0.009  False
+2G-B   7565     14      0.920  0.923  0.003  0.004  False
+2G-C    145      9      0.719  0.714 -0.005  0.026  False
+2G-D    700     13      0.614  0.606 -0.008  0.020  False
+2G-X    991     11      0.718  0.713 -0.005  0.010  False
+2G-Y    783     10      0.723  0.714 -0.008  0.013  False
+2GE-A   414     11      0.890  0.891  0.001  0.012  False
+2GE-B   588     11      0.969  0.975  0.006  0.002  False
+2GE-Z   277     10      0.608  0.609  0.001  0.020  False
+  by period
+                    n  cells  predicted  found   diff    err    off
+bin                                                                
+(0.0, 0.3]        793     12      0.871  0.866 -0.005  0.011  False
+(0.3, 0.5]       4504     13      0.933  0.930 -0.003  0.004  False
+(0.5, 1.0]       4257     13      0.947  0.950  0.003  0.005  False
+(1.0, 2.0]       1584     12      0.929  0.934  0.006  0.002  False
+(2.0, 5.0]       1172     14      0.857  0.861  0.004  0.007  False
+(5.0, 10.0]       650     13      0.629  0.633  0.004  0.018  False
+(10.0, 20.0]      578     11      0.428  0.447  0.020  0.013  False
+(20.0, 50.0]      311     10      0.336  0.336 -0.000  0.018  False
+(50.0, 10000.0]   491     12      0.331  0.321 -0.010  0.032  False
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(14.0, 15.0]    59     10      0.702  0.761  0.060  0.053  False
+(15.0, 16.0]   261     13      0.601  0.612  0.011  0.032  False
+(16.0, 17.0]   623     13      0.699  0.685 -0.014  0.013  False
+(17.0, 18.0]  1836     13      0.805  0.811  0.006  0.005  False
+(18.0, 19.0]  5469     13      0.883  0.882 -0.001  0.005  False
+(19.0, 19.5]  3401     13      0.886  0.888  0.001  0.003  False
+(19.5, 21.0]  2689     12      0.878  0.882  0.005  0.006  False
+VERDICT TEST 1, the bulge, share listed, stars that were in DR3 (no w in it): holds; 23429 stars, predicted 0.9905, found 0.9902, difference -0.03 +/- 0.11 points
+VERDICT TEST 1, the bulge, share listed, stars new in DR4 (no w in it): holds; 21108 stars, predicted 0.8011, found 0.8081, difference +0.70 +/- 1.70 points
+
+TEST 1, the bulge: outcomes among listed binaries
+            right    half  double   other
+predicted  0.9322  0.0245  0.0066  0.0367
+found      0.9319  0.0247  0.0074  0.0360
+OGLE periods that are daily aliases of Gaia's, counted as right: 2 of 51472
+
+===== TEST 2, the disk: p_binary, stars that were in DR3 (listed: 0.9867)
+VERDICT TEST 2, the disk, p_binary, stars that were in DR3: holds; 27827 stars, predicted 0.9956, found 0.9954, difference -0.02 +/- 0.03 points
+       model     n  found  predicted    auc  logloss  brier
+       final 27827 0.9954     0.9956 0.9836   0.0126 0.0018
+  class_rate 27827 0.9954     0.9961 0.9261   0.0200 0.0027
+class_period 27827 0.9954     0.9961 0.9442   0.0182 0.0026
+ score_alone 27827 0.9954     0.9964 0.8274   0.0259 0.0030
+
+p_binary, stars that were in DR3: predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.5, 0.6)       54     25      0.539  0.528 -0.011  0.048  False
+[0.6, 0.7)      105     29      0.665  0.653 -0.012  0.049  False
+[0.8, 0.9)      140     34      0.862  0.847 -0.015  0.025  False
+[0.9, 0.95)      93     28      0.942  0.923 -0.018  0.022  False
+[0.95, 0.98)    271     38      0.966  0.963 -0.003  0.010  False
+[0.98, 1.0)   27132     47      0.999  0.999  0.000  0.000  False
+  by class
+          n  cells  predicted  found   diff    err    off
+bin                                                      
+0GE      34     17      0.996  0.999  0.003  0.001  False
+1G      167     32      0.976  0.979  0.003  0.007  False
+1GE     152     35      0.999  1.000  0.001  0.000  False
+2G-A   4755     47      0.992  0.991 -0.001  0.001  False
+2G-B   6461     47      1.000  1.000  0.000  0.000  False
+2G-C    128     34      0.998  1.000  0.001  0.000  False
+2G-D    331     37      0.826  0.818 -0.008  0.017  False
+2G-X    237     39      0.984  0.978 -0.006  0.004  False
+2G-Y    203     37      0.987  0.986 -0.001  0.005  False
+2GE-A  6417     46      0.999  0.999 -0.000  0.000  False
+2GE-B  8764     47      1.000  1.000 -0.000  0.000  False
+2GE-Z   178     36      0.946  0.964  0.018  0.011  False
+  by period
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(0.0, 0.3]    2219     45      0.998  0.998 -0.000  0.001  False
+(0.3, 0.5]    9952     47      0.999  1.000  0.000  0.000  False
+(0.5, 1.0]    5962     47      0.999  0.998 -0.001  0.000  False
+(1.0, 2.0]    4510     47      0.997  0.997  0.000  0.000  False
+(2.0, 5.0]    4146     46      0.993  0.994  0.000  0.001  False
+(5.0, 10.0]    780     40      0.963  0.966  0.003  0.004  False
+(10.0, 20.0]   193     31      0.899  0.870 -0.030  0.012  False
+(20.0, 50.0]    53     21      0.792  0.779 -0.013  0.039  False
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(13.0, 14.0]   777     42      0.992  0.989 -0.004  0.002  False
+(14.0, 15.0]  1877     46      0.996  0.994 -0.002  0.001  False
+(15.0, 16.0]  3675     47      0.996  0.996  0.001  0.001  False
+(16.0, 17.0]  6290     47      0.996  0.996  0.000  0.001  False
+(17.0, 18.0]  7898     47      0.996  0.996  0.000  0.001  False
+(18.0, 19.0]  6070     47      0.996  0.996 -0.000  0.001  False
+(19.0, 19.5]  1033     35      0.993  0.994  0.001  0.001  False
+(19.5, 21.0]   197     23      0.988  0.983 -0.005  0.004  False
+
+===== TEST 2, the disk: p_binary, stars new in DR4 (listed: 0.8298)
+VERDICT TEST 2, the disk, p_binary, stars new in DR4: holds; 6569 stars, predicted 0.9241, found 0.9214, difference -0.27 +/- 0.21 points
+       model    n  found  predicted    auc  logloss  brier
+       final 6569 0.9214     0.9241 0.9323   0.1581 0.0169
+  class_rate 6569 0.9214     0.8983 0.8164   0.2260 0.0318
+class_period 6569 0.9214     0.9070 0.8376   0.2167 0.0311
+ score_alone 6569 0.9214     0.8789 0.6528   0.2763 0.0435
+
+p_binary, stars new in DR4: predicted against found
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+[0.2, 0.3)     107     27      0.275  0.286  0.011  0.019  False
+[0.3, 0.4)      99     32      0.363  0.388  0.025  0.034  False
+[0.4, 0.5)      75     30      0.446  0.467  0.021  0.040  False
+[0.5, 0.6)     187     34      0.562  0.551 -0.011  0.025  False
+[0.6, 0.7)     106     33      0.669  0.660 -0.009  0.034  False
+[0.7, 0.8)     232     37      0.745  0.710 -0.035  0.022  False
+[0.8, 0.9)     385     35      0.849  0.840 -0.009  0.012  False
+[0.9, 0.95)    228     33      0.923  0.910 -0.013  0.013  False
+[0.95, 0.98)  1150     44      0.967  0.959 -0.008  0.004  False
+[0.98, 1.0)   3987     47      0.996  0.997  0.001  0.001  False
+  by class
+          n  cells  predicted  found   diff    err    off
+bin                                                      
+1G      126     35      0.910  0.894 -0.016  0.018  False
+1GE      59     20      0.951  0.976  0.025  0.005  False
+2G-A   1528     46      0.911  0.905 -0.006  0.005  False
+2G-B   2079     46      0.969  0.971  0.002  0.001  False
+2G-C     43     22      0.956  0.963  0.007  0.007  False
+2G-D    501     40      0.611  0.587 -0.023  0.017  False
+2G-X    124     29      0.848  0.833 -0.015  0.022  False
+2G-Y     93     27      0.840  0.817 -0.023  0.019  False
+2GE-A   731     42      0.987  0.987  0.000  0.003  False
+2GE-B  1106     44      0.992  0.994  0.002  0.001  False
+2GE-Z   150     35      0.785  0.789  0.003  0.021  False
+  by period
+                    n  cells  predicted  found   diff    err    off
+bin                                                                
+(0.0, 0.3]        450     40      0.929  0.928 -0.002  0.004  False
+(0.3, 0.5]       1602     46      0.959  0.957 -0.001  0.002  False
+(0.5, 1.0]       1435     45      0.964  0.962 -0.002  0.003  False
+(1.0, 2.0]        845     43      0.945  0.936 -0.008  0.005  False
+(2.0, 5.0]       1368     45      0.924  0.923 -0.001  0.003  False
+(5.0, 10.0]       478     41      0.839  0.831 -0.008  0.014  False
+(10.0, 20.0]      205     33      0.713  0.692 -0.021  0.019  False
+(20.0, 50.0]       88     30      0.611  0.581 -0.031  0.025  False
+(50.0, 10000.0]    98     23      0.717  0.787  0.070  0.025   True
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(13.0, 14.0]   156     39      0.908  0.936  0.029  0.012  False
+(14.0, 15.0]   361     44      0.915  0.915 -0.000  0.008  False
+(15.0, 16.0]   550     42      0.923  0.918 -0.006  0.008  False
+(16.0, 17.0]  1157     44      0.915  0.921  0.006  0.004  False
+(17.0, 18.0]  1852     45      0.940  0.941  0.001  0.002  False
+(18.0, 19.0]  1789     44      0.946  0.939 -0.007  0.003  False
+(19.0, 19.5]   452     36      0.879  0.869 -0.010  0.008  False
+(19.5, 21.0]   250     28      0.802  0.761 -0.041  0.010  False
+
+===== TEST 2, the disk: p_right among listed binaries
+VERDICT TEST 2, the disk, p_right among listed binaries: holds; 46782 stars, predicted 0.9505, found 0.9512, difference +0.07 +/- 0.03 points
+       model     n  found  predicted    auc  logloss  brier
+       final 46782 0.9512     0.9505 0.9975   0.0197 0.0049
+  class_rate 46782 0.9512     0.9488 0.9459   0.0974 0.0268
+class_period 46782 0.9512     0.9484 0.9549   0.0919 0.0259
+ score_alone 46782 0.9512     0.9439 0.6030   0.1921 0.0462
+
+p_right among listed binaries: predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.0, 0.02)    1303     56      0.006  0.009  0.004  0.002  False
+[0.02, 0.05)    332     45      0.036  0.033 -0.003  0.010  False
+[0.05, 0.1)     141     32      0.062  0.064  0.002  0.016  False
+[0.1, 0.2)      212     42      0.121  0.108 -0.013  0.027  False
+[0.2, 0.3)      174     40      0.234  0.224 -0.010  0.036  False
+[0.3, 0.4)       67     28      0.344  0.373  0.029  0.052  False
+[0.4, 0.5)       42     26      0.443  0.476  0.033  0.066  False
+[0.5, 0.6)       66     29      0.550  0.576  0.026  0.063  False
+[0.6, 0.7)       66     30      0.651  0.621 -0.030  0.058  False
+[0.7, 0.8)      107     31      0.754  0.832  0.078  0.036   True
+[0.8, 0.9)      162     38      0.855  0.864  0.010  0.030  False
+[0.9, 0.95)     335     46      0.929  0.937  0.008  0.014  False
+[0.95, 0.98)    533     52      0.969  0.985  0.016  0.004  False
+[0.98, 1.0)   43242     60      0.999  0.999  0.000  0.000  False
+  by class
+           n  cells  predicted  found   diff    err    off
+bin                                                       
+0GE       67     30      0.998  1.000  0.002  0.000  False
+1G       315     45      0.047  0.063  0.016  0.011  False
+1GE      256     46      0.962  0.969  0.006  0.008  False
+2G-A    7507     59      0.896  0.899  0.002  0.001  False
+2G-B   11541     60      0.999  0.999  0.000  0.000  False
+2G-C     221     44      1.000  1.000  0.000  0.000  False
+2G-D     552     53      0.262  0.281  0.018  0.014  False
+2G-X     475     54      0.538  0.528 -0.010  0.008  False
+2G-Y     328     48      0.228  0.232  0.004  0.007  False
+2GE-A  10373     60      0.989  0.989 -0.001  0.000  False
+2GE-B  14784     60      0.999  0.999 -0.000  0.000  False
+2GE-Z    363     52      0.416  0.424  0.008  0.013  False
+  by period
+                     n  cells  predicted  found   diff    err    off
+bin                                                                 
+(0.0, 0.3]        3732     59      0.979  0.979 -0.001  0.000  False
+(0.3, 0.5]       16607     60      0.995  0.995  0.000  0.000  False
+(0.5, 1.0]       10188     60      0.975  0.975  0.000  0.000  False
+(1.0, 2.0]        7277     59      0.911  0.911  0.000  0.001  False
+(2.0, 5.0]        7027     60      0.886  0.889  0.003  0.001  False
+(5.0, 10.0]       1415     57      0.809  0.811  0.002  0.006  False
+(10.0, 20.0]       347     49      0.699  0.715  0.015  0.013  False
+(20.0, 50.0]       101     34      0.503  0.455 -0.047  0.018  False
+(50.0, 10000.0]     88     25      0.760  0.773  0.013  0.013  False
+  by G
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+(0.0, 13.0]     898     56      0.937  0.941  0.004  0.003  False
+(13.0, 14.0]   1410     59      0.931  0.931  0.000  0.002  False
+(14.0, 15.0]   3014     59      0.942  0.941 -0.001  0.002  False
+(15.0, 16.0]   5746     60      0.940  0.942  0.002  0.001  False
+(16.0, 17.0]  10349     60      0.944  0.944  0.001  0.001  False
+(17.0, 18.0]  13662     60      0.952  0.953  0.001  0.000  False
+(18.0, 19.0]   9920     60      0.966  0.966  0.000  0.001  False
+(19.0, 19.5]   1476     49      0.961  0.962  0.001  0.002  False
+(19.5, 21.0]    307     27      0.977  0.977  0.000  0.003  False
+
+===== TEST 2, the disk: right up to a factor of two among listed binaries
+VERDICT TEST 2, the disk, right up to a factor of two among listed binaries: holds; 46782 stars, predicted 0.9857, found 0.9853, difference -0.04 +/- 0.02 points
+       model     n  found  predicted    auc  logloss  brier
+       final 46782 0.9853     0.9857 0.9934   0.0161 0.0041
+  class_rate 46782 0.9853     0.9778 0.9447   0.0465 0.0116
+class_period 46782 0.9853     0.9781 0.9638   0.0413 0.0104
+ score_alone 46782 0.9853     0.9765 0.7510   0.0724 0.0144
+
+right up to a factor of two among listed binaries: predicted against found
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+[0.0, 0.02)      82     27      0.012  0.012  0.000  0.012  False
+[0.02, 0.05)     82     31      0.033  0.061  0.028  0.027  False
+[0.05, 0.1)     119     34      0.072  0.076  0.004  0.020  False
+[0.1, 0.2)      127     35      0.147  0.102 -0.045  0.026  False
+[0.2, 0.3)      103     31      0.249  0.204 -0.045  0.039  False
+[0.3, 0.4)       55     22      0.354  0.291 -0.063  0.066  False
+[0.4, 0.5)       63     29      0.442  0.413 -0.029  0.062  False
+[0.5, 0.6)       35     20      0.571  0.514 -0.057  0.096  False
+[0.6, 0.7)       51     27      0.624  0.627  0.004  0.060  False
+[0.7, 0.8)      104     30      0.758  0.769  0.011  0.037  False
+[0.8, 0.9)      129     37      0.855  0.876  0.021  0.024  False
+[0.9, 0.95)     250     44      0.929  0.924 -0.005  0.019  False
+[0.95, 0.98)    425     49      0.966  0.951 -0.015  0.011  False
+[0.98, 1.0)   45157     60      0.999  0.999  0.000  0.000  False
+  by class
+           n  cells  predicted  found   diff    err    off
+bin                                                       
+0GE       67     30      0.998  1.000  0.002  0.000  False
+1G       315     45      0.884  0.844 -0.039  0.016  False
+1GE      256     46      0.986  0.988  0.002  0.004  False
+2G-A    7507     59      0.970  0.969 -0.000  0.001  False
+2G-B   11541     60      1.000  1.000  0.000  0.000  False
+2G-C     221     44      1.000  1.000  0.000  0.000  False
+2G-D     552     53      0.534  0.531 -0.003  0.013  False
+2G-X     475     54      0.961  0.947 -0.014  0.007  False
+2G-Y     328     48      0.942  0.945  0.003  0.007  False
+2GE-A  10373     60      0.999  0.999  0.000  0.000  False
+2GE-B  14784     60      1.000  1.000 -0.000  0.000  False
+2GE-Z    363     52      0.767  0.760 -0.007  0.010  False
+  by period
+                     n  cells  predicted  found   diff    err    off
+bin                                                                 
+(0.0, 0.3]        3732     59      0.992  0.991 -0.001  0.001  False
+(0.3, 0.5]       16607     60      0.998  0.998  0.000  0.000  False
+(0.5, 1.0]       10188     60      0.995  0.995 -0.000  0.000  False
+(1.0, 2.0]        7277     59      0.990  0.990 -0.000  0.001  False
+(2.0, 5.0]        7027     60      0.974  0.973 -0.000  0.001  False
+(5.0, 10.0]       1415     57      0.890  0.886 -0.004  0.004  False
+(10.0, 20.0]       347     49      0.766  0.778  0.012  0.012  False
+(20.0, 50.0]       101     34      0.571  0.545 -0.027  0.019  False
+(50.0, 10000.0]     88     25      0.777  0.784  0.007  0.017  False
+  by G
+                  n  cells  predicted  found   diff    err    off
+bin                                                              
+(0.0, 13.0]     898     56      0.983  0.980 -0.003  0.003  False
+(13.0, 14.0]   1410     59      0.976  0.974 -0.002  0.002  False
+(14.0, 15.0]   3014     59      0.986  0.984 -0.002  0.002  False
+(15.0, 16.0]   5746     60      0.983  0.982 -0.000  0.001  False
+(16.0, 17.0]  10349     60      0.984  0.984 -0.000  0.001  False
+(17.0, 18.0]  13662     60      0.987  0.987 -0.000  0.001  False
+(18.0, 19.0]   9920     60      0.990  0.990  0.000  0.000  False
+(19.0, 19.5]   1476     49      0.977  0.978  0.001  0.002  False
+(19.5, 21.0]    307     27      0.991  0.990 -0.001  0.003  False
+
+===== TEST 2, the disk: p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings) (listed: 0.9645)
+VERDICT TEST 2, the disk, p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings): holds; 5150 stars, predicted 0.9933, found 0.9916, difference -0.17 +/- 0.08 points
+       model    n  found  predicted    auc  logloss  brier
+       final 5150 0.9916     0.9933 0.9603   0.0241 0.0029
+  class_rate 5150 0.9916     0.9959 0.8820   0.0387 0.0048
+class_period 5150 0.9916     0.9959 0.9096   0.0352 0.0045
+ score_alone 5150 0.9916     0.9963 0.8031   0.0476 0.0054
+
+p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings): predicted against found
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+[0.6, 0.7)      31     15      0.665  0.655 -0.010  0.062  False
+[0.8, 0.9)      42     17      0.857  0.789 -0.068  0.052  False
+[0.95, 0.98)    79     22      0.966  0.953 -0.014  0.022  False
+[0.98, 1.0)   4952     44      0.999  0.999 -0.000  0.000  False
+  by class
+          n  cells  predicted  found   diff    err    off
+bin                                                      
+1GE      51     18      0.998  0.999  0.001  0.000  False
+2G-A   1147     40      0.990  0.986 -0.004  0.002  False
+2G-B   1962     42      1.000  0.999 -0.000  0.001  False
+2G-C     47     15      0.997  1.000  0.003  0.001  False
+2G-D     97     22      0.838  0.829 -0.009  0.026  False
+2G-X     58     19      0.987  0.953 -0.034  0.014   True
+2G-Y     64     19      0.981  0.977 -0.004  0.011  False
+2GE-A   615     39      0.999  0.998 -0.000  0.001  False
+2GE-B  1038     40      1.000  0.999 -0.001  0.001  False
+  by period
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(0.0, 0.3]     505     33      0.998  0.998 -0.001  0.001  False
+(0.3, 0.5]    2110     42      0.999  0.999 -0.000  0.000  False
+(0.5, 1.0]    1042     38      0.997  0.995 -0.001  0.002  False
+(1.0, 2.0]     723     38      0.995  0.993 -0.002  0.002  False
+(2.0, 5.0]     579     37      0.987  0.985 -0.003  0.003  False
+(5.0, 10.0]    146     25      0.940  0.928 -0.012  0.009  False
+(10.0, 20.0]    32     14      0.835  0.777 -0.058  0.037  False
+  by G
+                 n  cells  predicted  found   diff    err    off
+bin                                                             
+(13.0, 14.0]    49     17      0.983  0.982 -0.001  0.008  False
+(14.0, 15.0]    85     26      0.994  0.995  0.001  0.006  False
+(15.0, 16.0]   220     30      0.985  0.989  0.004  0.005  False
+(16.0, 17.0]   495     36      0.987  0.979 -0.008  0.004  False
+(17.0, 18.0]  1154     40      0.991  0.991 -0.000  0.002  False
+(18.0, 19.0]  2295     43      0.996  0.994 -0.002  0.001  False
+(19.0, 19.5]   698     30      0.997  0.997 -0.000  0.001  False
+(19.5, 21.0]   152     19      0.994  0.992 -0.003  0.003  False
+
+===== TEST 2, the disk: p_binary, new stars like the unlabelled ones (listed: 0.7298)
+VERDICT TEST 2, the disk, p_binary, new stars like the unlabelled ones: holds; 1662 stars, predicted 0.9129, found 0.9063, difference -0.66 +/- 0.37 points
+       model    n  found  predicted    auc  logloss  brier
+       final 1662 0.9063     0.9129 0.8921   0.2097 0.0163
+  class_rate 1662 0.9063     0.8729 0.7860   0.2649 0.0283
+class_period 1662 0.9063     0.8827 0.8092   0.2590 0.0295
+ score_alone 1662 0.9063     0.8494 0.6312   0.3216 0.0440
+
+p_binary, new stars like the unlabelled ones: predicted against found
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+[0.5, 0.6)     55     18      0.561  0.552 -0.009  0.039  False
+[0.7, 0.8)     72     17      0.742  0.723 -0.019  0.024  False
+[0.8, 0.9)    136     24      0.847  0.845 -0.001  0.013  False
+[0.9, 0.95)    73     16      0.924  0.881 -0.043  0.017  False
+[0.95, 0.98)  383     29      0.967  0.949 -0.018  0.006  False
+[0.98, 1.0)   839     39      0.995  0.993 -0.002  0.001  False
+  by class
+         n  cells  predicted  found   diff    err    off
+bin                                                     
+1G      32     14      0.889  0.850 -0.039  0.026  False
+2G-A   386     34      0.908  0.907 -0.001  0.008  False
+2G-B   729     36      0.965  0.965  0.001  0.002  False
+2G-D   134     26      0.610  0.564 -0.045  0.024  False
+2G-X    31     15      0.823  0.781 -0.042  0.036  False
+2GE-A   85     24      0.983  0.984  0.002  0.007  False
+2GE-B  150     28      0.990  0.992  0.002  0.002  False
+2GE-Z   32     18      0.769  0.728 -0.041  0.034  False
+  by period
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+(0.0, 0.3]    133     27      0.909  0.900 -0.009  0.011  False
+(0.3, 0.5]    465     32      0.951  0.948 -0.002  0.002  False
+(0.5, 1.0]    381     34      0.964  0.960 -0.003  0.004  False
+(1.0, 2.0]    211     31      0.949  0.938 -0.011  0.007  False
+(2.0, 5.0]    265     31      0.905  0.894 -0.011  0.011  False
+(5.0, 10.0]   103     24      0.797  0.775 -0.021  0.022  False
+(10.0, 20.0]   57     15      0.630  0.596 -0.034  0.039  False
+  by G
+                n  cells  predicted  found   diff    err    off
+bin                                                            
+(14.0, 15.0]   45     19      0.887  0.893  0.007  0.026  False
+(15.0, 16.0]   73     26      0.855  0.817 -0.038  0.022  False
+(16.0, 17.0]  180     28      0.861  0.879  0.018  0.009  False
+(17.0, 18.0]  387     36      0.913  0.908 -0.006  0.007  False
+(18.0, 19.0]  621     35      0.951  0.942 -0.009  0.003  False
+(19.0, 19.5]  229     25      0.915  0.909 -0.006  0.009  False
+(19.5, 21.0]  109     17      0.859  0.820 -0.039  0.011  False
+VERDICT TEST 2, the disk, share listed, stars that were in DR3 (no w in it): holds; 27827 stars, predicted 0.9877, found 0.9867, difference -0.10 +/- 0.16 points
+VERDICT TEST 2, the disk, share listed, stars new in DR4 (no w in it): holds; 6569 stars, predicted 0.8245, found 0.8298, difference +0.53 +/- 1.01 points
+
+TEST 2, the disk: outcomes among listed binaries
+            right    half  double   other
+predicted  0.9505  0.0305  0.0047  0.0143
+found      0.9512  0.0296  0.0045  0.0147
+OGLE periods that are daily aliases of Gaia's, counted as right: 34 of 46782
+
+
+ALL VERDICTS
+TEST 1, the bulge, p_binary, stars that were in DR3: holds; 23429 stars, predicted 0.9975, found 0.9977, difference +0.02 +/- 0.03 points
+TEST 1, the bulge, p_binary, stars new in DR4: holds; 21108 stars, predicted 0.8757, found 0.8765, difference +0.08 +/- 0.34 points
+TEST 1, the bulge, p_right among listed binaries: holds; 51472 stars, predicted 0.9322, found 0.9319, difference -0.03 +/- 0.04 points
+TEST 1, the bulge, right up to a factor of two among listed binaries: holds; 51472 stars, predicted 0.9633, found 0.9640, difference +0.07 +/- 0.06 points
+TEST 1, the bulge, p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings): holds; 10926 stars, predicted 0.9972, found 0.9974, difference +0.01 +/- 0.03 points
+TEST 1, the bulge, p_binary, new stars like the unlabelled ones: holds; 14340 stars, predicted 0.8591, found 0.8604, difference +0.12 +/- 0.41 points
+TEST 1, the bulge, share listed, stars that were in DR3 (no w in it): holds; 23429 stars, predicted 0.9905, found 0.9902, difference -0.03 +/- 0.11 points
+TEST 1, the bulge, share listed, stars new in DR4 (no w in it): holds; 21108 stars, predicted 0.8011, found 0.8081, difference +0.70 +/- 1.70 points
+TEST 2, the disk, p_binary, stars that were in DR3: holds; 27827 stars, predicted 0.9956, found 0.9954, difference -0.02 +/- 0.03 points
+TEST 2, the disk, p_binary, stars new in DR4: holds; 6569 stars, predicted 0.9241, found 0.9214, difference -0.27 +/- 0.21 points
+TEST 2, the disk, p_right among listed binaries: holds; 46782 stars, predicted 0.9505, found 0.9512, difference +0.07 +/- 0.03 points
+TEST 2, the disk, right up to a factor of two among listed binaries: holds; 46782 stars, predicted 0.9857, found 0.9853, difference -0.04 +/- 0.02 points
+TEST 2, the disk, p_binary, DR3 stars like the unlabelled ones (under S = 60 in a shallow field with 150 readings): holds; 5150 stars, predicted 0.9933, found 0.9916, difference -0.17 +/- 0.08 points
+TEST 2, the disk, p_binary, new stars like the unlabelled ones: holds; 1662 stars, predicted 0.9129, found 0.9063, difference -0.66 +/- 0.37 points
+TEST 2, the disk, share listed, stars that were in DR3 (no w in it): holds; 27827 stars, predicted 0.9877, found 0.9867, difference -0.10 +/- 0.16 points
+TEST 2, the disk, share listed, stars new in DR4 (no w in it): holds; 6569 stars, predicted 0.8245, found 0.8298, difference +0.53 +/- 1.01 points
+
