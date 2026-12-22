@@ -1,0 +1,7 @@
+You're an outside referee. In this folder:
+- note.md: a draft research note (Markdown with LaTeX) claiming a theorem on balanced Boolean functions in an even number of variables, with two proofs.
+- the two papers it builds on, as PDFs with .txt extractions (the extraction garbles exponents and relation signs, so read formulas from the PDFs): [1] lou-xu-wang-2610.17897v2.pdf (8 variables), [2] xu-wang-2026-2797.pdf (10 variables).
+
+Please check the note's mathematics as a referee would, looking for errors. What matters most is the section "The proof for m >= 6" (steps 1-6), which carries the new claim: check each identity by expanding it, each inequality and its direction, the quantifiers (every m >= 6, every admissible k and lambda), and each step the note takes from the papers, for whether it really holds for general m and not only for the papers' m = 4 or 5; and redo the arithmetic of step 6 exactly. Then the section on m = 5 and m = 4, then the second proof (for m >= 5), as far as you get. The note's remarks on the two papers (the section "The two papers, checked") are claims too.
+
+Reply with, first, your verdict on whether steps 1-6 prove the theorem for every m >= 6, and how certain you are; then each issue you find, most serious first, with where it is, what is wrong, and whether it affects a result or only the wording; then what you couldn't check. Mathematical errors and gaps matter most; skip style. If you run code, include the essentials. At most 1,800 words, as your reply text. Don't write any files.

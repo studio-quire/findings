@@ -1,0 +1,36 @@
+# command: lemma6 1 < reps-1.txt
+edd1e482036a6ca0 k=1 max_nl=27 count=64
+556f21d8b727c36f k=1 max_nl=27 count=64
+a36560fc3006a93a k=1 max_nl=27 count=64
+36c96c6cfa055f5f k=1 max_nl=27 count=64
+# 4 functions, k=1, nl histogram over all (f1, h): 27:256
+# command: lemma6 2 < reps-1.txt
+edd1e482036a6ca0 k=2 max_nl=26 count=2016
+556f21d8b727c36f k=2 max_nl=26 count=2016
+a36560fc3006a93a k=2 max_nl=26 count=2016
+36c96c6cfa055f5f k=2 max_nl=26 count=2016
+# 4 functions, k=2, nl histogram over all (f1, h): 26:8064
+# command: lemma6 3 < reps-1.txt
+edd1e482036a6ca0 k=3 max_nl=25 count=41664
+556f21d8b727c36f k=3 max_nl=25 count=41664
+a36560fc3006a93a k=3 max_nl=25 count=41664
+36c96c6cfa055f5f k=3 max_nl=25 count=41664
+# 4 functions, k=3, nl histogram over all (f1, h): 25:166656
+# command: lemma6 4 < reps-1.txt
+edd1e482036a6ca0 k=4 max_nl=26 count=26432
+556f21d8b727c36f k=4 max_nl=26 count=30016
+a36560fc3006a93a k=4 max_nl=26 count=37184
+36c96c6cfa055f5f k=4 max_nl=26 count=65856
+# 4 functions, k=4, nl histogram over all (f1, h): 24:2382016 26:159488
+# command: lemma6 5 < reps-1.txt
+edd1e482036a6ca0 k=5 max_nl=25 count=2802240
+556f21d8b727c36f k=5 max_nl=25 count=2802240
+a36560fc3006a93a k=5 max_nl=25 count=2802240
+36c96c6cfa055f5f k=5 max_nl=25 count=2802240
+# 4 functions, k=5, nl histogram over all (f1, h): 23:19289088 25:11208960
+# command: lemma6 6 < reps-1.txt
+edd1e482036a6ca0 k=6 max_nl=26 count=352800
+556f21d8b727c36f k=6 max_nl=26 count=355360
+a36560fc3006a93a k=6 max_nl=26 count=370720
+36c96c6cfa055f5f k=6 max_nl=26 count=514080
+# 4 functions, k=6, nl histogram over all (f1, h): 22:89080320 24:209224192 26:1592960

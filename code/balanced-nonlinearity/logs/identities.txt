@@ -1,0 +1,15 @@
+# command: python identities.py 20 7
+m=4 (n=8): 20 random balanced functions, every identity holds; max |W| seen 40..56
+m=5 (n=10): 20 random balanced functions, every identity holds; max |W| seen 96..148
+m=6 (n=12): 20 random balanced functions, every identity holds; max |W| seen 204..280
+# command: python identities.py 12 7 structure
+m=4 (n=8): 12 random balanced functions, every identity holds; max |W| seen 44..56
+m=5 (n=10): 12 random balanced functions, every identity holds; max |W| seen 96..140
+m=6 (n=12): 12 random balanced functions, every identity holds; max |W| seen 212..288
+m=4: 12 functions with Q of polar rank 6 (of 16 tried), lambda = 0 in 6, every structural identity holds
+m=5: 12 functions with Q of polar rank 8 (of 14 tried), lambda = 0 in 3, every structural identity holds
+# command: python identities.py 6 11 structure 6
+m=4 (n=8): 6 random balanced functions, every identity holds; max |W| seen 40..60
+m=5 (n=10): 6 random balanced functions, every identity holds; max |W| seen 92..136
+m=6 (n=12): 6 random balanced functions, every identity holds; max |W| seen 220..272
+m=6: 6 functions with Q of polar rank 10 (of 7 tried), lambda = 0 in 3, every structural identity holds

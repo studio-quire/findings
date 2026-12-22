@@ -1,0 +1,18 @@
+# command: python cases.py 4 20
+m=4 (n=8): 2 cases left: ('r=m-1', 56, 0, 0, 5, 1024, 0); ('r=m-1', 56, 0, 0, 5, 512, 512)
+m=5 (n=10): 0 cases left
+m=6 (n=12): 0 cases left
+m=7 (n=14): 0 cases left
+m=8 (n=16): 0 cases left
+m=9 (n=18): 0 cases left
+m=10 (n=20): 0 cases left
+m=11 (n=22): 0 cases left
+m=12 (n=24): 0 cases left
+m=13 (n=26): 0 cases left
+m=14 (n=28): 0 cases left
+m=15 (n=30): 0 cases left
+m=16 (n=32): 0 cases left
+m=17 (n=34): 0 cases left
+m=18 (n=36): 0 cases left
+m=19 (n=38): 0 cases left
+m=20 (n=40): 0 cases left

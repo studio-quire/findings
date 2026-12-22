@@ -1,0 +1,8 @@
+lambda=1: k=64: 2z + c0 D + c1 F <= 0 with cz=2, 256*c0=3, 256*c1=5/2; z+2w = 8 - (D+F)/256
+heavy: k=72: 2z + c0 D + c1 F <= -18 with cz=2, 256*c0=3, 256*c1=5/2; z+2w = 2 - (D+F)/256
+light: k=56: 2z + c0 D + c1 F <= 18 with cz=2, 256*c0=3, 256*c1=5/2; z+2w = 14 - (D+F)/256
+heavy: h0=2 h1=0 z=0 w=0 s=36: (V')=28 against (V)=4
+heavy weight left: []
+light weight left: [] | largest z in budget with one zero: 7
+z = 0 needs h1 >= 28 costing 70 against 18
+(P) at m = 4: 2400 trials, X0 + X1 odd at [28, 36] of 64 points

@@ -1,0 +1,4 @@
+# command: python blind_random.py
+8 congruence True identities True
+10 congruence True identities True
+12 congruence True identities True

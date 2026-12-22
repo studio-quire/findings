@@ -1,0 +1,37 @@
+# command: python review_checks.py lemma6
+edd1e482036a6ca0 bent, degree 3, invariant counts [(16, 56), (32, 7)]
+556f21d8b727c36f bent, degree 3, invariant counts [(16, 32), (32, 30), (64, 1)]
+a36560fc3006a93a bent, degree 3, invariant counts [(32, 56), (64, 7)]
+36c96c6cfa055f5f bent, degree 2, invariant counts [(64, 63)]
+edd1e482036a6ca0 k=5: 7624512 h, largest nl 25, reached by 2802240
+556f21d8b727c36f k=5: 7624512 h, largest nl 25, reached by 2802240
+a36560fc3006a93a k=5: 7624512 h, largest nl 25, reached by 2802240
+36c96c6cfa055f5f k=5: 7624512 h, largest nl 25, reached by 2802240
+m=5 pairing=False: 12 left before Lemma 5 / parity
+    z=0 w=14 delta0=2 delta1=0 c0=('zero',) c1=()
+    z=0 w=11 delta0=2 delta1=6 c0=('zero',) c1=('c1 dev=16', 'c1 dev=16', 'c1 dev=16', 'c1 dev=16')
+    z=0 w=13 delta0=2 delta1=2 c0=('zero',) c1=('c1 dev=0',)
+    z=0 w=12 delta0=2 delta1=4 c0=('zero',) c1=('c1 dev=0', 'c1 dev=0')
+    z=0 w=11 delta0=2 delta1=6 c0=('zero',) c1=('c1 dev=0', 'c1 dev=0', 'c1 dev=0')
+    z=0 w=12 delta0=6 delta1=0 c0=('zero', 'Q0|W|=16', 'Q0|W|=16', 'Q1|W|=8') c1=()
+    z=0 w=12 delta0=6 delta1=0 c0=('zero', 'Q0|W|=0', 'Q0|W|=0') c1=()
+    z=0 w=12 delta0=6 delta1=0 c0=('zero', 'Q0|W|=0', 'Q1|W|=8', 'Q1|W|=8') c1=()
+    z=0 w=12 delta0=6 delta1=0 c0=('zero', 'Q1|W|=8', 'Q1|W|=8', 'Q1|W|=8', 'Q1|W|=8') c1=()
+    z=4 w=12 delta0=2 delta1=0 c0=('zero',) c1=()
+    z=4 w=11 delta0=2 delta1=2 c0=('zero',) c1=('c1 dev=0',)
+    z=6 w=11 delta0=2 delta1=0 c0=('zero',) c1=()
+m=5 pairing=True: 4 left before Lemma 5 / parity
+    z=0 w=12 delta0=6 delta1=0 c0=('zero', 'zero', 'Q1|W|=8', 'Q1|W|=8') c1=()
+    z=4 w=12 delta0=2 delta1=0 c0=('zero',) c1=()
+    z=4 w=11 delta0=2 delta1=2 c0=('zero',) c1=('c1 dev=0',)
+    z=6 w=11 delta0=2 delta1=0 c0=('zero',) c1=()
+m=6 pairing=False: 0 left before Lemma 5 / parity
+m=6 pairing=True: 0 left before Lemma 5 / parity
+m=7 pairing=False: 0 left before Lemma 5 / parity
+m=7 pairing=True: 0 left before Lemma 5 / parity
+m=8 pairing=False: 0 left before Lemma 5 / parity
+m=8 pairing=True: 0 left before Lemma 5 / parity
+m=9 pairing=False: 0 left before Lemma 5 / parity
+m=9 pairing=True: 0 left before Lemma 5 / parity
+m=10 pairing=False: 0 left before Lemma 5 / parity
+m=10 pairing=True: 0 left before Lemma 5 / parity

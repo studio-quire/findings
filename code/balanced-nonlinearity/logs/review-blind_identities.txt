@@ -1,0 +1,20 @@
+# command: python blind_identities.py
+4 lam=0 sig=-1 z=30 w=16
+4 lam=0 sig=-1 z=30 w=14
+4 lam=0 sig=-1 z=30 w=23
+4 lam=1 sig=0 z=36 w=12
+4 lam=1 sig=0 z=26 w=13
+4 lam=0 sig=1 z=30 w=20
+4 lam=1 sig=0 z=22 w=16
+4 lam=1 sig=0 z=32 w=13
+4 lam=1 sig=0 z=26 w=21
+4 lam=0 sig=1 z=32 w=17
+4 lam=0 sig=1 z=34 w=19
+4 lam=0 sig=-1 z=34 w=17
+5 lam=0 sig=-1 z=130 w=69
+5 lam=1 sig=0 z=136 w=57
+5 lam=1 sig=0 z=128 w=64
+5 rank<2m-2
+5 lam=1 sig=0 z=130 w=64
+5 lam=1 sig=0 z=130 w=60
+parity lemma ok

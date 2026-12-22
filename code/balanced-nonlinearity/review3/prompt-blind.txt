@@ -1,0 +1,15 @@
+You're an outside reviewer, asked for your own independent derivation. Finding that a step fails is as useful to us as a confirmation.
+
+In this folder:
+- xu-wang-2026-2797.pdf: Y. Xu, Q. Wang, "The maximum possible nonlinearity for a balanced Boolean function in 10 variables is 492", IACR ePrint 2026/2797 (November 2026).
+- lou-xu-wang-2610.17897v2.pdf: Y. Lou, Y. Xu, Q. Wang, "The maximum nonlinearity of 8-variable balanced Boolean functions is 116", arXiv 2610.17897v2, which the first builds on.
+- a .txt extraction of each; the extraction garbles exponents and relation signs, so read formulas from the PDFs.
+
+The question. A balanced Boolean function on F_2^{2m} has nonlinearity at most 2^{2m-1} - 2^{m-1} - 2, and this is reached for m = 2, 3. Lou, Xu and Wang (their Open problem 4) ask whether for every m >= 4 it is at most 2^{2m-1} - 2^{m-1} - 4, that is, whether every balanced f on F_2^{2m} has a Walsh coefficient with |W_f| >= 2^m + 8. Xu and Wang prove this for m = 5 (their paper writes 2n for the number of variables). We'd like your own judgement of what their argument gives when it is run for general m.
+
+Please:
+1. Go through their proof and, for each lemma and numbered relation it uses (their Lemmas 1-3, the congruence (2), the exclusion of the smaller polar ranks, (10), (11), and the parity argument of their Section 4.1.3), state its version for general m, with K = 2^m + 4 in place of their 36, derive it, and say whether it holds for every m >= 4 or uses something particular to m = 5 (a congruence of 2^m, a numerical coincidence, a step that only works for small m).
+2. Work out for which m the argument closes, and which of its steps each m needs. In particular give the range of s that (10) and (11) leave, as a function of m and of the weight k of Q, and evaluate it exactly at m = 4, 5, 6, 7, 8 and for large m.
+3. Say plainly where, if anywhere, a step fails or doesn't carry over.
+
+Be exact: check identities by expanding them, and do the arithmetic with exact fractions (if you run code, include it). Give the answer as your reply text, at most 1,800 words, conclusion first. Don't write any files.
