@@ -1,0 +1,5 @@
+orbit size of class 3 cubic part under GL(6,2): 468720
+N_g(q) == N_c(M q + r_g) verified on 25 random orbit elements
+orbit 468720  AGL/fix = 468720
+sample of 300 g: largest min of N_c over the 4 minimum points of h (28 needed): 24
+largest nl2 seen for the pair on the sample: 35

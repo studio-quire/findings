@@ -1,0 +1,3 @@
+class 3: 64 bent points; distinct nonzero differences: 63 (63 means an affine subspace)
+ranks of those differences: Counter({4: 56, 2: 7})
+class 178: 4 minimum points [8192, 8230, 8344, 8383] ; ranks of pairwise differences: [4, 4, 4, 4, 4, 4]

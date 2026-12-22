@@ -1,0 +1,193 @@
+[
+ {
+  "T": 41,
+  "pair": [
+   3,
+   178
+  ],
+  "nl2": [
+   16,
+   13
+  ],
+  "tight": [
+   {
+    "R": 24,
+    "n": 32704,
+    "dimA": 15,
+    "dimB": 15,
+    "dimAc": 6,
+    "dimBc": 14
+   }
+  ],
+  "verdict": "EXCLUDED at R = 24 (affine dims 15 / 15, complements 6 / 14)"
+ },
+ {
+  "T": 41,
+  "pair": [
+   3,
+   180
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   10,
+   133
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   10,
+   170
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   10,
+   180
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   10,
+   204
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   24,
+   133
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   24,
+   144
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   24,
+   170
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   24,
+   180
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 41,
+  "pair": [
+   24,
+   204
+  ],
+  "nl2": [
+   16,
+   15
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 42,
+  "pair": [
+   10,
+   10
+  ],
+  "nl2": [
+   16,
+   16
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 42,
+  "pair": [
+   10,
+   24
+  ],
+  "nl2": [
+   16,
+   16
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ },
+ {
+  "T": 42,
+  "pair": [
+   24,
+   24
+  ],
+  "nl2": [
+   16,
+   16
+  ],
+  "tight": [],
+  "verdict": "not excluded by this test"
+ }
+]

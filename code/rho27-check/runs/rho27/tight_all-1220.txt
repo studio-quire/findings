@@ -1,0 +1,14 @@
+T=41 classes 3 (16) and 178 (13): tight levels R=24 n=32704 dims 15/15 compl 6/14 => EXCLUDED at R = 24 (affine dims 15 / 15, complements 6 / 14)
+T=41 classes 3 (16) and 180 (15): tight levels  => not excluded by this test
+T=41 classes 10 (16) and 133 (15): tight levels  => not excluded by this test
+T=41 classes 10 (16) and 170 (15): tight levels  => not excluded by this test
+T=41 classes 10 (16) and 180 (15): tight levels  => not excluded by this test
+T=41 classes 10 (16) and 204 (15): tight levels  => not excluded by this test
+T=41 classes 24 (16) and 133 (15): tight levels  => not excluded by this test
+T=41 classes 24 (16) and 144 (15): tight levels  => not excluded by this test
+T=41 classes 24 (16) and 170 (15): tight levels  => not excluded by this test
+T=41 classes 24 (16) and 180 (15): tight levels  => not excluded by this test
+T=41 classes 24 (16) and 204 (15): tight levels  => not excluded by this test
+T=42 classes 10 (16) and 10 (16): tight levels  => not excluded by this test
+T=42 classes 10 (16) and 24 (16): tight levels  => not excluded by this test
+T=42 classes 24 (16) and 24 (16): tight levels  => not excluded by this test

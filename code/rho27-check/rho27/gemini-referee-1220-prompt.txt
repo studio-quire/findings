@@ -1,0 +1,10 @@
+You are refereeing a proof. Two files are in this folder: wang-1809.04864.txt (Q. Wang, "The Covering Radius of the Reed-Muller Code RM(2,7) is 40", arXiv 1809.04864v1, extracted by pdftotext, so formulas are garbled in places) and ws-ccds-2018.txt (Q. Wang and P. Stanica, "New bounds on the covering radius of the second order Reed-Muller code of length 128", Cryptogr. Commun. 2019, the paper Wang cites as [27]).
+
+Wang's main theorem (nl2(f) <= 40 for every 7-variable Boolean f) is derived "By Lemmas 1, 8, 9 and 10". His Lemma 1 is attributed to "Propositions 11 and 14 of [27]" and reads: for f in B7 written f = f1 || f2, if nl2(f) > 40 then 15 <= nl2(fi) <= 16 for i = 1, 2.
+
+Questions, please answer each on its own:
+1. Do Propositions 11 and 14 of [27], together with whatever else [27] proves and standard facts (state any you use, e.g. parity facts), establish Lemma 1 exactly as stated, for every f in B7? Go through the cases of (nl2(f1), nl2(f2)) systematically, including f of odd weight. If they do not, list exactly which cases are left open and why.
+2. If some cases are left open, does anything else in Wang's paper (Lemmas 2-10, the remarks) cover them, so that the main theorem's proof is complete anyway? Or does the main theorem's proof have a gap there?
+3. Anything else in Wang's proof (Lemmas 7-10) that you think does not follow as written.
+
+Please be precise and quote the passages you rely on. Give your answer as your reply text (at most 1,800 words); do not write any files.

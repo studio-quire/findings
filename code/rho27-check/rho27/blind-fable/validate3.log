@@ -1,0 +1,3 @@
+orbit size of class 3 cubic part under GL(6,2): 468720
+filter agrees with brute force on 80 cases; candidates seen at threshold 24: 83776
+max over all 2^15 shifts and 40 random g of nl2(f1||f2): 35
