@@ -1,0 +1,120 @@
+1352 1352 1352 {'gaia': 1347, 'open': 4, 'ogle': 1}
+blg 698939 698939 same ids True same order True
+  lines changed 48 by field {(1, 3, 4, 5, 6): 48} in list 48 not in list []
+gd 581826 581826 same ids True same order True
+   odd 'OGLE-GD-ECL-402049  18.124 19.860    0.2399216  2460000.1491  1.102 0.852\n' 'OGLE-GD-ECL-402049   8.031 19.860    0.2727311  2460000.1055  13.741 10.949\n'
+  lines changed 1210 by field {(1, 3, 4, 5, 6): 1166, (3, 4, 5, 6): 20, (1, 3, 4, 5): 10, (1, 3, 4, 6): 11, (3, 4, 5): 1, (3, 4): 1, (3, 4, 6): 1} in list 1210 not in list []
+gdell 15139 15139 same ids True same order True
+  lines changed 21 by field {(1, 3, 4, 5, 6): 20, (1, 3, 4, 6): 1} in list 21 not in list []
+lmc 57172 57172 same ids True same order True
+  lines changed 5 by field {(1, 3, 4, 5, 6): 5} in list 5 not in list []
+lmcell 6080 6080 same ids True same order True
+  lines changed 1 by field {(1, 3, 4, 5, 6): 1} in list 1 not in list []
+smc 10799 10799 same ids True same order True
+  lines changed 7 by field {(1, 3, 4, 5, 6): 7} in list 7 not in list []
+listed not in these files set()
+list period vs old file max diff 0.0
+changed 1292 epoch changed 1292
+         size   sum
+coll               
+BLG-ECL    53    48
+GD-ECL-  1265  1210
+GD-ELL-    21    21
+LMC-ECL     5     5
+LMC-ELL     1     1
+SMC-ECL     7     7
+Gaia 1289 max% 0.011082207337376193 median 6.634010685235836e-08 all1292 median 6.653268619372099e-08 top [4.18837935e-05 4.27107106e-05 5.29705817e-05 8.82120616e-05
+ 9.97529316e-05 1.10822073e-04]
+devquant {0.5: 6.634010685235836e-08, 0.9: 4.571718737134141e-06, 0.99: 2.79381593177063e-05}
+                ogle_id  gaia_period       old       now         r      G verdict
+336  OGLE-GD-ECL-169108     1.495289  5.977949  2.990579  2.000000  18.80    gaia
+391  OGLE-GD-ECL-206428     5.951493  1.493967  2.975698  0.499992  19.36    gaia
+547  OGLE-GD-ECL-312588     2.666301  1.141045  5.332601  2.000000  18.35    gaia
+drift cycles >0.25 among same 2 0.8962172430427628
+weak 28 changed 27
+ch       False  True 
+verdict              
+gaia        58   1289
+ogle         1      0
+open         1      3
+                 ogle_id      G  gaia_period        old  explained_at_gaia_period  explained_at_ogle_period verdict
+20   OGLE-BLG-ECL-619499  18.96    15.387711   1.765433                     0.378                     0.614    ogle
+334   OGLE-GD-ECL-168244  17.55     0.648089  25.787172                     0.091                     0.095    open
+827   OGLE-GD-ECL-472077  19.26     2.470979   1.103653                     0.475                     0.099    gaia
+unch gaia 58 G>18 55 I>18 31 Pgaia<.5 55 Pogle<.5 47 both 52
+all 60:  56 55
+faint n 1062 left 55 5.18 | rest 285 3 1.05
+shortG n 1018 left 55 5.4 | rest 329 3 0.91
+faint&shortG n 845 left 52 6.15 | rest 502 6 1.2
+faint|short n 1235 left 58 4.7 | rest 112 0 0.0
+shortO n 978 left 47 4.81 | rest 369 11 2.98
+faint&shortO n 813 left 44 5.41 | rest 534 14 2.62
+listed base: G>18 0.7884187082405345 P<.5 0.7557535263548627 both 0.6273199703043801 G med 18.93 19.15 P med 0.3726387 0.33612076
+G missing 0 unch max/min G 15.64 20.01
+ch          False  True 
+gaia_class              
+0GE             0      6
+1G              0      1
+1GE             1     13
+2G-A            7    165
+2G-B           41    794
+2G-C            0     13
+2G-D            0      5
+2G-X            0     15
+2G-Y            0      6
+2GE-A           0     71
+2GE-B           9    197
+2GE-Z           0      3
+ch       False  True 
+coll                 
+BLG-ECL      4     48
+GD-ECL-     54   1207
+GD-ELL-      0     21
+LMC-ECL      0      5
+LMC-ELL      0      1
+SMC-ECL      0      7
+ch                  False  True 
+cycles_a_day_apart              
+1                      55   1208
+2                       2     78
+3                       1      3
+ch
+False    82.5
+True     82.0
+Name: gaia_readings, dtype: float64        explained_at_gaia_period  explained_at_ogle_period
+ch                                                       
+False                     0.911                    0.0335
+True                      0.942                    0.0050
+              size  <lambda_0>
+q                             
+(0.0, 17.0]    127           1
+(17.0, 18.0]   158           2
+(18.0, 18.5]   184           4
+(18.5, 19.0]   249          15
+(19.0, 19.5]   289          22
+(19.5, 20.0]   282          12
+(20.0, 22.0]    58           2
+              size  <lambda_0>
+p                             
+(0.0, 0.25]     45           5
+(0.25, 0.3]    215          16
+(0.3, 0.35]    313          13
+(0.35, 0.4]    233           5
+(0.4, 0.5]     212          16
+(0.5, 1.0]     182           1
+(1.0, 100.0]   147           2
+ratio old/gaia among unchanged {'count': 58.0, 'mean': 1.0966520394573747, 'std': 0.43783056985274776, 'min': 0.44664606724978145, '25%': 0.859724040408765, '50%': 1.1343003692433482, '75%': 1.2086465221822607, 'max': 3.824682004207393}
+csv 1352 1352 period_now diff 0.0 old 0.0 gaiaP 0.0 G 0.0 cls 0 verd 0 corr 0 same order True
+corrected      0               1     
+verdict     gaia ogle open  gaia open
+now_vs_gaia                          
+NaN           58    1    1     0    0
+gaia           0    0    0  1286    3
+half gaia      0    0    0     1    0
+twice gaia     0    0    0     2    0
+                       count      mean  ...       75%       max
+now_vs_gaia corrected                   ...                    
+half gaia   1            1.0  0.499992  ...  0.499992  0.499992
+twice gaia  1            2.0  2.000000  ...  2.000000  2.000000
+
+[2 rows x 8 columns]

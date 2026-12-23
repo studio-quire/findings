@@ -1,0 +1,154 @@
+blg-ecl: 698939 rows then, 698939 now; 0 gone, 0 new, 48 changed; columns changed: {'I period epoch depth1 depth2': 48}
+gd-ecl: 581826 rows then, 581826 now; 0 gone, 0 new, 1210 changed; columns changed: {'I period epoch depth1 depth2': 1166, 'period epoch depth1 depth2': 20, 'I period epoch depth2': 11, 'I period epoch depth1': 10, 'period epoch': 1, 'period epoch depth1': 1, 'period epoch depth2': 1}
+gd-ell: 15139 rows then, 15139 now; 0 gone, 0 new, 21 changed; columns changed: {'I period epoch depth1 depth2': 20, 'I period epoch depth2': 1}
+lmc-ecl: 57172 rows then, 57172 now; 0 gone, 0 new, 5 changed; columns changed: {'I period epoch depth1 depth2': 5}
+lmc-ell: 6080 rows then, 6080 now; 0 gone, 0 new, 1 changed; columns changed: {'I period epoch depth1 depth2': 1}
+smc-ecl: 10799 rows then, 10799 now; 0 gone, 0 new, 7 changed; columns changed: {'I period epoch depth1 depth2': 7}
+
+listed 1352; corrected 1292; left 60
+by collection: {'blg': {'sum': 48, 'size': 53}, 'gd': {'sum': 1231, 'size': 1286}, 'lmc': {'sum': 6, 'size': 6}, 'smc': {'sum': 7, 'size': 7}}
+changed but not on my list: 0 []
+list ogle_period vs the old file, max relative difference: 0.0
+
+new period against Gaia's: {'gaia': 1289, 'twice gaia': 2, 'half gaia': 1}
+  where "gaia": |new/gaia - 1| median 6.63e-08, 95% 9.73e-06, max 1.11e-04
+
+left unchanged, by verdict: {'gaia': 58, 'ogle': 1, 'open': 1}  (all: {'gaia': 1347, 'open': 4, 'ogle': 1} )
+weak (explained_at_gaia_period < 0.5): corrected 30 of 33; strong: 1262 of 1319
+
+by explained_at_gaia_period:
+                          sum  size  left  left %
+explained_at_gaia_period                         
+(-9.0, 0.3]                 8     9     1    11.1
+(0.3, 0.5]                 22    24     2     8.3
+(0.5, 0.6]                 17    19     2    10.5
+(0.6, 0.7]                 31    31     0     0.0
+(0.7, 0.8]                 86    89     3     3.4
+(0.8, 0.9]                223   243    20     8.2
+(0.9, 1.01]               905   937    32     3.4
+
+by G:
+          sum  size  left  left %
+G                                
+(0, 15]    17    17     0     0.0
+(15, 16]   30    31     1     3.2
+(16, 17]   79    79     0     0.0
+(17, 18]  156   159     3     1.9
+(18, 19]  417   437    20     4.6
+(19, 20]  537   571    34     6.0
+(20, 22]   56    58     2     3.4
+
+by gaia_readings:
+               sum  size  left  left %
+gaia_readings                         
+(0, 40]         20    20     0     0.0
+(40, 50]        67    72     5     6.9
+(50, 60]       120   123     3     2.4
+(60, 80]       410   430    20     4.7
+(80, 200]      671   703    32     4.6
+
+by cycles_a_day_apart:
+                     sum  size  left  left %
+cycles_a_day_apart                          
+(0.0, 1.5]          1211  1267    56     4.4
+(1.5, 2.5]            78    80     2     2.5
+(2.5, 9.0]             3     5     2    40.0
+
+by gaia_period:
+              sum  size  left  left %
+gaia_period                          
+(0.0, 0.3]    240   261    21     8.0
+(0.3, 0.5]    725   759    34     4.5
+(0.5, 0.7]    101   103     2     1.9
+(0.7, 1.0]     80    80     0     0.0
+(1.0, 2.0]    102   103     1     1.0
+(2.0, 100.0]   44    46     2     4.3
+
+by ogle_period:
+              sum  size  left  left %
+ogle_period                          
+(0.0, 0.3]    305   326    21     6.4
+(0.3, 0.5]    628   654    26     4.0
+(0.5, 0.7]    147   155     8     5.2
+(0.7, 1.0]     50    51     1     2.0
+(1.0, 2.0]     92    94     2     2.1
+(2.0, 100.0]   69    71     2     2.8
+
+by gaia_class:
+            sum  size  left
+gaia_class                 
+2G-B        796   837    41
+2GE-B       197   206     9
+2G-A        165   172     7
+2GE-A        71    71     0
+2G-X         15    15     0
+1GE          13    14     1
+2G-C         13    13     0
+2G-D          6     8     2
+2G-Y          6     6     0
+0GE           6     6     0
+2GE-Z         3     3     0
+1G            1     1     0
+
+the 60 left:
+            ogle_id gaia_class     G  gaia_readings  gaia_period  ogle_period  cycles_a_day_apart  explained_at_gaia_period  explained_at_ogle_period verdict
+ OGLE-GD-ECL-168244       2G-D 17.55             90     0.648089    25.787172                   3                     0.091                     0.095    open
+OGLE-BLG-ECL-619499       2G-D 18.96             42    15.387711     1.765433                   1                     0.378                     0.614    ogle
+ OGLE-GD-ECL-472077       2G-A 19.26             71     2.470979     1.103653                   1                     0.475                     0.099    gaia
+ OGLE-GD-ECL-142335       2G-A 18.99             76     0.259165     0.229366                   1                     0.543                    -0.020    gaia
+ OGLE-GD-ECL-124718       2G-B 19.33            122     0.324431     0.387451                   1                     0.556                    -0.015    gaia
+ OGLE-GD-ECL-372858       2G-B 19.99             78     0.254970     0.292340                   1                     0.752                     0.012    gaia
+ OGLE-GD-ECL-218695       2G-B 19.10             94     0.234786     0.266113                   1                     0.782                     0.153    gaia
+ OGLE-GD-ECL-554429      2GE-B 18.37            155     0.303031     0.263064                   1                     0.788                    -0.025    gaia
+ OGLE-GD-ECL-566693      2GE-B 18.11             78     0.466635     0.609166                   1                     0.804                    -0.012    gaia
+ OGLE-GD-ECL-200472       2G-B 18.49            106     0.383282     0.474455                   1                     0.806                     0.095    gaia
+ OGLE-GD-ECL-170037       2G-B 18.97             81     0.348521     0.296682                   1                     0.816                     0.010    gaia
+ OGLE-GD-ECL-308531       2G-B 19.70            105     0.358944     0.560790                   2                     0.817                     0.121    gaia
+ OGLE-GD-ECL-401348       2G-A 19.87             73     0.484001     0.940374                   2                     0.829                     0.053    gaia
+ OGLE-GD-ECL-368376       2G-B 18.77            133     0.402210     0.334706                   1                     0.832                    -0.035    gaia
+ OGLE-GD-ECL-228831       2G-B 19.15             79     0.279700     0.245302                   1                     0.846                     0.107    gaia
+ OGLE-GD-ECL-196270       2G-B 18.75             99     0.269516     0.311628                   1                     0.850                     0.006    gaia
+ OGLE-GD-ECL-182221       2G-A 19.40             80     1.473050     5.633948                   1                     0.853                     0.124    gaia
+ OGLE-GD-ECL-550619       2G-B 18.72             85     0.348380     0.422107                   1                     0.858                     0.007    gaia
+ OGLE-GD-ECL-529338       2G-B 19.02             84     0.340271     0.410268                   1                     0.867                     0.038    gaia
+ OGLE-GD-ECL-145195       2G-B 19.39            109     0.290921     0.253890                   1                     0.869                     0.003    gaia
+ OGLE-GD-ECL-098061       2G-B 18.83             80     0.317931     0.378223                   1                     0.875                     0.071    gaia
+ OGLE-GD-ECL-279810        1GE 17.47            101     0.409057     0.339442                   1                     0.882                    -0.063    gaia
+ OGLE-GD-ECL-267990       2G-B 19.39            168     0.441461     0.361461                   1                     0.886                     0.020    gaia
+ OGLE-GD-ECL-098417       2G-A 19.76             86     0.432445     0.355389                   1                     0.891                     0.043    gaia
+ OGLE-GD-ECL-227966       2G-B 19.03            120     0.296339     0.348053                   1                     0.892                     0.138    gaia
+ OGLE-GD-ECL-487304       2G-B 19.43             69     0.252988     0.224511                   1                     0.894                     0.165    gaia
+ OGLE-GD-ECL-006375      2GE-B 15.64             93     0.444731     0.363645                   1                     0.896                     0.015    gaia
+ OGLE-GD-ECL-567174       2G-B 18.88             79     0.485103     0.641014                   1                     0.897                     0.109    gaia
+ OGLE-GD-ECL-388369       2G-B 20.01             62     0.510044     0.685284                   1                     0.903                     0.115    gaia
+ OGLE-GD-ECL-506028      2GE-B 19.86             62     0.387706     0.481235                   1                     0.905                     0.029    gaia
+ OGLE-GD-ECL-558097       2G-A 19.45             74     0.292243     0.342418                   1                     0.906                     0.090    gaia
+ OGLE-GD-ECL-052304       2G-A 19.64            104     0.435281     0.357304                   1                     0.916                     0.044    gaia
+ OGLE-GD-ECL-342011       2G-B 19.75            103     0.317618     0.377769                   1                     0.919                    -0.082    gaia
+ OGLE-GD-ECL-329877       2G-B 18.87            112     0.291819     0.254575                   1                     0.925                    -0.039    gaia
+ OGLE-GD-ECL-472031      2GE-B 20.01             50     0.345676     0.418138                   1                     0.927                     0.085    gaia
+ OGLE-GD-ECL-016724       2G-B 19.86             62     0.241982     0.275394                   1                     0.934                    -0.147    gaia
+ OGLE-GD-ECL-028571       2G-B 18.74             56     0.293766     0.256054                   1                     0.934                    -0.101    gaia
+ OGLE-GD-ECL-168078       2G-B 19.28             85     0.408774     0.514135                   1                     0.937                    -0.001    gaia
+ OGLE-GD-ECL-058533       2G-B 18.71            154     0.288065     0.336692                   1                     0.937                     0.048    gaia
+ OGLE-GD-ECL-228680       2G-B 19.91            105     0.342301     0.292168                   1                     0.946                     0.068    gaia
+OGLE-BLG-ECL-694507       2G-B 19.08             65     0.251909     0.223658                   1                     0.946                     0.038    gaia
+ OGLE-GD-ECL-022625       2G-B 19.27             49     0.325805     0.280056                   1                     0.948                     0.031    gaia
+ OGLE-GD-ECL-126483       2G-B 18.96            106     0.384915     0.476946                   1                     0.951                     0.130    gaia
+ OGLE-GD-ECL-512679       2G-B 19.18            103     0.430897     0.549652                   1                     0.951                     0.133    gaia
+ OGLE-GD-ECL-015137       2G-B 18.56             83     0.276112     0.320471                   1                     0.952                    -0.059    gaia
+ OGLE-GD-ECL-103914       2G-B 19.94             75     0.456388     0.371416                   1                     0.957                     0.112    gaia
+ OGLE-GD-ECL-557867       2G-B 20.00             65     0.291150     0.340921                   1                     0.958                     0.186    gaia
+ OGLE-GD-ECL-464881      2GE-B 18.76             80     0.331970     0.221411                   3                     0.958                    -0.043    gaia
+ OGLE-GD-ECL-363582      2GE-B 19.01            144     0.309390     0.267843                   1                     0.959                     0.036    gaia
+ OGLE-GD-ECL-013627       2G-B 19.78             47     0.233961     0.209398                   1                     0.959                     0.058    gaia
+ OGLE-GD-ECL-053950       2G-B 18.71            121     0.282442     0.329034                   1                     0.962                     0.031    gaia
+ OGLE-GD-ECL-101279       2G-B 19.36            106     0.437691     0.358925                   1                     0.963                     0.012    gaia
+ OGLE-GD-ECL-012770       2G-B 19.32             46     0.233948     0.265029                   1                     0.965                     0.164    gaia
+ OGLE-GD-ECL-555215      2GE-B 19.17            104     0.380638     0.319636                   1                     0.975                     0.028    gaia
+OGLE-BLG-ECL-698956       2G-B 18.40             51     0.276760     0.243038                   1                     0.978                     0.084    gaia
+OGLE-BLG-ECL-696990      2GE-B 17.73             63     0.237533     0.269641                   1                     0.978                    -0.037    gaia
+ OGLE-GD-ECL-168226       2G-B 19.30             84     0.414420     0.523119                   1                     0.983                    -0.023    gaia
+ OGLE-GD-ECL-022853       2G-B 18.82             82     0.449939     0.581005                   1                     0.983                    -0.008    gaia
+ OGLE-GD-ECL-015194       2G-B 19.15             59     0.401764     0.334396                   1                     0.984                     0.078    gaia
+OGLE-BLG-ECL-697095       2G-B 19.11             71     0.324211     0.278871                   1                     0.986                    -0.001    gaia
