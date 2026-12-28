@@ -1,0 +1,19 @@
+23312 stars in the 2017 list's classes 5 and 6; period quantiles 5/50/95%: [0.256, 0.37, 1.803] share over 1 d: 0.112 classes: {'5': 18803, '6': 4509}
+8579 in the file step 2 used (classes {'1': 4325, '2': 3752, '3': 502} ); share over 1 d: 0.001
+9 stars to solve with one within 2 arcsec; Gaia's period beside Catalina's: {'other': 8, 'half': 1}
+3 would have been drawn into `css`; 0 of them already in it
+of the 38 stars `css` holds, 0 came from the 2017 list (by its ids)
+
+The 9, with what the published table answered (found_rel: its period beside Catalina's):
+          source_id  g_mag  css_period css_class  css_n    sep css_rel  period  p_two  p_right found_in gaia_says found_rel  in_set  would_draw
+6234481038323783936 14.717      1.7082         6    309 0.2310   other  1.7082 0.9800   0.9193  outside       yes     right outside       False
+6827741022627345792 15.214      0.5975         6    163 0.7172   other  0.5975 0.9800   0.9193  outside       yes     right outside       False
+6271517503388416384 16.299      0.8791         6    287 0.6649   other  0.8790 0.9800   0.9193    solve       yes     right                True
+6234922492244080256 17.585      1.4871         6    287 1.4904    half  1.4872 0.9800   0.9193    solve       yes     right               False
+6229414591820881024 13.784      1.0879         6    294 1.5655   other  1.0879 0.9800   0.9193    solve       yes     right                True
+6223947751288061568 14.292      1.3176         6    296 0.0371   other  0.6588 0.8002   0.7421  outside       NaN      half outside       False
+6228379058026235904 16.927      3.6656         6    291 0.6393   other  3.6655 0.9800   0.8509    solve       yes     right                True
+6815242221119371008 13.721      3.6195         6    188 0.2929   other  3.6195 0.9800   0.9193  outside       yes     right outside       False
+6828620082173730304 14.066      2.8260         6    163 0.2824   other  2.8260 0.9800   0.9193  outside       yes     right outside       False
+
+Of the 3 that would have joined `css`: 3 right, 0 half or double, 0 other
