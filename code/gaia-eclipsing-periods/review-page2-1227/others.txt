@@ -1,0 +1,62 @@
+vsx files 72 rows 15208
+  vsx other-survey name prefixes: {'ASASSN-V': 415, 'ZTF': 154, 'KID': 38, 'ASAS': 37, 'NSVS': 26, 'STSP': 19, 'AISV-BD': 18, 'EPIC': 16, 'LINEAR': 15, 'GSC': 12, 'NSV': 11, '2MASS': 11, 'SDSS': 10, 'CoRoT': 8, 'WISE': 7}
+atlas files 72 rows 3564
+ztf files 72 rows 178
+asassn files 72 rows 806
+gaiadr3 files 72 rows 13902
+expected files per list: 72
+
+solve: 23036 stars, tolerance 0.002
+  asassn               57 up to two    54 0.947
+  atlas: class        383 up to two   186 0.486
+  atlas: dubious     2159 up to two    87 0.040
+  gaiadr3           11513 up to two  1383 0.120
+  vsx: Gaia DR3     11623 up to two  1310 0.113
+  vsx: other          453 up to two   410 0.905
+  ztf                 146 up to two   131 0.897
+  any list 13220 up to two 1938 | nobody up to two 21098 0.916 | in no list 9816
+  expected right among nobody-had: 19966.99869858274 18027.90943680609 | of them witness 16525 joint cap 3438 joint .9-.97 1135
+  relative look: bright 283 0.8975265017667845 | faint 189 0.9153439153439153 | faint off plane 66 0.9090909090909091 | witness 402 0.9154228855721394 joint 70 0.8428571428571429
+    faint: 173/189 = 0.915 +/- 0.020
+    bright: 254/283 = 0.898 +/- 0.018
+    G>=17.5: 80/89 = 0.899 +/- 0.032
+    G>=18.5: 29/32 = 0.906 +/- 0.052
+  the disagreeing judges (rows; a star may have two): {'other': 33, 'within 2% (not 0.2%)': 8, '1/4': 5, '1/3': 4, '2/3': 4, 'half/twice within 2%': 3, 'a day alias apart': 2, '3': 1} | stars 45
+   by brightness, disagreeing stars rows: lab    1/3  1/4  2/3  3  a day alias apart  half/twice within 2%  other  within 2% (not 0.2%)
+g_mag                                                                                        
+False    4    4    2  1                  0                     3     18                     3
+True     0    1    2  0                  2                     0     15                     5
+   disagreeing rows by source: {'vsx: other': 42, 'ztf': 15, 'asassn': 3}
+  ATLAS classed, any of its three periods up to two: {'size': 383.0, 'sum': 208.0, 'mean': 0.5430809399477807} | classes {'DBH': 263, 'DBF': 52, 'STOCH': 32, 'IRR': 27, 'NSINE': 8, 'CBF': 2, 'LPV': 2, 'PULSE': 1, 'MSINE': 1, 'SINE': 1}
+
+second test: 627 stars, tolerance 0.002
+  asassn              412 up to two   383 0.930
+  atlas: class        142 up to two    85 0.599
+  atlas: dubious      288 up to two    10 0.035
+  gaiadr3             290 up to two    66 0.228
+  vsx: Gaia DR3       103 up to two    14 0.136
+  vsx: other          360 up to two   334 0.928
+  ztf                  25 up to two    25 1.000
+  any list 547 up to two 437 | nobody up to two 190 0.303 | in no list 80
+
+solve: 23036 stars, tolerance 0.01
+  asassn               57 up to two    54 0.947
+  atlas: class        383 up to two   197 0.514
+  atlas: dubious     2159 up to two   117 0.054
+  gaiadr3           11513 up to two  1510 0.131
+  vsx: Gaia DR3     11623 up to two  1435 0.123
+  vsx: other          453 up to two   415 0.916
+  ztf                 146 up to two   134 0.918
+  any list 13220 up to two 2097 | nobody up to two 20939 0.909 | in no list 9816
+
+second test: 627 stars, tolerance 0.01
+  asassn              412 up to two   384 0.932
+  atlas: class        142 up to two    88 0.620
+  atlas: dubious      288 up to two    13 0.045
+  gaiadr3             290 up to two    69 0.238
+  vsx: Gaia DR3       103 up to two    15 0.146
+  vsx: other          360 up to two   335 0.931
+  ztf                  25 up to two    25 1.000
+  any list 547 up to two 442 | nobody up to two 185 0.295 | in no list 80
+
+DR3's period = DR4's listed (0.2%): {'size': 11513.0, 'mean': 0.03179015026491792} | up to two 0.055328758794406324

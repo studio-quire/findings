@@ -1,0 +1,18 @@
+414 stars; share with |z| over 2.5 (fit errors) in thirds of each feature, low to high:
+  g_mag       13% 13% 9% | median |z| 0.89 0.92 0.80 | cuts [16.655, 17.941]
+  e_period    12% 12% 11% | median |z| 0.93 0.84 0.83 | cuts [2.647, 4.871]
+  e_chi       13% 9% 12% | median |z| 0.87 0.84 0.88 | cuts [1.219, 1.513]
+  red_half    13% 10% 12% | median |z| 0.82 0.90 0.89 | cuts [1.221, 1.56]
+  e_depth     12% 9% 13% | median |z| 1.03 0.82 0.77 | cuts [0.371, 0.546]
+  ratio       16% 10% 9% | median |z| 0.85 0.84 0.92 | cuts [0.409, 0.79]
+  sigma1      9% 12% 14% | median |z| 0.67 0.92 0.95 | cuts [0.0104, 0.015]
+  e_n         12% 12% 11% | median |z| 0.83 0.90 0.89 | cuts [673.333, 943.333]
+  fiterr_cyc  14% 9% 12% | median |z| 0.94 0.80 0.85 | cuts [0.0026, 0.0071]
+  e_cycles    11% 11% 13% | median |z| 0.83 0.84 0.93 | cuts [754.332, 1386.947]
+  by route: {'joint': 0.123, 'witness': 0.114} | contact-like (sigma1 over 0.06): nan n 0 | narrower: 0.116
+OGLE times, floor a P on both: n=116, median |z| 0.40 (0.67 if honest), beyond 2: 6.9% (4.6%), beyond 3: 4.3% (0.3%)
+      stars whose stated time error is mostly floor (n=55): n=55, median |z| 0.28 (0.67 if honest), beyond 2: 3.6% (4.6%), beyond 3: 1.8% (0.3%); |dt| median 2.91 min, a P median 5.05 min
+OGLE times, floor 0.3 a P: n=116, median |z| 0.54 (0.67 if honest), beyond 2: 9.5% (4.6%), beyond 3: 5.2% (0.3%)
+      stars whose stated time error is mostly floor (n=55): n=55, median |z| 0.51 (0.67 if honest), beyond 2: 7.3% (4.6%), beyond 3: 3.6% (0.3%); |dt| median 2.91 min, a P median 5.05 min
+OGLE times, no epoch floor: n=116, median |z| 0.57 (0.67 if honest), beyond 2: 9.5% (4.6%), beyond 3: 6.9% (0.3%)
+      stars whose stated time error is mostly floor (n=55): n=55, median |z| 0.53 (0.67 if honest), beyond 2: 7.3% (4.6%), beyond 3: 7.3% (0.3%); |dt| median 2.91 min, a P median 5.05 min

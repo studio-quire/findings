@@ -1,0 +1,11 @@
+|epoch_period_corr| > 0.1: 58 > 0.3: 8 max 0.8358266234794745
+depth > 1.5 mag: 218 > 2.5: 30 | depth<=0: 5 depth_other<=0: 33 | depth < 0.02: 9
+period_error/period quantiles {0.01: 3.8308238491037214e-07, 0.5: 3.0400988516679732e-06, 0.99: 5.808089834817437e-05, 1.0: 0.005609571475026048} | epoch_error (min) quantiles {0.01: 0.4, 0.5: 2.91, 0.9: 8.71, 0.99: 34.35, 1.0: 11006.68}
+epoch_error > 0.05 P: 12 by flag {'poor': 8, 'ok': 4}
+other_phase quantiles {0.0: 0.0, 0.01: 0.034, 0.25: 0.495, 0.5: 0.5, 0.75: 0.506, 0.99: 0.962, 1.0: 1.0} | |other_phase-0.5|<0.01: 0.5604773680249435
+epoch year range (JD): 2439649.580165569 2483276.80672717 | gaia_ratio<1.1 among witness: 0 | gaia_rival>1 witness: 1000 joint 3695 | gaia_says yes with ratio<1.1 0 | no with ratio>=1.1 0
+period vs ztf_period for witness: same 0.2% 0.9321257325519446 twice 0.03601491742141715 half 0.031859350026638256
+sorted by source_id: False | duplicated ids 0
+time scale of npz (median JD): 2459088.657955
+400 stars; with 3+ ZTF readings within 0.008 cycle of the deeper eclipse time: 389 | dimmer there by more than a third of the stated depth: 0.9203084832904884 | median dimming / stated depth 0.8416968920114319
+other eclipse (stated depth > 0.1): 314 | dimmer by more than a third of its depth: 0.9363057324840764 | median ratio 0.8197643131629389

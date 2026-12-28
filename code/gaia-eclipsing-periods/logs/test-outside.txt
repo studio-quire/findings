@@ -1,0 +1,93 @@
+outside: 442 stars, {'witness': 361, 'joint': 81}
+tess: 201 stars, {'witness': 151, 'joint': 50}
+css: 38 stars, {'witness': 32, 'joint': 6}
+differ from the known period by more than a factor of two: 74 ; the other survey's mistakes by the rule: {('joint', 'both telescopes'): 2, ('witness', 'both telescopes'): 13}
+          source_id     set ogle_id  g_mag   route  period  known  p_two  own  own_n       ztf said  theirs             why
+ 549738054201721984 outside     NaN 13.857 witness   7.140  1.785  0.980  NaN    0.0  1109.442 ynnn    True both telescopes
+ 272277566244667264 outside     NaN 14.002 witness   3.986  1.329  0.980  NaN    0.0 17443.072 ynnn    True both telescopes
+2056817854758422784 outside     NaN 12.740 witness   2.627  0.319  0.980  NaN    0.0 13405.773 ynnn    True both telescopes
+4295175485985269504 outside     NaN 14.206 witness  10.112  6.741  0.980  NaN    0.0  1121.886 ynnn    True both telescopes
+2075857101192371584 outside     NaN 13.383 witness   6.540  0.379  0.980  NaN    0.0 25535.150 ynnn    True both telescopes
+ 329973579914449920 outside     NaN 13.768 witness   3.991  1.330  0.980  NaN    0.0  4934.758 ynnn    True both telescopes
+4301121301256137344 outside     NaN 13.268 witness   3.989  2.660  0.980  NaN    0.0   259.709 ynnn    True both telescopes
+1793749007630137984 outside     NaN 14.130 witness   6.843  1.517  0.980  NaN    0.0  6564.341 ynnn    True both telescopes
+3444362565062192256 outside     NaN 15.325 witness   1.926  7.704  0.980  NaN    0.0  3746.914 ynnn    True both telescopes
+1035639627224864128 outside     NaN 12.970 witness   3.815  0.253  0.980  NaN    0.0  3227.886 ynnn    True both telescopes
+ 963662297537059712 outside     NaN 13.007 witness  11.373  3.791  0.980  NaN    0.0 11273.779 ynnn    True both telescopes
+2133634135115817472 outside     NaN 13.216 witness   5.042  1.681  0.980  NaN    0.0 38371.022 ynnn    True both telescopes
+3609171558403001472     css     NaN 13.951 witness   5.512  2.909  0.980  NaN    0.0  1444.158 ynnn    True both telescopes
+4303138870750123136 outside     NaN 13.091   joint  26.866  3.211  0.970  NaN    0.0  3498.666 ynnn    True both telescopes
+ 412553225362907136 outside     NaN 14.831   joint  10.057  0.253  0.970  NaN    0.0  3051.101 ynnn    True both telescopes
+3390229656255984384 outside     NaN 15.030 witness   6.311  2.104  0.980  NaN    0.0  5391.599 yyyy   False                
+1007681687935121664 outside     NaN 13.923 witness   8.535  2.845  0.980  NaN    0.0   858.615 ynyn   False                
+2679757781057761152 outside     NaN 12.649 witness  12.996  3.251  0.980  NaN    0.0  6368.847 ynny   False                
+ 991821271360727040 outside     NaN 14.916 witness   3.301  1.100  0.980  NaN    0.0 37884.915 yyyy   False                
+ 810062000604642432 outside     NaN 13.176 witness   7.034  1.758  0.980  NaN    0.0    -6.525 yyny   False                
+ 435210483513524992 outside     NaN 13.356 witness  11.600  4.640  0.980  NaN    0.0 14594.745 ynny   False                
+3114282165019681152 outside     NaN 14.204 witness   3.662  2.441  0.980  NaN    0.0   -39.823 yyny   False                
+3096252338984075136     css     NaN 17.398 witness   3.328  1.109  0.980  NaN    0.0  1102.208 ynny   False                
+3085754201964670848 outside     NaN 15.075   joint  13.005  4.334  0.970  NaN    0.0  7542.687 nnnn   False                
+3688012039672498816 outside     NaN 15.995   joint   5.928  1.482  0.970  NaN    0.0   404.553 nnnn   False                
+3452781937911395584 outside     NaN 13.248   joint   4.874  1.625  0.970  NaN    0.0 11948.268 nnyy   False                
+3301679593960055936 outside     NaN 13.849   joint   6.811 27.246  0.970  NaN    0.0   145.141 nnnn   False                
+ 182659465840711168 outside     NaN 13.952   joint   3.219  4.829  0.970  NaN    0.0  9014.354 nnnn   False                
+1656284597888210560 outside     NaN 13.461   joint   0.886 10.454  0.918  NaN    0.0       NaN        False                
+2264272879749777536    tess     NaN 13.506   joint   1.399  4.874  0.917  NaN    0.0   169.738 nyyn   False                
+4481578539771004928 outside     NaN 12.802   joint   1.596  0.737  0.871  NaN    0.0    -6.289 nnnn   False                
+3692263473180217216 outside     NaN 14.968   joint   1.927  4.613  0.851  NaN    0.0       NaN        False                
+1352539489897405696    tess     NaN 12.870   joint   0.998  7.063  0.841  NaN    0.0   268.802 nyyy   False                
+2250599597961626112    tess     NaN 12.982   joint   4.860  5.131  0.814  NaN    0.0    -7.055 nynn   False                
+
+1. Gaia's yes: 531 stars, right up to two 0.9849 (raw 0.9614 of 544); the mark is 0.97: HOLDS 
+
+2. stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n   666  said 0.933  found 0.911  +/- 0.007   raw 0.891 
+   p_two    joint, third 1  n    45  said 0.350  found 0.133  +/- 0.063   raw 0.133 FAILS
+   p_two    joint, third 2  n    45  said 0.919  found 0.800  +/- 0.040   raw 0.800 FAILS
+   p_two    joint, third 3  n    45  said 0.970  found 0.933  +/- 0.025   raw 0.933 
+   p_two    witness         n   531  said 0.980  found 0.985  +/- 0.006   raw 0.961 
+   p_right  all             n   666  said 0.857  found 0.703  +/- 0.011   raw 0.687 low, not judged
+   p_right  joint, third 1  n    45  said 0.259  found 0.111  +/- 0.059   raw 0.111 low, not judged
+   p_right  joint, third 2  n    45  said 0.793  found 0.511  +/- 0.057   raw 0.511 low, not judged
+   p_right  joint, third 3  n    45  said 0.864  found 0.822  +/- 0.050   raw 0.822 
+   p_right  witness         n   531  said 0.912  found 0.759  +/- 0.012   raw 0.741 low, not judged
+   -> FAILS (P(right) shown only: these lists have half or twice the period of one star in six to ten)
+
+shown: by period found
+                         n   said    two  said_right  right
+period        route                                        
+(0.0, 0.5]    joint      8  0.246  0.125       0.222  0.000
+              witness    2  0.980  1.000       0.935  1.000
+(0.5, 1.0]    joint      6  0.795  0.500       0.715  0.333
+              witness   20  0.980  1.000       0.930  0.750
+(1.0, 2.0]    joint     15  0.831  0.533       0.707  0.400
+              witness   68  0.980  1.000       0.914  0.735
+(2.0, 5.0]    joint     23  0.820  0.652       0.676  0.391
+              witness  239  0.980  0.987       0.902  0.791
+(5.0, 10.0]   joint     45  0.862  0.800       0.745  0.711
+              witness  153  0.980  0.980       0.923  0.719
+(10.0, 20.0]  joint     24  0.643  0.542       0.550  0.375
+              witness   48  0.980  0.958       0.920  0.771
+(20.0, 60.0]  joint     12  0.688  0.667       0.598  0.583
+              witness    1  0.980  1.000       0.935  0.000
+(60.0, 100.0] joint      2  0.105  0.000       0.068  0.000
+
+shown: by G
+                n   said    two  said_right  right
+g_mag                                             
+[12.5, 14.0)  299  0.920  0.893       0.846  0.699
+[14.0, 15.0)  206  0.943  0.932       0.862  0.718
+[15.0, 16.0)  124  0.935  0.911       0.863  0.677
+[16.0, 17.0)   20  0.969  0.950       0.894  0.700
+[17.0, 18.0)   12  0.973  0.917       0.898  0.750
+[18.0, 19.0)    5  0.980  1.000       0.934  0.800
+
+shown: by set
+                   n   said    two  said_right  right
+set     route                                        
+css     joint      6  0.925  0.833       0.748  0.667
+        witness   31  0.980  0.968       0.934  0.774
+outside joint     79  0.751  0.620       0.650  0.443
+        witness  349  0.980  0.980       0.916  0.742
+tess    joint     50  0.717  0.600       0.608  0.520
+        witness  151  0.980  1.000       0.901  0.795

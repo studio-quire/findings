@@ -1,0 +1,89 @@
+===== outside-tess-css 681
+['source_id', 'nz', 'ng', 'route', 'ztf_period', 'ztf_margin', 'ztf_chi', 'ztf_n', 'word', 'ratio', 'see', 'corr', 'inside', 'liked', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'known', 'step', 'ogle_id', 'g_mag', 'set', 'p_two', 'p_right', 'word_', 'two', 'right', 'theirs', 'why', 'own', 'own_n', 'ztf', 'said']
+route    joint  witness
+set                    
+css          6       32
+outside     81      361
+tess        50      151
+excused {('joint', 'both telescopes'): 2, ('witness', 'both telescopes'): 13} not two 74 {'joint': 53, 'witness': 21}
+frozen witness 531 523 0.9849 raw 544 523 0.9614
+  p_two all 0.933 0.911  witness 0.98 0.985  joint 135 0.746 0.622
+    third 1 45 0.35 0.133 se 0.063 short
+    third 2 45 0.919 0.8 se 0.04 short
+    third 3 45 0.97 0.933 se 0.025 
+     ('css', 'joint') 6 0.925 0.833
+     ('css', 'witness') 31 0.98 0.968
+     ('outside', 'joint') 79 0.751 0.62
+     ('outside', 'witness') 349 0.98 0.98
+     ('tess', 'joint') 50 0.717 0.6
+     ('tess', 'witness') 151 0.98 1.0
+  p_right all 0.857 0.703  witness 0.912 0.759  joint 135 0.639 0.481
+    third 1 45 0.259 0.111 se 0.059 short
+    third 2 45 0.793 0.511 se 0.057 short
+    third 3 45 0.864 0.822 se 0.05 
+     ('css', 'joint') 6 0.748 0.667
+     ('css', 'witness') 31 0.934 0.774
+     ('outside', 'joint') 79 0.65 0.443
+     ('outside', 'witness') 349 0.916 0.742
+     ('tess', 'joint') 50 0.608 0.52
+     ('tess', 'witness') 151 0.901 0.795
+  joint <=0.5 d 8 0.246 1 0
+  cols for coverage: ['nz', 'ng', 'ztf_margin', 'ztf_n', 'inside', 'margin', 'n', 'known', 'own', 'own_n']
+test-stars witness 531 523 0.9849 raw 544 523 0.9614
+  p_two all 0.932 0.911  witness 0.98 0.985  joint 135 0.745 0.622
+    third 1 45 0.32 0.111 se 0.059 short
+    third 2 45 0.945 0.756 se 0.033 short
+    third 3 45 0.97 1.0 se 0.025 
+     ('css', 'joint') 6 0.926 0.833
+     ('css', 'witness') 31 0.98 0.968
+     ('outside', 'joint') 79 0.753 0.62
+     ('outside', 'witness') 349 0.98 0.98
+     ('tess', 'joint') 50 0.711 0.6
+     ('tess', 'witness') 151 0.98 1.0
+  p_right all 0.854 0.703  witness 0.901 0.759  joint 135 0.672 0.481
+    third 1 45 0.269 0.067 se 0.058 short
+    third 2 45 0.859 0.533 se 0.051 short
+    third 3 45 0.888 0.844 se 0.047 
+     ('css', 'joint') 6 0.809 0.667
+     ('css', 'witness') 31 0.918 0.774
+     ('outside', 'joint') 79 0.682 0.443
+     ('outside', 'witness') 349 0.903 0.742
+     ('tess', 'joint') 50 0.639 0.52
+     ('tess', 'witness') 151 0.892 0.795
+  joint <=0.5 d 8 0.379 1 0
+  cols for coverage: ['nz', 'ng', 'ztf_margin', 'ztf_n', 'inside', 'margin', 'n', 'known', 'own', 'own_n']
+===== agree 299
+['source_id', 'nz', 'ng', 'route', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'ztf_period', 'ztf_margin', 'ztf_chi', 'ztf_n', 'word', 'ratio', 'see', 'corr', 'inside', 'liked', 'known', 'step', 'ogle_id', 'g_mag', 'set', 'p_two', 'p_right', 'word_', 'two', 'right', 'theirs', 'why', 'own', 'own_n', 'ztf', 'said']
+route  joint  witness
+set                  
+agree    127      172
+excused {} not two 32 {'joint': 32, 'witness': 0}
+frozen witness 172 172 1.0 raw 172 172 1.0
+  p_two all 0.866 0.893  witness 0.98 1.0  joint 127 0.711 0.748
+    third 1 43 0.382 0.395 se 0.067 
+    third 2 42 0.815 0.857 se 0.059 
+    third 3 42 0.944 1.0 se 0.035 
+     ('agree', 'joint') 127 0.711 0.748
+     ('agree', 'witness') 172 0.98 1.0
+  p_right all 0.732 0.753  witness 0.891 0.872  joint 127 0.517 0.591
+    third 1 43 0.213 0.326 se 0.058 
+    third 2 42 0.556 0.595 se 0.071 
+    third 3 42 0.791 0.857 se 0.058 
+     ('agree', 'joint') 127 0.517 0.591
+     ('agree', 'witness') 172 0.891 0.872
+  joint <=0.5 d 5 0.058 0 0
+test-stars witness 172 172 1.0 raw 172 172 1.0
+  p_two all 0.854 0.893  witness 0.98 1.0  joint 127 0.683 0.748
+    third 1 43 0.277 0.349 se 0.061 
+    third 2 42 0.819 0.905 se 0.058 
+    third 3 42 0.962 1.0 se 0.029 
+     ('agree', 'joint') 127 0.683 0.748
+     ('agree', 'witness') 172 0.98 1.0
+  p_right all 0.747 0.753  witness 0.882 0.872  joint 127 0.564 0.591
+    third 1 43 0.202 0.279 se 0.056 
+    third 2 42 0.651 0.643 se 0.07 
+    third 3 42 0.849 0.857 se 0.053 
+     ('agree', 'joint') 127 0.564 0.591
+     ('agree', 'witness') 172 0.882 0.872
+  joint <=0.5 d 5 0.067 0 0
+agree joint two 0.7480314960629921 all two 0.8929765886287625 witness right 0.872093023255814 joint right 0.5905511811023622

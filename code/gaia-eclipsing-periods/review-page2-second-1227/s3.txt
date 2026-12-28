@@ -1,0 +1,5 @@
+['source_id', 'ra', 'dec', 'g_mag', 'period', 'gaia_class', 'p_binary', 'p_right', 'p_half', 'p_double', 'p_other', 'p_good', 'p_good2', 'in_dr3', 'known', 'sky', 'ogle_id', 'ogle_period', 'ogle_relation']
+3441563826933001856 witness found 3.67395 G 15.483 | neighbour 3441563861292737280 period 7.32828 ratio 1.99466 sep 18.55 G 15.759 | in the table too: True | gaia_says yes p_two 0.98 span cycles ~ 653
+176637814312730752 witness found 2.65509 G 18.296 | neighbour 176637814312728832 period 1.31709 ratio 0.49606 sep 14.24 G 16.814 | in the table too: False | gaia_says yes p_two 0.98 span cycles ~ 904
+5617524345065371264 witness found 2.24516 G 15.408 | neighbour 5617524345061134464 period 4.48319 ratio 1.99682 sep 5.43 G 17.766 | in the table too: False | gaia_says yes p_two 0.98 span cycles ~ 1069
+pairs 427

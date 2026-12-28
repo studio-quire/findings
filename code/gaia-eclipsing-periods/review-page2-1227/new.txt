@@ -1,0 +1,4 @@
+nobody had (five lists): 21098 | of them the found period is DR4's listed one: 1890 | up to two: 3889 | left, new against DR4 too: 17209 0.747 of 23036
+   expected right up to two among those left (p_binary x p_two): 16269.249088838926
+all 23036: found = DR4 listed up to two: 4372 ; and in some list up to two: 483
+n_gaia quantiles {0.0: 31.0, 0.01: 44.0, 0.5: 74.0, 0.99: 155.0, 1.0: 239.0} n_ztf {0.05: 0.0, 0.25: 471.0, 0.5: 1124.0, 0.75: 1596.0}

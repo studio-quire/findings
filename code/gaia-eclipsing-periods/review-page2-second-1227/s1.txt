@@ -1,0 +1,52 @@
+27906 27903
+
+(a) the carried-forward date: JD 2462502.5 is 2030-01-01 00:00:00
+   2028-01-01 (the end of 2027) {'witness': (11.1, 25.1), 'joint': (31.5, 119.6)}
+   2027-07-01 {'witness': (10.4, 23.7), 'joint': (29.9, 113.5)}
+   2030-01-01 (the code) {'witness': (13.6, 30.4), 'joint': (38.2, 142.7)}
+
+(b) poor: 179 | the fit's own flag poor: 66
+   made poor by the table: 113 | outside the readings 110 {'joint': 107, 'witness': 3} | error over a twentieth only 3 | was {'ok': 83, 'one dip unseen': 30}
+   the fit's own poor that are outside the readings too: 2
+   all with a time outside the readings: 112 {'joint': 109, 'witness': 3} {'poor': 112} | over 0.9: 22
+   their years: [1967.4 2005.2 2014.6 2030.2 2086.9] | how far outside, days, median 992.540350084193
+   still ok or one dip unseen, the time further than 0.25, 0.4 of the span from the readings' middle: 2434 492 of 27618
+   |corr| over 0.1 by flag: {'ok': 29, 'one dip unseen': 20, 'poor': 9}
+
+(c) one_dip_a_cycle: 752
+   by 0.05 of a cycle: 688 | by the widths only: 64 | their separations: [0.05  0.063 0.092 0.12  0.246]
+   sigma1 + sigma2 over the table, quantiles: [0.015 0.033 0.065 0.293]
+   the widths-only ones: route {'witness': 42, 'joint': 22} | over 0.9 51 | separation over 0.2: 3 | over 0.4: 0
+   separation of the two bells in units of the stated time error (flagged, with an ephemeris): quantiles [ 10.8  31.1 149.9] | in minutes [ 33.  98. 781.]
+   flagged: ephemeris {'ok': 686, 'one dip unseen': 57, 'poor': 9}
+   not flagged but other_phase empty/nan with ephemeris ok: 0 | one_dip_a_cycle null among answers: 106
+
+(d) piles near d days, within 0.3%, against the five bands of that width either side
+   0.250 d: joint with a ZTF search (1, 1.2) | joint without (1, 0.2) | witness (0, 1.0)
+   0.333 d: joint with a ZTF search (2, 0.6) | joint without (0, 0.6) | witness (0, 0.8)
+   0.500 d: joint with a ZTF search (3, 1.0) | joint without (1, 0.6) | witness (3, 2.4)
+   0.667 d: joint with a ZTF search (5, 1.4) | joint without (2, 2.4) | witness (6, 4.4)
+   1.000 d: joint with a ZTF search (16, 1.8) | joint without (5, 2.0) | witness (5, 11.4)
+   1.500 d: joint with a ZTF search (7, 4.4) | joint without (3, 2.8) | witness (19, 24.6)
+   2.000 d: joint with a ZTF search (17, 5.0) | joint without (2, 4.0) | witness (27, 28.6)
+   3.000 d: joint with a ZTF search (18, 8.2) | joint without (1, 2.4) | witness (37, 43.6)
+   4.000 d: joint with a ZTF search (9, 9.4) | joint without (3, 3.2) | witness (28, 49.0)
+   5.000 d: joint with a ZTF search (14, 9.2) | joint without (5, 3.4) | witness (45, 58.6)
+   6.000 d: joint with a ZTF search (21, 12.4) | joint without (3, 4.4) | witness (49, 61.8)
+   the same at sidereal days (0.99727): [(0.5, (3, 1.0)), (1, (18, 1.4)), (2, (22, 3.6)), (3, (19, 8.4))]
+   near_day: 129 {'witness': 69, 'joint': 60} | joint without a ZTF search 8 | over 0.9: 102 | joint with a ZTF search over 0.9 30
+   witness with gap_ztf over 0.1: 30 | near_day 6 | within 0.3% of any whole day to 10: 14 | within 1%: 17
+                 source_id   answer    period near_day   gap_ztf  gap_both found_in  p_two
+2719   3104107177039957632    joint  3.987449    False  0.011575  0.011575    solve   0.97
+10117   329973579914449920  witness  3.990532    False  0.013844  0.007924  outside   0.98
+13767  3000170755181502464  witness  3.989170    False  0.203325  0.058679    solve   0.98
+18867  2921855118913652224  witness  3.987705    False  0.084489  0.024600    solve   0.98
+18984  4301121301256137344  witness  3.989317    False  0.131006  0.032105  outside   0.98
+21116  2071826051064340608  witness  3.988534    False  0.096904  0.039959    solve   0.98
+23476  2035470836539622784    joint  3.989431    False  0.128384  0.042207    solve   0.97
+
+(e) ZTF readings under 60: 1987 | none 1450 | 1 to 59 537 | of the under 60, ZTF readings in the joint search (n_ztf_used > 0): 397 | 20 to 59: 421
+   no ztf_period but 60 or more: 45 | of them ZTF used in the joint search: 45
+
+(f) depth over 2.5: 30 | joint over 0.9 (not at cap) 1201 | joint at the cap 3692
+   gaia_rival over 1, witness: 1000

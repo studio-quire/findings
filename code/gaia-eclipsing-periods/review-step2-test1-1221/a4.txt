@@ -1,0 +1,22 @@
+10-fold cross-validated log likelihood (20 repeats), pooled development + test joint stars, n 995 ; with ZTF 446  Gaia only 549
+  single                 all   -373.1   with ZTF   -147.6   Gaia only   -225.5   with ZTF & P<.5   -8.9
+  plus term              all   -372.7   with ZTF   -147.1   Gaia only   -225.6   with ZTF & P<.5   -8.5
+  plus term and short    all   -371.0   with ZTF   -146.5   Gaia only   -224.6   with ZTF & P<.5   -7.8
+  split                  all   -376.1   with ZTF   -149.1   Gaia only   -227.0   with ZTF & P<.5   -7.9
+split - single, per star with ZTF: mean -0.0034 se 0.0059
+
+trained on test, judged on dev:
+  single                 all    -94.6   with ZTF    -44.6 (said 0.718 found 0.744)   Gaia only    -50.0 (said 0.594 found 0.636)
+  plus term              all    -94.2   with ZTF    -43.8 (said 0.734 found 0.744)   Gaia only    -50.5 (said 0.579 found 0.636)
+  plus term and short    all    -94.7   with ZTF    -44.8 (said 0.734 found 0.744)   Gaia only    -49.9 (said 0.581 found 0.636)
+  split                  all    -99.4   with ZTF    -47.8 (said 0.738 found 0.744)   Gaia only    -51.6 (said 0.577 found 0.636)
+
+trained on dev, judged on test:
+  single                 all   -301.7   with ZTF   -108.4 (said 0.733 found 0.748)   Gaia only   -193.3 (said 0.563 found 0.474)
+  plus term              all   -300.4   with ZTF   -108.8 (said 0.746 found 0.748)   Gaia only   -191.6 (said 0.552 found 0.474)
+  plus term and short    all   -298.9   with ZTF   -107.8 (said 0.746 found 0.748)   Gaia only   -191.2 (said 0.551 found 0.474)
+  split                  all   -304.2   with ZTF   -114.6 (said 0.748 found 0.748)   Gaia only   -189.6 (said 0.529 found 0.474)
+with ZTF test 329 [-2.915, 1.589, -1.472, -2.106, -0.619]
+with ZTF dev+test 446 [-1.906, 1.201, -1.346, -2.673, -1.236]
+Gaia only test 420 [-2.876, 1.413, -0.532, -3.448, -3.153]
+Gaia only dev+test 549 [-2.669, 1.39, -0.987, -2.513, -3.4]

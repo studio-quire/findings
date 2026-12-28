@@ -1,0 +1,79 @@
+epoch outside the readings 112 {'joint': 109, 'witness': 3} all poor True
+ spans from the epoch to 2027.0 0.7399411700573398 | from the middle 0.7160964174540864
+ spans from the epoch to 2027.5 0.7897063719315496 | from the middle 0.7656319151778074
+ spans from the epoch to 2028.0 0.839420978710176 | from the middle 0.8151781375158643
+end of 2027:
+   joint 31.53 119.56
+   witness 11.09 25.06
+right up to two by 0.2% instead of a quarter cycle: disagree right_up_to_two     0           1      
+col_1           False True  False True 
+test                                   
+1                 315     3     2  1176
+2                  74     0     1   606
+3                  31     1     0   267
+development        86     1     0   508
+my own quarter-cycle rule against the column: disagree 0
+Empty DataFrame
+Columns: [test, set, period, their_period, right_up_to_two]
+Index: []
+1 joint+ZTF by the column rule 16 by log 16 without ZTF search 5
+2 joint+ZTF by the column rule 18 by log 17 without ZTF search 2
+3 joint+ZTF by the column rule 18 by log 18 without ZTF search 1
+listed offset in frequency, rank corr with fit error, 1/span, period [np.float64(0.67), np.float64(0.56), np.float64(-0.05)] fit error against period -0.28
+imports a script not published findings/code/gaia-eclipsing-periods/code\figures.py {'ztf_judge'}
+imports a script not published findings/code/gaia-eclipsing-periods/code\ogle_fold.py {'flag_data', 'ztf_judge'}
+imports a script not published findings/code/gaia-eclipsing-periods/code\step2_draw2.py {'truth26'}
+imports a script not published findings/code/gaia-eclipsing-periods/code\step2_tess.py {'truth26'}
+imports a script not published findings/code/gaia-eclipsing-periods/code\ztf_test.py {'truth26', 'ztf', 'ztf_judge', 'footprint', 'train'}
+imports a script not published findings/code/gaia-eclipsing-periods/code\ztf_tiles.py {'hpx'}
+lines dropped by clean_copy:
+odds {
+ "joint": [
+  -1.0292975338196808,
+  0.8843834410638901,
+  -1.6599268209838167,
+  -2.04362511710083,
+  -3.1194020308786263
+ ],
+ "share": [
+  -0.9591605828276999,
+  0.4127471248345547,
+  -0.7626593506564238,
+  1.1372343822673932
+ ],
+ "n_joint": 246,
+ "n_two": 508
+}
+odds-test {
+ "joint": [
+  -2.9391160959064506,
+  1.5022601766935924,
+  -0.9396862312738251,
+  -3.204665172808667,
+  -2.2923050668197016
+ ],
+ "share": [
+  -0.2707623241849384,
+  0.35360643929728425,
+  -0.17116927884277267,
+  0.5469663745546219
+ ],
+ "n_joint": 749,
+ "n_two": 1178
+}
+ephem-errors {
+ "k": 1.5833796076330298,
+ "a": 0.0009266670338499716,
+ "n": 357,
+ "how": "step2_ephem_check.py errors: likelihood of the development stars' ZTF halves, 2026-12-21"
+}
+snad-3342718075194005760.json 184
+snad-3345235712007585920.json 838
+snad-4067369454204582016.json 1204
+snad-4090127489559869184.json 0
+SNAD readings 2226
+209 tile-made files
+3342718075194005760 91.756942 12.688944 2026-12-21 08:52:13.581438
+4067369454204582016 268.901257 -25.244078 2026-12-21 08:47:52.571173
+3345235712007585920 92.751157 14.439107 2026-12-21 08:50:15.260446
+

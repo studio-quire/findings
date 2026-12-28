@@ -1,0 +1,38 @@
+table joint: at cap 3690 | .9<p<cap 1203 | below .9 4240 | below cap 5443
+  sums of p_binary*p_two: witness 17889.40318080187 joint cap 3451.480388829112 joint below cap 2890.400925832645  (below cap mean p_two 0.5499338767762455 )
+  joint below cap by n_ztf<60: {False: {'size': 3638, 'mean': 0.603}, True: {'size': 1805, 'mean': 0.442}}
+  joint n_ztf>=60: 7146 mean p_two 0.7833600354156076 | n_ztf<60 1987 0.49053813699706794
+  t1 joint table-odds (0.00,0.50]: n 288 said 0.187 found 0.177 (51)
+  t1 joint table-odds (0.50,0.90]: n 245 said 0.746 found 0.751 (184)
+  t1 joint table-odds (0.90,0.97]: n 104 said 0.937 found 0.962 (100)
+  t1 joint table-odds (0.97,1.00]: n 111 said 0.970 found 0.991 (110)
+  t1 ALL answers with table p_two>0.9: n 954 said 0.974 found 0.9885; raw incl. excused: 0.9792 of 963; joint part: 0.977 of 215
+  t2 joint table-odds (0.00,0.50]: n 35 said 0.216 found 0.057 (2)
+  t2 joint table-odds (0.50,0.90]: n 19 said 0.767 found 0.421 (8)
+  t2 joint table-odds (0.90,0.97]: n 8 said 0.951 found 0.750 (6)
+  t2 joint table-odds (0.97,1.00]: n 73 said 0.970 found 0.932 (68)
+  t2 ALL answers with table p_two>0.9: n 612 said 0.978 found 0.9755; raw incl. excused: 0.9522 of 627; joint part: 0.914 of 81
+  t3 joint table-odds (0.00,0.50]: n 36 said 0.220 found 0.306 (11)
+  t3 joint table-odds (0.50,0.90]: n 40 said 0.754 found 0.825 (33)
+  t3 joint table-odds (0.90,0.97]: n 24 said 0.934 found 1.000 (24)
+  t3 joint table-odds (0.97,1.00]: n 27 said 0.970 found 1.000 (27)
+  t3 ALL answers with table p_two>0.9: n 223 said 0.974 found 1.0000; raw incl. excused: 1.0000 of 223; joint part: 1.000 of 51
+3.5 SE? n 109 short 0.08721465743088852 | se from stated odds sqrt(sum p(1-p))/n 0.0246724778840984 ->  3.534896569391558 | se sqrt(pbar(1-pbar)/n) 0.0381096324990821 -> 2.288520033169807 | binomial on found 2.0183713732816075
+t2 sets G: {'css': {'min': 12.76, '50%': 16.88, 'max': 18.74}, 'outside': {'min': 12.5, '50%': 13.77, 'max': 16.72}, 'tess': {'min': 12.54, '50%': 14.78, 'max': 16.1}} | outside G>15: 50 >15.05 41 | css G>=16: 29 | all t2 G>=16 37 by set {'css': 29, 'outside': 6, 'tess': 2} | G>=16 & |b|>=10: see below
+  t2 faint: n 37 witness 32 right 35 | faint & off plane 36 | t2 |b|<10: 237 of 681
+the one mistake of mine (4301121301256137344): [{'period': 3.989315749108102, 'known': 2.6595, 'route': 'witness', 'gap_ztf': 0.1310061113226766, 'gap_both': 0.032104982890814426, 'nz': 1866.0, 'two': False, 'theirs': True}] [{'gaia_rival': 0.6753880460572212, 'gaia_ratio': 1.4146767758628498, 'p_two': 0.98}]
+
+== p_right outside OGLE: witness answers right up to two but not right, found/known ratio
+  tess: witness 151, p_right said 0.892, right 0.795, two 1.000; of the 31 two-not-right: found is twice the list for 29, half for 2
+      joint 50: p_right said 0.639, right 0.520; two-not-right 4: twice 4, half 0
+  outside: witness 349, p_right said 0.903, right 0.742, two 0.980; of the 83 two-not-right: found is twice the list for 43, half for 40
+      joint 79: p_right said 0.682, right 0.443; two-not-right 14: twice 7, half 7
+  css: witness 31, p_right said 0.918, right 0.774, two 0.968; of the 6 two-not-right: found is twice the list for 6, half for 0
+      joint 6: p_right said 0.809, right 0.667; two-not-right 1: twice 1, half 0
+  t1: witness 739, said 0.880, right 0.890; two-not-right 75: twice 35, half 40
+  t2 witness two-not-right: found twice: 78 of which depths_alike 23 | found half: 42 | among witness right: depths_alike share 0.11910669975186104
+  table: witness p_right mean 0.8867040082264402 ; share of witness with depths_alike 0.22403963983163727
+
+== OGLE listed vs its data fit (P_listed already times m)
+median 0.8834798412764097 >2 0.208 >3 0.116 rel 3.346058666253704e-06 | best==listed share 0.428 | among fits that started from listed: 0.8753867167887853 0.09345794392523364 from mine: 0.9078315688349498 0.13286713286713286
+  correlation: |z_listed| vs span, vs P: 0.40703954056237673

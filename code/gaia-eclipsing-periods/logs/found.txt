@@ -1,0 +1,107 @@
+1. ANSWERS: 27906 stars to solve; {'witness': 18770, 'joint': 9133, "can't say": 3}
+   can't say: [{'source_id': 2921552070329230848, 'g_mag': 19.053, 'n_ztf': 0.0, 'n_gaia': 34.0}, {'source_id': 4052474993157789952, 'g_mag': 18.92, 'n_ztf': 10.0, 'n_gaia': 30.0}, {'source_id': 4093681837020320384, 'g_mag': 19.414, 'n_ztf': 0.0, 'n_gaia': 42.0}] (fewer than 60 ZTF readings, and too few readings for a joint search)
+   by set (found_in): {'css': {'joint': 6, 'witness': 32}, 'outside': {'joint': 81, 'witness': 361}, 'solve': {'joint': 8996, 'witness': 18226}, 'tess': {'joint': 50, 'witness': 151}}
+   ephemeris flags among the answers: {'ok': 26340, 'one dip unseen': 1278, 'poor': 179, 'no dip seen': 105, 'error': 1} | with a period error: 27797
+
+2. ODDS: mean p_two 0.895 | mean p_right 0.801 | p_two over 0.9: 23663 of 27903 (84.8%) | by route, p_two over 0.9: {'witness': 18770, 'joint': 4893} | witness answers: 18770
+   mean p_binary x p_two (expected right up to two, a binary or not): 0.868 | summed: 24231
+   by G (rows) and |galactic latitude| in degrees:
+                          n  mean_p_two  over_09  witness
+G            lat                                         
+[0.0, 16.0)  [0, 10)   3337       0.903     2910    0.633
+             [10, 30)  2276       0.896     1963    0.655
+             [30, 91)   733       0.898      626    0.640
+[16.0, 17.5) [0, 10)   4641       0.910     4093    0.679
+             [10, 30)  2390       0.906     2087    0.702
+             [30, 91)   563       0.896      480    0.721
+[17.5, 18.5) [0, 10)   4307       0.898     3675    0.690
+             [10, 30)  2100       0.892     1776    0.689
+             [30, 91)   530       0.902      455    0.726
+[18.5, 19.5) [0, 10)   4130       0.867     3255    0.643
+             [10, 30)  2280       0.884     1847    0.689
+             [30, 91)   616       0.890      496    0.698
+   share of the answers in the plane (|b| < 10): 58.8% | fainter than G 16 and off the plane (|b| 10 or more): 8479 of 27903
+
+3. THE FOUND PERIOD AGAINST GAIA'S LISTED ONE (to 0.2%; a day off: a whole number of sidereal days apart at f or 2f, to 0.1 cycle a year)
+               all  p_two_over_09
+rel                              
+own           2301           2127
+twice         1897           1752
+half           542            502
+2/3           1901           1802
+3/2             91             78
+another n/m   1602           1407
+a day off        8              7
+none         19561          15988
+   a day off by chance (the same test at k - 1/2 cycles a day): 15
+   listed period right up to two after all, by the found one: all answers 17.0% | p_two over 0.9 18.5% | the first page's word, mean 1 - p_other: all 15.4% | p_two over 0.9 15.7%
+   Gaia listed less than the found period (ratio found / listed over 1): 17525 of 27903
+
+4. WHO HAD THEM BEFORE (answers with p_two over 0.9; a list period agreeing to 0.2%: "the found one"; or its half or double too: "up to two")
+  the stars to solve alone: 23036
+                     stars_with_a_period  the_found_one  up_to_two  share_up_to_two
+source                                                                             
+asassn                                57             35         54            0.947
+atlas: a class                       383             51        186            0.486
+atlas: dubious                      2159             36         87            0.040
+gaiadr3                            11513            659       1383            0.120
+vsx: Gaia DR3                      11623            613       1310            0.113
+vsx: another survey                  453            331        410            0.905
+ztf                                  146            109        131            0.897
+    any list: a period for 13220, the found one for 1032, up to two for 1938; a survey of its own (not DR3, not dubious): a period for 778, up to two for 568
+    nobody had it up to two: 21098 of 23036 (91.6%); no list had any period: 9816; only Gaia DR3 or ATLAS dubious had one: 12442
+    expected right up to two among those nobody had, by the odds (sum of p_binary x p_two): 19967; exactly (p_binary x p_right): 18028
+  the second test's stars (drawn because another survey had them): 627
+                     stars_with_a_period  the_found_one  up_to_two  share_up_to_two
+source                                                                             
+asassn                               412            289        383            0.930
+atlas: a class                       142             24         85            0.599
+atlas: dubious                       288              6         10            0.035
+gaiadr3                              290             32         66            0.228
+vsx: Gaia DR3                        103              6         14            0.136
+vsx: another survey                  360            254        334            0.928
+ztf                                   25             20         25            1.000
+    any list: a period for 547, the found one for 362, up to two for 437; a survey of its own (not DR3, not dubious): a period for 464, up to two for 430
+    nobody had it up to two: 190 of 627 (30.3%); no list had any period: 80; only Gaia DR3 or ATLAS dubious had one: 83
+    expected right up to two among those nobody had, by the odds (sum of p_binary x p_two): 180; exactly (p_binary x p_right): 164
+
+5. A RELATIVE LOOK (not a test): answers with p_two over 0.9, stars to solve alone, where a survey that names its own period has one: is it the found one up to two?
+   judges: ASAS-SN, ZTF's list (Chen et al.) and VSX's entries from other surveys; ATLAS's classed entries apart, as they agree with the second test's stars only 60% of the time
+                         n  agree_up_to_two
+G            lat                           
+[0.0, 16.0)  [0, 10)   139            0.914
+             [10, 30)   95            0.884
+             [30, 91)   49            0.878
+[16.0, 17.5) [0, 10)    57            0.930
+             [10, 30)   21            0.905
+             [30, 91)   22            0.955
+[17.5, 18.5) [0, 10)    40            0.900
+             [10, 30)   10            0.800
+             [30, 91)    7            1.000
+[18.5, 19.5) [0, 10)    26            0.923
+             [10, 30)    3            1.000
+             [30, 91)    3            0.667
+   brighter than G 16: 283 stars, 89.8%; G 16 and fainter: 189, 91.5%; of those, 10 degrees or more off the plane: 66, 90.9%
+   route joint: 70 stars, agree up to two 84.3%
+   route witness: 402 stars, agree up to two 91.5%
+   ATLAS's classed entries alone: 383 stars, agree up to two 48.6%; brighter than G 16 44.2% of 321
+   for scale, the second test's stars (scored right up to two 96 to 98% for Gaia's yes; drawn because such a survey had them): the same judges 456 stars, 93.6%; route witness 95.0% of 399, joint 84.2% of 57; ATLAS's classed 142, 59.9%
+
+6. NUMBERS ADDED AFTER THE REVIEWS OF 12-27 (review-page2-1227.md, review-page2-o56-1227.md)
+   answers that differ from Gaia's listed period by more than two: 23163 (over 0.9: 19282); Gaia's own up to two: 4740
+   stars to solve over 0.9 that no list had up to two: 21098, of them Gaia DR4's own period up to two 3889; new against the lists and DR4: 17209 of 23036 (74.7%); expected right up to two 16269, exactly 14685
+   a whole number of cycles a day apart, simple ratios left out: 8 | the same count at k + 0.25, 0.3, 0.5, 0.7, 0.75: [21, 16, 13, 10, 5]
+   'another n/m': 1602; the same windows moved by 0.6% and 1% either way, by chance: [281, 278, 277, 284]
+   judges not built on ZTF's readings (ASAS-SN, VSX's other surveys but its ZTF names): faint 88, 93.2%; bright 243, 90.5%
+   like for like, where the judge says Gaia's listed period is wrong (as in test 2): 341 stars, 87.4% (faint 89.6% of 154); the second test's stars the same way: 454, 93.6%
+   test 2's stars at G 16 or fainter: 37 ({'css': 29, 'outside': 6, 'tess': 2}), right up to two 35, 10 degrees or more off the plane 36
+   one eclipse a cycle (one_dip_a_cycle): 752, over 0.9 545, witness 447
+   near a whole day (near_day): 129, by route {'witness': 69, 'joint': 60}
+   within 0.3% of 1, 2, 3, 4 days, with the bands of the same width either side for comparison: joint with a ZTF search [(16, 1.8), (18, 4.8), (18, 8.4), (9, 9.4)] | witness [(5, 11.4), (27, 28.8), (37, 43.8), (28, 49.0)]
+   ephemeris flags now: {'ok': 26340, 'one dip unseen': 1278, 'poor': 179, 'no dip seen': 105, 'error': 1}; |epoch_period_corr| over 0.1: 58
+   witness: the deeper eclipse carried to the end of 2027, stated error in minutes, median 11, 90% under 25 (18763 answers, ephemeris ok or one dip unseen)
+   joint: the deeper eclipse carried to the end of 2027, stated error in minutes, median 32, 90% under 120 (8855 answers, ephemeris ok or one dip unseen)
+   other DR4 eclipsing binaries within 20 arcsec of an answered star: 427; listing the found period up to two: 1
+     5617524345065371264 (G 15.41, found 2.245163) and 5617524345061134464 (listed 4.483193, ratio 1.99682), 5.43 arcsec apart
+   eclipse times outside the star's own readings: 112, by route {'joint': 109, 'witness': 3}
+   answers whose search used no ZTF reading: 1590 (5.7%); no ZTF reading at all: 1450

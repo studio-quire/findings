@@ -1,0 +1,20 @@
+
+test: 1496 scored stars
+  ZTF covers the cycle                     joint    n   310  right up to two: raw 0.739, excused 0.741 (n 309)  said 0.723  of them fewer than 60 ZTF readings: 20
+  ZTF covers the cycle                     witness  n   741  right up to two: raw 0.981, excused 0.992 (n 733)  said 0.980  of them fewer than 60 ZTF readings: 0
+  ZTF gap over 0.1, Gaia fills it          joint    n   283  right up to two: raw 0.502, excused 0.502 (n 283)  said 0.581  of them fewer than 60 ZTF readings: 250
+  ZTF gap over 0.1, Gaia fills it          witness  n     6  right up to two: raw 1.000, excused 1.000 (n 6)  said 0.980  of them fewer than 60 ZTF readings: 0
+  ZTF gap over 0.1, Gaia leaves one too    joint    n   156  right up to two: raw 0.474, excused 0.474 (n 156)  said 0.569  of them fewer than 60 ZTF readings: 150
+
+outside-tess-css: 681 scored stars
+  ZTF covers the cycle                     joint    n   112  right up to two: raw 0.705, excused 0.718 (n 110)  said 0.799  of them fewer than 60 ZTF readings: 1
+  ZTF covers the cycle                     witness  n   543  right up to two: raw 0.963, excused 0.985 (n 531)  said 0.980  of them fewer than 60 ZTF readings: 0
+  ZTF gap over 0.1, Gaia fills it          joint    n    19  right up to two: raw 0.211, excused 0.211 (n 19)  said 0.560  of them fewer than 60 ZTF readings: 19
+  ZTF gap over 0.1, Gaia fills it          witness  n     1  right up to two: raw 0.000, excused nan (n 0)  said 0.980  of them fewer than 60 ZTF readings: 0
+  ZTF gap over 0.1, Gaia leaves one too    joint    n     6  right up to two: raw 0.167, excused 0.167 (n 6)  said 0.425  of them fewer than 60 ZTF readings: 6
+
+agree: 299 scored stars
+  ZTF covers the cycle                     joint    n    54  right up to two: raw 0.926, excused 0.926 (n 54)  said 0.793  of them fewer than 60 ZTF readings: 2
+  ZTF covers the cycle                     witness  n   172  right up to two: raw 1.000, excused 1.000 (n 172)  said 0.980  of them fewer than 60 ZTF readings: 0
+  ZTF gap over 0.1, Gaia fills it          joint    n    41  right up to two: raw 0.659, excused 0.659 (n 41)  said 0.706  of them fewer than 60 ZTF readings: 37
+  ZTF gap over 0.1, Gaia leaves one too    joint    n    32  right up to two: raw 0.562, excused 0.562 (n 32)  said 0.579  of them fewer than 60 ZTF readings: 30

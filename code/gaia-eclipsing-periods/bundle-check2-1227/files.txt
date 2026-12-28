@@ -1,0 +1,75 @@
+.parquet True
+.csv.gz True
+shape (27906, 34) (27906, 34) same columns True
+source_id                int64
+ra                     float64
+dec                    float64
+g_mag                  float64
+gaia_period            float64
+p_binary               float64
+p_other                float64
+found_in                   str
+n_ztf                  float64
+n_gaia                 float64
+period                 float64
+p_two                  float64
+p_right                float64
+ztf_period             float64
+gaia_says                  str
+gaia_ratio             float64
+gaia_rival             float64
+period_error           float64
+epoch_bjd_tdb          float64
+epoch_error            float64
+epoch_period_corr      float64
+epoch_other_bjd_tdb    float64
+epoch_other_error      float64
+other_phase            float64
+other_phase_error      float64
+depth                  float64
+depth_other            float64
+depths_alike            object
+ephemeris                  str
+gap_ztf                float64
+gap_both               float64
+one_dip_a_cycle         object
+near_day                object
+answer                     str
+source_id              blanks differ 0  text differs 0 
+ra                     blanks differ 0  beyond rounding 0  max diff 0
+dec                    blanks differ 0  beyond rounding 0  max diff 0
+g_mag                  blanks differ 0  beyond rounding 0  max diff 0
+gaia_period            blanks differ 0  beyond rounding 0  max diff 4.97e-06
+p_binary               blanks differ 0  beyond rounding 0  max diff 2.98e-08
+p_other                blanks differ 0  beyond rounding 0  max diff 2.98e-08
+found_in               blanks differ 0  text differs 0 ['css', 'outside', 'solve', 'tess']
+n_ztf                  blanks differ 0  beyond rounding 0  max diff 0
+n_gaia                 blanks differ 0  beyond rounding 0  max diff 0
+period                 blanks differ 0  beyond rounding 0  max diff 5e-09
+p_two                  blanks differ 0  beyond rounding 0  max diff 5e-05
+p_right                blanks differ 0  beyond rounding 0  max diff 5e-05
+ztf_period             blanks differ 0  beyond rounding 0  max diff 5e-09
+gaia_says              blanks differ 0  text differs 0 ['', "can't say", 'no', 'yes']
+gaia_ratio             blanks differ 0  beyond rounding 0  max diff 0.0005
+gaia_rival             blanks differ 0  beyond rounding 0  max diff 0.0499
+period_error           blanks differ 0  beyond rounding 0  max diff 0.00049
+epoch_bjd_tdb          blanks differ 0  beyond rounding 0  max diff 5e-07
+epoch_error            blanks differ 0  beyond rounding 0  max diff 0.00353
+epoch_period_corr      blanks differ 0  beyond rounding 0  max diff 0.0005
+epoch_other_bjd_tdb    blanks differ 0  beyond rounding 0  max diff 5e-07
+epoch_other_error      blanks differ 0  beyond rounding 0  max diff 0.0334
+other_phase            blanks differ 0  beyond rounding 0  max diff 5e-06
+other_phase_error      blanks differ 0  beyond rounding 0  max diff 0.000499
+depth                  blanks differ 0  beyond rounding 0  max diff 5e-05
+depth_other            blanks differ 0  beyond rounding 0  max diff 5e-05
+depths_alike           blanks differ 0  text differs 27045 ['', '0', '1']
+ephemeris              blanks differ 0  text differs 0 ['', 'error', 'no dip seen', 'ok', 'one dip unseen', 'poor']
+gap_ztf                blanks differ 0  beyond rounding 0  max diff 5e-05
+gap_both               blanks differ 0  beyond rounding 0  max diff 5e-05
+one_dip_a_cycle        blanks differ 0  text differs 0 ['', 'False', 'True']
+near_day               blanks differ 0  text differs 0 ['', 'False', 'True']
+answer                 blanks differ 0  text differs 0 ["can't say", 'joint', 'witness']
+p_two >0.9 csv/parquet 23663 23663 | at .97 22460
+3.8.20 exit 0 identical bytes True identical but for line endings True b''
+3.12.15 exit 0 identical bytes True identical but for line endings True b''
+expected has CRLF True

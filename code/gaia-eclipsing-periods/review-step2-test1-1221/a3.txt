@@ -1,0 +1,173 @@
+nz values among joint, test: {'count': 749.0, 'mean': 174.0, 'std': 278.0, 'min': 0.0, '25%': 0.0, '50%': 30.0, '75%': 244.0, 'max': 1874.0}  share nz==0 0.414  ztf_period missing 0.578
+
+test joint with ZTF, FROZEN  all: n 329 said 0.733 two 0.748 said_r 0.547 right 0.614
+     n   said    two  said_r  right    se2    se1
+g                                                
+1  110  0.404  0.364   0.256  0.291  0.042  0.038
+2  109  0.843  0.890   0.616  0.697  0.035  0.043
+3  110  0.952  0.991   0.768  0.855  0.020  0.037
+
+test joint with ZTF, refit (in sample)  all: n 329 said 0.724 two 0.748 said_r 0.604 right 0.614
+     n   said    two  said_r  right    se2    se1
+g                                                
+1  110  0.333  0.355   0.249  0.245  0.039  0.037
+2  109  0.871  0.927   0.722  0.771  0.032  0.041
+3  110  0.968  0.964   0.841  0.827  0.017  0.033
+
+test joint Gaia only, FROZEN  all: n 420 said 0.563 two 0.474 said_r 0.382 right 0.383
+     n   said    two  said_r  right    se2    se1
+g                                                
+1  140  0.177  0.107   0.073  0.057  0.031  0.021
+2  140  0.637  0.400   0.369  0.307  0.040  0.039
+3  140  0.877  0.914   0.703  0.786  0.027  0.036
+
+test joint Gaia only, refit (in sample)  all: n 420 said 0.488 two 0.474 said_r 0.395 right 0.383
+     n   said    two  said_r  right    se2    se1
+g                                                
+1  140  0.082  0.093   0.050  0.050  0.023  0.018
+2  140  0.496  0.414   0.371  0.329  0.040  0.039
+3  140  0.885  0.914   0.765  0.771  0.026  0.034
+
+dev joint with ZTF, frozen (in sample)  all: n 117 said 0.728 two 0.744 said_r 0.585 right 0.615
+    n   said    two  said_r  right    se2    se1
+g                                               
+1  39  0.378  0.436   0.239  0.308  0.067  0.060
+2  39  0.844  0.872   0.694  0.667  0.057  0.070
+3  39  0.963  0.923   0.821  0.872  0.030  0.058
+
+dev joint with ZTF, REFIT (out of sample)  all: n 117 said 0.718 two 0.744 said_r 0.626 right 0.615
+    n   said    two  said_r  right    se2    se1
+g                                               
+1  39  0.294  0.385   0.222  0.256  0.062  0.059
+2  39  0.892  0.949   0.783  0.718  0.049  0.064
+3  39  0.970  0.897   0.872  0.872  0.027  0.052
+
+dev joint Gaia only, frozen (in sample)  all: n 129 said 0.646 two 0.636 said_r 0.455 right 0.434
+    n   said    two  said_r  right    se2    se1
+g                                               
+1  43  0.272  0.209   0.135  0.070  0.060  0.048
+2  43  0.761  0.721   0.495  0.419  0.064  0.071
+3  43  0.906  0.977   0.737  0.814  0.044  0.062
+
+dev joint Gaia only, REFIT (out of sample)  all: n 129 said 0.594 two 0.636 said_r 0.484 right 0.434
+    n   said    two  said_r  right    se2    se1
+g                                               
+1  43  0.163  0.209   0.107  0.070  0.052  0.044
+2  43  0.696  0.721   0.546  0.419  0.068  0.073
+3  43  0.922  0.977   0.800  0.814  0.040  0.058
+
+test joint with ZTF: word {'no': 163, "can't say": 142, nan: 13, 'yes': 11}  ztf_period>=20 20
+                        n     f2     r2    two     f1     r1  right
+word      ztf_period                                               
+can't say False       134  0.758  0.755  0.746  0.585  0.641  0.619
+          True          8  0.624  0.680  0.500  0.497  0.583  0.375
+no        False       162  0.717  0.704  0.765  0.516  0.575  0.630
+          True          1  0.947  0.970  1.000  0.805  0.864  1.000
+none      False        13  0.687  0.594  0.692  0.487  0.487  0.462
+yes       True         11  0.760  0.804  0.727  0.609  0.693  0.636
+
+dev found period < 0.5 d
+               n     f2     r2  two  right   margin
+route   noz                                        
+joint   False  6  0.046  0.057  0.0    0.0    1.342
+        True   9  0.056  0.060  0.0    0.0    4.062
+witness False  3  0.980  0.980  1.0    1.0  119.635
+dev OGLE period < 0.5 d (truth)
+               n  two  right
+route   noz                 
+joint   True   1  1.0    0.0
+witness False  3  1.0    1.0
+
+test found period < 0.5 d
+                n     f2     r2    two  right   margin
+route   noz                                           
+joint   False   9  0.118  0.192  0.444  0.444    9.011
+        True   44  0.069  0.087  0.023  0.023    4.449
+witness False   4  0.980  0.980  1.000  1.000  104.919
+test OGLE period < 0.5 d (truth)
+               n    two  right
+route   noz                   
+joint   False  5  1.000  0.800
+        True   9  0.444  0.111
+witness False  5  1.000  0.800
+                              n     f2     r2   two
+margin                noz                          
+(-1000000000.0, 10.0] False   5  0.053  0.055  0.20
+                      True   34  0.043  0.037  0.00
+(10.0, 100.0]         False   4  0.200  0.362  0.75
+                      True   10  0.161  0.258  0.10
+
+dev joint margin > 100: n 43, wrong beyond two 5
+           ogle_id  g_mag     nz  period  known   margin   chi    f2   r2
+OGLE-GD-ECL-527987 15.789 2197.0  18.448  2.050  234.188 1.233 0.894 0.97
+OGLE-GD-ECL-014238 17.241 1880.0  31.900 21.272  455.030 1.556 0.938 0.97
+OGLE-GD-ECL-556515 16.957 2020.0  52.845 13.213 3813.860 1.001 0.970 0.97
+OGLE-GD-ECL-542646 15.558  121.0   8.022  2.664  687.220 0.809 0.956 0.97
+OGLE-GD-ECL-021807 12.900  938.0   1.156  7.153  240.875 6.862 0.855 0.89
+
+test joint margin > 100: n 85, wrong beyond two 3
+            ogle_id  g_mag    nz  period  known  margin   chi    f2    r2       own      ztf said  theirs
+OGLE-BLG-ECL-593959 18.480 494.0   9.500  6.334 130.955 1.251 0.835 0.969     3.494   54.771 ynnn    True
+OGLE-BLG-ECL-218605 17.225 860.0  59.201 29.986 108.424 1.983 0.811 0.959 -3412.314 -209.309 nynn   False
+OGLE-BLG-ECL-545516 17.518 710.0  15.674 18.809 153.696 1.775 0.854 0.970    30.760  -27.469 ynnn   False
+
+test witness wrong beyond two:
+            ogle_id  g_mag  period   known  ratio_pk         own  own_n        ztf said  theirs             why  liked  ratio
+ OGLE-GD-ECL-494640 18.200  3.7430  1.3012    2.8766     70.6679  128.0   735.9492 ynnn    True    own readings 0.9874 1.3841
+OGLE-BLG-ECL-345653 18.676  0.8161  4.5432    0.1796 -16840.5733 2427.0    10.5362 nnnn   False                 0.4284 1.1504
+ OGLE-GD-ECL-015301 17.637  9.7538  3.7377    2.6096     68.2683  156.0   793.5446 ynnn    True    own readings 0.6660 1.1745
+ OGLE-GD-ECL-039331 17.224  3.3140  2.4855    1.3333      3.0189   99.0   280.9156 yyny   False                 0.9462 1.5969
+OGLE-BLG-ECL-574175 14.383  5.9955  5.9763    1.0032     -1.6240  108.0  1679.9680 ynnn    True both telescopes 0.9984 1.5354
+OGLE-BLG-ECL-567162 18.671  1.1528  1.1530    0.9998      0.4411   67.0    22.6150 yynn   False                 0.9990 1.1861
+OGLE-BLG-ECL-491217 16.470 12.4187  3.5575    3.4908     25.3882  113.0    92.8503 ynnn    True both telescopes 0.4794 1.3777
+ OGLE-GD-ECL-012092 17.100  6.0301  6.0351    0.9992      0.0013   92.0     0.0020 yyyy   False                 0.9999 1.3604
+ OGLE-GD-ECL-529042 13.942  9.3317 10.4976    0.8889     98.3671  136.0 14461.4935 ynnn    True    own readings 0.5098 1.7694
+ OGLE-GD-ECL-550441 18.117 10.3351  4.1292    2.5029     59.8379   96.0  2097.0152 ynnn    True    own readings 0.6267 1.4560
+ OGLE-GD-ECL-029602 17.239 14.1647  5.6653    2.5002     49.2712  147.0  1138.5749 ynnn    True both telescopes 0.5113 1.6055
+ OGLE-GD-ECL-562020 17.605  8.5602  5.7066    1.5000     16.0207  154.0   226.3154 ynyn   False                 0.9830 1.3098
+ OGLE-GD-ECL-551282 16.684  3.4387  3.4438    0.9985     19.3629   91.0    11.0250 ynnn   False                 0.0445 1.7320
+OGLE-BLG-ECL-541099 18.365 11.0159  7.3452    1.4997     -1.9084   77.0    64.7895 ynnn    True both telescopes 0.5209 1.2677
+
+counted wrong but within 1% of known, half or double:
+            ogle_id   route  period  known  near    off         own  own_n      ztf said  theirs     f2
+OGLE-BLG-ECL-574175 witness  5.9955 5.9763   1.0 0.0032     -1.6240  108.0 1679.968 ynnn    True 0.9800
+OGLE-BLG-ECL-567162 witness  1.1528 1.1530   1.0 0.0002      0.4411   67.0   22.615 yynn   False 0.9800
+OGLE-BLG-ECL-476790   joint  8.2435 8.2191   1.0 0.0030    -51.1462   77.0      NaN        False 0.2535
+OGLE-BLG-ECL-264347   joint  3.0447 6.1132   0.5 0.0039  -2791.2228 1097.0      NaN        False 0.7116
+OGLE-BLG-ECL-067506   joint  7.8085 7.7435   1.0 0.0083  -2310.7375 1271.0      NaN        False 0.6040
+OGLE-BLG-ECL-336473   joint  5.4391 5.4772   1.0 0.0070 -35425.2320 3051.0      NaN        False 0.7987
+ OGLE-GD-ECL-012092 witness  6.0301 6.0351   1.0 0.0008      0.0013   92.0    0.002 yyyy   False 0.9800
+OGLE-BLG-ECL-419774   joint  9.9970 9.9051   1.0 0.0092  -1952.6109  607.0      NaN        False 0.1055
+OGLE-BLG-ECL-098822   joint  7.4585 7.4405   1.0 0.0024 -11542.7333  783.0      NaN        False 0.6228
+OGLE-BLG-ECL-442708   joint  8.3870 8.4599   1.0 0.0087   -255.2125  126.0      NaN        False 0.1458
+ OGLE-GD-ECL-551282 witness  3.4387 3.4438   1.0 0.0015     19.3629   91.0   11.025 ynnn   False 0.9800
+
+excused:
+            ogle_id   route  period  known    own  own_n       ztf said             why  liked     r
+ OGLE-GD-ECL-494640 witness   3.743  1.301 70.668  128.0   735.949 ynnn    own readings  0.987 2.877
+ OGLE-GD-ECL-015301 witness   9.754  3.738 68.268  156.0   793.545 ynnn    own readings  0.666 2.610
+OGLE-BLG-ECL-593959   joint   9.500  6.334  3.494  125.0    54.771 ynnn both telescopes  0.705 1.500
+OGLE-BLG-ECL-574175 witness   5.996  5.976 -1.624  108.0  1679.968 ynnn both telescopes  0.998 1.003
+OGLE-BLG-ECL-491217 witness  12.419  3.558 25.388  113.0    92.850 ynnn both telescopes  0.479 3.491
+ OGLE-GD-ECL-529042 witness   9.332 10.498 98.367  136.0 14461.494 ynnn    own readings  0.510 0.889
+ OGLE-GD-ECL-550441 witness  10.335  4.129 59.838   96.0  2097.015 ynnn    own readings  0.627 2.503
+ OGLE-GD-ECL-029602 witness  14.165  5.665 49.271  147.0  1138.575 ynnn both telescopes  0.511 2.500
+OGLE-BLG-ECL-541099 witness  11.016  7.345 -1.908   77.0    64.789 ynnn both telescopes  0.521 1.500
+
+wrong, not excused, own > 10:
+            ogle_id   route  period  known    own  own_n     ztf said    f2
+OGLE-BLG-ECL-545712   joint   6.388  2.129 43.235   98.0 136.957 nnnn 0.932
+OGLE-BLG-ECL-474996   joint   6.316  4.211 10.751  211.0  97.069 yynn 0.729
+OGLE-BLG-ECL-545516   joint  15.674 18.809 30.760  200.0 -27.469 ynnn 0.854
+ OGLE-GD-ECL-562020 witness   8.560  5.707 16.021  154.0 226.315 ynyn 0.980
+ OGLE-GD-ECL-551282 witness   3.439  3.444 19.363   91.0  11.025 ynnn 0.980
+
+joint with ZTF, test: mean |refit - pooled| p_two 0.016  |refit - frozen| 0.066  p_right 0.02 0.076
+dev witness p_right frozen 0.894 refit 0.884 pooled 0.887 found 0.885 n 349
+test witness p_right frozen 0.889 refit 0.88 pooled 0.883 found 0.881 n 747
+
+solve: 27906 cols ['source_id', 'ra', 'dec', 'g_mag', 'period', 'gaia_class', 'p_binary', 'p_right', 'p_half', 'p_double', 'p_other', 'p_good', 'p_good2', 'in_dr3', 'known', 'sky', 'ogle_id', 'ogle_period', 'ogle_relation']
+ {'count': 27906.0, 'mean': 22.0, 'std': 27.2, 'min': -28.0, '25%': -0.8, '50%': 23.5, '75%': 44.8, 'max': 87.6}
+first 3000 of solve with a ztf file: 3000
+of the first 1500 files: fewer than 60 readings 108  zero 83
+solve period (Gaia) <0.5: 0.145

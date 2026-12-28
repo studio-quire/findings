@@ -1,0 +1,4 @@
+fail 4096857948125306752 KeyError(2)
+594 stars. corr(frequency, primary's phase) at the weighted middle: median |r| 0.24 , quartiles [0.11 0.43 0.63]
+the epoch where they are uncorrelated is off the chosen one by (days): median |shift| 196 , 90th pct 639 ; eclipse-time error there over the error at the chosen epoch: median 0.97 , 10th pct 0.77
+depths: the two differ by under 2 of the fit's errors for 156 , under 3 for 212 of 594 (the fit's errors, before k)

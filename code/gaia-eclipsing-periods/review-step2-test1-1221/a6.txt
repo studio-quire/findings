@@ -1,0 +1,7 @@
+as fixed [-0.271, 0.354, -0.171, 0.547]
+   test in sample             loglik   -403.0  witness  -203.7 joint  -199.4 | witness share .8-.999: n 164 said 0.824 found 0.750 | joint share <.95: n 123 said 0.615 found 0.675
+   development out of sample  loglik   -165.1  witness   -84.0 joint   -81.1 | witness share .8-.999: n 53 said 0.801 found 0.736 | joint share <.95: n 39 said 0.609 found 0.513
+interaction [-0.712, 0.447, 0.614, 0.542, -0.186]
+   test in sample             loglik   -399.9  witness  -202.1 joint  -197.8 | witness share .8-.999: n 164 said 0.806 found 0.750 | joint share <.95: n 123 said 0.662 found 0.675
+   development out of sample  loglik   -164.7  witness   -82.9 joint   -81.7 | witness share .8-.999: n 53 said 0.779 found 0.736 | joint share <.95: n 39 said 0.658 found 0.513
+cv loglik on test: as fixed -407.4  with interaction -405.0

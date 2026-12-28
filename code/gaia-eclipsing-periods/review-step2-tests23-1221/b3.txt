@@ -1,0 +1,9 @@
+p_two at cap 62 57 0.919 | below 73 said 0.556 right 27 0.37
+  cap misses: [['outside', 13.005, 4.334, 950.0, "can't say", 15.075], ['outside', 5.928, 1.482, 1339.0, "can't say", 15.995], ['outside', 4.874, 1.625, 1331.0, "can't say", 13.248], ['outside', 6.811, 27.246, 887.0, "can't say", 13.849], ['outside', 3.219, 4.829, 2350.0, "can't say", 13.952]]
+  below cap, with ZTF search 49 0.585 0.469  cap with ZTF 60
+  middle third: non-cap 28 right 21 + 17 cap; found between 0.733 and 0.844 said 0.919
+p2t at cap 73 68 0.932 | below 62 said 0.48 right 16 0.258
+  cap misses: [['outside', 13.005, 4.334, 950.0, "can't say", 15.075], ['outside', 5.928, 1.482, 1339.0, "can't say", 15.995], ['outside', 4.874, 1.625, 1331.0, "can't say", 13.248], ['outside', 6.811, 27.246, 887.0, "can't say", 13.849], ['outside', 3.219, 4.829, 2350.0, "can't say", 13.952]]
+  below cap, with ZTF search 40 0.514 0.35  cap with ZTF 69
+  middle third: non-cap 17 right 11 + 28 cap; found between 0.756 and 0.867 said 0.945
+agree: joint nz<60 69 of 127 ; witness exact 150 joint exact 75 joint two 95

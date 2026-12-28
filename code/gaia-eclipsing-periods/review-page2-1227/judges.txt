@@ -1,0 +1,23 @@
+                      size  sum   mean
+faint fams                            
+False ASAS-SN          109   95  0.872
+      ASAS-SN+other     14   13  0.929
+      ZTF data          40   34  0.850
+      ZTF data+other     4    4  1.000
+      other            116  108  0.931
+True  ASAS-SN            4    2  0.500
+      ZTF data         101   91  0.901
+      ZTF data+other     3    3  1.000
+      other             81   77  0.951
+faint judged only from ZTF data: 101 of 189 | faint with a judge not from ZTF data: 88 agree 0.9318181818181818
+judges not built on ZTF data: bright 243 0.9053497942386831 | faint 88 0.9318181818181818
+
+figure: stars at G, gaia_period, found from the caption
+2034567965697300864 32.263006 17.41 4.13069 2.753715 0.98 witness solve 1909.0 111.0 yes 0.006461 0.006461 ok
+2003824276219559424 55.313135 17.212 4.496174 4.735472 0.98 witness solve 3483.0 94.0 yes 0.003096 0.003096 ok
+1139609171870442624 76.776357 17.34 0.687555 5.838629 0.97 joint solve 92.0 101.0 no 0.073911 0.044819 ok
+2226667421715624064 70.957118 15.655 5.163372 6.12657 0.98 witness solve 1158.0 84.0 yes 0.006745 0.006143 ok
+3239928340884292480 5.638474 14.95 3.368047 6.735771 0.98 witness solve 844.0 59.0 yes 0.014703 0.014703 one dip unseen
+2194325218465510528 61.2765 17.249 0.263953 7.153108 0.98 witness solve 1909.0 95.0 yes 0.00579 0.00579 ok
+467531108852003456 62.770684 15.69 94.074047 23.525703 0.97 joint solve 2473.0 159.0 yes 0.004996 0.004172 ok
+4542888515023520896 14.765558 16.797 259.421612 27.692406 0.97 joint solve 1641.0 95.0 yes 0.007251 0.007251 ok

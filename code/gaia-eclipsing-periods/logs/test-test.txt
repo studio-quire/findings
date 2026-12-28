@@ -1,0 +1,86 @@
+test: 1497 stars, {'joint': 749, 'witness': 747, 'none': 1}; without an answer: 0 the archive gave no readings of, 0 errors , the rest too few readings
+differ from the known period by more than a factor of two: 318 ; the other survey's mistakes by the rule: {('joint', 'both telescopes'): 1, ('witness', 'both telescopes'): 4, ('witness', 'own readings'): 4}
+          source_id  set             ogle_id  g_mag   route  period  known  p_two        own  own_n       ztf said  theirs             why
+4155353787782502272 test  OGLE-GD-ECL-494640 18.200 witness   3.743  1.301  0.980     70.668  128.0   735.949 ynnn    True    own readings
+3373652834841972992 test  OGLE-GD-ECL-015301 17.637 witness   9.754  3.738  0.980     68.268  156.0   793.545 ynnn    True    own readings
+4094994993089115776 test OGLE-BLG-ECL-574175 14.383 witness   5.996  5.976  0.980     -1.624  108.0  1679.968 ynnn    True both telescopes
+4122097615449216000 test OGLE-BLG-ECL-491217 16.470 witness  12.419  3.558  0.980     25.388  113.0    92.850 ynnn    True both telescopes
+4266836467099839744 test  OGLE-GD-ECL-529042 13.942 witness   9.332 10.498  0.980     98.367  136.0 14461.494 ynnn    True    own readings
+4512725097206102272 test  OGLE-GD-ECL-550441 18.117 witness  10.335  4.129  0.980     59.838   96.0  2097.015 ynnn    True    own readings
+3100221232367512320 test  OGLE-GD-ECL-029602 17.239 witness  14.165  5.665  0.980     49.271  147.0  1138.575 ynnn    True both telescopes
+4067203049995985280 test OGLE-BLG-ECL-541099 18.365 witness  11.016  7.345  0.980     -1.908   77.0    64.789 ynnn    True both telescopes
+4146131320396283520 test OGLE-BLG-ECL-593959 18.480   joint   9.500  6.334  0.835      3.494  125.0    54.771 ynnn    True both telescopes
+4065046087393271168 test OGLE-BLG-ECL-345653 18.676 witness   0.816  4.543  0.980 -16840.573 2427.0    10.536 nnnn   False                
+3112698765196846208 test  OGLE-GD-ECL-039331 17.224 witness   3.314  2.486  0.980      3.019   99.0   280.916 yyny   False                
+4150604958330257536 test OGLE-BLG-ECL-567162 18.671 witness   1.153  1.153  0.980      0.441   67.0    22.615 yynn   False                
+3349964058682531840 test  OGLE-GD-ECL-012092 17.100 witness   6.030  6.035  0.980      0.001   92.0     0.002 yyyy   False                
+4212220937111797248 test  OGLE-GD-ECL-562020 17.605 witness   8.560  5.707  0.980     16.021  154.0   226.315 ynyn   False                
+4312414763159557120 test  OGLE-GD-ECL-551282 16.684 witness   3.439  3.444  0.980     19.363   91.0    11.025 ynnn   False                
+4144198314602356864 test OGLE-BLG-ECL-574383 17.078   joint   0.924  2.236  0.933   -596.321  106.0       NaN        False                
+4148741153031687040 test OGLE-BLG-ECL-545712 19.026   joint   6.388  2.129  0.932     43.235   98.0   136.957 nnnn   False                
+4089438134390260992 test OGLE-BLG-ECL-620041 16.449   joint   0.986 18.772  0.906  -3442.167  245.0  -161.265 nyny   False                
+4109883136502376960 test OGLE-BLG-ECL-011222 19.353   joint   1.192  0.822  0.878  -1311.302  217.0   -19.894 nynn   False                
+4062954781915756672 test OGLE-BLG-ECL-329497 16.669   joint   1.457  4.371  0.875 -11761.776 3123.0       NaN        False                
+4076768874238854912 test OGLE-BLG-ECL-667792 16.711   joint   0.541  5.222  0.865    -91.529  115.0       NaN        False                
+4102061833554785920 test OGLE-BLG-ECL-684393 15.316   joint   1.744  4.440  0.858  -1315.751  113.0       NaN        False                
+4052094454580379776 test OGLE-BLG-ECL-633620 18.349   joint   7.622  5.081  0.856   -321.292  246.0   -20.661 nnnn   False                
+4119469366010692224 test OGLE-BLG-ECL-545516 17.518   joint  15.674 18.809  0.854     30.760  200.0   -27.469 ynnn   False                
+4064868649374376832 test OGLE-BLG-ECL-308795 18.231   joint   4.081 12.093  0.845 -29299.425 2423.0       NaN        False                
+4123242825530334592 test OGLE-BLG-ECL-525622 18.989   joint   3.162 10.014  0.831   -169.478  210.0   -11.184 nnnn   False                
+4069122801590190720 test OGLE-BLG-ECL-566863 18.843   joint   1.293 11.879  0.828    -85.650  108.0   -38.220 nnnn   False                
+4103053455602769920 test OGLE-BLG-ECL-661289 18.916   joint   3.657  2.728  0.826   -512.409  254.0       NaN        False                
+4069350155681731200 test OGLE-BLG-ECL-218605 17.225   joint  59.201 29.986  0.811  -3412.314  394.0  -209.309 nynn   False                
+4067128184467659520 test OGLE-BLG-ECL-080995 19.336   joint   6.107  5.077  0.804  -1512.819  209.0       NaN        False                
+4089641849017755904 test OGLE-BLG-ECL-400689 19.487   joint   1.163  1.067  0.803  -3059.806  568.0       NaN        False                
+4106587526503133056 test OGLE-BLG-ECL-669409 15.040   joint   2.072  2.937  0.803  -3022.999  254.0       NaN        False                
+4108680481233211520 test OGLE-BLG-ECL-463805 14.215   joint   7.971 12.369  0.802  -3952.949  220.0       NaN        False                
+
+1. Gaia's yes: 739 stars, right up to two 0.9919 (raw 0.9813 of 747); the mark is 0.97: HOLDS 
+
+2. stated and found; fails only beyond 5 points and beyond 2 standard errors
+   p_two    all             n  1487  said 0.808  found 0.792  +/- 0.007   raw 0.787 
+   p_two    joint, third 1  n   250  said 0.254  found 0.176  +/- 0.025   raw 0.176 FAILS
+   p_two    joint, third 2  n   249  said 0.736  found 0.635  +/- 0.027   raw 0.635 FAILS
+   p_two    joint, third 3  n   249  said 0.924  found 0.976  +/- 0.017   raw 0.976 FAILS
+   p_two    witness         n   739  said 0.980  found 0.992  +/- 0.005   raw 0.981 
+   p_right  all             n  1487  said 0.670  found 0.687  +/- 0.009   raw 0.682 
+   p_right  joint, third 1  n   250  said 0.129  found 0.132  +/- 0.020   raw 0.132 
+   p_right  joint, third 2  n   249  said 0.491  found 0.478  +/- 0.029   raw 0.478 
+   p_right  joint, third 3  n   249  said 0.743  found 0.847  +/- 0.025   raw 0.847 FAILS
+   p_right  witness         n   739  said 0.889  found 0.890  +/- 0.011   raw 0.881 
+   -> FAILS 
+
+shown: by period found
+                         n   said    two  said_right  right
+period        route                                        
+(0.0, 0.5]    joint     53  0.078  0.094       0.053  0.094
+              witness    4  0.980  1.000       0.877  1.000
+(0.5, 1.0]    joint     69  0.669  0.449       0.436  0.319
+              witness   33  0.980  0.970       0.879  0.818
+(1.0, 2.0]    joint    119  0.769  0.697       0.540  0.597
+              witness  147  0.980  0.993       0.884  0.898
+(2.0, 5.0]    joint    245  0.769  0.739       0.555  0.608
+              witness  333  0.980  0.994       0.885  0.889
+(5.0, 10.0]   joint    159  0.661  0.629       0.468  0.522
+              witness  177  0.980  0.989       0.890  0.876
+(10.0, 20.0]  joint     66  0.380  0.485       0.297  0.348
+              witness   45  0.980  1.000       0.933  0.978
+(20.0, 60.0]  joint     31  0.442  0.355       0.333  0.258
+(60.0, 100.0] joint      6  0.444  0.333       0.312  0.333
+
+shown: by G
+                n   said    two  said_right  right
+g_mag                                             
+[12.5, 14.0)   29  0.796  0.759       0.722  0.655
+[14.0, 15.0)   54  0.920  0.889       0.822  0.741
+[15.0, 16.0)  104  0.890  0.875       0.784  0.760
+[16.0, 17.0)  181  0.872  0.851       0.759  0.779
+[17.0, 18.0)  376  0.819  0.795       0.690  0.702
+[18.0, 19.0)  530  0.777  0.775       0.623  0.651
+[19.0, 19.6)  213  0.742  0.718       0.574  0.624
+
+shown: by set
+                n   said    two  said_right  right
+set  route                                        
+test joint    748  0.637  0.595       0.454  0.485
+     witness  739  0.980  0.992       0.889  0.890

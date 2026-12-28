@@ -1,0 +1,55 @@
+outside tess css, with the odds taken from the test stars (step2/odds-test.json; shown, not judged; the judged score is logs2/test-outside.txt)
+
+1. Gaia's yes: 531 stars, right up to two 0.9849 (raw 0.9614 of 544); the mark is 0.97: HOLDS 
+
+2. stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n   666  said 0.932  found 0.911  +/- 0.007   raw 0.891 
+   p_two    joint, third 1  n    45  said 0.320  found 0.111  +/- 0.059   raw 0.111 FAILS
+   p_two    joint, third 2  n    45  said 0.945  found 0.756  +/- 0.033   raw 0.756 FAILS
+   p_two    joint, third 3  n    45  said 0.970  found 1.000  +/- 0.025   raw 1.000 
+   p_two    witness         n   531  said 0.980  found 0.985  +/- 0.006   raw 0.961 
+   p_right  all             n   666  said 0.854  found 0.703  +/- 0.012   raw 0.687 low, not judged
+   p_right  joint, third 1  n    45  said 0.269  found 0.067  +/- 0.058   raw 0.067 low, not judged
+   p_right  joint, third 2  n    45  said 0.859  found 0.533  +/- 0.051   raw 0.533 low, not judged
+   p_right  joint, third 3  n    45  said 0.888  found 0.844  +/- 0.047   raw 0.844 
+   p_right  witness         n   531  said 0.901  found 0.759  +/- 0.013   raw 0.741 low, not judged
+   -> FAILS (P(right) shown only: these lists have half or twice the period of one star in six to ten)
+
+shown: by period found
+                         n   said    two  said_right  right
+period        route                                        
+(0.0, 0.5]    joint      8  0.379  0.125       0.351  0.000
+              witness    2  0.980  1.000       0.919  1.000
+(0.5, 1.0]    joint      6  0.764  0.500       0.708  0.333
+              witness   20  0.980  1.000       0.914  0.750
+(1.0, 2.0]    joint     15  0.788  0.533       0.708  0.400
+              witness   68  0.980  1.000       0.903  0.735
+(2.0, 5.0]    joint     23  0.774  0.652       0.687  0.391
+              witness  239  0.980  0.987       0.893  0.791
+(5.0, 10.0]   joint     45  0.851  0.800       0.772  0.711
+              witness  153  0.980  0.980       0.909  0.719
+(10.0, 20.0]  joint     24  0.676  0.542       0.604  0.375
+              witness   48  0.980  0.958       0.906  0.771
+(20.0, 60.0]  joint     12  0.726  0.667       0.659  0.583
+              witness    1  0.980  1.000       0.919  0.000
+(60.0, 100.0] joint      2  0.056  0.000       0.042  0.000
+
+shown: by G
+                n   said    two  said_right  right
+g_mag                                             
+[12.5, 14.0)  299  0.919  0.893       0.843  0.699
+[14.0, 15.0)  206  0.944  0.932       0.861  0.718
+[15.0, 16.0)  124  0.934  0.911       0.858  0.677
+[16.0, 17.0)   20  0.967  0.950       0.889  0.700
+[17.0, 18.0)   12  0.976  0.917       0.899  0.750
+[18.0, 19.0)    5  0.980  1.000       0.919  0.800
+
+shown: by set
+                   n   said    two  said_right  right
+set     route                                        
+css     joint      6  0.926  0.833       0.809  0.667
+        witness   31  0.980  0.968       0.918  0.774
+outside joint     79  0.753  0.620       0.682  0.443
+        witness  349  0.980  0.980       0.903  0.742
+tess    joint     50  0.711  0.600       0.639  0.520
+        witness  151  0.980  1.000       0.892  0.795

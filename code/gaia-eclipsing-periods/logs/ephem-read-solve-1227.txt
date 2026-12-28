@@ -1,0 +1,9 @@
+solve 27118 stars with an ephemeris, G 12.5 and fainter; flags {'ok': 25766, 'one dip unseen': 1286, 'poor': 66}
+ZTF halves, the fit's errors: n=19348, median |z| 0.80 (0.67 if honest), beyond 2: 13.1% (4.6%), beyond 3: 4.4% (0.3%)
+ZTF halves, with k and a:    n=19348, median |z| 0.42 (0.67 if honest), beyond 2: 2.7% (4.6%), beyond 3: 0.8% (0.3%)
+with Gaia against ZTF alone, nested, the fit's errors: n=22859, median |z| 0.83 (0.67 if honest), beyond 2: 15.2% (4.6%), beyond 3: 6.2% (0.3%)
+                                     with k (no floor): n=22859, median |z| 0.52 (0.67 if honest), beyond 2: 5.6% (4.6%), beyond 3: 2.3% (0.3%)
+carried forward h1 -> h2 (1.10 spans, median miss 10 min): n=19348, median |z| 0.43 (0.67 if honest), beyond 2: 2.3% (4.6%), beyond 3: 0.6% (0.3%)
+carried forward t1 -> t3 (2.31 spans, median miss 21 min): n=17175, median |z| 0.43 (0.67 if honest), beyond 2: 2.6% (4.6%), beyond 3: 0.8% (0.3%)
+against OGLE's listed period, with k and a: n=100, median |z| 1.30 (0.67 if honest), beyond 2: 39.0% (4.6%), beyond 3: 32.0% (0.3%) | relative difference, median 7.08e-06 | my relative error, median 4.74e-06
+depths alike within 3 errors: 6574 of 27118 | a dip unseen: 1329 | time and period correlated at the chosen cycle, |r| median 0.001 max 0.836 | deepest dip 3.91 mag

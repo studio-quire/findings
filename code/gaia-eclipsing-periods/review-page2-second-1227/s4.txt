@@ -1,0 +1,10 @@
+['source_id', 'ogle_id', 'ogle_period', 'ogle_relation']
+250 matched 250
+one eclipse a cycle: 5 stars | times: median |z| 1.43, beyond 3: 1 | median miss 8.9 min | periods beyond 3: 1
+the rest: 245 stars | times: median |z| 0.61, beyond 3: 10 | median miss 6.4 min | periods beyond 3: 7
+               source_id    route  sepmin  dt_min  dt_err_min   z_T   z_P
+17   4117267254770064128    joint  215.70   10.91       15.49  0.70 -5.79
+27   3350987364706749568  witness   41.84    8.00        5.59  1.43  1.54
+88   4505459593046035584  witness    8.05   -1.40        1.93 -0.72  0.83
+125  4075047004635501312    joint  133.68 -113.15       75.28 -1.50 -2.55
+198  4074402892647389568    joint   66.19    8.85        2.23  3.97 -0.36

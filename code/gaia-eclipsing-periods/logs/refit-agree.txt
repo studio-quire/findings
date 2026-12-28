@@ -1,0 +1,51 @@
+agree, with the odds taken from the test stars (step2/odds-test.json; shown, not judged; the judged score is logs2/test-agree.txt)
+
+1. Gaia's yes: 172 stars, right up to two 1.0000 (raw 1.0000 of 172); the mark is 0.97: HOLDS (shown, not judged)
+
+2. stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n   299  said 0.854  found 0.893  +/- 0.014   raw 0.893 
+   p_two    joint, third 1  n    43  said 0.277  found 0.349  +/- 0.061   raw 0.349 
+   p_two    joint, third 2  n    42  said 0.819  found 0.905  +/- 0.058   raw 0.905 
+   p_two    joint, third 3  n    42  said 0.962  found 1.000  +/- 0.029   raw 1.000 
+   p_two    witness         n   172  said 0.980  found 1.000  +/- 0.011   raw 1.000 
+   p_right  all             n   299  said 0.747  found 0.753  +/- 0.020   raw 0.753 
+   p_right  joint, third 1  n    43  said 0.202  found 0.279  +/- 0.056   raw 0.279 
+   p_right  joint, third 2  n    42  said 0.651  found 0.643  +/- 0.070   raw 0.643 
+   p_right  joint, third 3  n    42  said 0.849  found 0.857  +/- 0.053   raw 0.857 
+   p_right  witness         n   172  said 0.882  found 0.872  +/- 0.024   raw 0.872 
+   -> HOLDS 
+
+shown: by period found
+                       n   said    two  said_right  right
+period       route                                       
+(0.0, 0.5]   joint     5  0.067  0.000       0.056  0.000
+             witness   2  0.980  1.000       0.887  0.500
+(0.5, 1.0]   joint     8  0.626  0.625       0.531  0.375
+             witness   7  0.980  1.000       0.894  0.857
+(1.0, 2.0]   joint    18  0.766  0.889       0.631  0.667
+             witness  30  0.980  1.000       0.870  0.833
+(2.0, 5.0]   joint    43  0.734  0.744       0.588  0.581
+             witness  74  0.980  1.000       0.888  0.878
+(5.0, 10.0]  joint    40  0.750  0.800       0.638  0.700
+             witness  38  0.980  1.000       0.875  0.921
+(10.0, 20.0] joint     8  0.505  0.875       0.405  0.500
+             witness  20  0.980  1.000       0.901  0.900
+(20.0, 60.0] joint     5  0.398  0.600       0.346  0.600
+             witness   1  0.980  1.000       0.663  0.000
+
+shown: by G
+               n   said    two  said_right  right
+g_mag                                            
+[12.5, 14.0)   8  0.903  0.875       0.813  0.875
+[14.0, 15.0)  12  0.904  0.917       0.793  0.750
+[15.0, 16.0)  31  0.899  0.935       0.797  0.806
+[16.0, 17.0)  43  0.894  0.907       0.808  0.860
+[17.0, 18.0)  66  0.833  0.879       0.742  0.742
+[18.0, 19.0)  91  0.841  0.901       0.729  0.758
+[19.0, 19.6)  48  0.820  0.854       0.680  0.604
+
+shown: by set
+                 n   said    two  said_right  right
+set   route                                        
+agree joint    127  0.683  0.748       0.564  0.591
+      witness  172  0.980  1.000       0.882  0.872

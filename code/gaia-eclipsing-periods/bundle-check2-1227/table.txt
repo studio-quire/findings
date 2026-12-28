@@ -1,0 +1,69 @@
+rows 27906 {'witness': 18770, 'joint': 9133, "can't say": 3} over .9 23663 0.8480450130810308 {'witness': 18770, 'joint': 4893} all witness over .9 True
+no answer
+                  source_id  n_ztf  n_gaia
+14271  2921552070329230848    0.0    34.0
+20026  4052474993157789952   10.0    30.0
+20663  4093681837020320384    0.0    42.0
+selection: G 12.5 19.499 dec -27.998716 p_binary 0.9021999835968018 p_other 0.5001000165939331
+Gaia readings pct 5,10,50,90,95 [ 48.  52.  74. 108. 120.] share 40-150 0.9855944958073533 ZTF pct [   0.    110.   1124.   2128.   2679.75]
+joint n_ztf<60 1987 0.07121098089811131 ztf_period empty 2032 rest 45 gaia_says empty same True
+gaia_says by route {'joint': {'': 2032, "can't say": 4041, 'no': 1807, 'yes': 1253}, 'witness': {'': 0, "can't say": 0, 'no': 0, 'yes': 18770}} | yes but joint: ztf_period min 20.01888345096231 | witness ztf_period max 19.981022957141523
+differs by more than two 23163 Gaia up to two 4740 0.16987420707450812 over .9 0.18514135992900307 1-p_other 0.15416169256496332 0.15727635153459435
+expected 24231.284495463624 with low joint at 10/54/.41 23247.375915395754
+bb            [0, 10)  [10, 30)  [30, 91)
+gb                                       
+[0.0, 16.0)     0.903     0.896     0.898
+[16.0, 17.5)    0.910     0.906     0.896
+[17.5, 18.5)    0.898     0.892     0.902
+[18.5, 19.5)    0.867     0.884     0.890
+faint 0.7725692577859011 faint and off 0.3038741353976275
+p_two         False   True    All
+row_0                            
+day               1      7      8
+half             40    502    542
+none           3573  15988  19561
+other ratio     195   1407   1602
+same            174   2127   2301
+three halves     13     78     91
+twice           145   1752   1897
+two thirds       99   1802   1901
+All            4240  23663  27903
+day chance, simple ratios out {0.1: 36, 0.2: 29, 0.25: 21, 0.3: 16, 0.4: 15, 0.5: 13, 0.6: 18, 0.7: 10, 0.75: 5, 0.8: 13, 0.9: 10}
+ratio windows moved {-0.01: 280, -0.006: 278, 0.006: 277, 0.01: 284}
+flags {'ok': 26340, 'one dip unseen': 1278, 'poor': 179, 'no dip seen': 105, 'error': 1} errors 27797 solve with ephemeris 27118
+corr median 0.001278061095989739 >.1 58 max 0.8358266234794745
+JD of 2028-01-01 2461771.5 of 2030-01-01 2462502.5
+  carried to 2027-12-31 {'joint': (31.5, 119.6, 8855), 'witness': (11.1, 25.1, 18763)} | over .9 only {'joint': (27.4, 71.3), 'witness': (11.1, 25.1)}
+  carried to 2028-01-01 {'joint': (31.5, 119.6, 8855), 'witness': (11.1, 25.1, 18763)} | over .9 only {'joint': (27.4, 71.3), 'witness': (11.1, 25.1)}
+  carried to check.py 2462502.5 {'joint': (38.2, 142.7, 8855), 'witness': (13.6, 30.4, 18763)} | over .9 only {'joint': (33.5, 86.3), 'witness': (13.6, 30.4)}
+epoch years [2016.69865339 2019.56650017 2021.3059331 ]
+period range 0.16708019194190482 99.94847189220093 witness over 20 d 37
+one dip 752 545 other columns empty True flags {'ok': 686, 'one dip unseen': 57, 'poor': 9}
+near_day 129 True {'witness': 69, 'joint': 60}
+ pile joint+ztf [(16, 1.7), (18, 4.5), (18, 8.2)]
+ pile witness [(5, 11.7), (27, 28.3), (37, 41.5)]
+joint <=.9 4240 joint<.5d 340 n_ztf>=60 share 0.9286891707876442 0.9287890191018887
+gaps 2163 1922 {'joint': 1922} well 25916 241 30 not filled 6 gap_ztf==1 where n_ztf 0 True
+not binaries 841.3338468670845 0.030148851389202484
+other eclipse: after by phase, max mismatch 1.9886450541850564e-09 phase range 0.05033343760760545 0.9494859085511962 | deeper really deeper 0.9545674418604652 | other_error empty 1967 depth<=0 5 22
+unseen: depth_other empty 1.0 n 1278
+depths_alike values {False: 20594, True: 6451, None: 858}
+observer snippet rows 23627
+lists rows 32060 columns ['source_id', 'list', 'source', 'name', 'type', 'period', 'sep'] {'gaiadr3': 13624, 'vsx: Gaia DR3': 13574, 'atlas: dubious': 2721, 'vsx: another survey': 889, 'atlas: a class': 570, 'asassn': 504, 'ztf': 178}
+solve over .9 23036 test 2 627 any list 13220 two 1938
+                      size   sum   mean
+source                                 
+asassn                  57    54  0.947
+atlas: a class         383   186  0.486
+atlas: dubious        2159    87  0.040
+gaiadr3              11513  1383  0.120
+vsx: Gaia DR3        11623  1310  0.113
+vsx: another survey    453   410  0.905
+ztf                    146   131  0.897
+DR3 against DR4 {'same4': 0.0318, 'm4': 0.0553, 'm': 0.1201}
+  with VSX DR3 11901 {'same4': 0.0308, 'm4': 0.0536, 'm': 0.1165}
+nobody 21098 0.9158708109046709 no list 9816 DR4s own 3889 new 17209 0.7470480986282341 expected 16269.249088838927 14685.00620287092
+look faint (189, np.float64(91.5)) off (66, np.float64(90.9)) bright (283, np.float64(89.8)) {'size': {'joint': 70, 'witness': 402}, 'sum': {'joint': 59, 'witness': 368}, 'mean': {'joint': 0.8428571428571429, 'witness': 0.9154228855721394}}
+  2 s.e. of the difference 0.054344165700834446
+not on ZTF: faint (88, np.float64(93.2)) bright (243, np.float64(90.5))
+like for like (341, np.float64(87.4)) test 2 (456, np.float64(93.6)) test2 where not DR4 (454, np.float64(93.6)) atlas (383, np.float64(48.6)) (142, np.float64(59.9))

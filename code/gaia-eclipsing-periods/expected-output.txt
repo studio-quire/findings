@@ -1,0 +1,134 @@
+ok    27906 rows, one a star, sorted by source_id
+
+answers: {"can't say": 3, 'joint': 9133, 'witness': 18770}; without one: [('2921552070329230848', '0', '34'), ('4052474993157789952', '10', '30'), ('4093681837020320384', '0', '42')]
+p_two over 0.9: 23663 of 27903 (84.8%); by route {'joint': 4893, 'witness': 18770}
+summed p_binary x p_two over the answers: 24231
+mean p_two in step 1's twelve cells: 0.867 to 0.910; lowest in G band 3 (0 brightest), latitude band 0 (0 within 10 degrees)
+answers within 10 degrees of the plane: 58.8%; G 16 or fainter: 77.3%; G 16 or fainter and 10 degrees or more off the plane: 30.4%
+ephemeris flags among the answers: {'error': 1, 'no dip seen': 105, 'ok': 26340, 'one dip unseen': 1278, 'poor': 179}; with a period error: 27797
+
+the found period against Gaia's listed one: all, over 0.9
+  own            2301   2127
+  twice          1897   1752
+  half            542    502
+  2/3            1901   1802
+  3/2              91     78
+  another n/m    1602   1407
+  a day off         8      7
+  none          19561  15988
+  a day off by chance (at k - 1/2 cycles a day): 15
+  a day off, simple ratios left out: 8; the same count at k + 0.1, 0.2, 0.25, 0.3, 0.5, 0.7, 0.75: [36, 29, 21, 16, 13, 10, 5]
+  another n/m: 1602; the same windows moved by -1%, -0.6%, +0.6%, +1%: [281, 278, 277, 284]
+  Gaia's listed period right up to two after all: 17.0% of all, 18.5% of those over 0.9; the first page's mean 1 - p_other: 15.4%, 15.7%
+
+gap_ztf over 0.1: 2163, of them ZTF fewer than 60 readings 1922 (routes {'joint': 1922}); of the 25916 answers ZTF saw well, 241, Gaia filling all but 6
+
+who had them before, answers over 0.9, the stars to solve alone: 23036
+  asassn                   57 stars, the found one    35, up to two    54 (94.7%)
+  atlas: a class          383 stars, the found one    51, up to two   186 (48.6%)
+  atlas: dubious         2159 stars, the found one    36, up to two    87 (4.0%)
+  gaiadr3               11513 stars, the found one   659, up to two  1383 (12.0%)
+  vsx: Gaia DR3         11623 stars, the found one   613, up to two  1310 (11.3%)
+  vsx: another survey     453 stars, the found one   331, up to two   410 (90.5%)
+  ztf                     146 stars, the found one   109, up to two   131 (89.7%)
+  any list: 13220, up to two 1938; a survey of its own: 778, up to two 568; nobody up to two 21098 (91.6%); no list at all 9816; only DR3 or ATLAS dubious 12442
+  expected right among those nobody had: up to two 19967, exactly 18027
+
+who had them before, answers over 0.9, the second test's stars: 627
+  asassn                  412 stars, the found one   289, up to two   383 (93.0%)
+  atlas: a class          142 stars, the found one    24, up to two    85 (59.9%)
+  atlas: dubious          288 stars, the found one     6, up to two    10 (3.5%)
+  gaiadr3                 290 stars, the found one    32, up to two    66 (22.8%)
+  vsx: Gaia DR3           103 stars, the found one     6, up to two    14 (13.6%)
+  vsx: another survey     360 stars, the found one   254, up to two   334 (92.8%)
+  ztf                      25 stars, the found one    20, up to two    25 (100.0%)
+  any list: 547, up to two 437; a survey of its own: 464, up to two 430; nobody up to two 190 (30.3%); no list at all 80; only DR3 or ATLAS dubious 83
+  expected right among those nobody had: up to two 180, exactly 164
+
+the relative look (judges: ASAS-SN, ZTF's list, VSX's other surveys), stars to solve over 0.9:
+  brighter than G 16: 283, agree up to two 89.8%
+  G 16 or fainter: 189, agree up to two 91.5%
+  of those, 10 degrees or more off the plane: 66, agree up to two 90.9%
+  route witness: 402, agree up to two 91.5%
+  route joint: 70, agree up to two 84.3%
+  ATLAS's classed entries: 383, 48.6%; the second test's stars with the same judges: 456, 93.6%; with ATLAS's classed: 142, 59.9%
+
+the tests (excused: the other survey's mistake, by the rule fixed beforehand; raw: nothing excused)
+  test 1: 1496 scored; Gaia's yes right up to two 99.2% of 739 (raw 98.1% of 747)
+    joint (748), the odds fixed beforehand, thirds said 25%, 74%, 92%; found 18%, 63%, 98%; over all said 80.8%, found 79.2%
+    joint (748), the table's odds, thirds said 15%, 68%, 95%; found 15%, 67%, 97%; over all said 78.4%, found 79.2%
+    the table's odds: at the cap of 0.97 111, right 110; below it 637, said 52.5%, right 52.6%
+    joint, ZTF covers the cycle: 310, right up to two 229 (74%); said, fixed odds 72%, table's 72%
+    joint, ZTF gap over 0.1, Gaia fills it: 283, right up to two 142 (50%); said, fixed odds 58%, table's 51%
+    joint, ZTF gap over 0.1, Gaia leaves one too: 156, right up to two 74 (47%); said, fixed odds 57%, table's 49%
+  test 2: 681 scored; Gaia's yes right up to two 98.5% of 531 (raw 96.1% of 544)
+    joint (135), the odds fixed beforehand, thirds said 35%, 92%, 97%; found 13%, 80%, 93%; over all said 93.3%, found 91.1%
+    joint (135), the table's odds, thirds said 32%, 94%, 97%; found 11%, 76%, 100%; over all said 93.2%, found 91.1%
+    the table's odds: at the cap of 0.97 73, right 68; below it 62, said 48.0%, right 25.8%
+    joint, ZTF covers the cycle: 112, right up to two 79 (71%); said, fixed odds 80%, table's 81%
+    joint, ZTF gap over 0.1, Gaia fills it: 19, right up to two 4 (21%); said, fixed odds 56%, table's 51%
+    joint, ZTF gap over 0.1, Gaia leaves one too: 6, right up to two 1 (17%); said, fixed odds 42%, table's 41%
+  test 3: 299 scored; Gaia's yes right up to two 100.0% of 172 (raw 100.0% of 172)
+    joint (127), the odds fixed beforehand, thirds said 38%, 81%, 94%; found 40%, 86%, 100%; over all said 86.6%, found 89.3%
+    joint (127), the table's odds, thirds said 28%, 82%, 96%; found 35%, 90%, 100%; over all said 85.4%, found 89.3%
+    the table's odds: at the cap of 0.97 27, right 27; below it 100, said 60.5%, right 68.0%
+    joint, ZTF covers the cycle: 54, right up to two 50 (93%); said, fixed odds 79%, table's 80%
+    joint, ZTF gap over 0.1, Gaia fills it: 41, right up to two 27 (66%); said, fixed odds 71%, table's 65%
+    joint, ZTF gap over 0.1, Gaia leaves one too: 32, right up to two 18 (56%); said, fixed odds 58%, table's 52%
+
+test 1's joint answers: 748, fewer than 60 ZTF readings 420 (none at all 310)
+  fewer than 60 (420), odds fixed beforehand: thirds said 18%, 64%, 88%; found 11%, 40%, 91%; found less said -6.9, -23.7, +3.8 points, two standard errors 6.1, 8.0, 5.5
+  60 or more (328), odds fixed beforehand: thirds said 40%, 84%, 95%; found 36%, 90%, 99%; found less said -4.0, +5.6, +3.8 points, two standard errors 8.3, 6.9, 4.1
+test 2's joint answers with a ZTF search (60 readings or more): 109, the table's odds said 80.3%, found 71.6%, short by 3.5 standard errors
+  set tess: joint 50, said 71%, found 60%
+  set outside: joint 79, said 75%, found 62%
+witness answers with a share of 0.8 to 0.999, test 1: 164, p_right said by the table's odds 80.7%, right 75.0%
+witness answers with a share of 0.8 to 0.999, test development: 53, p_right said by the table's odds 78.5%, right 73.6%
+joint answers under half a day, test 1: 53; without a ZTF search 44, right 1; with one 9, right 4, said by the table's odds 19.2%
+  test 2: 8, said on average 25% by the odds fixed beforehand and 38% by the table's, right 1
+  the table: Gaia's listed period under half a day for 14.55% of the stars to solve; joint answers under half a day 340, witness 113
+  answers with 60 ZTF readings or more: 92.9%
+
+p_right, the period itself (the tests' thirds by p_two; the odds fixed beforehand, as scored)
+  test 1: all said 67.0%, found 68.7%; witness said 88.9%, found 89.0%; joint thirds said 13%, 49%, 74%, found 13%, 48%, 85%; the table's odds, witness said 88.0%
+  test 2: all said 85.7%, found 70.3%; witness said 91.2%, found 75.9%; joint thirds said 26%, 79%, 86%, found 11%, 51%, 82%; the table's odds, witness said 90.1%
+  test 3: all said 73.2%, found 75.3%; witness said 89.1%, found 87.2%; joint thirds said 21%, 56%, 79%, found 33%, 60%, 86%; the table's odds, witness said 88.2%
+  test 2, tess, witness: said 89.2% by the table's odds, found 79.5%; right up to two but not exactly 31: {'double': 29, 'half': 2}
+  test 2, outside, witness: said 90.3% by the table's odds, found 74.2%; right up to two but not exactly 83: {'double': 43, 'half': 40}
+  test 2, css, witness: said 91.8% by the table's odds, found 77.4%; right up to two but not exactly 6: {'double': 6}
+  test 1, joint, the table's odds: at 0.9 or less 533, said 44.4%, right 235 (44.1%); over 0.9 215, right 210
+  test 2, joint, the table's odds: at 0.9 or less 54, said 41.0%, right 10 (18.5%); over 0.9 81, right 74
+    below the cap: found over said 0.54, 95% of 10,000 resamples between 0.34 and 0.73
+    below the cap, said 0 to 0.30: 23, right 1
+    below the cap, said 0.3 to 0.70: 16, right 3
+    below the cap, said 0.7 to 0.97: 23, right 12
+  test 3, joint, the table's odds: at 0.9 or less 76, said 50.1%, right 44 (57.9%); over 0.9 51, right 51
+  one eclipse a cycle, test 1, over 0.9: 24, right up to two 24, exactly 12, p_right said 85%
+  one eclipse a cycle, test 2, over 0.9: 38, right up to two 37, exactly 23, p_right said 88%
+  one eclipse a cycle, test development, over 0.9: 14, right up to two 14, exactly 7, p_right said 86%
+  test 1: the table's p_two over 0.9: right up to two 98.8% of 954 (raw 97.9% of 963), said 97.4%
+  test 2: the table's p_two over 0.9: right up to two 97.5% of 612 (raw 95.2% of 627), said 97.8%
+  test 3: the table's p_two over 0.9: right up to two 100.0% of 223 (raw 100.0% of 223), said 97.4%
+
+one_dip_a_cycle: 752, over 0.9 545, witness 447; their other eclipse's columns empty: True
+near_day: 129, by route {'joint': 60, 'witness': 69}
+  within 0.3% of 1, 2, 3, 4 days (and the mean of the five bands of that width either side): joint with a ZTF search [(16, 1.8), (18, 4.8), (18, 8.4), (9, 9.4)] | witness [(5, 11.4), (27, 28.8), (37, 43.8), (28, 49.0)]
+  joint at 0.9 or less: 4240; below the cap: 5442, of them over 0.9 1202
+  expected right up to two 24231; with the joint answers at 0.9 or less right only 0.45 as often as said (test 2): 23247
+  |epoch_period_corr| over 0.1: 58; periods from 0.167 to 99.9 days; witness over 20 days 37
+  witness: the deeper eclipse carried to the end of 2027, stated error, median 11 minutes, 90% under 25
+  joint: the deeper eclipse carried to the end of 2027, stated error, median 32 minutes, 90% under 120
+  ztf_period empty: 2032, of them fewer than 60 ZTF readings 1987
+  answers with no ZTF readings at all: 1450 (5.2%); fewer than 60: 1987
+  witness answers with gap_ztf over 0.1: 30, within 0.3% of a whole number of days up to ten 14, near_day 6
+new against the lists and Gaia DR4: 17209 of 23036 (74.7%); expected right up to two 16269, exactly 14685; answers differing from Gaia's listed period by more than two: 23163
+relative look, judges not built on ZTF's readings: faint 88, 93.2%; bright 243, 90.5%
+  like for like, where the judge says Gaia's listing is wrong: 341, 87.4%; the second test's stars the same way: 454, 93.6%
+
+the errors' test: 250 stars; periods median |z| 0.61, beyond 2 8.8%, beyond 3 3.2%; eclipse times median |z| 0.61, beyond 2 8.4%, beyond 3 4.4%
+  witness: 155, periods beyond 3 1.9%
+  joint: 95, periods beyond 3 5.3%
+  OGLE's listed period against a fit to its own readings, in that fit's errors: median |z| 0.88, beyond 2 20.8%, beyond 3 11.6%; relative difference, median 3.35e-06
+  mine against OGLE's listed period (my error and the printing's rounding): median |z| 1.41, beyond 2 38.8%, beyond 3 23.6%; the rounding, median 1.5e-08 of the period
+
+ALL OK

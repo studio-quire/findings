@@ -1,0 +1,116 @@
+test: rel-two vs word-two disagree 0  right 0
+refit joint reproduced True [-2.939  1.502 -0.94  -3.205 -2.292]
+refit share reproduced True [-0.271  0.354 -0.171  0.547]
+
+joint fits (level, log margin, P>8, chi>3, P<.5), +/- se; hold 2 and nearly none
+  known              n  246 hold     2  -1.03+-0.41   0.88+-0.14  -1.66+-0.44  -2.04+-0.82  -3.12+-1.04
+  known              n  246 hold   100  -0.98+-0.41   0.90+-0.15  -1.80+-0.46  -2.50+-0.93  -9.95+-30.23
+  test               n  749 hold     2  -2.94+-0.29   1.50+-0.12  -0.94+-0.28  -3.20+-0.89  -2.29+-0.51
+  test               n  749 hold   100  -2.98+-0.30   1.53+-0.12  -0.95+-0.29  -4.14+-1.19  -2.47+-0.55
+  test excused out   n  748 hold     2  -3.02+-0.30   1.54+-0.12  -0.88+-0.28  -3.27+-0.89  -2.30+-0.51
+  test excused out   n  748 hold   100  -3.06+-0.30   1.56+-0.12  -0.88+-0.29  -4.23+-1.19  -2.48+-0.55
+  known disk         n  110 hold     2  -0.43+-0.52   0.64+-0.16  -1.77+-0.65  -1.62+-0.84  -2.02+-1.23
+  known disk         n  110 hold   100  -0.33+-0.54   0.65+-0.17  -2.05+-0.71  -2.06+-0.96  -8.65+-32.20
+  known blg          n  136 hold     2  -2.53+-0.77   1.48+-0.30  -1.06+-0.62  -1.24+-1.43  -2.84+-1.11
+  known blg          n  136 hold   100  -2.43+-0.79   1.48+-0.31  -1.25+-0.66  -7.51+-34.29  -9.69+-30.60
+  test disk          n   94 hold     2  -2.82+-0.97   1.59+-0.38  -0.97+-0.87  -2.53+-1.20  -2.24+-1.20
+  test disk          n   94 hold   100  -3.08+-1.12   1.83+-0.48  -1.40+-1.08  -4.34+-1.73  -9.06+-31.54
+  test blg           n  655 hold     2  -2.93+-0.30   1.47+-0.12  -0.90+-0.29  -3.13+-1.15  -2.13+-0.52
+  test blg           n  655 hold   100  -2.98+-0.31   1.50+-0.12  -0.87+-0.30 -10.27+-29.80  -2.30+-0.56
+  known ztf          n  117 hold     2  -0.50+-0.55   0.66+-0.16  -1.05+-0.54  -2.08+-0.93  -2.39+-1.19
+  known ztf          n  117 hold   100  -0.37+-0.58   0.67+-0.17  -1.24+-0.58  -2.73+-1.09  -9.20+-31.31
+  known noz          n  129 hold     2  -1.99+-0.72   1.28+-0.29  -2.45+-0.87  -0.88+-1.14  -2.65+-1.11
+  known noz          n  129 hold   100  -1.90+-0.75   1.29+-0.30  -3.19+-1.15  -1.31+-1.48  -9.41+-30.99
+  test ztf           n  329 hold     2  -2.91+-0.53   1.59+-0.20  -1.47+-0.41  -2.11+-1.00  -0.62+-0.82
+  test ztf           n  329 hold   100  -2.96+-0.55   1.62+-0.20  -1.53+-0.43  -2.88+-1.29  -0.77+-0.90
+  test noz           n  420 hold     2  -2.88+-0.36   1.41+-0.15  -0.53+-0.39  -3.45+-1.19  -3.15+-0.78
+  test noz           n  420 hold   100  -2.99+-0.37   1.48+-0.16  -0.50+-0.40 -10.86+-29.04  -3.92+-1.11
+
+pooled vs separate (dev, test): 2 dLL = 17.5 on 5 df;   pooled coefficients [-2.444  1.345 -1.182 -3.278 -2.753]
+pooled, split by blg: 2 dLL = 17.4 on 5 df; one added term blg: -0.31, 2 dLL 1.5
+pooled, split by noz: 2 dLL = 10.3 on 5 df; one added term noz: -0.33, 2 dLL 2.8
+test only, added blg: -0.49+-0.38, 2 dLL 1.8
+test only, added noz: -0.33+-0.23, 2 dLL 2.0
+
+frozen odds on development (in sample): joint logloss two 0.3765  right 0.4641; all right 0.3771
+    n   said    two  said_r  right    se2    se1
+g                                               
+1  82  0.318  0.280   0.172  0.134  0.045  0.038
+2  82  0.796  0.829   0.580  0.585  0.044  0.051
+3  82  0.941  0.951   0.799  0.841  0.026  0.042
+   witness n 349 said_r 0.894 right 0.885
+
+REFIT odds on development (out of sample for the refit): joint logloss two 0.3847  right 0.4810; all right 0.3842
+    n   said    two  said_r  right    se2    se1
+g                                               
+1  82  0.215  0.293   0.147  0.146  0.040  0.036
+2  82  0.784  0.817   0.648  0.573  0.044  0.051
+3  82  0.960  0.951   0.860  0.841  0.022  0.037
+   witness n 349 said_r 0.884 right 0.885
+
+frozen odds on test, raw: joint logloss two 0.4029  right 0.4922; all right 0.4050
+     n   said    two  said_r  right    se2    se1
+g                                                
+1  250  0.254  0.176   0.129  0.132  0.025  0.020
+2  249  0.736  0.631   0.490  0.474  0.027  0.029
+3  250  0.923  0.976   0.743  0.848  0.017  0.025
+   witness n 747 said_r 0.889 right 0.881
+
+refit odds on test, raw (in sample): joint logloss two 0.3642  right 0.4643; all right 0.3924
+     n   said    two  said_r  right    se2    se1
+g                                                
+1  250  0.148  0.148   0.095  0.108  0.021  0.018
+2  249  0.681  0.667   0.545  0.510  0.028  0.030
+3  250  0.946  0.968   0.820  0.836  0.014  0.023
+   witness n 747 said_r 0.880 right 0.881
+
+refit on development by blg: joint logloss two 0.3847  right 0.4810; all right 0.3842
+         n   said    two  said_r  right   se2    se1
+g                                                   
+False  110  0.707  0.736   0.603  0.582  0.03  0.035
+True   136  0.609  0.647   0.510  0.471  0.03  0.033
+   witness n 349 said_r 0.884 right 0.885
+
+refit on test by blg (in sample): joint logloss two 0.3642  right 0.4643; all right 0.3924
+         n   said    two  said_r  right    se2    se1
+g                                                    
+False   94  0.681  0.723   0.574  0.553  0.033  0.039
+True   655  0.578  0.576   0.474  0.475  0.014  0.015
+   witness n 747 said_r 0.880 right 0.881
+
+frozen on test by blg: joint logloss two 0.4029  right 0.4922; all right 0.4050
+         n   said    two  said_r  right    se2    se1
+g                                                    
+False   94  0.714  0.723   0.543  0.553  0.035  0.041
+True   655  0.627  0.576   0.441  0.475  0.015  0.016
+   witness n 747 said_r 0.889 right 0.881
+
+refit on development by noz: joint logloss two 0.3847  right 0.4810; all right 0.3842
+         n   said    two  said_r  right    se2    se1
+g                                                    
+False  117  0.718  0.744   0.626  0.615  0.028  0.034
+True   129  0.594  0.636   0.484  0.434  0.032  0.034
+   witness n 349 said_r 0.884 right 0.885
+
+refit on test by noz (in sample): joint logloss two 0.3642  right 0.4643; all right 0.3924
+         n   said    two  said_r  right    se2    se1
+g                                                    
+False  329  0.724  0.748   0.604  0.614  0.018  0.021
+True   420  0.488  0.474   0.395  0.383  0.018  0.018
+   witness n 747 said_r 0.880 right 0.881
+
+frozen on test by noz: joint logloss two 0.4029  right 0.4922; all right 0.4050
+         n   said    two  said_r  right    se2    se1
+g                                                    
+False  329  0.733  0.748   0.547  0.614  0.019  0.023
+True   420  0.563  0.474   0.382  0.383  0.019  0.019
+   witness n 747 said_r 0.889 right 0.881
+
+pooled odds {'joint': [-2.429, 1.332, -1.162, -2.891, -2.578], 'share': [-0.442, 0.368, -0.332, 0.702]}
+
+share fits (level, logit share, joint, both dips seen)
+  known      n  508  -0.96+-0.46   0.41+-0.06  -0.76+-0.29   1.14+-0.43  found 0.86
+  test       n 1178  -0.27+-0.29   0.35+-0.04  -0.17+-0.19   0.55+-0.26  found 0.867
+  pooled     n 1686  -0.44+-0.25   0.37+-0.03  -0.33+-0.16   0.70+-0.22  found 0.865
+  test disk  n  323  -1.57+-0.62   0.42+-0.08  -0.25+-0.38   1.24+-0.55  found 0.851
+  test blg   n  855   0.15+-0.35   0.34+-0.05  -0.30+-0.23   0.36+-0.31  found 0.873

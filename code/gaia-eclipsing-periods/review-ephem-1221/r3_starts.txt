@@ -1,0 +1,14 @@
+116 stars; starts per star median 737.0
+z from my start: n=116, median |z| 0.51 (0.67 if honest), beyond 2: 5.2% (4.6%), beyond 3: 4.3% (0.3%)
+z from the best chi2 of all starts: n=116, median |z| 0.50 (0.67 if honest), beyond 2: 6.0% (4.6%), beyond 3: 5.2% (0.3%)
+a better OGLE fit elsewhere (moved by more than 0.2 errors) for 3 stars; of them with chi2 better by more than 10: 1
+                 ogle_id    route    m         P  n_ogle    red_mine   red_best   dchi_best  dchi_listed  shift_listed  shift_best  shift_best_cyc    z_mine     z_best
+39   OGLE-BLG-ECL-594569    joint  0.5  1.529849     122  103.269413  97.519141  655.531030 -1045.805286     23.582151   80.265432        0.200244 -4.237009 -19.997594
+91    OGLE-GD-ECL-029272  witness  0.5  2.544603     146    0.966065   0.905875    8.306291    -3.659067     -0.031544   -0.817290       -0.001851 -0.944822  -0.483484
+102   OGLE-GD-ECL-013079  witness  1.0  1.467752     117    2.339170   2.325125    1.530901     1.530901     -2.647948   -2.647958       -0.012498  0.677150   3.416719
+listed start differs by >0.2 errors: 4
+                 ogle_id    route  dchi_listed   dchi_best  shift_listed  shift_best    z_mine     z_best
+19    OGLE-GD-ECL-500404    joint   -52.206259    0.000000     -0.750173    0.000000 -0.017366  -0.017366
+39   OGLE-BLG-ECL-594569    joint -1045.805286  655.531030     23.582151   80.265432 -4.237009 -19.997594
+73    OGLE-GD-ECL-020633  witness  -339.166954    0.000000      0.237587    0.000000 -0.159846  -0.159846
+102   OGLE-GD-ECL-013079  witness     1.530901    1.530901     -2.647948   -2.647958  0.677150   3.416719

@@ -1,0 +1,74 @@
+known: 595 stars, {'witness': 349, 'joint': 246}
+differ from the known period by more than a factor of two: 87 ; the other survey's mistakes by the rule: {('joint', 'own readings'): 1, ('witness', 'both telescopes'): 7, ('witness', 'own readings'): 2}
+          source_id   set             ogle_id  g_mag   route  period  known  p_two         own  own_n      ztf said  theirs             why
+2930591292857755520 known  OGLE-GD-ECL-051778 16.827 witness   2.972  1.189  0.980    1528.714  201.0 3378.733 ynnn    True    own readings
+4253480493286533888 known  OGLE-GD-ECL-495577 17.590 witness   5.245  1.445  0.980      49.498  123.0  145.930 ynnn    True both telescopes
+4313879273965287936 known  OGLE-GD-ECL-537282 18.000 witness  10.949  1.827  0.980       5.902   98.0 2242.031 ynnn    True both telescopes
+4260269629608782208 known  OGLE-GD-ECL-502654 18.004 witness   1.949 42.874  0.980      28.083  130.0  643.703 ynnn    True both telescopes
+4253298764592526976 known  OGLE-GD-ECL-506243 18.358 witness   1.620  8.627  0.980       2.244  112.0  118.929 ynnn    True both telescopes
+3128041414869592704 known  OGLE-GD-ECL-033625 18.565 witness   3.715  6.628  0.980      -3.137  165.0  520.387 ynnn    True both telescopes
+4067369454204582016 known OGLE-BLG-ECL-556345 15.208 witness  19.549  1.400  0.980      -4.480   65.0 1801.847 ynnn    True both telescopes
+4259541448006640128 known  OGLE-GD-ECL-497905 19.469 witness   2.985  6.011  0.980       4.966  120.0  104.384 ynnn    True both telescopes
+3345834052489201536 known  OGLE-GD-ECL-015949 18.579 witness  12.721  8.482  0.980      86.531  160.0  103.916 ynnn    True    own readings
+4268533494617744000 known  OGLE-GD-ECL-542646 15.558   joint   8.022  2.664  0.956     695.690  133.0    0.305 nnnn    True    own readings
+4506216572452012032 known  OGLE-GD-ECL-517667 15.370 witness   6.317  9.477  0.980       1.663   98.0 7836.551 yyyy   False                
+4320399485352561152 known  OGLE-GD-ECL-556515 16.957   joint  52.845 13.213  0.970      -4.093   95.0  174.700 ynny   False                
+3374322536203911680 known  OGLE-GD-ECL-014238 17.241   joint  31.900 21.272  0.938      -2.775  158.0  273.390 ynyn   False                
+4201972943326278784 known  OGLE-GD-ECL-527987 15.789   joint  18.448  2.050  0.894      -2.418  128.0  418.050 nnnn   False                
+3324659180824457216 known  OGLE-GD-ECL-021807 12.900   joint   1.156  7.153  0.855    -224.664  165.0 1723.966 nnnn   False                
+4063277484450686464 known OGLE-BLG-ECL-317819 17.979   joint   2.891  1.897  0.854 -122890.360 2923.0      NaN        False                
+4089377072817587456 known OGLE-BLG-ECL-609479 18.033   joint   0.552  4.410  0.850    -156.245  244.0  -37.860 nnnn   False                
+4252577828546310400 known  OGLE-GD-ECL-492105 17.127   joint   3.219  3.434  0.836    -612.236  136.0      NaN        False                
+4119056916067031680 known OGLE-BLG-ECL-535348 18.710   joint   2.115  2.528  0.830   -1377.583  343.0      NaN        False                
+3398585905972124160 known  OGLE-GD-ECL-012628 19.199   joint   1.058  1.976  0.809     -74.197  118.0      NaN        False                
+4089687753711412992 known OGLE-BLG-ECL-406728 18.764   joint   6.925  0.822  0.806   -3498.922  568.0      NaN        False                
+
+1. Gaia's yes: 340 stars, right up to two 0.9971 (raw 0.9713 of 349); the mark is 0.97: HOLDS 
+
+2. stated and found; fails only beyond 5 points and beyond 2 standard errors
+   p_two    all             n   585  said 0.856  found 0.868  +/- 0.010   raw 0.854 
+   p_two    joint, third 1  n    82  said 0.318  found 0.280  +/- 0.045   raw 0.280 
+   p_two    joint, third 2  n    81  said 0.795  found 0.827  +/- 0.044   raw 0.827 
+   p_two    joint, third 3  n    82  said 0.940  found 0.963  +/- 0.026   raw 0.963 
+   p_two    witness         n   340  said 0.980  found 0.997  +/- 0.008   raw 0.971 
+   p_right  all             n   585  said 0.735  found 0.747  +/- 0.014   raw 0.734 
+   p_right  joint, third 1  n    82  said 0.172  found 0.134  +/- 0.038   raw 0.134 
+   p_right  joint, third 2  n    81  said 0.579  found 0.580  +/- 0.051   raw 0.580 
+   p_right  joint, third 3  n    82  said 0.796  found 0.854  +/- 0.042   raw 0.854 
+   p_right  witness         n   340  said 0.893  found 0.909  +/- 0.016   raw 0.885 
+   -> HOLDS 
+
+shown: by period found
+                         n   said    two  said_right  right
+period        route                                        
+(0.0, 0.5]    joint     15  0.052  0.000       0.032  0.000
+              witness    3  0.980  1.000       0.854  1.000
+(0.5, 1.0]    joint     25  0.727  0.680       0.511  0.520
+              witness   10  0.980  1.000       0.897  1.000
+(1.0, 2.0]    joint     45  0.754  0.667       0.550  0.511
+              witness   64  0.980  1.000       0.861  0.797
+(2.0, 5.0]    joint     80  0.813  0.900       0.591  0.638
+              witness  171  0.980  1.000       0.892  0.924
+(5.0, 10.0]   joint     47  0.699  0.702       0.574  0.553
+              witness   70  0.980  0.986       0.912  0.943
+(10.0, 20.0]  joint     20  0.537  0.650       0.454  0.550
+              witness   22  0.980  1.000       0.935  0.955
+(20.0, 60.0]  joint     11  0.539  0.364       0.445  0.364
+(60.0, 100.0] joint      2  0.075  0.000       0.031  0.000
+
+shown: by G
+                n   said    two  said_right  right
+g_mag                                             
+[12.5, 14.0)   19  0.828  0.789       0.754  0.737
+[14.0, 15.0)   41  0.953  1.000       0.862  0.902
+[15.0, 16.0)   50  0.892  0.880       0.823  0.880
+[16.0, 17.0)   88  0.923  0.932       0.832  0.750
+[17.0, 18.0)  144  0.879  0.882       0.771  0.799
+[18.0, 19.0)  172  0.817  0.831       0.661  0.698
+[19.0, 19.6)   71  0.747  0.789       0.580  0.577
+
+shown: by set
+                 n   said    two  said_right  right
+set   route                                        
+known joint    245  0.684  0.690       0.516  0.522
+      witness  340  0.980  0.997       0.893  0.909

@@ -1,0 +1,133 @@
+== counts
+27906 {'witness': 18770, 'joint': 9133, "can't say": 3}
+can't say: [{'g_mag': 19.053, 'n_ztf': 0.0, 'n_gaia': 34.0}, {'g_mag': 18.92, 'n_ztf': 10.0, 'n_gaia': 30.0}, {'g_mag': 19.414, 'n_ztf': 0.0, 'n_gaia': 42.0}]
+p_two>0.9: 23663 0.848 {'witness': 18770, 'joint': 4893} | >=0.9: 23663
+sum p_binary*p_two 24231.284495463624 sum p_two 24967.19009129311 | witness p_two unique [0.98]
+ranges: dec min -27.998716 G 12.5 19.499 p_binary min 0.9021999835968018 p_other min 0.5001000165939331
+Gb   [0.0, 16.0)                    [16.0, 17.5)                    [17.5, 18.5)                    [18.5, 19.6)                   
+Lb       [0, 10)  [10, 30) [30, 91)      [0, 10)  [10, 30) [30, 91)      [0, 10)  [10, 30) [30, 91)      [0, 10)  [10, 30) [30, 91)
+size    3337.000  2276.000  733.000      4641.00  2390.000  563.000     4307.000  2100.000  530.000     4130.000  2280.000   616.00
+mean       0.903     0.896    0.898         0.91     0.906    0.896        0.898     0.892    0.902        0.867     0.884     0.89
+fainter than G16: 0.7725692577859011 (> 16: 0.7723900655843458 ) faint & |b|>=10: 0.3038741353976275 8479
+of all 27906: faint 0.7725937074464273 faint&off 0.3038414677847058
+listed period < 0.5 d: 0.14548842542822332 | found period < 0.5: 0.01623481346091818 | joint with found<0.5: 340 joint listed<0.5 1172 of joint 9133
+not binaries: sum(1-p_binary) 841.3338468670845 mean 0.030148851389202484
+solve.parquet 28641 brighter than 12.5: 735
+n_ztf>=60 share of the 27906: 0.9286891707876442 of answers 0.9287890191018887 | ztf_period empty among answers: 2032 | n_ztf<60 answers 1987
+found_in {'solve': 27222, 'outside': 442, 'tess': 201, 'css': 38} | second-test stars over .9: 627 solve over .9 23036
+ephemeris {'ok': 26423, 'one dip unseen': 1308, 'no dip seen': 105, 'poor': 66, 'error': 1} with period_error 27797 epoch corr median |r| 0.001278061095989739
+gaia_says x answer
+answer     joint  witness
+gaia_says                
+can't say   4041        0
+empty       2032        0
+no          1807        0
+yes         1253    18770
+yes-but-joint: found period<=20: 62 ztf_period<=20: 0 | witness period>20: 37 witness ztf_period>20 0
+yes but joint: period>20? {'count': 1253.0, 'min': 0.24901434013205903} | witness max period 38.45174575132821
+joint at cap .97: 3690 | joint p_two quantiles {0.1: 0.098, 0.25: 0.49, 0.5: 0.927, 0.75: 0.97}
+p_right>0.9: 15369 mean p_right 0.8009305314603912 | period range 0.16708019194190482 99.94847189220093
+
+== relation to Gaia listed period (own code)
+own 2301 2127 | twice 1897 1752 | half 542 502 | 2/3 1901 1802 | 3/2 91 78 | other n/m 1602 1407
+day off: all hits 9 not simple 8 7 | half-day control: all 15 not simple 13
+   control offset 0.25 5 5
+   control offset 0.75 26 21
+   control offset 0.3 11 8
+   control offset 0.7 25 15
+none 19561 15988
+up to two 0.16987420707450812 0.18514135992900307 | mean 1-p_other 0.15416169256496332 0.15727635153459435 | with p_binary weighting n/a
+by route: up2 witness 0.19429941395844433 joint 0.11967590058031315 | joint under cap 0.08466981132075471
+   3 163;   1/3 306;   4 289;   1/4 71;   4/3 161;   3/4 41;
+
+== tests with the table odds
+t2 odds vs table: max diff 0.0 0.0 n 681 in table 681
+t1 n 1496 routes {'joint': 749, 'witness': 747} | witness raw 0.9812583668005355 747 excused 0.9918809201623816 739 | theirs 9 {'witness': 8, 'joint': 1}
+   overall design said 0.8076480575538038 found 0.7921990585070612 | table said 0.7842762594193537
+   joint thirds design [(250, np.float64(0.254), np.float64(0.176)), (249, np.float64(0.736), np.float64(0.635)), (249, np.float64(0.924), np.float64(0.976))]
+   joint thirds table [(250, np.float64(0.148), np.float64(0.148)), (249, np.float64(0.681), np.float64(0.667)), (249, np.float64(0.945), np.float64(0.972))]
+t2 n 681 routes {'witness': 544, 'joint': 137} | witness raw 0.9613970588235294 544 excused 0.9849340866290018 531 | theirs 15 {'witness': 13, 'joint': 2}
+   overall design said 0.9326267217906501 found 0.9114114114114115 | table said 0.9323357801398491
+   joint thirds design [(45, np.float64(0.35), np.float64(0.133)), (45, np.float64(0.919), np.float64(0.8)), (45, np.float64(0.97), np.float64(0.933))]
+   joint thirds table [(45, np.float64(0.32), np.float64(0.111)), (45, np.float64(0.945), np.float64(0.756)), (45, np.float64(0.97), np.float64(1.0))]
+t3 n 299 routes {'witness': 172, 'joint': 127} | witness raw 1.0 172 excused 1.0 172 | theirs 0 {}
+   overall design said 0.8657593481442343 found 0.8929765886287625 | table said 0.8537357661342583
+   joint thirds design [(43, np.float64(0.382), np.float64(0.395)), (42, np.float64(0.815), np.float64(0.857)), (42, np.float64(0.944), np.float64(1.0))]
+   joint thirds table [(43, np.float64(0.277), np.float64(0.349)), (42, np.float64(0.819), np.float64(0.905)), (42, np.float64(0.962), np.float64(1.0))]
+t2 joint 137 at cap 75 right 68 excused among cap 2 | not excused at cap 73 right 68
+   below cap 62 said 0.4797682189216037 found 0.25806451612903225 right 16 se 0.06344805788156063 | sum-of-Bernoulli se 0.04706365145249916 | theirs 0
+   below cap: said distribution {'count': 62.0, 'mean': 0.48, 'std': 0.338, 'min': 0.004, '25%': 0.162, '50%': 0.468, '75%': 0.828, 'max': 0.968}
+     said 0-0.3: n 23 said 0.114 found 0.043 (1)
+     said 0.3-0.7: n 16 said 0.457 found 0.188 (3)
+     said 0.7-0.97: n 23 said 0.862 found 0.522 (12)
+   below cap by nz<60: {False: {'n': 40, 'said': 0.514, 'found': 0.35}, True: {'n': 22, 'said': 0.417, 'found': 0.091}}
+   below cap by set: {'css': {'n': 2, 'said': 0.837, 'found': 0.5}, 'outside': {'n': 36, 'said': 0.493, 'found': 0.306}, 'tess': {'n': 24, 'said': 0.43, 'found': 0.167}}
+   below cap, Wilson-ish: found 16 / 62  ratio 0.5378941454460975
+   bootstrap ratio found/said 2.5,50,97.5%: [0.34 0.54 0.73]
+t2 joint with a ZTF search (nz>=60): 111 said 0.8058234023420436 found 0.7027027027027027 SEs short 2.376982847270083 | with ztf_period notna 111 | excluding theirs 109 0.8028109877061179 0.7155963302752294
+    excl. excused: SEs short 2.0183713732816075 ; below cap & nz>=60: 40 0.5144099414991714 0.35
+    tess joint n 50 said 0.711 found 0.6 | excl excused 50 0.6
+    outside joint n 81 said 0.758 found 0.605 | excl excused 79 0.62
+    css joint n 6 said 0.926 found 0.833 | excl excused 6 0.833
+t2 G: >=16 37  max by set {'css': {'min': 12.756, 'max': 18.744, 'size': 38}, 'outside': {'min': 12.505, 'max': 16.722, 'size': 442}, 'tess': {'min': 12.537, 'max': 16.095, 'size': 201}}
+t1 joint 749 nz<60 420
+    nz<60 d_two [(140, np.float64(0.177), np.float64(0.107)), (140, np.float64(0.637), np.float64(0.4)), (140, np.float64(0.877), np.float64(0.914))]
+    nz<60 p_two [(140, np.float64(0.082), np.float64(0.093)), (140, np.float64(0.496), np.float64(0.414)), (140, np.float64(0.885), np.float64(0.914))]
+    nz>=60 d_two [(110, np.float64(0.404), np.float64(0.364)), (109, np.float64(0.843), np.float64(0.899)), (109, np.float64(0.953), np.float64(0.991))]
+    nz>=60 p_two [(110, np.float64(0.333), np.float64(0.355)), (109, np.float64(0.871), np.float64(0.927)), (109, np.float64(0.968), np.float64(0.972))]
+t1 joint period<=0.5: 53 nz<60: 44 right among those 1 | with ZTF: 9 right 4 said (table) 0.19173985085742068 said (design) 0.11828646979376838
+t2 joint period<=0.5: 8 said range 0.003716446196374761 0.97 right 1 | design 0.0107976291971208 0.7914108600612003
+t1 witness share .8-.999: 164 said right 0.8071420691954889 found 0.75 | design 0.8084677868606224 | incl. excused n 165
+   table witnesses in that share range: n/a (share not in table); witness p_right in table: quantiles {0.05: 0.665, 0.25: 0.919, 0.5: 0.919, 0.75: 0.919}
+t2 witness p_right table said 0.9007468927367166 found 0.7589453860640302 | t1 0.8795727507817391 0.8903924221921515
+
+== gaps
+gap_ztf>0.1: 2163 | of them n_ztf<60: 1922 answers of those {'joint': 1922}
+n_ztf>=60: 25916 gap>0.1: 241 and gap_both>=0.1: 6  (>0.1: 6 ) routes {'joint': 211, 'witness': 30}
+n_ztf<60 answers 1987 with gap<=0.1 65 | gap_ztf==1: 1590 | gap missing 0
+  the 241: p_two>0.9 111 period near k/day? |frac(1/P sidereal)|<0.02: 15 | median period 3.0104780593118154 | period>20 16
+answers with frequency within 0.01 c/d of a whole number of cycles per sidereal day: 71 witness 28 p_two>.9 42 | their gap_ztf>0.1: 22 | gap_ztf median 0.025381749960615707 vs all 0.009843736412449289
+  same at 2f (half-integer f too): 200
+witness answers with gap_ztf>0.1: 30 gap>.05 400
+  t1 joint gaia fills: n 283 right 142 0.502 said design 0.581 table 0.509; nz<60 250
+  t1 joint gaia leaves: n 156 right 74 0.474 said design 0.569 table 0.492; nz<60 150
+  t1 joint covered: n 310 right 229 0.739 said design 0.723 table 0.717; nz<60 20
+     gap>0.1 with nz>=60: n 39 right 28
+     witness gap>0.1: n 6 right 6
+  t2 joint gaia fills: n 19 right 4 0.211 said design 0.560 table 0.510; nz<60 19
+  t2 joint gaia leaves: n 6 right 1 0.167 said design 0.425 table 0.414; nz<60 6
+  t2 joint covered: n 112 right 79 0.705 said design 0.799 table 0.806; nz<60 1
+     gap>0.1 with nz>=60: n 0 right 0
+     witness gap>0.1: n 1 right 0
+  t3 joint gaia fills: n 41 right 27 0.659 said design 0.706 table 0.652; nz<60 37
+  t3 joint gaia leaves: n 32 right 18 0.562 said design 0.579 table 0.519; nz<60 30
+  t3 joint covered: n 54 right 50 0.926 said design 0.793 table 0.803; nz<60 2
+     gap>0.1 with nz>=60: n 6 right 4
+     witness gap>0.1: n 0 right 0
+
+== errors test (ogle-check-test)
+250 {'ok': 250} n_ogle median 234.0 span 3717.898441150086 {'witness': 155, 'joint': 95}
+periods n 250 med 0.605 >2 0.088 >3 0.032 (8) | times n 250 med 0.609 >2 0.084 >3 0.044 (11)
+   witness P n 155 med 0.586 >2 0.058 >3 0.019 (3) T n 155 med 0.606 >2 0.084 >3 0.039 (6)
+   joint P n 95 med 0.651 >2 0.137 >3 0.053 (5) T n 95 med 0.659 >2 0.084 >3 0.053 (5)
+  own z_P from columns (if P_ogle_data on my scale): n 250 med 0.605 >2 0.088 >3 0.032 (8) | corr with z_P -0.9999999999999998
+  listed vs OGLE-data fit, in the fit errors: n 250 med 1.082 >2 0.308 >3 0.228 (57) | rel diff median 4.799009957368039e-06
+  (other m convention): n 250 med 1.082 >2 0.308 >3 0.228 (57) 4.799009957368039e-06
+  z_listed col n 250 med 1.412 >2 0.388 >3 0.236 (59) | rounding 5e-8/P_listed median 1.4754692482137122e-08  (1e-7/P: 2.9509384964274245e-08 )
+  1 in N beyond 3: periods 31.25 times 22.72727272727273
+
+== carried forward on the stars to solve (ephem-solve + others, own formulae)
+with an ephemeris 27797 | solve only 27118
+  solve only h1->h2 n 19348 med|z| 0.430 >3 0.0061 median miss 9.5 min, spans on 1.10
+  solve only t1->t3 n 17175 med|z| 0.429 >3 0.0080 median miss 21.4 min, spans on 2.31
+  all four sets h1->h2 n 19902 med|z| 0.431 >3 0.0065 median miss 9.4 min, spans on 1.09
+  all four sets t1->t3 n 17677 med|z| 0.430 >3 0.0081 median miss 20.9 min, spans on 2.30
+  known h1->h2 n 358 med|z| 0.482 >3 0.0056 median miss 10.1 min, spans on 1.04
+  known t1->t3 n 324 med|z| 0.488 >3 0.0123 median miss 24.7 min, spans on 2.09
+span median 3687.6621554347394 | (2027.5 - median epoch)/span: 0.7864179641859936  2027.0: 0.7367930277665059
+period error rel median 3.0400988516679732e-06 | epoch_error median min 2.9107915273246694 | error at 2027.5 median min 13.183065765328362 90% 50.94665415736079
+depths_alike 6676 | other_phase out of [0,1): 0 | epoch_other - epoch in [0,P): 27797 of 27797
+depth < depth_other (deeper not deeper): 0 | negative depths 5 33 | depth max 3.9075079034697913 | period_error > 1% of period 0
+nulls in table by column among answers:
+{'ztf_period': 2032, 'gaia_says': 2032, 'gaia_ratio': 2032, 'gaia_rival': 2032, 'period_error': 106, 'epoch_bjd_tdb': 106, 'epoch_error': 106, 'epoch_period_corr': 106, 'epoch_other_bjd_tdb': 106, 'epoch_other_error': 2256, 'other_phase': 106, 'other_phase_error': 2256, 'depth': 106, 'depth_other': 1457, 'depths_alike': 106}
+dtypes {'source_id': 'int64', 'ra': 'float64', 'dec': 'float64', 'g_mag': 'float64', 'gaia_period': 'float64', 'p_binary': 'float64', 'p_other': 'float64', 'found_in': 'str', 'n_ztf': 'float64', 'n_gaia': 'float64', 'period': 'float64', 'p_two': 'float64', 'p_right': 'float64', 'ztf_period': 'float64', 'gaia_says': 'str', 'gaia_ratio': 'float64', 'gaia_rival': 'float64', 'period_error': 'float64', 'epoch_bjd_tdb': 'float64', 'epoch_error': 'float64', 'epoch_period_corr': 'float64', 'epoch_other_bjd_tdb': 'float64', 'epoch_other_error': 'float64', 'other_phase': 'float64', 'other_phase_error': 'float64', 'depth': 'float64', 'depth_other': 'float64', 'depths_alike': 'object', 'ephemeris': 'str', 'gap_ztf': 'float64', 'gap_both': 'float64', 'answer': 'str', 'b': 'float64'}

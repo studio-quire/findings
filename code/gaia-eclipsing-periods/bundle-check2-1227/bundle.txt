@@ -1,0 +1,54 @@
+step2-frozen.sha256 sky/newp.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/step2_known.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/step2_run.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/step2_test.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/step2_tess.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/step2_draw.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/load.py private copy matches True | published copy matches True
+step2-frozen.sha256 sky/ogle_fold.py private copy matches True | published copy matches True
+step2-frozen.sha256 runs/sky/step2/odds.json private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/step2/known.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/step2/test.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/step2/outside.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/step2/tess.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/step2/css.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/step2/agree.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/table-public.parquet private copy matches True | published copy matches not published
+step2-frozen.sha256 runs/sky/labels.parquet private copy matches True | published copy matches not published
+step2-refit.sha256 sky/step2_refit.py private copy matches True | published copy matches True
+step2-refit.sha256 runs/sky/step2/odds-test.json private copy matches True | published copy matches not published
+step2-ephem-frozen.sha256 sky/step2_ephem.py private copy matches True | published copy matches True
+step2-ephem-frozen.sha256 sky/step2_ephem_check.py private copy matches True | published copy matches True
+step2-ephem-frozen.sha256 step2/ephem-errors.json private copy matches True | published copy matches not published
+step2-ephem-frozen.sha256 step2/ephem-test.parquet private copy matches True | published copy matches not published
+step2-ephem-frozen.sha256 sky/newp.py private copy matches True | published copy matches True
+DOES NOT COMPILE findings/code/gaia-eclipsing-periods\code\make_bundle2.py 18 expected an indented block after 'if' statement on line 17
+TODO in findings/code/gaia-eclipsing-periods\brief-review-page2-1227.md
+CRLF findings/code/gaia-eclipsing-periods\check.py
+CRLF findings/code/gaia-eclipsing-periods\expected-output.txt
+TODO in findings/code/gaia-eclipsing-periods\README.md
+TODO in findings/code/gaia-eclipsing-periods\review-page2-1227.md
+TODO in findings/code/gaia-eclipsing-periods\review-page2-o56-1227.md
+CRLF findings/code/gaia-eclipsing-periods\code\checks\known3.stars
+first table 2392500 ['source_id', 'ra', 'dec', 'g_mag', 'period', 'gaia_class', 'p_binary', 'p_right', 'p_half', 'p_double', 'p_other', 'p_good', 'p_good2', 'in_dr3', 'known', 'sky', 'ogle_id', 'ogle_period', 'ogle_relation']
+p_binary>.9 & p_other>.5 60636
+solve 28641 G<12.5 735 rest 27906 19.499
+['period']
+first table with a place 2388020
+  neighbour 5617524345065371264 2.2451628320985124 15.408 5617524345061134464 4.48319296 17.766 1.996823079335249 sep 5.428187131632622
+pairs 427 distinct neighbours 426
+                 source_id        dec   g_mag  gaia_period     period      ratio   answer gaia_says   n_ztf       ephemeris one_dip_a_cycle
+15154  2034567965697300864  32.263006  17.410     4.130690   2.753715   0.666648  witness       yes  1909.0              ok           False
+27780  2003824276219559424  55.313135  17.212     4.496174   4.735472   1.053223  witness       yes  3483.0              ok           False
+22762  1139609171870442624  76.776357  17.340     0.687555   5.838629   8.491867    joint        no    92.0              ok           False
+22909  2226667421715624064  70.957118  15.655     5.163372   6.126570   1.186545  witness       yes  1158.0              ok           False
+10973  3239928340884292480   5.638474  14.950     3.368047   6.735771   1.999904  witness       yes   844.0  one dip unseen           False
+7627   2194325218465510528  61.276500  17.249     0.263953   7.153108  27.099949  witness       yes  1909.0              ok           False
+21779   467531108852003456  62.770684  15.690    94.074047  23.525703   0.250076    joint       yes  2473.0              ok           False
+19683  4542888515023520896  14.765558  16.797   259.421612  27.692406   0.106747    joint       yes  1641.0              ok           False
+known 600 595
+test 1500 1497
+agree 300 300
+outside 442 442
+tess 201 201
+css 38 38

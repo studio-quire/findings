@@ -1,0 +1,28 @@
+595 answered development stars, G 12.5 and fainter
+fitted primary depth over 3 times the search's deeper depth (and over 0.9 mag): 5 | over 5 mag: 9 | by route {'joint': 5} | ZTF readings (nz) median 0.0 against 620.0
+  of them the label moved from the search's deeper dip: 1 ; all stars: 3
+  epoch error missing: 1 | epoch error over a tenth of the period: 1 | negative second depth: 2
+  period moved from the scored one by more than 5 of the fit's errors: 2 ; relative move max 0.0002909192427933416 ; in cycles over the span, max 0.020585157554724415
+second depth over first: under 0.5: 256 , 0.8 to 1: 178 , 0.9 to 1: 107 of 595
+OGLE check stars: 116 | OGLE lists its epoch at my other dip: 24 | my refit of OGLE's I readings finds my other dip deeper: 24 | both: 15
+   my depth ratio ratio under 0.5: 44 stars, OGLE's epoch at my other dip for 4, I-band refit flips for 4
+   my depth ratio 0.5 to 0.8: 31 stars, OGLE's epoch at my other dip for 5, I-band refit flips for 3
+   my depth ratio 0.8 to 0.9: 16 stars, OGLE's epoch at my other dip for 3, I-band refit flips for 2
+   my depth ratio over 0.9: 25 stars, OGLE's epoch at my other dip for 12, I-band refit flips for 15
+   by route: {'witness': '11/75', 'joint': '13/41'} | by m: {np.float64(1.0): '21/105', np.float64(0.5): '2/8', np.float64(2.0): '1/3'}
+OGLE's listed epoch over 0.02 cycles from either of my dips: 14
+                 ogle_id    route    m         P      near     e_gap        zP        zT   e_depth  e_depth2     e_n
+19    OGLE-GD-ECL-500404    joint  1.0  3.794034  0.035791  0.442476 -0.016637 -2.591646  0.509869  0.493287   209.0
+39   OGLE-BLG-ECL-594569    joint  0.5  1.529849 -0.024386  0.932707 -4.245922 -0.345934  1.334343  0.269814   176.0
+49    OGLE-GD-ECL-555986  witness  1.0  1.632579 -0.028669  0.492767 -0.189403  1.117206  0.522300  0.062331  1977.0
+56    OGLE-GD-ECL-012366    joint  1.0  5.370843 -0.031407  0.397046  0.997529 -0.774282  0.147242  0.051700   861.0
+73    OGLE-GD-ECL-020633  witness  1.0  3.591244 -0.027554  0.500350 -0.149423 -0.165860  0.441427  0.052056  1045.0
+79   OGLE-BLG-ECL-689799    joint  1.0  0.821993  0.077389  0.515215 -0.550658  0.375994  0.278910  0.104739   129.0
+83    OGLE-GD-ECL-036521  witness  1.0  0.744696 -0.037206  0.501849  0.153335  0.509346  0.316141  0.311978   292.0
+89   OGLE-BLG-ECL-550119    joint  1.0  8.266226  0.035752  0.495817  0.016397  0.586573  0.647085  0.583212   252.0
+98    OGLE-GD-ECL-012867  witness  1.0  1.806888 -0.040584  0.500205 -0.478093  0.564646  0.551719  0.231964  1629.0
+100   OGLE-GD-ECL-011941  witness  1.0  3.248159  0.083019  0.500647  0.738038 -0.133299  0.791689  0.445366   783.0
+102   OGLE-GD-ECL-013079  witness  1.0  1.467752  0.056042  0.500552  0.677185  0.657764  0.846510  0.453013  1031.0
+103  OGLE-BLG-ECL-622777  witness  1.0  4.321738 -0.028847  0.499524  0.603976 -1.071291  0.675042  0.553668  1438.0
+109  OGLE-BLG-ECL-522591    joint  2.0  0.831217  0.045503  0.502038  0.883348  0.197925  0.342649  0.339361   121.0
+115   OGLE-GD-ECL-492766    joint  1.0  8.475658  0.042002  0.503256  0.620439 -0.396686  0.759213  0.257327   787.0

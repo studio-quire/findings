@@ -1,0 +1,17 @@
+12-21 20:15 test 250 stars drawn with seed 2241
+status: {'ok': 250} | the better fit came from OGLE's listed period for 107 | the two starts more than 0.2 errors apart for 13
+periods, OGLE-IV's readings against mine: n=250, median |z| 0.61 (0.67 if honest), beyond 2: 8.8% (4.6%), beyond 3: 3.2% (0.3%)
+eclipse times, the same:               n=250, median |z| 0.61 (0.67 if honest), beyond 2: 8.4% (4.6%), beyond 3: 4.4% (0.3%)
+  route witness: periods n=155, median |z| 0.59 (0.67 if honest), beyond 2: 5.8% (4.6%), beyond 3: 1.9% (0.3%) | times n=155, median |z| 0.61 (0.67 if honest), beyond 2: 8.4% (4.6%), beyond 3: 3.9% (0.3%)
+  route joint: periods n=95, median |z| 0.65 (0.67 if honest), beyond 2: 13.7% (4.6%), beyond 3: 5.3% (0.3%) | times n=95, median |z| 0.66 (0.67 if honest), beyond 2: 8.4% (4.6%), beyond 3: 5.3% (0.3%)
+  my error the larger: periods n=143, median |z| 0.61 (0.67 if honest), beyond 2: 9.8% (4.6%), beyond 3: 3.5% (0.3%) | times n=143, median |z| 0.61 (0.67 if honest), beyond 2: 7.0% (4.6%), beyond 3: 4.9% (0.3%)
+  OGLE's error the larger: periods n=107, median |z| 0.60 (0.67 if honest), beyond 2: 7.5% (4.6%), beyond 3: 2.8% (0.3%) | times n=107, median |z| 0.66 (0.67 if honest), beyond 2: 10.3% (4.6%), beyond 3: 3.7% (0.3%)
+  OGLE's listing times 0.5: periods n=20, median |z| 0.83 (0.67 if honest), beyond 2: 5.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=20, median |z| 0.57 (0.67 if honest), beyond 2: 5.0% (4.6%), beyond 3: 5.0% (0.3%)
+  OGLE's listing times 1: periods n=216, median |z| 0.59 (0.67 if honest), beyond 2: 9.3% (4.6%), beyond 3: 3.2% (0.3%) | times n=216, median |z| 0.61 (0.67 if honest), beyond 2: 7.4% (4.6%), beyond 3: 3.2% (0.3%)
+  OGLE's listing times 2: periods n=14, median |z| 0.72 (0.67 if honest), beyond 2: 7.1% (4.6%), beyond 3: 7.1% (0.3%) | times n=14, median |z| 0.65 (0.67 if honest), beyond 2: 28.6% (4.6%), beyond 3: 21.4% (0.3%)
+mine against OGLE's listed periods (a look): n=250, median |z| 1.41 (0.67 if honest), beyond 2: 38.8% (4.6%), beyond 3: 23.6% (0.3%)
+eclipse times: median offset -0.01 min; OGLE-IV span median 3718 d, 234 readings
+note: half of each z's variance is OGLE's side, so a median |z| over 0.85 needs my errors more than about twice too small (Fable's review): this measures the tail, not the size
+the calibration found: {"periods": {"median": 0.6052432271582545, "beyond2": 0.088, "beyond3": 0.032, "n": 250, "factor": 1.0}, "times": {"median": 0.6092606914920681, "beyond2": 0.084, "beyond3": 0.044, "n": 250, "factor": 1.0}}
+THE TEST (scored once): errors multiplied by {'periods': 1.0, 'times': 1.0}
+exit 0
