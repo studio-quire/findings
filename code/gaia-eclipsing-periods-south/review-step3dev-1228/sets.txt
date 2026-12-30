@@ -1,0 +1,23 @@
+test3 433 433 dup ids 0 ['ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period'] G<12.5: 17 G<10: 0 G<16: 433
+bulge3 299 299 dup ids 0 ['ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period'] G<12.5: 9 G<10: 0 G<16: 299
+tess3 142 142 dup ids 0 ['dec', 'g_mag', 'tess_period'] G<12.5: 80 G<10: 31 G<16: 142
+agree3 146 146 dup ids 0 ['ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period', 'truth', 'tess_period'] G<12.5: 21 G<10: 3 G<16: 146
+   truth {'ogle': 116, 'tess': 30}
+css3 33 33 dup ids 0 ['dec', 'g_mag', 'ra', 'css_period'] G<12.5: 4 G<10: 0 G<16: 26
+solve3a 2816 2816 dup ids 0 ['dec', 'g_mag'] G<12.5: 953 G<10: 121 G<16: 2816
+dev_disk 277 277 dup ids 0 ['ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period'] G<12.5: 12 G<10: 0 G<16: 277
+dev_tess 199 199 dup ids 0 ['tess_period', 'ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period'] G<12.5: 0 G<10: 0 G<16: 199
+dev_bulge 279 279 dup ids 0 ['ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period'] G<12.5: 7 G<10: 0 G<16: 279
+dev_bright 100 100 dup ids 0 ['tess_period', 'ra', 'dec', 'g_mag', 'ogle_id', 'ogle_period'] G<12.5: 100 G<10: 30 G<16: 100
+overlap tess3 css3 2
+overlap tess3 solve3a 142
+overlap agree3 solve3a 30
+overlap css3 solve3a 26
+runs/sky/lc\v3\missing.txt 1 {'dev_bulge': 1}
+unmatched 16 {'test3': 2, 'bulge3': 9, 'dev_bulge': 5}
+json records on disk 627 {'test3': 431, 'bulge3': 196, 'tess3': 0, 'agree3': 0, 'css3': 0, 'solve3a': 0, 'dev_disk': 0, 'dev_tess': 0, 'dev_bulge': 0, 'dev_bright': 0}
+test3 no position 0 not in table 0
+tess3 no position 0 not in table 0
+agree3 no position 0 not in table 0
+css3 no position 0 not in table 0
+solve3a no position 0 not in table 0

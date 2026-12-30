@@ -1,0 +1,15 @@
+asassn_period              False
+apart                           
+heavy blend, no yes           47
+joint on under 200 visits     14
+no ASAS-SN answer             55
+under 0.2 d: 3 ['joint', 'joint', 'joint'] | 60-120: 57 {'joint': 34, 'witness': 23} | asassn_period range 0.32311963982590425 99.5489300009408
+       asassn_period  blend_excess  crowding
+count            0.0         47.00     47.00
+mean             NaN          2.35     88.32
+std              NaN          0.72      5.55
+min              NaN          1.55     78.00
+25%              NaN          1.89     83.00
+50%              NaN          2.14     89.00
+75%              NaN          2.59     93.00
+max              NaN          5.17     99.00

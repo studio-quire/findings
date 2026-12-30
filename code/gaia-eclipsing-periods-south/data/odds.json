@@ -1,0 +1,4 @@
+{"witness": 0.98, "plane_deg": 10,
+ "disk": {"shift": 0.0, "cap": 0.97},
+ "tess": {"shift": 0.0, "cap": 0.97},
+ "decided": "2026-12-28, design-step3.md draft 4: step2/odds-test.json carried unchanged in both skies by the design's rule (runs/sky/step3/dev-reading.txt; Fable's recomputation, sky/review-step3dev-fable-1228.md)"}

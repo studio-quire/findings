@@ -1,0 +1,12 @@
+test3                                        n 29 | cap 11/11 right 10 (said 0.90) | below cap two 12/18 said 0.737 tail 0.2797 shift -0.58 | right 7/18 said 0.617 tail 0.0169
+tess3                                        n 16 | cap 10/11 right 10 (said 0.87) | below cap two 1/5 said 0.699 tail 0.0206 shift -2.57 | right 0/5 said 0.634 tail 0.0043
+test3+tess3                                  n 45 | cap 21/22 right 20 (said 0.88) | below cap two 13/23 said 0.729 tail 0.0308 shift -1.12 | right 7/23 said 0.620 tail 0.0004
+four sets                                    n 60 | cap 31/32 right 27 (said 0.87) | below cap two 17/28 said 0.735 tail 0.0526 shift -0.90 | right 8/28 said 0.621 tail 0.0000
+test3+tess3, 200 visits or more              n 41 | cap 20/21 right 19 (said 0.88) | below cap two 13/20 said 0.734 tail 0.2141 shift -0.65 | right 7/20 said 0.620 tail 0.0037
+four sets, 200 visits or more                n 56 | cap 30/31 right 26 (said 0.87) | below cap two 17/25 said 0.740 tail 0.2719 shift -0.47 | right 8/25 said 0.621 tail 0.0004
+four sets, |b|<10                            n 40 | cap 17/17 right 15 (said 0.87) | below cap two 15/23 said 0.727 tail 0.2254 shift -0.58 | right 8/23 said 0.619 tail 0.0018
+four sets, |b|>=10                           n 20 | cap 14/15 right 12 (said 0.87) | below cap two 2/5 said 0.773 tail 0.0614 shift -1.93 | right 0/5 said 0.630 tail 0.0045
+four sets, |b|>=10, 200+ visits              n 16 | cap 13/14 right 11 (said 0.87) | below cap two 2/2 said 0.890 tail 1.0000 shift +nan | right 0/2 said 0.643 tail 0.1021
+bulge3                                       n 66 | cap 29/30 right 28 (said 0.88) | below cap two 13/36 said 0.376 tail 0.4975 shift -0.12 | right 9/36 said 0.303 tail 0.2579
+bright line: criterion 2 fails with the stated odds true: 0.1967  (joint 10 )
+distinct witness stars, four sets: 647

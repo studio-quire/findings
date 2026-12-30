@@ -1,0 +1,175 @@
+stars in more than one set:           source_id   set  g_mag   route     w    known   period
+5058158181065105024 tess3 14.655 witness right 6.597957 6.597949
+6678419990592430080 tess3 11.586 witness right 1.628709 1.628736
+5058158181065105024  css3 14.655 witness other 2.013546 6.597949
+6678419990592430080  css3 11.586 witness right 1.628746 1.628736
+
+== exact tails: P(found this few or fewer | stated odds true)
+  test3 joint                        n  29  two: said 0.825 found 23/29 tail 0.3683   right: said 0.724 found 17/29 tail 0.0397
+  tess3 joint                        n  16  two: said 0.885 found 11/16 tail 0.0131   right: said 0.793 found 10/16 tail 0.0764
+  agree3 joint                       n  13  two: said 0.892 found 12/13 tail 0.8442   right: said 0.748 found 7/13 tail 0.0598
+  test3+tess3 joint                  n  45  two: said 0.847 found 34/45 tail 0.0323   right: said 0.749 found 27/45 tail 0.0079
+  all four sets joint (css3 G<16)    n  60  two: said 0.860 found 48/60 tail 0.0725   right: said 0.753 found 35/60 tail 0.0006
+  bulge3 joint                       n  66  two: said 0.646 found 42/66 tail 0.4755   right: said 0.564 found 37/66 tail 0.5348
+  tess3 witness raw                  n 116  two: said 0.980 found 115/116 tail 0.9040   right: said 0.891 found 96/116 tail 0.0224
+  test3 witness raw                  n 383  two: said 0.980 found 376/383 tail 0.6456   right: said 0.897 found 343/383 tail 0.5001
+
+== joint 3a answers: by what ASAS-SN alone had (aw) against what joint gave (w)
+w              double  half  other  right  All
+set    aw                                     
+agree3 double       1     0      0      0    1
+       other        2     1      1      2    6
+       right        1     0      0      5    6
+css3   double       1     0      0      0    1
+       other        0     1      0      0    1
+       right        0     0      0      1    1
+tess3  double       0     0      0      1    1
+       other        1     0      4      1    6
+       right        0     0      1      8    9
+test3  double       2     0      2      2    6
+       other        1     1      4      5   11
+       right        2     0      0     10   12
+All                11     3     12     35   61
+joint: two 49 / 61 ; ASAS-SN alone on the same stars: two 37 right 28 ; joint right 35
+ ASAS alone two & joint not: 3  joint two & ASAS alone not: 15
+ ASAS-SN alone period within 0.3% of 1, 2, 1/2 day or 1/3: 17
+
+== joint 3a answers by visits and G (test3,tess3,agree3,css3)
+           n   said    two  said_right  right       g
+few                                                  
+1000+     55  0.865  0.836       0.756  0.582  15.070
+200-1000   2  0.970  1.000       0.864  1.000   9.658
+nz<200     4  0.764  0.250       0.691  0.250   8.639
+            n   said    two  said_right  right       g
+word                                                  
+can't say  36  0.872  0.861       0.746  0.611  14.907
+no         25  0.847  0.720       0.768  0.520  15.085
+        n   said    two  said_right  right       g
+alias                                             
+False  46  0.887  0.848       0.779   0.63  14.528
+True   15  0.785  0.667       0.684   0.40  15.692
+              n   said    two  said_right  right       g
+p_two                                                   
+(0.0, 0.5]    6  0.300  0.000       0.255  0.000  15.306
+(0.5, 0.8]    5  0.656  0.400       0.495  0.200  15.805
+(0.8, 0.9]    6  0.855  0.833       0.714  0.333  15.836
+(0.9, 0.97]  12  0.943  0.917       0.830  0.417  15.810
+(0.97, 1.0]  32  0.970  0.969       0.869  0.844  13.964
+                        n   said    two  said_right  right       g
+margin                                                            
+(0.0, 20.0]             8  0.388  0.125       0.305  0.000  15.506
+(20.0, 50.0]           12  0.857  0.750       0.727  0.333  15.826
+(50.0, 100.0]           8  0.950  0.875       0.823  0.375  15.735
+(100.0, 300.0]          8  0.970  1.000       0.826  0.625  15.176
+(300.0, 1000000000.0]  25  0.953  0.960       0.869  0.920  12.768
+              n   said    two  said_right  right       g
+a_excess                                                
+(-9.0, 0.3]  41  0.867  0.805       0.751  0.561  14.355
+(0.3, 0.75]  13  0.916  0.923       0.818  0.692  15.085
+(0.75, 1.5]   7  0.727  0.571       0.665  0.429  15.451
+at the cap:          n  said    two  said_right  right       g
+set                                               
+agree3   8  0.97  1.000       0.826  0.750  14.934
+css3     2  0.97  1.000       0.900  0.500  12.928
+tess3   11  0.97  0.909       0.865  0.909  10.868
+test3   11  0.97  1.000       0.900  0.909  14.629
+
+== witness: by G, crowding, excess, period; raw (before excuses), sets test3,tess3,agree3,css3(<16)
+raw 639 / 649 = 0.9846  kept 639 / 640  exact right 572
+                n  raw_two  excused  right  said_right
+g_mag                                                 
+(9.0, 10.0]    15       15        0  0.800       0.890
+(10.0, 11.0]   19       19        0  0.842       0.916
+(11.0, 12.5]   64       63        1  0.875       0.891
+(12.5, 14.0]  115      115        0  0.948       0.908
+(14.0, 15.0]  179      175        4  0.866       0.897
+(15.0, 16.0]  257      252        4  0.872       0.894
+             n  raw_two  excused  right  said_right
+crowd                                              
+(-1, 20]   330      325        4  0.882       0.900
+(20, 50]   205      200        5  0.893       0.895
+(50, 80]   105      105        0  0.848       0.899
+(80, 101]    9        9        0  1.000       0.853
+                n  raw_two  excused  right  said_right
+a_excess                                              
+(-9.0, -0.1]   22       22        0  0.864       0.876
+(-0.1, 0.3]   471      463        7  0.894       0.901
+(0.3, 0.75]    97       95        2  0.856       0.888
+(0.75, 1.5]    49       49        0  0.796       0.902
+(1.5, 9.0]     10       10        0  1.000       0.859
+                   n  raw_two  excused  right  said_right
+ztf_period                                               
+(0.0, 1.0]         7        7        0  0.714       0.888
+(1.0, 2.0]        24       24        0  0.917       0.898
+(2.0, 5.0]       235      232        3  0.855       0.888
+(5.0, 10.0]      246      243        2  0.902       0.899
+(10.0, 20.0]     116      114        2  0.888       0.912
+(20.0, 40.0]      18       16        2  0.889       0.910
+(40.0, 10000.0]    3        3        0  1.000       0.919
+            n  raw_two  excused  right  said_right
+b                                                 
+(0, 10]   503      496        7  0.893       0.897
+(10, 20]   53       52        1  0.830       0.899
+(20, 90]   93       91        1  0.849       0.899
+                      n  raw_two  excused  right  said_right
+nz                                                          
+(0.0, 200.0]          1        1        0  0.000       0.664
+(200.0, 500.0]        1        1        0  1.000       0.919
+(500.0, 1000.0]      12       11        1  0.833       0.895
+(1000.0, 100000.0]  635      626        8  0.883       0.898
+
+== witness doubles and halves by set (found/listed)
+w       double   half  other  right
+set                                
+agree3   0.071  0.032  0.000  0.897
+css3     0.083  0.000  0.083  0.833
+tess3    0.121  0.043  0.009  0.828
+test3    0.037  0.050  0.018  0.896
+
+== what the verdicts would have been with the withdrawn answers in
+  test3 joint third 1: n 17 said 0.331 found 0.118 z -2.27  FAILS
+  test3 joint third 2: n 16 said 0.908 found 0.688 z -3.08  FAILS
+  test3 joint third 3: n 17 said 0.970 found 0.824 z -3.52  FAILS
+  tess3 joint third 1: n 9 said 0.188 found 0.111 z -0.69 
+  tess3 joint third 2: n 8 said 0.832 found 0.625 z -1.68 
+  tess3 joint third 3: n 9 said 0.970 found 0.889 z -1.43 
+  agree3 joint third 1: n 7 said 0.573 found 0.429 z -0.94 
+  agree3 joint third 2: n 6 said 0.963 found 0.833 z -1.70 
+  agree3 joint third 3: n 7 said 0.970 found 1.000 z +0.47 
+  bulge3 joint third 1: n 30 said 0.119 found 0.133 z +0.25 
+  bulge3 joint third 2: n 29 said 0.625 found 0.552 z -0.94 
+  bulge3 joint third 3: n 30 said 0.970 found 0.967 z -0.11 
+
+== apart stars: ASAS-SN alone
+                           n  joint_two  joint_right  asas_two   said  p9
+set    apart                                                             
+agree3 heavy blend         5          1            1         0  0.642   2
+       no ASAS-SN answer   2          2            2         0  0.891   1
+bulge3 heavy blend        13          4            3         0  0.310   1
+       no ASAS-SN answer  10          3            1         0  0.412   0
+css3   no ASAS-SN answer   1          1            1         0  0.970   1
+tess3  no ASAS-SN answer  10          3            3         0  0.291   1
+test3  heavy blend        17          3            3         0  0.661   8
+       no ASAS-SN answer   4          1            1         0  0.366   1
+  at p_two>=0.9: {('agree3', 'heavy blend'): {'size': 2, 'sum': 1}, ('agree3', 'no ASAS-SN answer'): {'size': 1, 'sum': 1}, ('bulge3', 'heavy blend'): {'size': 1, 'sum': 1}, ('css3', 'no ASAS-SN answer'): {'size': 1, 'sum': 1}, ('tess3', 'no ASAS-SN answer'): {'size': 1, 'sum': 1}, ('test3', 'heavy blend'): {'size': 8, 'sum': 2}, ('test3', 'no ASAS-SN answer'): {'size': 1, 'sum': 1}}
+
+== heavy blends with Gaia yes (kept as witness), a_excess>1.5
+                n  two  right
+set    route                 
+agree3 witness  4    4      4
+bulge3 witness  3    3      2
+test3  witness  6    6      6
+
+== a_excess 0.75-1.5 joint, crowd
+          source_id    set  a_excess  crowd      word  ztf_period  period  known      w  p_two
+5333809457018136704  test3     0.794   67.0 can't say      11.360  11.360 11.360  right  0.826
+5834124184454754432  test3     1.166   73.0        no       1.994  14.668  4.520  other  0.141
+5938291057033699584  test3     0.845   59.0        no       2.000   3.800  3.800  right  0.880
+5939259073945694720  test3     1.027   69.0 can't say       8.083   4.041  4.041  right  0.961
+6144917776062625536  tess3     1.036   73.0        no       1.997   3.934  7.796  other  0.970
+5307663173590014848 agree3     1.492   76.0 can't say       1.994  14.773  7.387 double  0.935
+5337612702122572416 agree3     1.002   71.0        no       1.995  58.224  8.317  other  0.378
+
+== how often criterion 2 fails on these very stars if the stated odds are exactly true (20,000 draws)
+  test3: n joint 29: fails on P(up to two) 0.147; with P(right) judged 0.249
+  tess3: n joint 16: fails on P(up to two) 0.281; with P(right) judged 0.281

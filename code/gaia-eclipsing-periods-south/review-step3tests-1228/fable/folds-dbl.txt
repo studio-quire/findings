@@ -1,0 +1,24 @@
+test3 5888935869867428992 G15.81 joint word can't say p_two 0.832 found 28.97974 listed 14.48971 (x2.0000) asas-alone 59.06594 nz 2518 ex -0.34
+   asas n 2518 pdm:  found 0.966  listed 0.954  listed/2 0.957  listed*2 0.966  found*2 0.969
+   gaia n   73 pdm:  found 0.385  listed 0.047  listed/2 0.269  listed*2 0.385  found*2 0.201
+   ogle n  175 pdm:  found 0.352  listed 0.208  listed/2 0.540  listed*2 0.352  found*2 0.686
+test3 5951218083944573056 G15.98 joint word can't say p_two 0.856 found 3.69785 listed 1.84889 (x2.0000) asas-alone 3.69785 nz 1310 ex 0.57
+   asas n 1310 pdm:  found 0.911  listed 0.901  listed/2 0.926  listed*2 0.910  found*2 0.922
+   gaia n   67 pdm:  found 0.424  listed 0.439  listed/2 0.459  listed*2 0.419  found*2 0.504
+   ogle n  104 pdm:  found 0.242  listed 0.153  listed/2 0.279  listed*2 0.245  found*2 0.362
+test3 5933858341593144448 G14.96 joint word can't say p_two 0.942 found 61.58581 listed 30.79187 (x2.0001) asas-alone 30.79151 nz 1413 ex 0.73
+   asas n 1413 pdm:  found 0.869  listed 0.820  listed/2 0.882  listed*2 0.870  found*2 0.902
+   gaia n   66 pdm:  found 0.012  listed 0.008  listed/2 0.042  listed*2 0.012  found*2 0.012
+   ogle n  447 pdm:  found 0.751  listed 0.456  listed/2 0.654  listed*2 0.748  found*2 0.855
+test3 5864921780055867648 G15.95 joint word can't say p_two 0.952 found 56.34610 listed 28.17482 (x1.9999) asas-alone 28.17429 nz 2980 ex 0.19
+   asas n 2980 pdm:  found 0.977  listed 0.969  listed/2 0.976  listed*2 0.980  found*2 0.979
+   gaia n  116 pdm:  found 0.122  listed 0.240  listed/2 0.177  listed*2 0.095  found*2 0.220
+   ogle n  216 pdm:  found 0.783  listed 0.604  listed/2 0.556  listed*2 0.761  found*2 0.695
+test3 5930141751722734336 G14.43 joint word no p_two 0.970 found 4.02745 listed 2.01377 (x2.0000) asas-alone 4.02743 nz 1479 ex 0.15
+   asas n 1479 pdm:  found 0.815  listed 0.805  listed/2 0.874  listed*2 0.838  found*2 0.903
+   gaia n   68 pdm:  found 0.316  listed 0.251  listed/2 0.130  listed*2 0.381  found*2 0.330
+   ogle n  127 pdm:  found 0.431  listed 0.240  listed/2 0.164  listed*2 0.375  found*2 0.448
+test3 6066368390527313024 G15.84 joint word no p_two 0.932 found 3.83470 listed 7.66925 (x0.5000) asas-alone 1.99743 nz 1529 ex 0.08
+   asas n 1529 pdm:  found 0.932  listed 0.947  listed/2 0.921  listed*2 0.959  found*2 0.947
+   gaia n  194 pdm:  found 0.331  listed 0.753  listed/2 0.254  listed*2 0.805  found*2 0.745
+   ogle n  134 pdm:  found 0.158  listed 0.416  listed/2 0.163  listed*2 0.523  found*2 0.397

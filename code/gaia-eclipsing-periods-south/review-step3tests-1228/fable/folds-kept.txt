@@ -1,0 +1,30 @@
+tess3 6144917776062625536 G15.45 joint word no p_two 0.970 found 3.93361 listed 7.79625 (x0.5046) asas-alone 1.99687 nz 2612 ex 1.04
+   asas n 2612 pdm:  found 0.962  listed 0.967  listed/2 0.953  listed*2 0.962  found*2 0.967
+   gaia n   86 pdm:  found 0.375  listed 0.290  listed/2 0.441  listed*2 0.287  found*2 0.430
+test3 5328552623195955072 G15.72 joint word no p_two 0.945 found 1.28289 listed 7.14031 (x0.1797) asas-alone 14.28031 nz 1840 ex -0.13
+   asas n 1840 pdm:  found 0.959  listed 0.894  listed/2 0.936  listed*2 0.898  found*2 0.966
+   gaia n   89 pdm:  found 0.527  listed 0.408  listed/2 0.398  listed*2 0.318  found*2 0.482
+   ogle n  227 pdm:  found 0.812  listed 0.290  listed/2 0.511  listed*2 0.583  found*2 0.758
+tess3 1925168925213987968 G8.56 joint word can't say p_two 0.869 found 72.95116 listed 25.77819 (x2.8300) asas-alone 0.93533 nz 128 ex 0.14
+   asas n  128 pdm:  found 0.401  listed 0.327  listed/2 0.352  listed*2 0.328  found*2 0.472
+   gaia n  114 pdm:  found 0.196  listed 0.331  listed/2 0.089  listed*2 0.632  found*2 0.426
+css3 4733041217025519872 G15.12 witness word yes p_two 0.980 found 6.96834 listed 1.74208 (x4.0000) asas-alone 6.96836 nz 3843 ex -0.02
+   asas n 3843 pdm:  found 0.730  listed 0.870  listed/2 0.941  listed*2 0.718  found*2 0.849
+   gaia n   78 pdm:  found 0.086  listed 0.417  listed/2 0.357  listed*2 0.080  found*2 0.314
+bulge3 4107362029369986816 G13.66 joint word can't say p_two 0.970 found 12.76406 listed 5.84419 (x2.1841) asas-alone 12.76399 nz 1208 ex 0.33
+   asas n 1208 pdm:  found 0.712  listed 0.950  listed/2 0.946  listed*2 0.954  found*2 0.867
+   gaia n   69 pdm:  found 0.155  listed 0.120  listed/2 0.126  listed*2 0.645  found*2 0.152
+   ogle n  929 pdm:  found 0.957  listed 0.812  listed/2 0.699  listed*2 0.867  found*2 0.964
+bulge3 5958718673061195264 G14.82 joint word can't say p_two 0.892 found 5.48785 listed 24.01984 (x0.2285) asas-alone 24.02130 nz 1356 ex 0.54
+   asas n 1356 pdm:  found 0.961  listed 0.846  listed/2 0.879  listed*2 0.927  found*2 0.956
+   gaia n   69 pdm:  found 0.011  listed 0.529  listed/2 0.429  listed*2 0.264  found*2 0.011
+   ogle n  219 pdm:  found 0.815  listed 0.537  listed/2 0.582  listed*2 0.733  found*2 0.772
+tess3 4930629881808500096 G8.72 joint word can't say p_two 0.750 found 29.94459 listed 19.97569 (x1.4991) asas-alone 1.13747 nz 70 ex -0.07
+   asas n   70 pdm:  found 0.257  listed 0.278  listed/2 0.233  listed*2 0.246  found*2 0.238
+   gaia n  133 pdm:  found 0.211  listed 0.231  listed/2 0.287  listed*2 0.265  found*2 0.464
+tess3 5297257670412261888 G13.80 joint word can't say p_two 0.542 found 0.24363 listed 7.32642 (x0.0333) asas-alone 7.32643 nz 1562 ex 0.13
+   asas n 1562 pdm:  found 0.972  listed 0.402  listed/2 0.631  listed*2 0.624  found*2 0.970
+   gaia n   99 pdm:  found 0.535  listed 0.681  listed/2 0.598  listed*2 0.773  found*2 0.424
+tess3 1711780385715815168 G9.57 joint word no p_two 0.467 found 10.79840 listed 7.19898 (x1.5000) asas-alone 1.79973 nz 63 ex 0.03
+   asas n   63 pdm:  found 0.121  listed 0.094  listed/2 0.100  listed*2 0.099  found*2 0.116
+   gaia n   85 pdm:  found 0.446  listed 0.445  listed/2 0.145  listed*2 0.486  found*2 0.412

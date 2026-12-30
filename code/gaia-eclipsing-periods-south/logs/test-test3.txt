@@ -1,0 +1,192 @@
+test3: 433 stars, {'witness': 383, 'joint': 50}
+tess3: 142 stars, {'witness': 116, 'joint': 26}
+
+3a's answers 544, answered but not 3a's 31
+wrong even up to two: 19 ; the other survey's mistakes by the rule: {('tess3', 'witness', 'both telescopes'): 1, ('test3', 'witness', 'both telescopes'): 3, ('test3', 'witness', 'own readings'): 4}
+          source_id   set            ogle_id  g_mag  crowd  a_excess   route  period  known  p_two       own  own_n      ztf said  theirs             why
+5621989427425398144 test3 OGLE-GD-ECL-103085 15.245    0.0    -0.058 witness  13.628  8.178  0.980     8.175  136.0  217.409 ynnn    True both telescopes
+5850575008655194752 test3 OGLE-GD-ECL-289445 15.940   48.0     0.275 witness  31.904 21.267  0.980    16.541  299.0   72.065 ynnn    True both telescopes
+5890668906315676416 test3 OGLE-GD-ECL-358631 14.710   30.0     0.222 witness   9.373 11.717  0.980   111.469  118.0 1614.129 ynnn    True    own readings
+5925728415112626688 test3 OGLE-GD-ECL-475639 14.314   37.0     0.339 witness   3.820  4.173  0.980    20.359  110.0 6535.412 ynnn    True both telescopes
+5931035444170387200 test3 OGLE-GD-ECL-437581 15.219   46.0     0.302 witness   3.491  2.793  0.980  1152.176  124.0 1387.920 ynnn    True    own readings
+5968758451169281664 test3 OGLE-GD-ECL-434335 15.847   22.0    -0.053 witness  17.846  7.138  0.980   302.231   85.0   20.477 yyyn    True    own readings
+5992350264184078464 test3 OGLE-GD-ECL-415433 14.998   11.0    -0.007 witness   4.034  3.945  0.980    80.698   89.0 1740.385 ynnn    True    own readings
+ 952062548646693760 tess3               None 11.668    0.0     0.009 witness  16.981 20.829  0.980       NaN    0.0  100.949 ynnn    True both telescopes
+6144917776062625536 tess3               None 15.451   73.0     1.036   joint   3.934  7.796  0.970       NaN    0.0   -7.185 nnnn   False                
+5328552623195955072 test3 OGLE-GD-ECL-105803 15.717    4.0    -0.126   joint   1.283  7.140  0.945 -3938.138  227.0  -72.205 nnnn   False                
+1925168925213987968 tess3               None  8.557   30.0     0.135   joint  72.951 25.778  0.869       NaN    0.0  -10.653 nnnn   False                
+
+not 3a's answers, listed apart (withdrawn: Gaia's alone or a heavy blend's; part 5's):
+                            n   said    two
+set   apart                                
+tess3 no ASAS-SN answer    10  0.291  0.300
+test3 heavy blend, no yes  17  0.661  0.176
+      no ASAS-SN answer     4  0.366  0.250
+          source_id   set               apart  g_mag  a_excess     nz route  period   known word_  p_two
+5255591127533954944 test3 heavy blend, no yes 15.514     2.634 1548.0 joint 34.9055  1.8250 other 0.9142
+5254446089276469632 test3 heavy blend, no yes 15.310     4.303 3096.0 joint 30.7173  7.8792 other 0.8161
+5255209356504032000 test3 heavy blend, no yes 15.273     2.633 4637.0 joint  0.6766 19.0975 other 0.9508
+5335771673005064576 test3 heavy blend, no yes 15.264     1.591   79.0 joint 20.1885  6.3852 other 0.1326
+5861861594257034752 test3   no ASAS-SN answer 15.841     3.839   46.0 joint  1.7372 10.2427 other 0.2787
+5859106085070876800 test3 heavy blend, no yes 14.835     1.608 3874.0 joint 85.7626  7.9695 other 0.6070
+5882818702528027392 test3   no ASAS-SN answer 15.958       NaN    0.0 joint 12.4145  6.4293 other 0.0282
+5882277364899961088 test3 heavy blend, no yes 15.583     2.884 1986.0 joint 75.8025 10.8297 other 0.0203
+5886020823990402816 test3 heavy blend, no yes 15.340     1.616 1462.0 joint 37.6351 22.1887 other 0.0242
+5888913948341410048 test3 heavy blend, no yes 15.538     1.828 1460.0 joint  2.8417  3.7198 other 0.7038
+5893676998332040448 test3 heavy blend, no yes 15.774     2.508 3024.0 joint  6.4964  6.4964 right 0.9239
+5929449884028736128 test3 heavy blend, no yes 15.938     2.720 2848.0 joint  0.9972  4.3463 other 0.9700
+5932225051456156928 test3   no ASAS-SN answer 15.674       NaN    0.0 joint  4.6607  4.6607 right 0.9700
+5932341595266547712 test3 heavy blend, no yes 15.530     3.244 1426.0 joint  6.9804  4.5447 other 0.9179
+5934756470787287808 test3   no ASAS-SN answer 15.626       NaN    0.0 joint 22.4645  5.7880 other 0.1866
+5934003270970219008 test3 heavy blend, no yes 15.337     2.474 2220.0 joint  4.8649  5.0764 other 0.3538
+5934835738677632256 test3 heavy blend, no yes 15.933     3.274 2943.0 joint  3.3193  3.3193 right 0.9700
+5941677862076827136 test3 heavy blend, no yes 15.869     2.424 3004.0 joint  4.9046  1.2262 other 0.9700
+5963739013139878144 test3 heavy blend, no yes 15.097     1.839 2696.0 joint  3.9928  3.4365 other 0.9700
+6058192731315134080 test3 heavy blend, no yes 15.962     3.520 1544.0 joint  2.8428  2.8429 right 0.1782
+6058800039682150016 test3 heavy blend, no yes 15.999     1.772 1506.0 joint  2.1248  9.4023 other 0.8172
+ 264341325671946368 tess3   no ASAS-SN answer  8.457    -0.179    0.0 joint 11.7938 11.7875 right 0.0507
+ 554378989702522368 tess3   no ASAS-SN answer  7.884    -0.732    0.0 joint  0.4910  3.3638 other 0.0021
+ 897789765642169984 tess3   no ASAS-SN answer  7.761    -0.763   22.0 joint  0.2004  2.4335 other 0.0011
+1070676218079057408 tess3   no ASAS-SN answer  8.563    -0.357    0.0 joint  0.1747  8.4569 other 0.1031
+2159966820123727104 tess3   no ASAS-SN answer  8.810    -0.267    0.0 joint  2.1984  2.1984 right 0.9645
+3216893434843528320 tess3   no ASAS-SN answer  7.732    -0.445   33.0 joint 23.3404 13.5496 other 0.3985
+4033312635583498496 tess3   no ASAS-SN answer  9.104     0.030    0.0 joint 12.3248  4.1080 other 0.0258
+5147248584605530880 tess3   no ASAS-SN answer  8.430    -0.140    0.0 joint 14.1173  3.5517 other 0.0986
+5317922441698512128 tess3   no ASAS-SN answer  8.285    -0.308    0.0 joint  6.1304  9.2557 other 0.6157
+5726180450637542400 tess3   no ASAS-SN answer  8.792    -0.275    0.0 joint  4.7492  4.7492 right 0.6537
+
+`witness` answers at an ASAS-SN period of 20 d or more (step 2's limit lifted): 15
+        n  raw_two  theirs
+set                       
+tess3   2    0.500       1
+test3  13    0.923       1
+          source_id   set  ztf_period  period   known word_  theirs
+5235412134234803712 test3     32.1908 32.1911 32.1911 right   False
+5241607160723901440 test3     20.4665 20.4665 20.4666 right   False
+5323831457709132544 test3     65.9517 65.9496 65.9255 right   False
+5335744185210118016 test3     25.9014 25.9016 25.9015 right   False
+5337154308846937088 test3     23.7205 23.7203 23.7205 right   False
+5336952548449428224 test3     28.7853 14.3924 14.3925 right   False
+5526934860494593280 test3     29.0094 29.0095 29.0102 right   False
+5528128689605789312 test3     28.3837 28.3834 28.3827 right   False
+5850575008655194752 test3     31.9040 31.9037 21.2671 other    True
+5884266828065290496 test3     23.2520 23.2518 23.2526 right   False
+5889344613303885184 test3     20.3024 20.3024 20.3022 right   False
+5937455428210441728 test3     20.6982 20.6983 20.6985 right   False
+5967501400143327616 test3     26.0155 13.0077 13.0078 right   False
+ 952062548646693760 tess3     33.9626 16.9812 20.8290 other    True
+5273219425641818880 tess3     22.1192 22.1192 22.1190 right   False
+
+======== THE TEST: three verdicts ========
+
+1. test3 and tess3 pooled (THE TEST, 1 of 3): Gaia's yes, 491 stars, right up to two 1.0000 (raw 0.9840 of 499); the mark is 0.97: HOLDS [with a true 0.98 it falls under 0.97 5% of the time (a true 0.99 never, a true 0.96 85%)]
+
+2. test3, OGLE's southern disk (THE TEST, 2 of 3): stated and found; fails only beyond 5 points and beyond 2 standard errors
+   p_two    all             n   405  said 0.969  found 0.985  +/- 0.008   raw 0.968 
+   p_two    joint, third 1  n    10  said 0.570  found 0.500  +/- 0.125   raw 0.500 
+   p_two    joint, third 2  n     9  said 0.949  found 0.889  +/- 0.073   raw 0.889 
+   p_two    joint, third 3  n    10  said 0.970  found 1.000  +/- 0.054   raw 1.000 
+   p_two    witness         n   376  said 0.980  found 1.000  +/- 0.007   raw 0.982 
+   p_right  all             n   405  said 0.884  found 0.889  +/- 0.015   raw 0.874 
+   p_right  joint, third 1  n    10  said 0.425  found 0.300  +/- 0.134   raw 0.300 
+   p_right  joint, third 2  n     9  said 0.861  found 0.556  +/- 0.115   raw 0.556 FAILS
+   p_right  joint, third 3  n    10  said 0.900  found 0.900  +/- 0.095   raw 0.900 
+   p_right  witness         n   376  said 0.896  found 0.912  +/- 0.015   raw 0.896 
+   -> FAILS  [fails 11.7% of the time on P(up to two), 19.7% with P(right) judged too]
+
+2. tess3, TESS in 3a's own sky (THE TEST, 3 of 3): stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n   131  said 0.968  found 0.962  +/- 0.014   raw 0.955 
+   p_two    joint, third 1  n     6  said 0.744  found 0.333  +/- 0.162   raw 0.333 FAILS
+   p_two    joint, third 2  n     5  said 0.970  found 1.000  +/- 0.076   raw 1.000 
+   p_two    joint, third 3  n     5  said 0.970  found 0.800  +/- 0.076   raw 0.800 FAILS
+   p_two    witness         n   115  said 0.980  found 1.000  +/- 0.013   raw 0.991 
+   p_right  all             n   131  said 0.879  found 0.809  +/- 0.027   raw 0.803 low, not judged
+   p_right  joint, third 1  n     6  said 0.667  found 0.167  +/- 0.182   raw 0.167 low, not judged
+   p_right  joint, third 2  n     5  said 0.900  found 1.000  +/- 0.134   raw 1.000 
+   p_right  joint, third 3  n     5  said 0.839  found 0.800  +/- 0.155   raw 0.800 
+   p_right  witness         n   115  said 0.890  found 0.835  +/- 0.028   raw 0.828 
+   -> FAILS (P(right) shown only) [fails 9.8% of the time]
+
+======== shown beside the test ========
+
+1. tess3's bright line, G < 12.5, on its own (shown): Gaia's yes, 59 stars, right up to two 1.0000 (raw 0.9833 of 60); the mark is 0.97: over it [with a true 0.98 it falls under 0.97 29-37% of the time (a true 0.99 13%)]
+
+2. tess3's bright line, G < 12.5, on its own (shown): stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n    69  said 0.967  found 0.957  +/- 0.020   raw 0.943 
+   p_two    joint, third 1  n     4  said 0.764  found 0.250  +/- 0.190   raw 0.250 FAILS
+   p_two    joint, third 2  n     3  said 0.970  found 1.000  +/- 0.098   raw 1.000 
+   p_two    joint, third 3  n     3  said 0.970  found 1.000  +/- 0.098   raw 1.000 
+   p_two    witness         n    59  said 0.980  found 1.000  +/- 0.018   raw 0.983 
+   p_right  all             n    69  said 0.874  found 0.797  +/- 0.038   raw 0.786 low, not judged
+   p_right  joint, third 1  n     4  said 0.674  found 0.250  +/- 0.221   raw 0.250 
+   p_right  joint, third 2  n     3  said 0.900  found 1.000  +/- 0.174   raw 1.000 
+   p_right  joint, third 3  n     3  said 0.900  found 1.000  +/- 0.174   raw 1.000 
+   p_right  witness         n    59  said 0.885  found 0.814  +/- 0.040   raw 0.800 
+   -> FAILS (P(right) shown only) [fails 17-21% of the time]
+
+shown: by crowding (%)
+                 n   said    two  said_right  right
+crowd route                                        
+<20   joint     18  0.843  0.722       0.755  0.722
+      witness  242  0.980  1.000       0.895  0.880
+20-50 joint     15  0.871  0.800       0.749  0.533
+      witness  157  0.980  1.000       0.892  0.930
+>50   joint     12  0.822  0.750       0.739  0.500
+      witness   92  0.980  1.000       0.899  0.870
+
+shown: by a_excess (mag)
+                        n   said    two  said_right  right
+a_excess     route                                        
+(-inf, -0.1] joint      5  0.733  0.600       0.602  0.200
+             witness   14  0.980  1.000       0.865  0.786
+(-0.1, 0.3]  joint     27  0.874  0.778       0.770  0.667
+             witness  359  0.980  1.000       0.897  0.900
+(0.3, 0.75]  joint      8  0.883  0.875       0.802  0.625
+             witness   72  0.980  1.000       0.883  0.903
+(0.75, 1.5]  joint      5  0.756  0.600       0.693  0.600
+             witness   40  0.980  1.000       0.913  0.850
+(1.5, inf]   witness    6  0.980  1.000       0.869  1.000
+
+shown: by joint's kinds
+                                       n   said    two  said_right  right
+set   kind3                                                              
+tess3 ASAS-SN answered, Gaia said no   5  0.848  0.600       0.784  0.400
+      Gaia couldn't say               11  0.902  0.727       0.797  0.727
+test3 ASAS-SN answered, Gaia said no  14  0.839  0.714       0.750  0.571
+      Gaia couldn't say               15  0.813  0.867       0.700  0.600
+
+shown: by period found
+                           n   said    two  said_right  right
+period          route                                        
+(0.0, 0.5]      joint      3  0.288  0.000       0.256  0.000
+(0.5, 1.0]      witness    6  0.980  1.000       0.883  0.667
+(1.0, 2.0]      joint      1  0.945  0.000       0.802  0.000
+                witness   23  0.980  1.000       0.896  0.696
+(2.0, 5.0]      joint     14  0.926  0.857       0.831  0.643
+                witness  182  0.980  1.000       0.885  0.901
+(5.0, 10.0]     joint     10  0.911  0.900       0.806  0.800
+                witness  188  0.980  1.000       0.900  0.915
+(10.0, 20.0]    joint      8  0.749  0.750       0.655  0.750
+                witness   78  0.980  1.000       0.906  0.910
+(20.0, 60.0]    joint      7  0.916  0.857       0.793  0.571
+                witness   13  0.980  1.000       0.888  0.846
+(60.0, 10000.0] joint      2  0.905  0.500       0.812  0.000
+                witness    1  0.980  1.000       0.919  1.000
+
+shown: by G
+                n   said    two  said_right  right
+g_mag                                             
+[0.0, 10.0)    21  0.937  0.857       0.849  0.714
+[10.0, 11.0)   18  0.978  1.000       0.914  0.833
+[11.0, 12.5)   47  0.980  1.000       0.881  0.894
+[12.5, 14.0)   89  0.975  0.989       0.902  0.933
+[14.0, 15.0)  147  0.979  1.000       0.894  0.884
+[15.0, 16.0)  214  0.959  0.967       0.868  0.846
+
+shown: by set
+                 n   said    two  said_right  right
+set   route                                        
+tess3 joint     16  0.885  0.688       0.793  0.625
+      witness  115  0.980  1.000       0.890  0.835
+test3 joint     29  0.825  0.793       0.724  0.586
+      witness  376  0.980  1.000       0.896  0.912

@@ -1,0 +1,38 @@
+tests                  n  two  right      said
+route   one                             
+joint   False  116   84     68  0.653151
+        True     6    5      3  0.650239
+witness False  818  807    742  0.898311
+        True    41   41     17  0.896785
+                 n  two  right      said
+set    route                            
+agree3 witness   4    4      2  0.919346
+bulge3 joint     3    2      1  0.412582
+       witness  10   10      5  0.916957
+tess3  witness   8    8      4  0.914356
+test3  joint     3    3      2  0.887897
+       witness  19   19      6  0.874020
+ outside bulge witness one-dip exactly right 12 of 31 [0.2184996  0.57813041] answer half the truth: 19
+ witness ratio<1.3 raw 117 115  <1.2 44 44
+dev                  n  two  right      said
+route   one                             
+joint   False  133  104     86  0.686922
+        True     6    5      4  0.700376
+witness False  640  628    554  0.891764
+        True    30   30     20  0.825849
+                     n  two  right      said
+set        route                            
+dev_bright witness   7    7      7  0.919346
+dev_bulge  joint     5    4      4  0.713536
+           witness  10   10      1  0.753939
+dev_disk   joint     1    1      0  0.634577
+           witness  10   10      9  0.864315
+dev_tess   witness   3    3      3  0.719167
+ outside bulge witness one-dip exactly right 19 of 20 [0.75126724 0.99873491] answer half the truth: 1
+ witness ratio<1.3 raw 111 111  <1.2 61 61
+table one-dip p_right by route
+         count   mean    std    min    25%    50%    75%    max
+answer                                                         
+joint     16.0  0.401  0.319  0.042  0.198  0.329  0.547  0.900
+witness   79.0  0.857  0.112  0.429  0.847  0.919  0.919  0.919
+test3 witness right raw 343 383 0.8955613577023499 excused out 0.9122340425531915 376

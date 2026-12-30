@@ -1,0 +1,237 @@
+== 3a answers wrong even up to two, all sets
+          source_id    set kind  g_mag       b  crowd  a_excess     nz    ng   route      word   liked  ztf_period     aw  period   known     r     w  p_two  p_right   margin   chi  theirs             why         own       ztf said
+5337612702122572416 agree3 ogle 14.211  -0.355   71.0     1.002 1479.0 100.0   joint        no   5.654       1.995  other  58.224   8.317 7.000 other  0.378    0.319    9.483 1.907   False                   -6239.766   -66.968 nyyy
+6731432668852492672 bulge3 ogle 15.236 -17.649   15.0     0.094 1478.0  61.0 witness       yes   0.929       2.454  other   2.454  10.549 0.233 other  0.980    0.919  446.469 1.029    True both telescopes       0.344   749.148 ynnn
+4107362029369986816 bulge3 ogle 13.662   5.407   64.0     0.325 1208.0  69.0   joint can't say   1.004      12.764  other  12.764   5.844 2.184 other  0.970    0.727  203.009 1.269   False                    -362.562   850.576 nnnn
+5958718673061195264 bulge3 ogle 14.822  -4.501   53.0     0.542 1356.0  69.0   joint can't say   0.958      24.021  right   5.488  24.020 0.228 other  0.892    0.827   28.749 1.465   False                   -3984.559  -257.425 nnnn
+4041780176661922560 bulge3 ogle 15.794  -2.732   71.0     0.115 1301.0  70.0   joint can't say   1.068       5.467  right  30.067   5.467 5.500 other  0.781    0.724   30.832 0.601   False                   -4914.571   -37.198 nnyn
+4051076448663273216 bulge3 ogle 15.970  -6.878   74.0     0.632 1299.0  53.0   joint can't say  18.353       1.055  other  24.141  19.751 1.222 other  0.777    0.721   30.381 0.476   False                   -6290.134   -14.169 nynn
+5967251025034524544 bulge3 ogle 15.308   1.439   34.0     0.164 1439.0  70.0   joint        no 202.723       1.994  other  59.746  14.912 4.007 other  0.513    0.475   13.697 0.726   False                   -2742.498    -6.989 nnnn
+4054428000505948544 bulge3 ogle 15.341  -0.181   37.0     0.135 1334.0  46.0   joint can't say   0.788      13.384  right  21.997  13.384 1.644 other  0.320    0.192    8.012 0.902   False                   -4381.264  -241.343 nnnn
+4062678632788871296 bulge3 ogle 15.448  -2.601   77.0     0.787 1270.0  67.0   joint can't say  30.630       0.995  other  21.939  38.924 0.564 other  0.210    0.139    5.478 0.767   False                 -109181.556    -0.846 nnnn
+4053917689700222464 bulge3 ogle 15.878  -1.984   81.0     1.419 1312.0  72.0   joint can't say 219.542       1.215  other   3.052  21.657 0.141 other  0.206    0.133    2.877 0.909   False                   -2523.518   -15.286 nnnn
+4054566916922476288 bulge3 ogle 15.990  -0.127   35.0    -0.110 1609.0  53.0   joint        no   1.288       0.808  other  22.622  11.985 1.888 other  0.197    0.142    5.180 0.622   False                   -1333.835   -15.242 nnyn
+4042772318310863616 bulge3 ogle 14.479  -5.861   70.0     0.376 1287.0  68.0   joint        no 219.624       0.801  other  63.798 174.569 0.365 other  0.186    0.126    4.946 0.596   False                    -365.639   -29.971 nyyy
+5974640258595191808 bulge3 ogle 14.750  -1.858   75.0     1.325 1604.0  50.0   joint can't say  80.356       1.992  other  51.474   7.917 6.502 other  0.168    0.119    4.567 1.468   False                    -314.246    -1.509 nynn
+4041574224221740800 bulge3 ogle 15.536  -4.079   91.0     1.239 1310.0  72.0   joint        no 220.949       0.998  other  12.412  54.039 0.230 other  0.153    0.107    4.227 1.025   False                    -653.140    -6.438 nnnn
+4048816952200668032 bulge3 ogle 15.505  -6.252   88.0     1.393 2364.0  59.0   joint can't say   0.947      15.078 double  30.978   7.539 4.109 other  0.137    0.093    3.876 1.337   False                   -8750.690   -28.814 nnnn
+4062829265800940800 bulge3 ogle 15.371  -3.356   88.0     1.488 1266.0  66.0   joint        no 207.110       1.201  other   8.985  63.612 0.141 other  0.136    0.089    3.851 0.372   False                   -8149.672    -2.747 nnnn
+4048998509119924992 bulge3 ogle 14.950  -6.526   69.0     0.610 1278.0  70.0   joint can't say 480.717      16.007  other   7.636  11.454 0.667 other  0.125    0.075    1.933 0.654   False                    -862.615    -8.432 yyyn
+4056029542299163520 bulge3 ogle 15.975  -1.447   54.0     0.215 1203.0  62.0   joint        no   2.081       1.364  other  17.680   6.798 2.601 other  0.118    0.072    3.457 0.737   False                    -338.289     3.295 nynn
+4062433407400372992 bulge3 ogle 15.710  -3.548   80.0     0.509 1268.0  62.0   joint        no   1.816       0.996  other  25.998   9.780 2.658 other  0.085    0.054    2.729 1.083   False                  -96260.788     9.079 nnnn
+5962485977858010752 bulge3 ogle 15.953  -2.751   25.0    -0.243 1259.0  45.0   joint can't say   0.325       6.729  right   0.269   6.729 0.040 other  0.075    0.058    6.132 0.903   False                    -476.605   -10.498 nnnn
+4056340772756809088 bulge3 ogle 15.890  -1.858   52.0     1.463 1234.0  59.0   joint        no 203.511       1.994  other  11.478   4.517 2.541 other  0.071    0.043    2.377 1.237   False                 -368614.746   -13.322 nyyn
+4050726151146706176 bulge3 ogle 14.583  -4.204   85.0     1.068 1266.0  65.0   joint can't say 236.125      10.721  other   3.513 194.555 0.018 other  0.050    0.026    0.990 0.361   False                   -1209.292    -2.415 nynn
+4063395239450021376 bulge3 ogle 15.056  -1.122   72.0     1.055 1225.0  65.0   joint        no  21.350       2.001  other   6.553   7.562 0.867 other  0.050    0.026    0.190 1.497   False                  -54752.776   -12.507 nyny
+4040831710281119872 bulge3 ogle 14.629  -4.674   80.0     0.923 2604.0  71.0   joint        no  67.167       2.999  other  22.869 175.282 0.130 other  0.021    0.012    1.029 1.515   False                    -623.637   -10.952 nynn
+4045487356154871936 bulge3 ogle 14.949  -7.650   69.0     0.959 1329.0  49.0   joint can't say   3.431       0.729  other  10.024   6.683 1.500 other  0.020    0.011    0.357 1.120   False                    -285.376    -4.870 ynnn
+4050830948435041664 bulge3 ogle 15.496  -3.876   80.0     0.743 1264.0  67.0   joint can't say   0.236      16.537  right  10.969  16.537 0.663 other  0.020    0.010    0.146 0.551   False                  -46736.454   -37.675 nnnn
+4733041217025519872   css3  css 15.123 -49.323    0.0    -0.017 3843.0  78.0 witness       yes   0.990       6.968  other   6.968   1.742 4.000 other  0.980    0.919  906.413 0.820   False                         NaN    -0.703 ynny
+5058158181065105024   css3  css 14.655 -57.975    1.0     0.009 3479.0 137.0 witness       yes   0.571       6.598  other   6.598   2.014 3.277 other  0.980    0.919 4519.186 0.873    True both telescopes         NaN  4269.635 ynnn
+ 952062548646693760  tess3 tess 11.668  18.427    0.0     0.009  849.0  66.0 witness       yes   0.739      33.963  other  16.981  20.829 0.815 other  0.980    0.919  538.902 0.902    True both telescopes         NaN   100.949 ynnn
+6144917776062625536  tess3 tess 15.451  18.736   73.0     1.036 2612.0  86.0   joint        no 168.807       1.997  other   3.934   7.796 0.505 other  0.970    0.900   98.556 1.719   False                         NaN    -7.185 nnnn
+1925168925213987968  tess3 tess  8.557 -16.751   30.0     0.135  128.0 114.0   joint can't say   2.843       0.935  other  72.951  25.778 2.830 other  0.869    0.750   46.589 1.834   False                         NaN   -10.653 nnnn
+4930629881808500096  tess3 tess  8.721 -68.140    0.0    -0.075   70.0 133.0   joint can't say  14.471       1.137  other  29.945  19.976 1.499 other  0.750    0.695   27.465 0.837   False                         NaN    -5.513 nyyn
+5297257670412261888  tess3 tess 13.804  -9.830   14.0     0.126 1562.0  99.0   joint can't say   0.924       7.326  right   0.244   7.326 0.033 other  0.542    0.503  307.464 6.893   False                         NaN -4770.387 nnnn
+1711780385715815168  tess3 tess  9.566  42.359   50.0     0.025   63.0  85.0   joint        no   0.700       1.800  other  10.798   7.199 1.500 other  0.467    0.420   12.119 0.945   False                         NaN    -6.540 nnnn
+5621989427425398144  test3 ogle 15.245   3.244    0.0    -0.058 1851.0 102.0 witness       yes   0.714      13.628  other  13.628   8.178 1.666 other  0.980    0.919 2434.410 0.684    True both telescopes       8.175   217.409 ynnn
+5850575008655194752  test3 ogle 15.940  -5.204   48.0     0.275 1463.0 105.0 witness       yes   0.671      31.904  other  31.904  21.267 1.500 other  0.980    0.919 2897.916 0.757    True both telescopes      16.541    72.065 ynnn
+5890668906315676416  test3 ogle 14.710   6.781   30.0     0.222 1574.0  71.0 witness       yes   0.781       9.373  other   9.373  11.717 0.800 other  0.980    0.919 2612.627 1.350    True    own readings     111.469  1614.129 ynnn
+5925728415112626688  test3 ogle 14.314  -7.521   37.0     0.339 1439.0  75.0 witness       yes   0.810       3.820  other   3.820   4.173 0.915 other  0.980    0.919 2925.828 1.094    True both telescopes      20.359  6535.412 ynnn
+5931035444170387200  test3 ogle 15.219  -3.658   46.0     0.302 1481.0  80.0 witness       yes   0.985       3.491  other   3.491   2.793 1.250 other  0.980    0.919  845.729 0.823    True    own readings    1152.176  1387.920 ynnn
+5968758451169281664  test3 ogle 15.847   4.192   22.0    -0.053 2543.0  60.0 witness       yes   0.651      17.846  other  17.846   7.138 2.500 other  0.980    0.919 1545.470 0.630    True    own readings     302.231    20.477 yyyn
+5992350264184078464  test3 ogle 14.998   4.754   11.0    -0.007 2095.0  67.0 witness       yes   0.860       4.034  other   4.034   3.945 1.022 other  0.980    0.919  778.741 0.784    True    own readings      80.698  1740.385 ynnn
+5328552623195955072  test3 ogle 15.717  -2.035    4.0    -0.126 1840.0  89.0   joint        no   1.032      14.280 double   1.283   7.140 0.180 other  0.945    0.802   46.694 0.798   False                   -3938.138   -72.205 nnnn
+5325626238639168640  test3 ogle 15.939  -0.979   40.0     0.191 1520.0  95.0   joint        no   2.365       1.997  other   2.139   3.737 0.572 other  0.670    0.359   11.319 0.971   False                       1.077    24.932 ynnn
+5692776020381911808  test3 ogle 15.823   3.795   57.0     0.667 1596.0 143.0   joint        no 113.692       1.994  other   8.185   5.456 1.500 other  0.488    0.436   12.806 1.286   False                    -207.144    -2.926 nnyy
+6055588022606548864  test3 ogle 15.219   1.509   16.0     0.122 3051.0 111.0   joint can't say 470.838       3.146  other   0.495   9.285 0.053 other  0.271    0.228   16.866 0.705   False                    -427.587    -7.782 nnnn
+5834124184454754432  test3 ogle 15.393  -3.696   73.0     1.166 1510.0  85.0   joint        no 289.249       1.994  other  14.668   4.520 3.245 other  0.141    0.092    3.979 1.342   False                   -3334.807   -14.729 nyyy
+5964424833484866560  test3 ogle 15.619   0.194   15.0    -0.140 3745.0  62.0   joint can't say   0.965      11.946 double   0.280   5.973 0.047 other  0.052    0.035    4.683 0.664   False                    -536.705   -46.814 nnnn
+
+== joint 3a answers, test3/tess3/agree3/css3 (all)
+          source_id    set kind  g_mag       b  crowd  a_excess     nz    ng route      word   liked  ztf_period     aw  period  known     r      w  p_two  p_right    margin   chi  theirs why       own       ztf said
+5337612702122572416 agree3 ogle 14.211  -0.355   71.0     1.002 1479.0 100.0 joint        no   5.654       1.995  other  58.224  8.317 7.000  other  0.378    0.319     9.483 1.907   False     -6239.766   -66.968 nyyy
+5928838074545174656 agree3 ogle 15.877  -4.533   46.0     0.015 1400.0  69.0 joint can't say   0.704       1.995  other   4.460  2.230 2.000 double  0.637    0.549    10.293 1.060   False NaN       NaN       NaN  NaN
+5995794346902793472 agree3 tess 14.933  10.264    3.0    -0.117 1371.0  65.0 joint can't say   1.003       5.190  right  10.380  5.190 2.000 double  0.915    0.485    64.374 0.844   False NaN       NaN       NaN  NaN
+5307663173590014848 agree3 ogle 15.692  -1.504   76.0     1.492 3701.0  96.0 joint can't say   3.460       1.994  other  14.773  7.387 2.000 double  0.935    0.867    77.992 1.320   False NaN       NaN       NaN  NaN
+5967841531512038912 agree3 ogle 15.778   0.862   52.0     0.439 1359.0  65.0 joint can't say   0.834       6.901  right   6.901  6.901 1.000  right  0.965    0.895    64.775 0.912   False NaN       NaN       NaN  NaN
+5351652159918533120 agree3 ogle 15.966   0.821   56.0     0.619 1515.0  93.0 joint can't say 374.670       1.999  other  12.373 12.372 1.000  right  0.970    0.900   230.214 0.722   False NaN       NaN       NaN  NaN
+5357838630804157184 agree3 ogle 13.496   5.922   37.0     0.468 3046.0 104.0 joint can't say   0.955       5.600  right   5.600  5.600 1.000  right  0.970    0.900  2680.727 1.204   False NaN       NaN       NaN  NaN
+5539924319065245440 agree3 ogle 13.730  -2.826    1.0    -0.014 1696.0  96.0 joint        no   1.302       6.936  right   6.937  6.937 1.000  right  0.970    0.900   970.605 5.474   False NaN       NaN       NaN  NaN
+5892434721990052864 agree3 ogle 15.916   3.429   34.0     0.114 1491.0 102.0 joint can't say 172.283       3.170  other   8.267  8.267 1.000  right  0.970    0.645   160.768 0.585   False NaN       NaN       NaN  NaN
+5933215573924555008 agree3 ogle 14.798  -1.228   56.0     0.670 2890.0  89.0 joint can't say   3.585       1.995  other   3.632  7.264 0.500   half  0.970    0.622   113.293 1.011   False NaN       NaN       NaN  NaN
+6017580993691233920 agree3 ogle 15.070   5.442   69.0     0.711 1311.0  89.0 joint can't say   0.975       7.680  right   7.680  7.680 1.000  right  0.970    0.900   441.631 1.280   False NaN       NaN       NaN  NaN
+5780752962236503552 agree3 tess 12.579 -17.845    3.0     0.015 3032.0  97.0 joint        no   0.996      10.784  right  10.784 10.784 1.000  right  0.970    0.900  2721.660 0.739   False NaN       NaN       NaN  NaN
+6180581122902374912 agree3 tess 15.454  30.787    0.0    -0.089 4788.0  63.0 joint can't say   0.985       5.659 double   5.659  2.830 2.000 double  0.970    0.845   116.200 0.751   False NaN       NaN       NaN  NaN
+6741058137235742592   css3  css 16.112 -23.550   31.0     0.233 2474.0  53.0 joint        no   1.404       1.210  other   0.680  1.360 0.500   half  0.933    0.865    40.905 0.710   False NaN       NaN       NaN  NaN
+3468297936764769920   css3  css 14.085  29.199    3.0    -0.023 3441.0  78.0 joint        no   0.977       5.330  right   5.330  5.331 1.000  right  0.970    0.900  6537.627 1.067   False NaN       NaN       NaN  NaN
+6620286435712828032   css3  css 11.770 -53.269    0.0    -0.012 1298.0  56.0 joint        no   0.788       3.752 double   3.752  1.876 2.000 double  0.970    0.900  3047.216 0.938   False NaN       NaN       NaN  NaN
+1711780385715815168  tess3 tess  9.566  42.359   50.0     0.025   63.0  85.0 joint        no   0.700       1.800  other  10.798  7.199 1.500  other  0.467    0.420    12.119 0.945   False           NaN    -6.540 nnnn
+5297257670412261888  tess3 tess 13.804  -9.830   14.0     0.126 1562.0  99.0 joint can't say   0.924       7.326  right   0.244  7.326 0.033  other  0.542    0.503   307.464 6.893   False           NaN -4770.387 nnnn
+4930629881808500096  tess3 tess  8.721 -68.140    0.0    -0.075   70.0 133.0 joint can't say  14.471       1.137  other  29.945 19.976 1.499  other  0.750    0.695    27.465 0.837   False           NaN    -5.513 nyyn
+6001311524453383424  tess3 tess 15.862  10.140   31.0    -0.183 1136.0  57.0 joint        no   1.088      29.548  other   7.792  3.896 2.000 double  0.865    0.802    24.316 0.690   False NaN       NaN       NaN  NaN
+1925168925213987968  tess3 tess  8.557 -16.751   30.0     0.135  128.0 114.0 joint can't say   2.843       0.935  other  72.951 25.778 2.830  other  0.869    0.750    46.589 1.834   False           NaN   -10.653 nnnn
+ 263612207728368768  tess3 tess  9.585  11.384    0.0    -0.005  603.0  70.0 joint can't say   0.366       8.189  right   8.190  8.190 1.000  right  0.970    0.829   776.397 0.822   False NaN       NaN       NaN  NaN
+ 568183560050534016  tess3 tess  9.732  20.329    0.0     0.046  665.0  94.0 joint can't say   0.745       7.971  right   7.971  7.972 1.000  right  0.970    0.900 34471.022 1.085   False NaN       NaN       NaN  NaN
+ 126943805747699456  tess3 tess  9.869 -28.480    0.0     0.031 2306.0  56.0 joint        no   0.952       8.803  right   8.803  8.803 1.000  right  0.970    0.900 62355.682 1.673   False NaN       NaN       NaN  NaN
+ 795884687221445760  tess3 tess 10.369  53.218    0.0    -0.003 2588.0  70.0 joint can't say   0.223       8.608  right   8.608  8.608 1.000  right  0.970    0.900  1682.500 3.529   False NaN       NaN       NaN  NaN
+3253902412120215936  tess3 tess  8.490 -33.898    0.0    -0.259   97.0  97.0 joint can't say  -0.005       0.563  other   6.477  6.476 1.000  right  0.970    0.900   934.985 0.883   False NaN       NaN       NaN  NaN
+4643431431678594560  tess3 tess 12.709 -41.285    0.0     0.018 2459.0  72.0 joint can't say   1.000       4.244  right   4.244  4.244 1.000  right  0.970    0.900  1969.649 1.502   False NaN       NaN       NaN  NaN
+4645124439067074944  tess3 tess 10.868 -43.735    0.0    -0.006 1619.0  77.0 joint can't say   0.981      23.304  right  23.304 23.305 1.000  right  0.970    0.900  5235.461 0.973   False NaN       NaN       NaN  NaN
+4557402515188596224  tess3 tess 10.899  26.454    0.0    -0.003 1575.0 153.0 joint        no   0.838      18.436  right  18.436 18.436 1.000  right  0.970    0.900 22768.207 0.895   False NaN       NaN       NaN  NaN
+5272500546902487936  tess3 tess 14.880 -13.287    5.0    -0.028 1853.0  93.0 joint can't say   0.816      13.385  right  13.385 13.385 1.000  right  0.970    0.900  1478.951 0.982   False NaN       NaN       NaN  NaN
+6144917776062625536  tess3 tess 15.451  18.736   73.0     1.036 2612.0  86.0 joint        no 168.807       1.997  other   3.934  7.796 0.505  other  0.970    0.900    98.556 1.719   False           NaN    -7.185 nnnn
+6549576984665010432  tess3 tess 14.355 -65.899    0.0    -0.015 1659.0  88.0 joint can't say   0.997      11.893 double   5.947  5.947 1.000  right  0.970    0.595   668.732 0.954   False NaN       NaN       NaN  NaN
+5964424833484866560  test3 ogle 15.619   0.194   15.0    -0.140 3745.0  62.0 joint can't say   0.965      11.946 double   0.280  5.973 0.047  other  0.052    0.035     4.683 0.664   False      -536.705   -46.814 nnnn
+5834124184454754432  test3 ogle 15.393  -3.696   73.0     1.166 1510.0  85.0 joint        no 289.249       1.994  other  14.668  4.520 3.245  other  0.141    0.092     3.979 1.342   False     -3334.807   -14.729 nyyy
+6055588022606548864  test3 ogle 15.219   1.509   16.0     0.122 3051.0 111.0 joint can't say 470.838       3.146  other   0.495  9.285 0.053  other  0.271    0.228    16.866 0.705   False      -427.587    -7.782 nnnn
+5692776020381911808  test3 ogle 15.823   3.795   57.0     0.667 1596.0 143.0 joint        no 113.692       1.994  other   8.185  5.456 1.500  other  0.488    0.436    12.806 1.286   False      -207.144    -2.926 nnyy
+5325626238639168640  test3 ogle 15.939  -0.979   40.0     0.191 1520.0  95.0 joint        no   2.365       1.997  other   2.139  3.737 0.572  other  0.670    0.359    11.319 0.971   False         1.077    24.932 ynnn
+5939814636521952256  test3 ogle 15.805  -1.632   37.0     0.109 1374.0  59.0 joint can't say   0.944      10.801  right  10.801 10.801 1.000  right  0.680    0.367    21.870 0.688   False NaN       NaN       NaN  NaN
+5333809457018136704  test3 ogle 15.883  -1.684   67.0     0.794 2988.0  83.0 joint can't say   0.757      11.360  right  11.360 11.360 1.000  right  0.826    0.766    37.338 0.736   False NaN       NaN       NaN  NaN
+5888935869867428992  test3 ogle 15.810   3.683   21.0    -0.342 2518.0  73.0 joint can't say   4.046      59.066  other  28.980 14.490 2.000 double  0.832    0.473    38.401 0.567   False NaN       NaN       NaN  NaN
+5951218083944573056  test3 ogle 15.978  -4.772   55.0     0.571 1310.0  67.0 joint can't say   0.984       3.698 double   3.698  1.849 2.000 double  0.856    0.674    23.208 0.869   False NaN       NaN       NaN  NaN
+5938291057033699584  test3 ogle 14.789  -4.581   59.0     0.845 1502.0  67.0 joint        no   4.237       2.000  other   3.800  3.800 1.000  right  0.880    0.817    26.727 1.168   False NaN       NaN       NaN  NaN
+6058504614656024448  test3 ogle 15.914   0.966   61.0     0.740 1521.0 104.0 joint        no 213.057       0.997  other   2.286  2.286 1.000  right  0.914    0.848    34.078 1.618   False NaN       NaN       NaN  NaN
+6066368390527313024  test3 ogle 15.842   5.775   27.0     0.081 1529.0 194.0 joint        no 924.325       1.997  other   3.835  7.669 0.500   half  0.932    0.865    40.510 0.741   False NaN       NaN       NaN  NaN
+5933858341593144448  test3 ogle 14.962  -2.073   66.0     0.729 1413.0  66.0 joint can't say   0.996      30.792  right  61.586 30.792 2.000 double  0.942    0.873    84.281 0.902   False NaN       NaN       NaN  NaN
+5328552623195955072  test3 ogle 15.717  -2.035    4.0    -0.126 1840.0  89.0 joint        no   1.032      14.280 double   1.283  7.140 0.180  other  0.945    0.802    46.694 0.798   False     -3938.138   -72.205 nnnn
+5864921780055867648  test3 ogle 15.945  -1.429   53.0     0.191 2980.0 116.0 joint can't say   1.008      28.174  right  56.346 28.175 2.000 double  0.952    0.787    97.058 0.603   False NaN       NaN       NaN  NaN
+6056851769464306176  test3 ogle 15.882   2.988   68.0     0.542 3041.0 121.0 joint        no  10.759       2.000  other   4.471  4.471 1.000  right  0.957    0.888    55.795 0.802   False NaN       NaN       NaN  NaN
+5939259073945694720  test3 ogle 15.993  -2.345   69.0     1.027 1496.0  54.0 joint can't say   0.958       8.083 double   4.041  4.041 1.000  right  0.961    0.891    59.952 0.791   False NaN       NaN       NaN  NaN
+5404436723881666048  test3 ogle 15.085   1.433   36.0     0.367 2275.0  92.0 joint        no 955.007       1.000  other  21.669 21.668 1.000  right  0.966    0.896   122.835 1.380   False NaN       NaN       NaN  NaN
+5336196080130905344  test3 ogle 11.721   1.949    6.0    -0.022 1417.0  95.0 joint can't say   0.969       8.712  right   8.712  8.712 1.000  right  0.970    0.900  5956.028 0.894   False NaN       NaN       NaN  NaN
+5337735366398339072  test3 ogle 13.842   0.235   29.0     0.255 2193.0  92.0 joint can't say   0.957       8.504 double   4.252  4.252 1.000  right  0.970    0.900  1435.672 1.091   False NaN       NaN       NaN  NaN
+5337813156843774592  test3 ogle 14.890   0.971   40.0     0.501 2982.0  93.0 joint        no   5.365       1.999  other  10.959 10.959 1.000  right  0.970    0.900   272.127 1.009   False NaN       NaN       NaN  NaN
+5836654469947023488  test3 ogle 15.267  -1.218   36.0     0.299 1489.0  96.0 joint        no   0.939      21.224  right  21.224 21.224 1.000  right  0.970    0.900   170.019 0.669   False NaN       NaN       NaN  NaN
+5861491814749470336  test3 ogle 12.768  -2.789   25.0     0.151 1481.0  96.0 joint can't say   0.928      21.758  right  21.758 21.758 1.000  right  0.970    0.900  2989.961 1.245   False NaN       NaN       NaN  NaN
+5929348282277707392  test3 ogle 14.629  -6.601   35.0     0.219 4339.0  58.0 joint can't say   0.992       4.377  right   4.377  4.377 1.000  right  0.970    0.900  2697.935 1.111   False NaN       NaN       NaN  NaN
+5930141751722734336  test3 ogle 14.427  -5.898   32.0     0.147 1479.0  68.0 joint        no   1.015       4.027 double   4.027  2.014 2.000 double  0.970    0.900   227.039 1.379   False NaN       NaN       NaN  NaN
+5937162786326483840  test3 ogle 15.070  -3.696   33.0     0.173 2657.0  73.0 joint can't say   0.986       2.654  right   2.654  2.654 1.000  right  0.970    0.900  2536.255 1.024   False NaN       NaN       NaN  NaN
+5939034498655145600  test3 ogle 12.536  -3.317    2.0     0.022 2661.0  70.0 joint        no   0.969      10.228  right  10.228 10.227 1.000  right  0.970    0.900 44069.201 0.959   False NaN       NaN       NaN  NaN
+5941846877633504640  test3 ogle 14.839   1.489   53.0     0.635 1374.0  79.0 joint can't say   0.984       9.299  right   9.299  9.299 1.000  right  0.970    0.900   978.280 1.677   False NaN       NaN       NaN  NaN
+5965007226736687360  test3 ogle 15.884   1.247    9.0    -0.071 2690.0  62.0 joint        no   0.947       4.953  right   4.953  4.953 1.000  right  0.970    0.900   310.882 0.607   False NaN       NaN       NaN  NaN
+
+== apart
+            apart           source_id    set kind  g_mag       b  crowd  a_excess     nz    ng route      word   liked  ztf_period    aw  period  known      r     w  p_two  p_right   margin    chi  theirs why  own  ztf said
+      heavy blend 5255591127533954944  test3 ogle 15.514  -0.888   92.0     2.634 1548.0  92.0 joint can't say 723.629       2.185 other  34.906  1.825 19.126 other  0.914    0.848   63.887  1.410   False NaN  NaN  NaN  NaN
+      heavy blend 5254446089276469632  test3 ogle 15.310  -1.268   98.0     4.303 3096.0  93.0 joint can't say   2.763       1.000 other  30.717  7.879  3.899 other  0.816    0.757   35.652  2.050   False NaN  NaN  NaN  NaN
+      heavy blend 5255209356504032000  test3 ogle 15.273  -2.074   92.0     2.633 4637.0  80.0 joint can't say 247.273       1.994 other   0.677 19.097  0.035 other  0.951    0.882   50.792  1.719   False NaN  NaN  NaN  NaN
+      heavy blend 5335771673005064576  test3 ogle 15.264   0.697   78.0     1.591   79.0  95.0 joint        no   1.302       1.740 other  20.188  6.385  3.162 other  0.133    0.090    3.788  1.391   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5861861594257034752  test3 ogle 15.841  -1.953   93.0     3.839   46.0 104.0 joint       NaN     NaN         NaN  none   1.737 10.243  0.170 other  0.279    0.258   31.716 15.780   False NaN  NaN  NaN  NaN
+      heavy blend 5859106085070876800  test3 ogle 14.835  -1.343   79.0     1.608 3874.0 120.0 joint can't say   0.442       5.203 other  85.763  7.969 10.761 other  0.607    0.563   17.663  1.318   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5882818702528027392  test3 ogle 15.958  -0.608    NaN       NaN    0.0  83.0 joint       NaN     NaN         NaN  none  12.415  6.429  1.931 other  0.028    0.016    1.252  1.193   False NaN  NaN  NaN  NaN
+      heavy blend 5882277364899961088  test3 ogle 15.583  -2.828   96.0     2.884 1986.0  88.0 joint        no   3.861       0.997 other  75.802 10.830  6.999 other  0.020    0.011    0.165  1.551   False NaN  NaN  NaN  NaN
+      heavy blend 5886020823990402816  test3 ogle 15.340   2.314   79.0     1.616 1462.0  72.0 joint        no   1.689       1.995 other  37.635 22.189  1.696 other  0.024    0.014    1.130  1.405   False NaN  NaN  NaN  NaN
+      heavy blend 5888913948341410048  test3 ogle 15.538   3.233   83.0     1.828 1460.0  76.0 joint        no   1.222       1.995 other   2.842  3.720  0.764 other  0.704    0.638   12.584  1.245   False NaN  NaN  NaN  NaN
+      heavy blend 5893676998332040448  test3 ogle 15.774   3.756   92.0     2.508 3024.0  94.0 joint can't say   1.455       0.998 other   6.496  6.496  1.000 right  0.924    0.857   37.280  1.477   False NaN  NaN  NaN  NaN
+      heavy blend 5929449884028736128  test3 ogle 15.938  -6.817   93.0     2.720 2848.0  70.0 joint can't say 932.525       1.994 other   0.997  4.346  0.229 other  0.970    0.900   71.748  1.948   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5932225051456156928  test3 ogle 15.674  -2.204   48.0       NaN    0.0  85.0 joint       NaN     NaN         NaN  none   4.661  4.661  1.000 right  0.970    0.900   77.732  2.033   False NaN  NaN  NaN  NaN
+      heavy blend 5932341595266547712  test3 ogle 15.530  -2.325   95.0     3.244 1426.0  75.0 joint        no   4.928       0.997 other   6.980  4.545  1.536 other  0.918    0.851   35.271  1.495   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5934756470787287808  test3 ogle 15.626  -0.474    NaN       NaN    0.0  74.0 joint       NaN     NaN         NaN  none  22.465  5.788  3.881 other  0.187    0.125    4.962  0.845   False NaN  NaN  NaN  NaN
+      heavy blend 5934003270970219008  test3 ogle 15.337  -1.717   91.0     2.474 2220.0  58.0 joint can't say   0.898       0.372 other   4.865  5.076  0.958 other  0.354    0.253    4.738  1.406   False NaN  NaN  NaN  NaN
+      heavy blend 5934835738677632256  test3 ogle 15.933  -0.657   96.0     3.274 2943.0  77.0 joint can't say   1.737       1.999 other   3.319  3.319  1.000 right  0.970    0.900   73.124  1.502   False NaN  NaN  NaN  NaN
+      heavy blend 5941677862076827136  test3 ogle 15.869   1.110   90.0     2.424 3004.0  77.0 joint can't say   2.587       0.999 other   4.905  1.226  4.000 other  0.970    0.900  103.864  1.653   False NaN  NaN  NaN  NaN
+      heavy blend 5963739013139878144  test3 ogle 15.097  -1.501   85.0     1.839 2696.0  61.0 joint can't say 229.880       1.997 other   3.993  3.436  1.162 other  0.970    0.900   91.805  1.518   False NaN  NaN  NaN  NaN
+      heavy blend 6058192731315134080  test3 ogle 15.962   1.676   96.0     3.520 1544.0 111.0 joint can't say 242.509       8.506 other   2.843  2.843  1.000 right  0.178    0.075    2.557  1.348   False NaN  NaN  NaN  NaN
+      heavy blend 6058800039682150016  test3 ogle 15.999   2.062   83.0     1.772 1506.0 104.0 joint        no   1.403       0.997 other   2.125  9.402  0.226 other  0.817    0.758   19.171  1.626   False NaN  NaN  NaN  NaN
+no ASAS-SN answer  264341325671946368  tess3 tess  8.457  13.209    0.0    -0.179    0.0  89.0 joint       NaN     NaN         NaN  none  11.794 11.788  1.001 right  0.051    0.047   15.876 22.052   False NaN  NaN  NaN  NaN
+no ASAS-SN answer  554378989702522368  tess3 tess  7.884  17.432    0.0    -0.732    0.0 116.0 joint       NaN     NaN         NaN  none   0.491  3.364  0.146 other  0.002    0.002    4.561 26.710   False NaN  NaN  NaN  NaN
+no ASAS-SN answer  897789765642169984  tess3 tess  7.761  19.524    0.0    -0.763   22.0 101.0 joint       NaN     NaN         NaN  none   0.200  2.434  0.082 other  0.001    0.001    2.987 79.385   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 1070676218079057408  tess3 tess  8.563  40.859    0.0    -0.357    0.0 105.0 joint       NaN     NaN         NaN  none   0.175  8.457  0.021 other  0.103    0.083    7.710  2.025   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 2159966820123727104  tess3 tess  8.810  26.867    0.0    -0.267    0.0  78.0 joint       NaN     NaN         NaN  none   2.198  2.198  1.000 right  0.964    0.894   63.672  0.984   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 3216893434843528320  tess3 tess  7.732 -17.888    0.0    -0.445   33.0  72.0 joint       NaN     NaN         NaN  none  23.340 13.550  1.723 other  0.399    0.332   10.054  0.643   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 4033312635583498496  tess3 tess  9.104  74.833    0.0     0.030    0.0  75.0 joint       NaN     NaN         NaN  none  12.325  4.108  3.000 other  0.026    0.011    1.178  0.038   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5147248584605530880  tess3 tess  8.430 -63.156    0.0    -0.140    0.0  77.0 joint       NaN     NaN         NaN  none  14.117  3.552  3.975 other  0.099    0.058    3.031  0.379   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5317922441698512128  tess3 tess  8.285  -8.537    0.0    -0.308    0.0  89.0 joint       NaN     NaN         NaN  none   6.130  9.256  0.662 other  0.616    0.472    9.682  0.545   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5726180450637542400  tess3 tess  8.792   9.202    0.0    -0.275    0.0 123.0 joint       NaN     NaN         NaN  none   4.749  4.749  1.000 right  0.654    0.470   91.167  9.656   False NaN  NaN  NaN  NaN
+      heavy blend 5334878491598498432 agree3 ogle 15.990  -0.015   93.0     2.681 3027.0  96.0 joint can't say  17.735       2.732 other  44.008 15.525  2.835 other  0.970    0.900  175.641  1.751   False NaN  NaN  NaN  NaN
+      heavy blend 5857720872180105472 agree3 ogle 15.893  -3.735   94.0     2.908 2579.0 107.0 joint can't say   0.666       0.999 other  10.850 10.850  1.000 right  0.970    0.855  599.157  1.643   False NaN  NaN  NaN  NaN
+      heavy blend 5858859863140951936 agree3 ogle 15.220  -2.116   85.0     1.843 2945.0 101.0 joint can't say 828.993       0.998 other  77.975 51.956  1.501 other  0.121    0.082    3.530  1.442   False NaN  NaN  NaN  NaN
+      heavy blend 5931181919741327232 agree3 ogle 14.830  -3.436   79.0     1.521 2974.0  83.0 joint can't say   4.336       2.000 other  23.109  7.703  3.000 other  0.311    0.254    7.793  1.436   False NaN  NaN  NaN  NaN
+      heavy blend 5943066918876408576 agree3 ogle 15.696  -0.475   92.0     2.549 1447.0  55.0 joint can't say 381.814       2.239 other  44.992  4.649  9.677 other  0.838    0.777   39.463  1.456   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 4722668561767782912 agree3 tess  7.805 -47.103    0.0    -0.313    0.0 109.0 joint       NaN     NaN         NaN  none  14.216 14.216  1.000 right  0.970    0.900 2059.222  1.675   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 5746104876938414592 agree3 tess  8.415  29.010    0.0    -0.306    0.0  66.0 joint       NaN     NaN         NaN  none   2.387  2.387  1.000 right  0.812    0.549   18.729  0.393   False NaN  NaN  NaN  NaN
+no ASAS-SN answer 6111639579183517312   css3  css 17.381  18.848    NaN       NaN    0.0  71.0 joint       NaN     NaN         NaN  none   1.249  1.249  1.000 right  0.970    0.900  128.166  1.228   False NaN  NaN  NaN  NaN
+
+== witness, ASAS-SN period >= 20 d
+          source_id    set kind  g_mag        b  crowd  a_excess     nz    ng   route word  liked  ztf_period     aw  period   known      r     w  p_two  p_right     margin    chi  theirs             why     own      ztf said
+5235412134234803712  test3 ogle 15.982  -5.5265   29.0     0.014 1071.0  94.0 witness  yes 0.6752     32.1908  right 32.1911 32.1911 1.0000 right   0.98   0.9193  5223.9726 0.6406   False             NaN     NaN      NaN  NaN
+5241607160723901440  test3 ogle 15.359  -2.8564   42.0     0.143 3044.0  91.0 witness  yes 0.9073     20.4665  right 20.4665 20.4666 1.0000 right   0.98   0.9193  3331.1618 0.8652   False             NaN     NaN      NaN  NaN
+5323831457709132544  test3 ogle 14.818  -3.2901   29.0     0.183 3016.0  93.0 witness  yes 0.7827     65.9517  right 65.9496 65.9255 1.0004 right   0.98   0.9193    73.5532 0.8917   False             NaN     NaN      NaN  NaN
+5335744185210118016  test3 ogle 15.135   0.5059   63.0     0.606 1532.0 102.0 witness  yes 0.6582     25.9014  right 25.9016 25.9015 1.0000 right   0.98   0.9193  3398.3634 1.3073   False             NaN     NaN      NaN  NaN
+5337154308846937088  test3 ogle 14.013  -1.3970   41.0     0.399 1490.0  97.0 witness  yes 0.9665     23.7205  right 23.7203 23.7205 1.0000 right   0.98   0.7439   150.9813 1.0321   False             NaN     NaN      NaN  NaN
+5336952548449428224  test3 ogle 14.958  -0.9497   59.0     0.250 3000.0  96.0 witness  yes 0.9075     28.7853 double 14.3924 14.3925 1.0000 right   0.98   0.9193   671.5905 0.8623   False             NaN     NaN      NaN  NaN
+5526934860494593280  test3 ogle 15.304  -0.9371    3.0    -0.047 1527.0 101.0 witness  yes 0.8726     29.0094  right 29.0095 29.0102 1.0000 right   0.98   0.9193  4709.7123 0.7742   False             NaN     NaN      NaN  NaN
+5528128689605789312  test3 ogle 15.684  -0.8147   16.0    -0.031 1712.0  96.0 witness  yes 0.5413     28.3837  right 28.3834 28.3827 1.0000 right   0.98   0.9193  4669.4438 0.6056   False             NaN     NaN      NaN  NaN
+5850575008655194752  test3 ogle 15.940  -5.2043   48.0     0.275 1463.0 105.0 witness  yes 0.6706     31.9040  other 31.9037 21.2671 1.5001 other   0.98   0.9193  2897.9164 0.7566    True both telescopes 16.5413  72.0647 ynnn
+5884266828065290496  test3 ogle 15.053  -0.7842   57.0     0.096 4280.0  90.0 witness  yes 0.9148     23.2520  right 23.2518 23.2526 1.0000 right   0.98   0.9193  3170.7194 0.7036   False             NaN     NaN      NaN  NaN
+5889344613303885184  test3 ogle 13.443   3.8986   12.0     0.106 3012.0  77.0 witness  yes 0.9906     20.3024  right 20.3024 20.3022 1.0000 right   0.98   0.9193  4554.0443 1.1947   False             NaN     NaN      NaN  NaN
+5937455428210441728  test3 ogle 13.312  -3.8636    9.0     0.012 1483.0  88.0 witness  yes 0.4172     20.6982  right 20.6983 20.6985 1.0000 right   0.98   0.9193 25155.6147 1.0512   False             NaN     NaN      NaN  NaN
+5967501400143327616  test3 ogle 15.763   1.3670   35.0    -0.037 1172.0  61.0 witness  yes 0.9980     26.0155 double 13.0077 13.0078 1.0000 right   0.98   0.9193   120.7733 0.6622   False             NaN     NaN      NaN  NaN
+ 952062548646693760  tess3 tess 11.668  18.4269    0.0     0.009  849.0  66.0 witness  yes 0.7388     33.9626  other 16.9812 20.8290 0.8153 other   0.98   0.9186   538.9016 0.9022    True both telescopes     NaN 100.9486 ynnn
+5273219425641818880  tess3 tess 10.442 -14.2753    1.0     0.025 1832.0  84.0 witness  yes 0.7269     22.1192  right 22.1192 22.1190 1.0000 right   0.98   0.9193 17429.0943 1.5799   False             NaN     NaN      NaN  NaN
+5598315116706724864 agree3 ogle 11.728  -4.6642    2.0    -0.024 1490.0 120.0 witness  yes 0.7622     21.3272  right 21.3272 21.3282 0.9999 right   0.98   0.9193 49361.3769 0.7635   False             NaN     NaN      NaN  NaN
+5882019495059090432 agree3 ogle 13.200  -2.4986   16.0     0.085 1479.0 104.0 witness  yes 0.8786     25.7769  right 25.7769 25.7765 1.0000 right   0.98   0.9193  7824.8360 1.2505   False             NaN     NaN      NaN  NaN
+5963624389038414336 agree3 ogle 14.671  -2.4958   43.0     0.568 2558.0  67.0 witness  yes 0.6724     73.2283  right 73.2361 73.2433 0.9999 right   0.98   0.9193  4655.8381 1.0736   False             NaN     NaN      NaN  NaN
+6055990237719689728 agree3 ogle 12.462   2.3989   28.0     0.315 1533.0 121.0 witness  yes 0.4790     44.7801  right 44.7801 44.7804 1.0000 right   0.98   0.9193 11054.1171 1.2706   False             NaN     NaN      NaN  NaN
+4937862434935929472 agree3 tess 11.326 -63.0299    2.0     0.028 1701.0 106.0 witness  yes 0.9906     26.3387  right 26.3387 26.3382 1.0000 right   0.98   0.9193 14444.2798 1.1673   False             NaN     NaN      NaN  NaN
+4640578061565461888 agree3 tess 10.467 -39.7136    0.0     0.016 3062.0  70.0 witness  yes 0.9695     28.9649  right 28.9649 28.9649 1.0000 right   0.98   0.9193 19533.3597 0.8706   False             NaN     NaN      NaN  NaN
+4042259705387393024 bulge3 ogle 14.317  -5.4730   79.0     1.144 1296.0  81.0 witness  yes 0.3112     94.6025  right 94.6257 94.6061 1.0002 right   0.98   0.8797    22.2784 0.7196   False             NaN     NaN      NaN  NaN
+4050304861942512512 bulge3 ogle 14.947  -4.0800   61.0     0.053 1275.0  63.0 witness  yes 0.6669     25.4875  right 25.4873 25.4875 1.0000 right   0.98   0.9059    45.5375 0.4957   False             NaN     NaN      NaN  NaN
+4050765007560175488 bulge3 ogle 14.791  -4.1858   65.0    -0.095 1254.0  62.0 witness  yes 0.6383     27.1145  right 27.1145 27.1145 1.0000 right   0.98   0.9193   151.5763 0.6437   False             NaN     NaN      NaN  NaN
+5961607158825785600 bulge3 ogle 15.833  -4.2545   72.0     0.816 2571.0  97.0 witness  yes 0.9876     20.6669  right 20.6669 20.6668 1.0000 right   0.98   0.9193   148.2028 0.8748   False             NaN     NaN      NaN  NaN
+5971954873246718976 bulge3 ogle 15.372  -1.6342   14.0    -0.047 1297.0  70.0 witness  yes 0.5060     27.6565  right 27.6571 27.6572 1.0000 right   0.98   0.9193  1174.1213 0.6846   False             NaN     NaN      NaN  NaN
+
+== unanswered
+Empty DataFrame
+Columns: [source_id, set, g_mag, nz, ng, route]
+Index: []
+
+== witness: relation by set
+w       double  half  other  right
+set                               
+agree3       9     4      0    113
+bulge3      14     8      1    187
+css3         4     0      2     23
+tess3       14     5      1     96
+test3       14    19      7    343
+w               double  half  other  right
+set    route                              
+agree3 joint         4     1      1      7
+       witness       9     4      0    113
+bulge3 joint         4     1     24     37
+       witness      14     8      1    187
+css3   joint         1     1      0      1
+       witness       4     0      2     23
+tess3  joint         1     0      5     10
+       witness      14     5      1     96
+test3  joint         5     1      6     17
+       witness      14    19      7    343
+
+== ASAS-SN alone (aw) by set, all stars with an ASAS answer
+aw      double  half  other  right
+set                               
+agree3       4     4     11    125
+bulge3      11     8     43    227
+css3         4     0      3     25
+tess3       15     4      7    106
+test3       24    18     35    352
+
+== Gaia word by set x two (3a answers)
+two               False  True 
+set    word                   
+agree3 can't say      0     10
+       no             1      2
+       yes            0    126
+bulge3 can't say     14     32
+       no            10     10
+       yes            1    209
+css3   no             0      3
+       yes            2     27
+tess3  can't say      3      8
+       no             2      3
+       yes            1    115
+test3  can't say      2     13
+       no             4     10
+       yes            7    376

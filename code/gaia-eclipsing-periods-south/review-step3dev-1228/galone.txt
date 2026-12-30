@@ -1,0 +1,49 @@
+dev_disk all: n 277 said 0.515 found 0.343 (-8.2 se)
+   third 1 0.00-0.22 n  93 said 0.097 found 0.065 (-1.1 se)
+   third 2 0.23-0.77 n  92 said 0.527 found 0.337 (-3.9 se)
+   third 3 0.77-0.97 n  92 said 0.927 found 0.630 (-11.2 se)
+   at the cap: n  32 said 0.970 found 0.844 (-4.2 se) | ng median 71.0
+   G (10.0, 12.5] n  12 said 0.360 found 0.333 (-0.3 se)
+   G (12.5, 14.0] n  48 said 0.491 found 0.333 (-3.3 se)
+   G (14.0, 15.0] n  86 said 0.565 found 0.384 (-4.8 se)
+   G (15.0, 16.1] n 131 said 0.506 found 0.321 (-5.9 se)
+dev_tess all: n 199 said 0.391 found 0.231 (-6.1 se)
+   third 1 0.01-0.14 n  67 said 0.062 found 0.075 (+0.4 se)
+   third 2 0.14-0.54 n  66 said 0.328 found 0.091 (-4.2 se)
+   third 3 0.54-0.97 n  66 said 0.787 found 0.530 (-5.4 se)
+   at the cap: n   4 said 0.970 found 1.000 (+0.4 se) | ng median 80.0
+   G (12.5, 14.0] n  43 said 0.355 found 0.256 (-1.7 se)
+   G (14.0, 15.0] n  80 said 0.378 found 0.163 (-5.3 se)
+   G (15.0, 16.1] n  76 said 0.424 found 0.289 (-3.1 se)
+dev_bulge all: n 278 said 0.430 found 0.349 (-3.7 se)
+   third 1 0.00-0.19 n  93 said 0.064 found 0.075 (+0.5 se)
+   third 2 0.19-0.64 n  92 said 0.385 found 0.239 (-3.0 se)
+   third 3 0.65-0.97 n  93 said 0.842 found 0.731 (-3.1 se)
+   at the cap: n  20 said 0.970 found 0.900 (-1.8 se) | ng median 61.0
+   G (10.0, 12.5] n   7 said 0.258 found 0.143 (-0.9 se)
+   G (12.5, 14.0] n  39 said 0.510 found 0.308 (-3.5 se)
+   G (14.0, 15.0] n  70 said 0.465 found 0.371 (-2.2 se)
+   G (15.0, 16.1] n 162 said 0.404 found 0.358 (-1.6 se)
+dev_bright all: n 100 said 0.851 found 0.880 (+1.1 se)
+   third 1 0.00-0.94 n  34 said 0.622 found 0.676 (+0.8 se)
+   third 2 0.95-0.97 n  33 said 0.967 found 0.970 (+0.1 se)
+   third 3 0.97-0.97 n  33 said 0.970 found 1.000 (+1.0 se)
+   at the cap: n  58 said 0.970 found 1.000 (+1.3 se) | ng median 96.0
+   G (0.0, 9.0] n  19 said 0.712 found 0.842 (+2.1 se)
+   G (9.0, 10.0] n  11 said 0.890 found 1.000 (+1.3 se)
+   G (10.0, 12.5] n  70 said 0.882 found 0.871 (-0.4 se)
+bright by DR4 against TESS:
+   double n   7 said 0.869 found 0.857 (-0.1 se)
+   half n   4 said 0.961 found 1.000 (+0.4 se)
+   other n   4 said 0.289 found 0.000 (-1.3 se)
+   right n  85 said 0.871 found 0.918 (+1.7 se)
+tess3 G<8 3 8-9 9 9-10 19 of 142
+solve3a G<8 16 8-9 37 9-10 68 of 2816
+agree3 G<8 1 8-9 1 9-10 1 of 146
+css3 G<8 0 8-9 0 9-10 0 of 33
+
+level refitted for Gaia alone (intercept shift by likelihood; cap 0.97 kept, and cap at the found rate):
+dev_disk cap 0.97 shift -1.5 all n 277 said 0.341 found 0.343 (+0.1 se) | n  93 said 0.024 found 0.065 (+2.5 se) | n  92 said 0.222 found 0.337 (+2.7 se) | n  92 said 0.781 found 0.630 (-3.8 se)
+dev_disk cap 0.85 shift -1.17 all n 277 said 0.364 found 0.343 (-1.0 se) | n  93 said 0.033 found 0.065 (+1.7 se) | n  92 said 0.279 found 0.337 (+1.3 se) | n  92 said 0.783 found 0.630 (-3.7 se)
+dev_tess cap 0.97 shift -1.28 all n 199 said 0.231 found 0.231 (+0.0 se) | n  67 said 0.018 found 0.075 (+3.4 se) | n  66 said 0.126 found 0.091 (-0.9 se) | n  66 said 0.552 found 0.530 (-0.4 se)
+dev_tess cap 0.85 shift -1.17 all n 199 said 0.240 found 0.231 (-0.4 se) | n  67 said 0.021 found 0.075 (+3.1 se) | n  66 said 0.138 found 0.091 (-1.1 se) | n  66 said 0.566 found 0.530 (-0.6 se)

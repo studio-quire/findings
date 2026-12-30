@@ -1,0 +1,13 @@
+test3 (rows like dev_disk)                     n 433 (witness ~358, joint ~75): criterion 2 fails 11.7% on P(two), 19.7% with P(right) judged too; witness under 0.97 when it is truly 0.98: 10.3%
+tess3 (rows like dev_tess)                     n 142 (witness ~114, joint ~28): criterion 2 fails 9.8% on P(two); witness under 0.97 when it is truly 0.98: 21.2%
+tess3 bright line (rows like dev_tess)         n  80 (witness ~64, joint ~16): criterion 2 fails 21.1% on P(two); witness under 0.97 when it is truly 0.98: 28.6%
+tess3 bright line (rows like dev_bright)       n  80 (witness ~64, joint ~16): criterion 2 fails 16.7% on P(two); witness under 0.97 when it is truly 0.98: 29.6%
+css3 under G 16 (rows like dev_tess)           n  26 (witness ~21, joint ~5): criterion 2 fails 17.5% on P(two); witness under 0.97 when it is truly 0.98: 34.5%
+agree3's OGLE stars (rows like dev_disk)       n 116 (witness ~96, joint ~20): criterion 2 fails 10.4% on P(two), 18.4% with P(right) judged too; witness under 0.97 when it is truly 0.98: 26.2%
+agree3 (rows like dev_tess)                    n 146 (witness ~117, joint ~29): criterion 2 fails 10.1% on P(two); witness under 0.97 when it is truly 0.98: 20.8%
+test3+tess3 pooled witness ~470 true 0.98 P(rate<0.97)= 0.054
+test3+tess3 pooled witness ~470 true 0.99 P(rate<0.97)= 0.0
+test3+tess3 pooled witness ~470 true 0.96 P(rate<0.97)= 0.845
+bright line witness ~64 true 0.98 P(rate<0.97)= 0.367
+bright line witness ~64 true 0.99 P(rate<0.97)= 0.135
+bright line witness ~64 true 0.96 P(rate<0.97)= 0.731

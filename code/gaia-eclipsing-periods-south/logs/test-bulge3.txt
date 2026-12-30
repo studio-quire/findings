@@ -1,0 +1,125 @@
+bulge3: 299 stars, {'witness': 210, 'joint': 89}
+
+3a's answers 276, answered but not 3a's 23
+wrong even up to two: 25 ; the other survey's mistakes by the rule: {('bulge3', 'witness', 'both telescopes'): 1}
+          source_id    set             ogle_id  g_mag  crowd  a_excess   route  period  known  p_two       own  own_n      ztf said  theirs             why
+6731432668852492672 bulge3 OGLE-BLG-ECL-696407 15.236   15.0     0.094 witness   2.454 10.549  0.980     0.344   42.0  749.148 ynnn    True both telescopes
+4107362029369986816 bulge3 OGLE-BLG-ECL-002275 13.662   64.0     0.325   joint  12.764  5.844  0.970  -362.562  929.0  850.576 nnnn   False                
+5958718673061195264 bulge3 OGLE-BLG-ECL-498988 14.822   53.0     0.542   joint   5.488 24.020  0.892 -3984.559  219.0 -257.425 nnnn   False                
+
+not 3a's answers, listed apart (withdrawn: Gaia's alone or a heavy blend's; part 5's):
+                             n   said    two
+set    apart                                
+bulge3 heavy blend, no yes  13  0.310  0.308
+       no ASAS-SN answer    10  0.412  0.300
+          source_id    set               apart  g_mag  a_excess     nz route  period    known word_  p_two
+4040333326582082944 bulge3 heavy blend, no yes 15.714     1.675 1254.0 joint 12.0953 181.9336 other 0.1041
+4040709355246210560 bulge3 heavy blend, no yes 15.978     4.423  350.0 joint  4.8853   4.8853 right 0.0503
+4041765161291493504 bulge3   no ASAS-SN answer 15.738       NaN    0.0 joint 62.1843  75.0258 other 0.2073
+4043129453405752064 bulge3   no ASAS-SN answer 15.514       NaN    0.0 joint  3.4841 213.8553 other 0.3147
+4043189406805691008 bulge3   no ASAS-SN answer 15.499       NaN    0.0 joint  6.2619 188.1900 other 0.0503
+4043370624583345920 bulge3   no ASAS-SN answer 15.309       NaN    0.0 joint 62.9929 182.8371 other 0.7994
+4043605473244030336 bulge3   no ASAS-SN answer 15.926       NaN    0.0 joint 15.5984 192.0053 other 0.5566
+4043070870086003584 bulge3 heavy blend, no yes 15.225     1.572 1723.0 joint 94.9840 186.7030 other 0.3403
+4043376225086984576 bulge3 heavy blend, no yes 15.822     1.639 2160.0 joint  5.7691   7.8498 other 0.0503
+4044062006928117376 bulge3 heavy blend, no yes 15.296     1.548 1249.0 joint 61.6526 125.8072 other 0.3617
+4046199904006167296 bulge3 heavy blend, no yes 15.502     2.143 1296.0 joint 48.2007  75.7765 other 0.2983
+4054433463704743680 bulge3   no ASAS-SN answer 15.945       NaN    0.0 joint  3.3619   4.5041 other 0.2563
+4056119564841523328 bulge3   no ASAS-SN answer 15.972       NaN    0.0 joint 93.6845 188.1623  half 0.3768
+4056234940467592704 bulge3 heavy blend, no yes 15.955     3.042 1272.0 joint 12.0249  12.0251 right 0.9666
+4056543697085699200 bulge3   no ASAS-SN answer 15.304       NaN    0.0 joint 74.5137 149.3242  half 0.8508
+4058315186402455040 bulge3 heavy blend, no yes 15.883     3.594 1260.0 joint 17.7097   4.3917 other 0.8891
+4062280639514850944 bulge3 heavy blend, no yes 14.669     1.663 1268.0 joint 13.3972 176.7384 other 0.2223
+4062319504826692992 bulge3 heavy blend, no yes 15.900     1.736  493.0 joint  5.1130  10.2259  half 0.1556
+4062445600617841792 bulge3 heavy blend, no yes 15.272     3.241 1276.0 joint 32.3406   3.7876 other 0.1734
+5959743417894062336 bulge3   no ASAS-SN answer 15.836       NaN    0.0 joint  9.4166   4.0313 other 0.0674
+5965827947783981568 bulge3 heavy blend, no yes 14.463     2.651 2741.0 joint  1.0351   7.3677 other 0.2576
+5972780980102137472 bulge3   no ASAS-SN answer 15.353       NaN    0.0 joint  3.1705   3.1705 right 0.6401
+5972533486906129536 bulge3 heavy blend, no yes 15.707     2.188 1279.0 joint  4.3065   4.3074 right 0.1589
+
+`witness` answers at an ASAS-SN period of 20 d or more (step 2's limit lifted): 5
+        n  raw_two  theirs
+set                       
+bulge3  5      1.0       0
+          source_id    set  ztf_period  period   known word_  theirs
+4042259705387393024 bulge3     94.6025 94.6257 94.6061 right   False
+4050304861942512512 bulge3     25.4875 25.4873 25.4875 right   False
+4050765007560175488 bulge3     27.1145 27.1145 27.1145 right   False
+5961607158825785600 bulge3     20.6669 20.6669 20.6668 right   False
+5971954873246718976 bulge3     27.6565 27.6571 27.6572 right   False
+
+1. bulge3 (shown): Gaia's yes, 209 stars, right up to two 1.0000 (raw 0.9952 of 210); the mark is 0.97: over it 
+
+2. bulge3 (shown): stated and found; fails only beyond 5 points and beyond 2 standard errors
+   p_two    all             n   275  said 0.900  found 0.913  +/- 0.011   raw 0.909 
+   p_two    joint, third 1  n    22  said 0.140  found 0.136  +/- 0.071   raw 0.136 
+   p_two    joint, third 2  n    22  said 0.829  found 0.818  +/- 0.071   raw 0.818 
+   p_two    joint, third 3  n    22  said 0.970  found 0.955  +/- 0.036   raw 0.955 
+   p_two    witness         n   209  said 0.980  found 1.000  +/- 0.010   raw 0.995 
+   p_right  all             n   275  said 0.819  found 0.815  +/- 0.018   raw 0.812 
+   p_right  joint, third 1  n    22  said 0.094  found 0.091  +/- 0.060   raw 0.091 
+   p_right  joint, third 2  n    22  said 0.728  found 0.682  +/- 0.085   raw 0.682 
+   p_right  joint, third 3  n    22  said 0.870  found 0.909  +/- 0.070   raw 0.909 
+   p_right  witness         n   209  said 0.900  found 0.895  +/- 0.020   raw 0.890 
+   -> HOLDS  
+
+shown: by crowding (%)
+                 n   said    two  said_right  right
+crowd route                                        
+<20   joint     10  0.878  1.000       0.808  1.000
+      witness   42  0.980  1.000       0.914  0.976
+20-50 joint     20  0.824  0.800       0.735  0.750
+      witness   59  0.980  1.000       0.909  0.966
+>50   joint     36  0.483  0.444       0.401  0.333
+      witness  108  0.980  1.000       0.890  0.824
+
+shown: by a_excess (mag)
+                        n   said    two  said_right  right
+a_excess     route                                        
+(-inf, -0.1] joint      3  0.108  0.333       0.077  0.333
+             witness    6  0.980  1.000       0.906  0.833
+(-0.1, 0.3]  joint     27  0.884  0.852       0.808  0.852
+             witness  108  0.980  1.000       0.903  0.944
+(0.3, 0.75]  joint     16  0.670  0.562       0.574  0.438
+             witness   60  0.980  1.000       0.905  0.933
+(0.75, 1.5]  joint     20  0.386  0.450       0.300  0.300
+             witness   32  0.980  1.000       0.880  0.688
+(1.5, inf]   witness    3  0.980  1.000       0.919  0.667
+
+shown: by joint's kinds
+                                        n   said    two  said_right  right
+set    kind3                                                              
+bulge3 ASAS-SN answered, Gaia said no  20  0.437  0.500       0.354   0.40
+       Gaia couldn't say               46  0.737  0.696       0.655   0.63
+
+shown: by period found
+                          n   said    two  said_right  right
+period          route                                       
+(0.0, 0.5]      joint     1  0.075  0.000       0.058  0.000
+(0.5, 1.0]      witness   1  0.980  1.000       0.919  1.000
+(1.0, 2.0]      joint     2  0.911  1.000       0.667  0.500
+                witness  15  0.980  1.000       0.896  0.933
+(2.0, 5.0]      joint    16  0.822  0.875       0.743  0.812
+                witness  86  0.980  1.000       0.888  0.895
+(5.0, 10.0]     joint    17  0.789  0.765       0.703  0.706
+                witness  67  0.980  1.000       0.911  0.940
+(10.0, 20.0]    joint    12  0.470  0.500       0.411  0.500
+                witness  31  0.980  1.000       0.911  0.871
+(20.0, 60.0]    joint    14  0.480  0.286       0.396  0.214
+                witness   8  0.980  1.000       0.912  0.500
+(60.0, 10000.0] joint     4  0.457  0.750       0.384  0.500
+                witness   1  0.980  1.000       0.880  1.000
+
+shown: by G
+                n   said    two  said_right  right
+g_mag                                             
+[11.0, 12.5)    9  0.978  1.000       0.915  1.000
+[12.5, 14.0)   46  0.969  0.978       0.891  0.891
+[14.0, 15.0)   69  0.890  0.899       0.817  0.855
+[15.0, 16.0)  151  0.879  0.894       0.793  0.762
+
+shown: by set
+                  n   said    two  said_right  right
+set    route                                        
+bulge3 joint     66  0.646  0.636       0.564  0.561
+       witness  209  0.980  1.000       0.900  0.895

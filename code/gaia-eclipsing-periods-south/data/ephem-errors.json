@@ -1,0 +1,12 @@
+{
+ "k": 2.104854043947155,
+ "a": 0.0014888027030551861,
+ "n": 780,
+ "sets": [
+  "dev_disk",
+  "dev_bulge",
+  "dev_tess",
+  "dev_bright"
+ ],
+ "how": "step3_ephem.py errors: likelihood of the development stars' ASAS-SN halves, 2026-12-29"
+}

@@ -1,0 +1,102 @@
+rows 991 991 word disagree 0 0
+
+tess3: witness raw 115/116 kept 115/115  right raw 96 said 0.891; ASAS-SN alone two 115/116
+   joint two 11/16 said 0.885 exact P(<=) 0.013; right 10 said 0.793 P(<=) 0.076; at cap 11 right 10; ASAS alone two 10
+      odds 0-0.6: 0/2 said 0.505 P(<=) 0.244
+      odds 0.6-0.9: 1/3 said 0.828 P(<=) 0.075
+      odds 0.9699-1: 10/11 said 0.970 P(<=) 0.285
+
+tess3 G<12.5: witness raw 59/60 kept 59/59  right raw 48 said 0.885; ASAS-SN alone two 59/60
+   joint two 7/10 said 0.888 exact P(<=) 0.061; right 7 said 0.809 P(<=) 0.283; at cap 7 right 7; ASAS alone two 6
+      odds 0-0.6: 0/1 said 0.467 P(<=) 0.533
+      odds 0.6-0.9: 0/2 said 0.809 P(<=) 0.033
+      odds 0.9699-1: 7/7 said 0.970 P(<=) 1.000
+
+agree3: witness raw 126/126 kept 126/126  right raw 113 said 0.903; ASAS-SN alone two 126/126
+   joint two 12/13 said 0.892 exact P(<=) 0.844; right 7 said 0.748 P(<=) 0.060; at cap 8 right 8; ASAS alone two 7
+      odds 0-0.6: 0/1 said 0.378 P(<=) 0.622
+      odds 0.6-0.9: 1/1 said 0.637 P(<=) 1.000
+      odds 0.9-0.9699: 3/3 said 0.938 P(<=) 1.000
+      odds 0.9699-1: 8/8 said 0.970 P(<=) 1.000
+
+css3: witness raw 27/29 kept 27/28  right raw 23 said 0.919; ASAS-SN alone two 27/29
+   joint two 3/3 said 0.958 exact P(<=) 1.000; right 1 said 0.888 P(<=) 0.034; at cap 2 right 2; ASAS alone two 2
+      odds 0.9-0.9699: 1/1 said 0.933 P(<=) 1.000
+      odds 0.9699-1: 2/2 said 0.970 P(<=) 1.000
+
+css3 G<16: witness raw 22/24 kept 22/23  right raw 20 said 0.919; ASAS-SN alone two 22/24
+   joint two 2/2 said 0.970 exact P(<=) 1.000; right 1 said 0.900 P(<=) 0.191; at cap 2 right 2; ASAS alone two 2
+      odds 0.9699-1: 2/2 said 0.970 P(<=) 1.000
+
+bulge3: witness raw 209/210 kept 209/209  right raw 187 said 0.900; ASAS-SN alone two 209/210
+   joint two 42/66 said 0.646 exact P(<=) 0.476; right 37 said 0.564 P(<=) 0.535; at cap 30 right 29; ASAS alone two 37
+      odds 0-0.6: 6/26 said 0.195 P(<=) 0.787
+      odds 0.6-0.9: 5/8 said 0.821 P(<=) 0.156
+      odds 0.9-0.9699: 2/2 said 0.957 P(<=) 1.000
+      odds 0.9699-1: 29/30 said 0.970 P(<=) 0.599
+
+test3: witness raw 376/383 kept 376/376  right raw 343 said 0.897; ASAS-SN alone two 376/383
+   joint two 23/29 said 0.825 exact P(<=) 0.368; right 17 said 0.724 P(<=) 0.040; at cap 11 right 11; ASAS alone two 18
+      odds 0-0.6: 0/4 said 0.238 P(<=) 0.304
+      odds 0.6-0.9: 5/6 said 0.791 P(<=) 0.764
+      odds 0.9-0.9699: 7/8 said 0.946 P(<=) 0.359
+      odds 0.9699-1: 11/11 said 0.970 P(<=) 1.000
+pooled wit [491, 499]
+test3 joint thirds: ties at cap 11 of 29
+   p_two share of tie orders in which each third fails [0. 0. 0.]
+   p_right share of tie orders in which each third fails [0. 1. 0.]
+   third 1 two 5 10 exact 0.4257 right 3 exact 0.289
+   third 2 two 8 9 exact 0.3779 right 5 exact 0.0253
+   third 3 two 10 10 exact 1.0 right 9 exact 0.653
+tess3 joint thirds: ties at cap 11 of 16
+   p_two share of tie orders in which each third fails [1.         0.45833333 0.45766667]
+   p_right share of tie orders in which each third fails [1. 0. 0.]
+   third 1 two 2 6 exact 0.0244 right 1 exact 0.0126
+   third 2 two 5 5 exact 1.0 right 5 exact 1.0
+   third 3 two 4 5 exact 0.1413 right 4 exact 0.6106
+               source_id    set   g_mag        b  crowd  a_excess       word   period    known  ztf_period       w      aw   p_two  p_right
+16   1711780385715815168  tess3   9.566  42.3589   50.0     0.025         no  10.7984   7.1990      1.7997   other   other  0.4673   0.4201
+292  5297257670412261888  tess3  13.804  -9.8300   14.0     0.126  can't say   0.2436   7.3264      7.3264   other   right  0.5422   0.5029
+235  4930629881808500096  tess3   8.721 -68.1401    0.0    -0.075  can't say  29.9446  19.9757      1.1375   other   other  0.7499   0.6954
+886  6001311524453383424  tess3  15.862  10.1403   31.0    -0.183         no   7.7920   3.8960     29.5483  double   other  0.8647   0.8019
+19   1925168925213987968  tess3   8.557 -16.7512   30.0     0.135  can't say  72.9512  25.7782      0.9353   other   other  0.8690   0.7502
+0     126943805747699456  tess3   9.869 -28.4799    0.0     0.031         no   8.8032   8.8033      8.8032   right   right  0.9700   0.8996
+3     263612207728368768  tess3   9.585  11.3839    0.0    -0.005  can't say   8.1895   8.1901      8.1895   right   right  0.9700   0.8289
+5     568183560050534016  tess3   9.732  20.3286    0.0     0.046  can't say   7.9715   7.9718      7.9715   right   right  0.9700   0.8996
+7     795884687221445760  tess3  10.369  53.2175    0.0    -0.003  can't say   8.6076   8.6077      8.6076   right   right  0.9700   0.8996
+45   3253902412120215936  tess3   8.490 -33.8976    0.0    -0.259  can't say   6.4765   6.4764      0.5634   right   other  0.9700   0.8996
+224  4557402515188596224  tess3  10.899  26.4537    0.0    -0.003         no  18.4360  18.4364     18.4360   right   right  0.9700   0.8996
+226  4643431431678594560  tess3  12.709 -41.2848    0.0     0.018  can't say   4.2438   4.2438      4.2438   right   right  0.9700   0.8996
+227  4645124439067074944  tess3  10.868 -43.7355    0.0    -0.006  can't say  23.3043  23.3048     23.3042   right   right  0.9700   0.8996
+286  5272500546902487936  tess3  14.880 -13.2871    5.0    -0.028  can't say  13.3846  13.3846     13.3846   right   right  0.9700   0.8996
+930  6144917776062625536  tess3  15.451  18.7361   73.0     1.036         no   3.9336   7.7963      1.9969   other   other  0.9700   0.8996
+945  6549576984665010432  tess3  14.355 -65.8988    0.0    -0.015  can't say   5.9467   5.9468     11.8935   right  double  0.9700   0.5947
+805  5964424833484866560  test3  15.619   0.1940   15.0    -0.140  can't say   0.2798   5.9726     11.9465   other  double  0.0516   0.0354
+503  5834124184454754432  test3  15.393  -3.6956   73.0     1.166         no  14.6683   4.5202      1.9944   other   other  0.1413   0.0923
+906  6055588022606548864  test3  15.219   1.5089   16.0     0.122  can't say   0.4949   9.2851      3.1460   other   other  0.2715   0.2284
+483  5692776020381911808  test3  15.823   3.7950   57.0     0.667         no   8.1851   5.4565      1.9943   other   other  0.4880   0.4361
+320  5325626238639168640  test3  15.939  -0.9788   40.0     0.191         no   2.1390   3.7366      1.9970   other   other  0.6696   0.3590
+714  5939814636521952256  test3  15.805  -1.6320   37.0     0.109  can't say  10.8009  10.8011     10.8009   right   right  0.6804   0.3670
+332  5333809457018136704  test3  15.883  -1.6844   67.0     0.794  can't say  11.3597  11.3599     11.3596   right   right  0.8263   0.7663
+599  5888935869867428992  test3  15.810   3.6827   21.0    -0.342  can't say  28.9797  14.4897     59.0659  double   other  0.8322   0.4728
+750  5951218083944573056  test3  15.978  -4.7717   55.0     0.571  can't say   3.6979   1.8489      3.6978  double  double  0.8563   0.6739
+699  5938291057033699584  test3  14.789  -4.5805   59.0     0.845         no   3.8001   3.8002      1.9997   right   other  0.8805   0.8165
+913  6058504614656024448  test3  15.914   0.9655   61.0     0.740         no   2.2856   2.2856      0.9975   right   other  0.9139   0.8475
+915  6066368390527313024  test3  15.842   5.7752   27.0     0.081         no   3.8347   7.6693      1.9974    half   other  0.9322   0.8645
+665  5933858341593144448  test3  14.962  -2.0732   66.0     0.729  can't say  61.5858  30.7919     30.7915  double   right  0.9417   0.8733
+322  5328552623195955072  test3  15.717  -2.0354    4.0    -0.126         no   1.2829   7.1403     14.2803   other  double  0.9445   0.8022
+558  5864921780055867648  test3  15.945  -1.4295   53.0     0.191  can't say  56.3461  28.1748     28.1743  double   right  0.9523   0.7873
+910  6056851769464306176  test3  15.882   2.9882   68.0     0.542         no   4.4713   4.4713      1.9997   right   other  0.9570   0.8875
+704  5939259073945694720  test3  15.993  -2.3447   69.0     1.027  can't say   4.0414   4.0414      8.0827   right  double  0.9612   0.8914
+387  5404436723881666048  test3  15.085   1.4327   36.0     0.367         no  21.6694  21.6685      1.0003   right   other  0.9661   0.8959
+342  5336196080130905344  test3  11.721   1.9494    6.0    -0.022  can't say   8.7124   8.7124      8.7124   right   right  0.9700   0.8996
+355  5337735366398339072  test3  13.842   0.2353   29.0     0.255  can't say   4.2519   4.2520      8.5038   right  double  0.9700   0.8996
+356  5337813156843774592  test3  14.890   0.9708   40.0     0.501         no  10.9587  10.9588      1.9995   right   other  0.9700   0.8996
+518  5836654469947023488  test3  15.267  -1.2176   36.0     0.299         no  21.2242  21.2236     21.2243   right   right  0.9700   0.8996
+550  5861491814749470336  test3  12.768  -2.7894   25.0     0.151  can't say  21.7581  21.7581     21.7581   right   right  0.9700   0.8996
+627  5929348282277707392  test3  14.629  -6.6012   35.0     0.219  can't say   4.3768   4.3768      4.3768   right   right  0.9700   0.8996
+634  5930141751722734336  test3  14.427  -5.8981   32.0     0.147         no   4.0274   2.0138      4.0274  double  double  0.9700   0.8996
+691  5937162786326483840  test3  15.070  -3.6957   33.0     0.173  can't say   2.6535   2.6535      2.6535   right   right  0.9700   0.8996
+703  5939034498655145600  test3  12.536  -3.3167    2.0     0.022         no  10.2278  10.2267     10.2278   right   right  0.9700   0.8996
+726  5941846877633504640  test3  14.839   1.4891   53.0     0.635  can't say   9.2988   9.2986      9.2986   right   right  0.9700   0.8996
+810  5965007226736687360  test3  15.884   1.2469    9.0    -0.071         no   4.9527   4.9528      4.9527   right   right  0.9700   0.8996

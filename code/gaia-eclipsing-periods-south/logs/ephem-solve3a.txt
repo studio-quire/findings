@@ -1,0 +1,17 @@
+solve3a 2699 3a answers with an ephemeris; flags {'ok': 2671, 'one dip unseen': 28} | by route {'witness': 2206, 'joint': 493}
+ASAS-SN halves, the fit's errors: n=2572, median |z| 0.77 (0.67 if honest), beyond 2: 14.0% (4.6%), beyond 3: 5.9% (0.3%)
+ASAS-SN halves, with k and a:    n=2572, median |z| 0.27 (0.67 if honest), beyond 2: 1.6% (4.6%), beyond 3: 0.9% (0.3%)
+with Gaia against ASAS-SN alone, nested, the fit's errors: n=2619, median |z| 0.98 (0.67 if honest), beyond 2: 20.9% (4.6%), beyond 3: 9.8% (0.3%)
+                                         with k (no floor): n=2619, median |z| 0.46 (0.67 if honest), beyond 2: 5.0% (4.6%), beyond 3: 2.1% (0.3%)
+carried forward h1 -> h2 (0.78 spans, median miss 8 min): n=2572, median |z| 0.28 (0.67 if honest), beyond 2: 1.9% (4.6%), beyond 3: 1.0% (0.3%)
+   witness: median miss 8 min, n=2167, median |z| 0.28 (0.67 if honest), beyond 2: 1.6% (4.6%), beyond 3: 0.7% (0.3%)
+   joint: median miss 13 min, n=405, median |z| 0.28 (0.67 if honest), beyond 2: 3.7% (4.6%), beyond 3: 2.7% (0.3%)
+   eccentric (the other dip over 0.02 of a cycle from half): median miss 11.2 min, n=1116, median |z| 0.26 (0.67 if honest), beyond 2: 2.2% (4.6%), beyond 3: 1.2% (0.3%)
+   the rest: median miss 6.9 min, n=1456, median |z| 0.29 (0.67 if honest), beyond 2: 1.8% (4.6%), beyond 3: 1.0% (0.3%)
+carried forward t1 -> t3 (1.37 spans, median miss 16 min): n=2461, median |z| 0.27 (0.67 if honest), beyond 2: 1.7% (4.6%), beyond 3: 0.7% (0.3%)
+   witness: median miss 15 min, n=2098, median |z| 0.27 (0.67 if honest), beyond 2: 1.4% (4.6%), beyond 3: 0.5% (0.3%)
+   joint: median miss 26 min, n=363, median |z| 0.31 (0.67 if honest), beyond 2: 3.0% (4.6%), beyond 3: 2.2% (0.3%)
+   eccentric (the other dip over 0.02 of a cycle from half): median miss 20.7 min, n=1036, median |z| 0.26 (0.67 if honest), beyond 2: 1.4% (4.6%), beyond 3: 0.5% (0.3%)
+   the rest: median miss 13.5 min, n=1425, median |z| 0.28 (0.67 if honest), beyond 2: 1.9% (4.6%), beyond 3: 0.9% (0.3%)
+the table's errors: period, relative, median 3.81e-06 | deeper eclipse's time, minutes, median 3.5 quartiles [2.0, 6.1] | span, years, median 12.4
+depths alike within 3 errors: 536 of 2699 | a dip unseen: 28 | time and period correlated at the chosen cycle, |r| median 0.001 max 0.117 | deepest dip 2.66 mag

@@ -1,0 +1,89 @@
+1. ANSWERS: 2816 stars to solve; {'witness': 2206, 'joint': 494, 'set apart': 116} | set apart: {'no ASAS-SN answer': 55, 'heavy blend, no yes': 47, 'joint on under 200 visits': 14}
+   by part: {'bright north': {'joint': 116, 'set apart': 43, 'witness': 576}, 'south': {'joint': 378, 'set apart': 73, 'witness': 1630}}
+   test stars among them (drawn from the stars to solve): {'tess3': 142, 'agree3': 30, 'css3': 24} | answered: {'tess3': 128, 'agree3': 28, 'css3': 24}
+   ephemeris flags among the answers: {'ok': 2670, 'one dip unseen': 28, 'poor': 1, 'no dip seen': 1} | with a period error: 2699 | one dip a cycle: 95 | near a day: 8
+
+2. ODDS: mean p_two 0.947 | mean p_right 0.83 | p_two over 0.9: 2538 of 2700 (94.0%) | by route, over 0.9: {'witness': 2206, 'joint': 332} | joint at the cap (0.97): 281
+   summed p_binary x p_two (expected right up to two, a binary or not): 2481 | summed p_binary x p_right: 2177
+   joint: agrees with ASAS-SN's own period up to two: 308 of 494 | mean p_two where it agrees 0.95 and where not 0.547
+   by G (rows) and |galactic latitude|:
+                         n  mean_p_two  over_09  witness
+G            lat                                        
+[0.0, 12.5)  [0, 10)   303       0.955      291    0.838
+             [10, 30)  378       0.957      365    0.836
+             [30, 91)  211       0.963      205    0.853
+[12.5, 14.0) [0, 10)   138       0.960      131    0.855
+             [10, 30)  236       0.964      231    0.856
+             [30, 91)   49       0.977       49    0.714
+[14.0, 15.0) [0, 10)   196       0.946      183    0.811
+             [10, 30)  271       0.967      264    0.852
+             [30, 91)   52       0.960       50    0.827
+[15.0, 16.0) [0, 10)   335       0.900      286    0.725
+             [10, 30)  459       0.930      416    0.802
+             [30, 91)   72       0.947       67    0.792
+   bright north: 692 answers, witness 576, p_two over 0.9 667, mean p_two 0.957, G 8.4-12.5
+   south: 2008 answers, witness 1630, p_two over 0.9 1871, mean p_two 0.943, G 8.7-16.0
+   crowding (V3, % of the aperture's flux from other stars), quantiles .5 .9: [5.0, 46.1] | over 50%: 222 | no record: 0
+   period, days: quantiles .1 .5 .9 [2.78, 8.11, 27.53] | under a day: 57 | over 20 d: 431 | over 40 d: 145 | Gaia's listed period under a day: 15.9% of all 2816
+
+3. THE FOUND PERIOD AGAINST GAIA'S LISTED ONE (to 0.2%; a day off: a whole number of sidereal days apart at f or 2f, to 0.1 cycle a year)
+              all  p_two_over_09
+rel                             
+own           207            203
+twice         136            134
+half           59             58
+2/3           204            202
+3/2             8              7
+another n/m   189            184
+a day off       0              0
+none         1897           1750
+   a day off by chance (the same test at k - 1/2 cycles a day): 4
+   Gaia's listed period right up to two after all: all answers 14.9% | over 0.9 15.6% | the first page's word, mean 1 - p_other: all 18.6% | over 0.9 18.7%
+   'another n/m': 189; the same windows moved by 0.6% and 1% either way, by chance: [28, 25, 15, 24]
+
+4. WHO HAD THEM BEFORE (answers over 0.9; a list period agreeing to 0.2%: "the found one"; or its half or double too: "up to two")
+  the stars to solve alone: 2360
+                     stars_with_a_period  the_found_one  up_to_two  share_up_to_two
+source                                                                             
+asassn                               327            231        302            0.924
+atlas: a class                        43              8         24            0.558
+atlas: dubious                       251              3         11            0.044
+gaiadr3                             1074             79        153            0.142
+vsx: ASAS-SN                         242            163        218            0.901
+vsx: Gaia DR3                        930             56        103            0.111
+vsx: another survey                  198            159        185            0.934
+    any list: a period for 1506, the found one for 433, up to two for 574; nobody had it up to two: 1786 of 2360 (75.7%); no list had any period: 854
+    of those nobody had, Gaia DR4's own period up to two: 272; new against the lists and DR4: 1514 of 2360 (64.2%); expected right up to two 1432, exactly 1272
+  the test stars among them (drawn because another survey had them): 178
+                     stars_with_a_period  the_found_one  up_to_two  share_up_to_two
+source                                                                             
+asassn                                39             27         35            0.897
+atlas: a class                         5              1          2            0.400
+atlas: dubious                        25              0          0            0.000
+gaiadr3                               70              6          7            0.100
+vsx: ASAS-SN                           8              2          7            0.875
+vsx: Gaia DR3                         44              0          0            0.000
+vsx: another survey                   68             55         66            0.971
+    any list: a period for 125, the found one for 62, up to two for 74; nobody had it up to two: 104 of 178 (58.4%); no list had any period: 53
+    of those nobody had, Gaia DR4's own period up to two: 21; new against the lists and DR4: 83 of 178 (46.6%); expected right up to two 79, exactly 69
+
+5. A RELATIVE LOOK (not a test): answers over 0.9, stars to solve alone, where a list naming another survey's own period has one: is it the found one up to two?
+   VSX's entries from other surveys, ASAS-SN's left out: 198 stars, the found one up to two 93.4% | where the list says Gaia's listing is wrong (168): 92.3% | witness 93.0% of 172, joint 96.2% of 26 | south 93.2% of 59, bright north 93.5% of 139
+   ATLAS's classed entries: 43 stars, the found one up to two 55.8% | where the list says Gaia's listing is wrong (38): 50.0% | witness 53.8% of 39, joint 75.0% of 4 | south 66.7% of 6, bright north 54.1% of 37
+   ASAS-SN's own (its catalogue and VSX's ASASSN-V entries): not independent of 3a: 375 stars, the found one up to two 89.9% | where the list says Gaia's listing is wrong (332): 88.9% | witness 89.8% of 343, joint 90.6% of 32 | south 89.6% of 201, bright north 90.2% of 174
+
+6. THE SAME AT 10 ARCSECONDS (Fable's sensitivity check of the 2 arcsecond match, for VSX and ASAS-SN's catalogue; step3_others.py get solve3a 10 asassn,vsx)
+   rows at 10 arcsec: 2119; stars with the found period up to two in some list: at 2 arcsec 574, adding VSX and ASAS-SN at 10 arcsec 584 (10 more)
+   new against the lists and DR4: at 2 arcsec 1514 of 2360 (64.2%); with the wider match 1509 (63.9%)
+   the stars gained, nearest matching entry:
+          source_id   list name  sep   period     found  g_mag
+5219578410856334592 asassn      2.01   5.0219  5.021601 14.417
+4445691785910822528 asassn      2.08   9.0649  9.065566 12.125
+5856329337108553344 asassn      2.23 144.6400 72.454607 12.255
+5526758732476456832 asassn      2.25  10.4640 10.464091 13.785
+ 999574855561011072 asassn      2.53   8.8018  8.803335 11.741
+1431176943768690816 asassn      2.77   0.6342  1.268390 11.513
+1936885565936390400 asassn      3.35  18.4420 18.439654 11.480
+6868256235108628736 asassn      4.90  14.8010 14.800089 12.218
+5337925822438950144 asassn      5.05   2.7401  2.740182 14.075
+5927147605416816896 asassn      6.64   5.7034  5.703046 13.107

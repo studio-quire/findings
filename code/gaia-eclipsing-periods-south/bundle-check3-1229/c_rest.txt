@@ -1,0 +1,58 @@
+runs/sky/step3/dev_bulge.parquet 279 not in tests.csv 1
+               source_id          ra        dec   g_mag     period gaia_class  p_binary  p_right  p_half  p_double  p_other  p_good  p_good2  in_dr3
+223  4117279177500891136  265.872399 -21.839024  15.098  61.000148      2GE-Z    0.9912    0.011   0.007    0.0127   0.9693  0.0109   0.0304   False
+Empty DataFrame
+Columns: [set, source_id]
+Index: []
+runs/sky/step3/run-dev_bulge.parquet 279 not in tests.csv 1
+               source_id   nz   ng route  ztf_period  ztf_margin  ztf_chi  ztf_n word  ratio  see  corr  inside  liked
+218  4117279177500891136  0.0  0.0  none         NaN         NaN      NaN    NaN  NaN    NaN  NaN   NaN     NaN    NaN
+Empty DataFrame
+Columns: [set, source_id]
+Index: []
+runs/sky/step3/dev_bright.parquet 100 not in tests.csv 0
+runs/sky/step3/run-dev_bright.parquet 100 not in tests.csv 0
+runs/sky/step3/dev_disk.parquet 277 not in tests.csv 0
+runs/sky/step3/run-dev_disk.parquet 277 not in tests.csv 0
+runs/sky/step3/dev_tess.parquet 199 not in tests.csv 0
+runs/sky/step3/run-dev_tess.parquet 199 not in tests.csv 0
+dev_bright G quantiles [5.671, 5.671, 6.097, 6.751, 6.774, 7.115, 7.121, 7.732, 7.806, 7.902, 7.921, 7.996]
+dev, ASAS-SN period >=20 by route
+                  size  sum
+set        route           
+dev_bright joint     1    1
+dev_bulge  joint    14    7
+dev_disk   joint    11    7
+dev_tess   joint     4    4
+cap p_right low                 source_id     period  p_two   p_right  one_dip_a_cycle
+978   5245551894861008256   7.012991   0.97  0.454034            False
+661   4055331008786915712  25.492474   0.97  0.461509            False
+701   4238360559061806336  14.115247   0.97  0.509204            False
+2344  6109462236921417600   1.968906   0.97  0.527163            False
+2346  6109909600714068992   5.897865   0.97  0.548659            False
+2569  6549576984665010432   5.946747   0.97  0.594704            False
+2457  6208659385703612160  11.639499   0.97  0.647271            False
+666   4057091429964246144   3.426794   0.97  0.654890            False 20 23
+[0.7666161873738984, 0.8995706644775892, 0.8995706644775892, 0.8995706644775892]
+['source_id', 'nz', 'ng', 'route', 'ztf_period', 'ztf_margin', 'ztf_chi', 'ztf_n', 'word', 'ratio', 'see', 'corr', 'inside', 'liked', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'a_rows', 'a_q0', 'a_visits', 'a_cat_g', 'a_star_id', 'a_kept', 'a_groups', 'a_med_g', 'a_excess']
+candidates ['ratio']
+ratio {'count': 649.0, 'mean': 1.585, 'std': 0.317, 'min': 1.113, '25%': 1.348, '50%': 1.537, '75%': 1.75, 'max': 3.101} <1.3 117 649 0.1802773497688752 right 115
+first page 2392500 60636
+unseen {'depth': 0, 'depth_other': 28, 'one_dip_a_cycle': 0} 2 depth_other empty not one-dip not unseen 0
+lists dup                 source_id   list          source name     type     period   sep
+230    505933644091625984  atlas  atlas: dubious  NaN  dubious   8.747621  0.02
+231    505933644091625984  atlas  atlas: dubious  NaN  dubious   8.747621  0.02
+1097  4198601016032612352  atlas  atlas: dubious  NaN  dubious  93.660309  0.02
+1098  4198601016032612352  atlas  atlas: dubious  NaN  dubious  93.660309  0.02
+1957  5591627238456331264  atlas  atlas: a class  NaN      DBH   1.053710  0.02
+1958  5591627238456331264  atlas  atlas: a class  NaN      DBH   1.053710  0.02
+             n      said  found
+set                            
+agree3       2  0.890969   1.00
+bulge3      10  0.411967   0.30
+css3         1  0.970000   1.00
+dev_bright  11  0.888113   1.00
+dev_bulge    4  0.267370   0.50
+dev_disk     1  0.750773   0.00
+tess3       10  0.291384   0.30
+test3        4  0.365873   0.25

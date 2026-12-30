@@ -1,0 +1,35 @@
+O cols ['source_id', 'list', 'sep', 'period', 'type', 'name', 'source', 'asassn_own', 'own'] 3605
+{'vsx': 1643, 'gaiadr3': 1254, 'asassn': 374, 'atlas': 334}
+css3 cols ['source_id', 'dec', 'g_mag', 'p_binary', 'p_other', 'sky', 'part', 'ra', 'period', 'css_id', 'css_ra', 'css_dec', 'css_period', 'css_n', 'css_class', 'sep', 'css_rel'] 33
+['p_binary', 'p_other', 'part', 'period', 'css_period']
+
+ATLAS rows by dec (non-test over .9): min dec -34.45707 | south of -28: 50 classed south 7
+ZTF rows 0
+stars with a period of some survey's own (not DR3, not VSX-DR3, not ATLAS dubious): 510 of 2360 | not ASAS-SN own either: 230
+
+VSX other: stars 198 two 185
+                source_id                  name      type   period    found  gaia_period   answer   g_mag      dec  p_two     ratio
+43    3240573135734224768         NSVS 12318008        EA   1.3426  12.0889       3.0532  witness  10.931   5.9337   0.98    9.0038
+80    6710884308355300992  SSS_J185659.3-453719        EA   2.3702   8.6271       4.1613  witness  14.051 -45.6223   0.98    3.6398
+98     222441102200652800             V0733 Per        EA  77.5300  77.0971       9.2949    joint  11.658  36.2124   0.97    0.9944
+336   4613094561542053760          CSTAR 131919        EA   9.4584   9.4811       9.4811  witness  12.210 -87.7341   0.98    1.0024
+356     58143858503985536        EPIC 210832801         E  11.2060  28.0450      56.0556  witness  10.375  20.3688   0.98    2.5027
+551   5916942114606930176            UNSW-V 222  EW+BLEND   0.2493   2.8366       1.4183  witness  13.245 -57.3860   0.98   11.3775
+599   6537243281700267392  SSS_J233919.9-395355        EA   2.3883   7.1650      10.7475  witness  13.871 -39.8988   0.98    3.0001
+691   2136724415625913984          NSVS 5597484        EA   3.2008   5.3371       0.6149  witness  10.211  52.8182   0.98    1.6674
+781    184572238114707456       STARE aur0 2431        EA   3.3943   4.1554       4.3982  witness  11.271  38.1472   0.98    1.2242
+963   4442020967558622336   ASAS J164602+0718.9     CW-FU  14.7840  26.9874      13.4663  witness  11.569   7.3141   0.98    1.8254
+1259  1455848472867516928                DM CVn        EA   1.2490   4.9959       7.4937  witness  12.297  29.3948   0.98    4.0000
+1266    61773522483224576       HAT 259-0002798       ROT  15.7879  11.5819      61.3401  witness  12.358  22.4313   0.98    0.7336
+1536   462222666712465536              CzeV4308      DSCT   0.1118  24.2916      31.7790  witness  10.512  59.4567   0.98  217.3054
+
+VSX-other names prefix counts:
+{'ASAS': 48, 'V': 22, 'NSVS': 18, 'SSS': 10, 'BMAM-V': 10, 'EPIC': 8, 'CzeV': 6, 'TIC': 5, 'KID': 5, 'KELT': 5, 'CSTAR': 4, 'UNSW-V': 3, 'GSC': 3, 'ATO': 3, 'HU': 2}
+
+css3 in table: 26
+css3 stars with a VSX period: 26
+ VSX period == css p_binary : 0 stars; names {}
+ VSX period == css p_other : 0 stars; names {}
+part operation 'rtruediv' not supported for dtype 'str' with dtype 'float64'
+period 'DataFrame' object has no attribute 'period'
+ VSX period == css css_period : 26 stars; names {'SSS_': 21, 'ASAS': 2, 'V057': 1, 'V128': 1, 'CY M': 1}

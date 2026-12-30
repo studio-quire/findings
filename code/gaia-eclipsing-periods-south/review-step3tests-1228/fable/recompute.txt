@@ -1,0 +1,157 @@
+
+##### test3: 433 stars, routes {'witness': 383, 'joint': 50}; scorer rows 433
+  differences from the scorer: a3 0  word 0  p_two 0.0  p_right 0.0
+  apart: {'heavy blend': {'n': 17, 'two': 3, 'right': 3, 'said': 0.661}, 'no ASAS-SN answer': {'n': 4, 'two': 1, 'right': 1, 'said': 0.366}}
+  |b|<10: 433 of 433  min margin to 10: 2.479345435185839
+
+##### tess3: 142 stars, routes {'witness': 116, 'joint': 26}; scorer rows 142
+  differences from the scorer: a3 0  word 0  p_two 0.0  p_right 0.0
+  apart: {'no ASAS-SN answer': {'n': 10, 'two': 3, 'right': 3, 'said': 0.291}}
+  |b|<10: 19 of 142  min margin to 10: 0.040356855043391704
+
+##### agree3: 146 stars, routes {'witness': 126, 'joint': 20}; scorer rows 146
+  differences from the scorer: a3 0  word 0  p_two 0.0  p_right 0.0
+  apart: {'heavy blend': {'n': 5, 'two': 1, 'right': 1, 'said': 0.642}, 'no ASAS-SN answer': {'n': 2, 'two': 2, 'right': 2, 'said': 0.891}}
+  |b|<10: 119 of 146  min margin to 10: 0.2641172490817727
+
+##### css3: 33 stars, routes {'witness': 29, 'joint': 4}; scorer rows 33
+  differences from the scorer: a3 0  word 0  p_two 0.0  p_right 0.0
+  apart: {'no ASAS-SN answer': {'n': 1, 'two': 1, 'right': 1, 'said': 0.97}}
+  |b|<10: 0 of 33  min margin to 10: 5.241187320238348
+
+##### bulge3: 299 stars, routes {'witness': 210, 'joint': 89}; scorer rows 299
+  differences from the scorer: a3 0  word 0  p_two 0.0  p_right 0.0
+  apart: {'heavy blend': {'n': 13, 'two': 4, 'right': 3, 'said': 0.31}, 'no ASAS-SN answer': {'n': 10, 'two': 3, 'right': 1, 'said': 0.412}}
+  |b|<10: 273 of 299  min margin to 10: 0.03539107030044342
+
+======== THE TEST
+
+ crit 1 pooled: kept 491/491 = 1.0000; raw 491/499 = 0.9840
+
+ crit 1 test3: kept 376/376 = 1.0000; raw 376/383 = 0.9817
+
+ crit 1 tess3: kept 115/115 = 1.0000; raw 115/116 = 0.9914
+
+ crit 2 test3 (both ways, P(right) judged)
+   p_two    all                    n  405 said 0.969 found 0.985 (399/405) se 0.008 z +2.12 
+   p_two    joint all (not a line) n   29 said 0.825 found 0.793 (23/29) se 0.052 z -0.62 
+   p_two    joint third 1          n   10 said 0.570 found 0.500 (5/10) se 0.125 z -0.56 
+   p_two    joint third 2          n    9 said 0.949 found 0.889 (8/9) se 0.073 z -0.82 
+   p_two    joint third 3          n   10 said 0.970 found 1.000 (10/10) se 0.054 z +0.56 
+   p_two    witness                n  376 said 0.980 found 1.000 (376/376) se 0.007 z +2.77 
+   p_right  all                    n  405 said 0.884 found 0.889 (360/405) se 0.015 z +0.34 
+   p_right  joint all (not a line) n   29 said 0.724 found 0.586 (17/29) se 0.067 z -2.06 low/off, not judged
+   p_right  joint third 1          n   10 said 0.425 found 0.300 (3/10) se 0.134 z -0.93 
+   p_right  joint third 2          n    9 said 0.861 found 0.556 (5/9) se 0.115 z -2.67 FAILS
+   p_right  joint third 3          n   10 said 0.900 found 0.900 (9/10) se 0.095 z +0.00 
+   p_right  witness                n  376 said 0.896 found 0.912 (343/376) se 0.015 z +1.05 
+   -> FAILS
+
+ crit 2 tess3 (shortfall only)
+   p_two    all                    n  131 said 0.968 found 0.962 (126/131) se 0.014 z -0.46 
+   p_two    joint all (not a line) n   16 said 0.885 found 0.688 (11/16) se 0.069 z -2.85 low/off, not judged
+   p_two    joint third 1          n    6 said 0.744 found 0.333 (2/6) se 0.162 z -2.53 FAILS
+   p_two    joint third 2          n    5 said 0.970 found 1.000 (5/5) se 0.076 z +0.39 
+   p_two    joint third 3          n    5 said 0.970 found 0.800 (4/5) se 0.076 z -2.23 FAILS
+   p_two    witness                n  115 said 0.980 found 1.000 (115/115) se 0.013 z +1.53 
+   p_right  all                    n  131 said 0.879 found 0.809 (106/131) se 0.027 z -2.55 low/off, not judged
+   p_right  joint all (not a line) n   16 said 0.793 found 0.625 (10/16) se 0.094 z -1.79 
+   p_right  joint third 1          n    6 said 0.667 found 0.167 (1/6) se 0.182 z -2.75 low/off, not judged
+   p_right  joint third 2          n    5 said 0.900 found 1.000 (5/5) se 0.134 z +0.75 
+   p_right  joint third 3          n    5 said 0.839 found 0.800 (4/5) se 0.155 z -0.25 
+   p_right  witness                n  115 said 0.890 found 0.835 (96/115) se 0.028 z -1.98 
+   -> FAILS
+
+ crit 2 pooled, for a view (not a verdict)
+   p_two    all                    n  536 said 0.969 found 0.979 (525/536) se 0.007 z +1.58 
+   p_two    joint all (not a line) n   45 said 0.847 found 0.756 (34/45) se 0.042 z -2.18 low/off, not judged
+   p_two    joint third 1          n   15 said 0.613 found 0.400 (6/15) se 0.105 z -2.02 FAILS
+   p_two    joint third 2          n   15 said 0.957 found 0.933 (14/15) se 0.052 z -0.46 
+   p_two    joint third 3          n   15 said 0.970 found 0.933 (14/15) se 0.044 z -0.83 
+   p_two    witness                n  491 said 0.980 found 1.000 (491/491) se 0.006 z +3.17 
+   p_right  all                    n  536 said 0.883 found 0.869 (466/536) se 0.013 z -1.00 
+   p_right  joint all (not a line) n   45 said 0.749 found 0.600 (27/45) se 0.055 z -2.72 low/off, not judged
+   p_right  joint third 1          n   15 said 0.495 found 0.200 (3/15) se 0.113 z -2.62 low/off, not judged
+   p_right  joint third 2          n   15 said 0.876 found 0.667 (10/15) se 0.084 z -2.48 low/off, not judged
+   p_right  joint third 3          n   15 said 0.875 found 0.933 (14/15) se 0.083 z +0.71 
+   p_right  witness                n  491 said 0.895 found 0.894 (439/491) se 0.013 z -0.05 
+   -> FAILS
+
+ crit 1 bright line: kept 59/59 = 1.0000; raw 59/60 = 0.9833
+
+ crit 2 bright line
+   p_two    all                    n   69 said 0.967 found 0.957 (66/69) se 0.020 z -0.50 
+   p_two    joint all (not a line) n   10 said 0.888 found 0.700 (7/10) se 0.087 z -2.16 low/off, not judged
+   p_two    joint third 1          n    4 said 0.764 found 0.250 (1/4) se 0.190 z -2.70 FAILS
+   p_two    joint third 2          n    3 said 0.970 found 1.000 (3/3) se 0.098 z +0.30 
+   p_two    joint third 3          n    3 said 0.970 found 1.000 (3/3) se 0.098 z +0.30 
+   p_two    witness                n   59 said 0.980 found 1.000 (59/59) se 0.018 z +1.10 
+   p_right  all                    n   69 said 0.874 found 0.797 (55/69) se 0.038 z -2.02 low/off, not judged
+   p_right  joint all (not a line) n   10 said 0.809 found 0.700 (7/10) se 0.115 z -0.95 
+   p_right  joint third 1          n    4 said 0.674 found 0.250 (1/4) se 0.221 z -1.91 
+   p_right  joint third 2          n    3 said 0.900 found 1.000 (3/3) se 0.174 z +0.58 
+   p_right  joint third 3          n    3 said 0.900 found 1.000 (3/3) se 0.174 z +0.58 
+   p_right  witness                n   59 said 0.885 found 0.814 (48/59) se 0.040 z -1.79 
+   -> FAILS
+
+ crit 1 agree3: kept 126/126 = 1.0000; raw 126/126 = 1.0000
+
+ crit 2 agree3
+   p_two    all                    n  139 said 0.972 found 0.993 (138/139) se 0.013 z +1.60 
+   p_two    joint all (not a line) n   13 said 0.892 found 0.923 (12/13) se 0.072 z +0.44 
+   p_two    joint third 1          n    5 said 0.766 found 0.800 (4/5) se 0.160 z +0.21 
+   p_two    joint third 2          n    4 said 0.970 found 1.000 (4/4) se 0.085 z +0.35 
+   p_two    joint third 3          n    4 said 0.970 found 1.000 (4/4) se 0.085 z +0.35 
+   p_two    witness                n  126 said 0.980 found 1.000 (126/126) se 0.012 z +1.60 
+   p_right  all                    n  139 said 0.889 found 0.863 (120/139) se 0.026 z -0.99 
+   p_right  joint all (not a line) n   13 said 0.748 found 0.538 (7/13) se 0.108 z -1.94 
+   p_right  joint third 1          n    5 said 0.623 found 0.200 (1/5) se 0.192 z -2.20 low/off, not judged
+   p_right  joint third 2          n    4 said 0.836 found 1.000 (4/4) se 0.177 z +0.93 
+   p_right  joint third 3          n    4 said 0.817 found 0.500 (2/4) se 0.185 z -1.71 
+   p_right  witness                n  126 said 0.903 found 0.897 (113/126) se 0.026 z -0.25 
+   -> HOLDS
+
+ crit 2 agree3 ogle
+   p_two    all                    n  111 said 0.970 found 0.991 (110/111) se 0.015 z +1.39 
+   p_two    joint all (not a line) n   10 said 0.874 found 0.900 (9/10) se 0.086 z +0.31 
+   p_two    joint third 1          n    4 said 0.729 found 0.750 (3/4) se 0.187 z +0.11 
+   p_two    joint third 2          n    3 said 0.970 found 1.000 (3/3) se 0.098 z +0.30 
+   p_two    joint third 3          n    3 said 0.970 found 1.000 (3/3) se 0.098 z +0.30 
+   p_two    witness                n  101 said 0.980 found 1.000 (101/101) se 0.014 z +1.44 
+   p_right  all                    n  111 said 0.887 found 0.865 (96/111) se 0.029 z -0.76 
+   p_right  joint all (not a line) n   10 said 0.749 found 0.600 (6/10) se 0.122 z -1.22 
+   p_right  joint third 1          n    4 said 0.657 found 0.250 (1/4) se 0.205 z -1.99 
+   p_right  joint third 2          n    3 said 0.900 found 1.000 (3/3) se 0.174 z +0.58 
+   p_right  joint third 3          n    3 said 0.722 found 0.667 (2/3) se 0.248 z -0.22 
+   p_right  witness                n  101 said 0.900 found 0.891 (90/101) se 0.029 z -0.32 
+   -> HOLDS
+
+ crit 1 css3: kept 22/23 = 0.9565; raw 22/24 = 0.9167
+
+ crit 2 css3
+   p_two    all                    n   25 said 0.979 found 0.960 (24/25) se 0.029 z -0.67 
+   p_two    joint all (not a line) n    2 said 0.970 found 1.000 (2/2) se 0.121 z +0.25 
+   p_two    joint                  n    2 said 0.970 found 1.000 (2/2) se 0.121 z +0.25 
+   p_two    witness                n   23 said 0.980 found 0.957 (22/23) se 0.029 z -0.80 
+   p_right  all                    n   25 said 0.918 found 0.840 (21/25) se 0.055 z -1.41 
+   p_right  joint all (not a line) n    2 said 0.900 found 0.500 (1/2) se 0.213 z -1.88 
+   p_right  joint                  n    2 said 0.900 found 0.500 (1/2) se 0.213 z -1.88 
+   p_right  witness                n   23 said 0.919 found 0.870 (20/23) se 0.057 z -0.87 
+   -> HOLDS
+
+ crit 1 bulge3: kept 209/209 = 1.0000; raw 209/210 = 0.9952
+
+ crit 2 bulge3
+   p_two    all                    n  275 said 0.900 found 0.913 (251/275) se 0.011 z +1.14 
+   p_two    joint all (not a line) n   66 said 0.646 found 0.636 (42/66) se 0.036 z -0.27 
+   p_two    joint third 1          n   22 said 0.140 found 0.136 (3/22) se 0.071 z -0.04 
+   p_two    joint third 2          n   22 said 0.829 found 0.818 (18/22) se 0.071 z -0.15 
+   p_two    joint third 3          n   22 said 0.970 found 0.955 (21/22) se 0.036 z -0.42 
+   p_two    witness                n  209 said 0.980 found 1.000 (209/209) se 0.010 z +2.07 
+   p_right  all                    n  275 said 0.819 found 0.815 (224/275) se 0.018 z -0.27 
+   p_right  joint all (not a line) n   66 said 0.564 found 0.561 (37/66) se 0.042 z -0.08 
+   p_right  joint third 1          n   22 said 0.094 found 0.091 (2/22) se 0.060 z -0.05 
+   p_right  joint third 2          n   22 said 0.728 found 0.682 (15/22) se 0.085 z -0.54 
+   p_right  joint third 3          n   22 said 0.870 found 0.909 (20/22) se 0.070 z +0.55 
+   p_right  witness                n  209 said 0.900 found 0.895 (187/209) se 0.020 z -0.27 
+   -> HOLDS

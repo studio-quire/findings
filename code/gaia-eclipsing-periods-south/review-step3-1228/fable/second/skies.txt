@@ -1,0 +1,27 @@
+3a's stars to solve                         2816  |b| 0-3:  266  3-6:  164  6-10:  598  10-20:  984  20-91:  804   G <10:  121  <12.5:  832  <14:  428  <15:  526  <16:  909
+   of them at |b| under 6: 0.153 ; over 10: 0.635
+OGLE id kinds: {'GD': 883, 'BLG': 721}
+test3 (southern disk, wrong)                 433  |b| 0-3:  252  3-6:  154  6-10:   27  10-20:    0  20-91:    0   G <10:    0  <12.5:   17  <14:   70  <15:  130  <16:  216
+southern bulge, wrong (left out)             299  |b| 0-3:  115  3-6:  106  6-10:   52  10-20:   25  20-91:    1   G <10:    0  <12.5:    9  <14:   46  <15:   71  <16:  173
+development: OGLE north of -28, disk         277  |b| 0-3:  177  3-6:   78  6-10:   22  10-20:    0  20-91:    0   G <10:    0  <12.5:   12  <14:   48  <15:   86  <16:  131
+development: OGLE north of -28, not disk     279  |b| 0-3:  117  3-6:   99  6-10:   43  10-20:   20  20-91:    0   G <10:    0  <12.5:    7  <14:   39  <15:   70  <16:  163
+   of the 556 : in step 2's known 117 , test 192 ; over 20 d by OGLE 33 ; under 0.5 d 0
+development: step 2's tess, G<16             199  |b| 0-3:   17  3-6:   25  6-10:   43  10-20:   57  20-91:   57   G <10:    0  <12.5:    0  <14:   43  <15:   80  <16:   76
+   step 2's routes for them: {'witness': 149, 'joint': 50} ; joint with a ZTF search: 44
+   step 2's routes for the OGLE development stars that were in its test: {'witness': 124, 'joint': 65}
+tess3 (before the pilot's are dropped)       147  |b| 0-3:    0  3-6:    2  6-10:   17  10-20:   50  20-91:   78   G <10:   31  <12.5:   52  <14:   20  <15:   21  <16:   23
+agree3, TESS part                             31  |b| 0-3:    1  3-6:    0  6-10:    3  10-20:   12  20-91:   15   G <10:    3  <12.5:   14  <14:    5  <15:    3  <16:    6
+
+bright (G<12.5) table stars TESS lists, p_binary > 0.9, not among the 14,955 and in no step 2 set: 1721
+col_0        Gaia right                        Gaia wrong                        half or double           
+p_other      [0.0, 0.1) [0.1, 0.5) [0.5, 1.01) [0.0, 0.1) [0.1, 0.5) [0.5, 1.01)     [0.0, 0.1) [0.1, 0.5)
+g_mag                                                                                                     
+[0.0, 9.0)          226          7           0          3          3           0             23          2
+[9.0, 10.0)         222          7           0          1          3           2             15          2
+[10.0, 11.0)        322          5           1          2          7           2             30          5
+[11.0, 12.5)        739         11           1          4          4           2             60         10
+declination of those TESS says Gaia has wrong: south of -28 18 , north 15
+fable: 36 curves; in tess3 2, agree3 TESS 0, test3 0, agree3 OGLE 0, in the pilot's 600 36
+o56: 30 curves; in tess3 0, agree3 TESS 0, test3 0, agree3 OGLE 0, in the pilot's 600 30
+rowen24: 7 curves; in tess3 0, agree3 TESS 0, test3 0, agree3 OGLE 0, in the pilot's 600 7
+pilot's 600 in: tess3 5 , agree3 TESS 1 , test3 0 , agree3 OGLE 0

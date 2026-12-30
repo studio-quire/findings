@@ -1,0 +1,31 @@
+table G<9 {'set apart': 48, 'witness': 3, 'joint': 2}
+               source_id  g_mag  n_asassn     p_two  asassn_agrees
+82    293150213945293824  8.986     366.0  0.970000           True
+735  4444654465413948288  8.440     498.0  0.323358          False
+                                       size  sum
+set        answer_3a_frozen answer_3a           
+agree3     False            False         2    2
+dev_bright False            False        11   11
+           True             False         5    2
+tess3      False            False         9    3
+           True             False         3    1
+             set            source_id  g_mag  n_asassn     period  their_period  p_two_frozen  right_up_to_two  right  answer_3a
+762   dev_bright  2314213698611350144  6.097     120.0   2.445063      2.445066      0.970000                1      1      False
+781   dev_bright  1486194340959523584  7.121     119.0   0.170179      3.332725      0.001560                0      0      False
+783   dev_bright  4536580548100596224  7.115      65.0   0.236646      2.083336      0.051962                0      0      False
+791   dev_bright  3532312225289255040  5.671      92.0   2.267701      2.267699      0.970000                1      1      False
+794   dev_bright  1855731952724491520  6.751      79.0   0.184571      3.239406      0.001279                0      0      False
+1279       tess3  1925168925213987968  8.557     128.0  72.951157     25.778192      0.868973                0      0      False
+1302       tess3  3253902412120215936  8.490      97.0   6.476525      6.476398      0.970000                1      1      False
+1313       tess3  4930629881808500096  8.721      70.0  29.944591     19.975691      0.749898                0      0      False
+witness <9             size  sum
+set                  
+dev_bright     3    3
+dev south of -28: {'dev_bright': 30} of {'dev_bright': 100, 'dev_bulge': 278, 'dev_disk': 277, 'dev_tess': 199}
+bright test witness         size  sum
+set              
+agree3    19   19
+css3       3    3
+tess3     60   59
+test3     16   16
+dev stars in step 2 sets {'dev_bright': 0, 'dev_bulge': 122, 'dev_disk': 187, 'dev_tess': 199}

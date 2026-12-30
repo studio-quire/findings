@@ -1,0 +1,73 @@
+css3: 33 stars, {'witness': 29, 'joint': 4}
+
+3a's answers 32, answered but not 3a's 1
+wrong even up to two: 2 ; the other survey's mistakes by the rule: {('css3', 'witness', 'both telescopes'): 1}
+          source_id  set ogle_id  g_mag  crowd  a_excess   route  period  known  p_two  own  own_n      ztf said  theirs             why
+5058158181065105024 css3    None 14.655    1.0     0.009 witness   6.598  2.014   0.98  NaN    0.0 4269.635 ynnn    True both telescopes
+4733041217025519872 css3    None 15.123    0.0    -0.017 witness   6.968  1.742   0.98  NaN    0.0   -0.703 ynny   False                
+
+not 3a's answers, listed apart (withdrawn: Gaia's alone or a heavy blend's; part 5's):
+                        n  said  two
+set  apart                          
+css3 no ASAS-SN answer  1  0.97  1.0
+          source_id  set             apart  g_mag  a_excess  nz route  period  known word_  p_two
+6111639579183517312 css3 no ASAS-SN answer 17.381       NaN 0.0 joint  1.2487 1.2486 right   0.97
+
+`witness` answers at an ASAS-SN period of 20 d or more (step 2's limit lifted): 0
+
+1. css3 under G 16 (shown): Gaia's yes, 23 stars, right up to two 0.9565 (raw 0.9167 of 24); the mark is 0.97: under it [with a true 0.98 it falls under 0.97 35% of the time]
+
+2. css3 under G 16 (Catalina; shown): stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n    25  said 0.979  found 0.960  +/- 0.029   raw 0.923 
+   p_two    joint           n     2  said 0.970  found 1.000  +/- 0.121   raw 1.000 
+   p_two    witness         n    23  said 0.980  found 0.957  +/- 0.029   raw 0.917 
+   p_right  all             n    25  said 0.918  found 0.840  +/- 0.055   raw 0.808 
+   p_right  joint           n     2  said 0.900  found 0.500  +/- 0.213   raw 0.500 
+   p_right  witness         n    23  said 0.919  found 0.870  +/- 0.057   raw 0.833 
+   -> HOLDS (P(right) shown only) [fails 17.5% of the time]
+
+shown: by crowding (%)
+                n   said    two  said_right  right
+crowd route                                       
+<20   joint     2  0.970  1.000       0.900  0.500
+      witness  26  0.980  0.962       0.919  0.808
+20-50 joint     1  0.933  1.000       0.865  0.000
+      witness   2  0.980  1.000       0.919  1.000
+
+shown: by a_excess (mag)
+                       n   said   two  said_right  right
+a_excess     route                                      
+(-inf, -0.1] witness   3  0.980  1.00       0.919  1.000
+(-0.1, 0.3]  joint     3  0.958  1.00       0.888  0.333
+             witness  25  0.980  0.96       0.919  0.800
+
+shown: by joint's kinds
+                                     n   said  two  said_right  right
+set  kind3                                                           
+css3 ASAS-SN answered, Gaia said no  3  0.958  1.0       0.888  0.333
+
+shown: by period found
+                      n   said    two  said_right  right
+period      route                                       
+(0.5, 1.0]  joint     1  0.933  1.000       0.865  0.000
+            witness   1  0.980  1.000       0.919  1.000
+(1.0, 2.0]  witness   6  0.980  1.000       0.919  1.000
+(2.0, 5.0]  joint     1  0.970  1.000       0.900  0.000
+            witness  15  0.980  1.000       0.919  0.733
+(5.0, 10.0] joint     1  0.970  1.000       0.900  1.000
+            witness   6  0.980  0.833       0.918  0.833
+
+shown: by G
+              n   said    two  said_right  right
+g_mag                                           
+[11.0, 12.5)  4  0.978  1.000       0.914   0.75
+[12.5, 14.0)  5  0.980  1.000       0.919   0.80
+[14.0, 15.0)  8  0.979  1.000       0.917   1.00
+[15.0, 16.0)  8  0.980  0.875       0.919   0.75
+[16.0, 17.0)  6  0.972  1.000       0.910   0.50
+
+shown: by set
+               n   said    two  said_right  right
+set  route                                       
+css3 joint     3  0.958  1.000       0.888  0.333
+     witness  28  0.980  0.964       0.919  0.821

@@ -1,0 +1,187 @@
+source_id                int64
+ra                     float64
+dec                    float64
+g_mag                  float64
+gaia_period            float64
+p_binary               float64
+p_other                float64
+answer                     str
+apart                      str
+period                 float64
+p_two                  float64
+p_right                float64
+asassn_period          float64
+asassn_agrees          boolean
+gaia_says                  str
+gaia_ratio             float64
+gaia_rival             float64
+n_asassn               float64
+n_gaia                 float64
+blend_excess           float64
+period_error           float64
+epoch_bjd_tdb          float64
+epoch_error            float64
+epoch_period_corr      float64
+epoch_other_bjd_tdb    float64
+epoch_other_error      float64
+other_phase            float64
+other_phase_error      float64
+depth                  float64
+depth_other            float64
+depths_alike           boolean
+ephemeris                  str
+crowding               float64
+gap_asassn             float64
+gap_both               float64
+one_dip_a_cycle        boolean
+near_day               boolean
+test_set                   str
+                                    0                  1                  2
+source_id            1954042616619904  23092256739885312  25841791723534848
+ra                          45.494911          38.226322          40.651317
+dec                            3.8004           8.648404          12.735359
+g_mag                          10.406             11.141              9.101
+gaia_period                 13.741909          10.006754           0.644268
+p_binary                       0.9449             0.9803             0.9912
+p_other                        0.5703              0.658             0.9817
+answer                        witness            witness            witness
+apart                             NaN                NaN                NaN
+period                      13.741908           5.681745            3.74746
+p_two                            0.98               0.98               0.98
+p_right                      0.919346           0.919346           0.919346
+asassn_period               13.741906           5.681746            3.74746
+asassn_agrees                    <NA>               <NA>               <NA>
+gaia_says                         yes                yes                yes
+gaia_ratio                   1.546104           1.270101           1.319082
+gaia_rival                   0.516537           0.746744           0.885576
+n_asassn                       3971.0             2759.0             1281.0
+n_gaia                           99.0               54.0               75.0
+blend_excess                    0.008             -0.006                0.0
+period_error                 0.000055            0.00001           0.000005
+epoch_bjd_tdb          2459357.051539     2459123.465789     2458877.538207
+epoch_error                  0.000999           0.001422           0.000443
+epoch_period_corr           -0.003317          -0.000935           0.000593
+epoch_other_bjd_tdb    2459367.609189     2459125.968789     2458879.452798
+epoch_other_error            0.003246           0.001383           0.001212
+other_phase                  0.768281           0.440534           0.510904
+other_phase_error            0.000117           0.000163           0.000158
+depth                        0.388446           0.361498           0.620423
+depth_other                  0.137873           0.359614           0.235023
+depths_alike                    False               True              False
+ephemeris                          ok                 ok                 ok
+crowding                          1.0                0.0                0.0
+gap_asassn                   0.003571            0.00295           0.005892
+gap_both                     0.003571            0.00295           0.005224
+one_dip_a_cycle                 False              False              False
+near_day                        False              False              False
+test_set                          NaN                NaN                NaN
+.parquet 96e98d741de5bf05fbbe40f8cee50a6f3a0be28af451140c1d3779e350be5786
+.csv.gz ae8185d3105f7a9bca7677484c33166bb0a27ea65a05581acd4a3dae88f9db9a
+cols same True rows 2816 2816 ids True
+  ra                     max abs 0.00e+00 max rel 0.00e+00
+  dec                    max abs 0.00e+00 max rel 0.00e+00
+  g_mag                  max abs 0.00e+00 max rel 0.00e+00
+  gaia_period            max abs 4.86e-06 max rel 4.95e-08
+  p_binary               max abs 2.98e-08 max rel 3.15e-08
+  p_other                max abs 2.98e-08 max rel 5.74e-08
+  answer                 unequal 0
+  apart                  unequal 0
+  period                 max abs 4.99e-09 max rel 4.76e-10
+  p_two                  max abs 4.95e-05 max rel 4.55e-02
+  p_right                max abs 4.98e-05 max rel 1.41e-02
+  asassn_period          max abs 5.00e-09 max rel 4.93e-10
+  asassn_agrees          unequal 0
+  gaia_says              unequal 0
+  gaia_ratio             max abs 5.00e-04 max rel 4.83e-04
+  gaia_rival             max abs 4.95e-02 max rel 4.99e-04
+  n_asassn               max abs 0.00e+00 max rel 0.00e+00
+  n_gaia                 max abs 0.00e+00 max rel 0.00e+00
+  blend_excess           max abs 0.00e+00 max rel 0.00e+00
+  period_error           max abs 4.79e-05 max rel 4.78e-03
+  epoch_bjd_tdb          max abs 5.00e-07 max rel 2.03e-13
+  epoch_error            max abs 3.94e-04 max rel 4.84e-03
+  epoch_period_corr      max abs 5.00e-04 max rel 1.00e+00
+  epoch_other_bjd_tdb    max abs 5.00e-07 max rel 2.03e-13
+  epoch_other_error      max abs 4.95e-04 max rel 4.90e-03
+  other_phase            max abs 5.00e-06 max rel 7.33e-05
+  other_phase_error      max abs 4.69e-05 max rel 4.88e-03
+  depth                  max abs 5.00e-05 max rel 2.04e-03
+  depth_other            max abs 5.00e-05 max rel 7.23e-02
+  depths_alike           unequal 0
+  ephemeris              unequal 0
+  crowding               max abs 0.00e+00 max rel 0.00e+00
+  gap_asassn             max abs 5.00e-05 max rel 2.50e-02
+  gap_both               max abs 5.00e-05 max rel 2.59e-02
+  one_dip_a_cycle        unequal 0
+  near_day               unequal 0
+  test_set               unequal 0
+source_id,ra,dec,g_mag,gaia_period,p_binary,p_other,answer,apart,period,p_two,p_right,asassn_period,asassn_agrees,gaia_says,gaia_ratio,gaia_rival,n_asassn,n_gaia,blend_excess,period_error,epoch_bjd_tdb,epoch_error,epoch_period_corr,epoch_other_bjd_tdb,epoch_other_error,other_phase,other_phase_error,depth,depth_other,depths_alike,ephemeris,crowding,gap_asassn,gap_both,one_dip_a_cycle,near_day,test_set
+1954042616619904,45.494911,3.800400,10.406,13.741909,0.9449,0.5703,witness,,13.74190811,0.9800,0.9193,13.74190601,,yes,1.546,0.5165,3971,99,0.008,5.52e-05,2459357.051539,0.000999,-0.003,2459367.609189,0.00325,0.76828,0.000117,0.3884,0.1379,0,ok,1,0.0036,0.0036,0,0,
+LF
+
+#table {'witness': 2206, 'joint': 494, 'set apart': 116} {'no ASAS-SN answer': 55, 'heavy blend, no yes': 47, 'joint on under 200 visits': 14} sorted unique True
+south 2081 2008 north 735 692 south G max 15.998 north G max 12.496 dec nearest -28.005149 -27.568065
+p_binary min 0.9071999788284302 p_other min 0.5001000165939331
+no answer visits max 59.0 G<9 41 all apart G<9 48 period given among apart 0
+blend_excess in heavy min 1.548 said {} ; joint<200 max 152.0 joint kept min 242.0 witness kept min visits 113.0 witness blends 17 joint blends 0
+G<12.5 answers 892 sure 2538 0.94 {'witness': 2206, 'joint': 332} cap 281 under 213 under not agree 165 agree 308
+expected 2481.455479119454 2176.539168660337 not bin 79.66500014066696 0.02950555560765443
+p_two witness [0.98]
+8/17: 5.551115123125783e-17 cap p_right {'min': 0.45403375607981433, 'mean': 0.8810159208955092, 'max': 0.8995706644775892} below max 0.4563949741495934
+one dip 95 79 0.0 {'min': 8.822, 'max': 15.947}
+                        size      mean
+GB            LB                      
+[0.0, 12.5)   [0, 10)    303  0.955246
+              [10, 30)   378  0.957021
+              [30, 91)   211  0.962926
+[12.5, 14.0)  [0, 10)    138  0.959939
+              [10, 30)   236  0.963895
+              [30, 91)    49  0.977143
+[14.0, 15.0)  [0, 10)    196  0.945711
+              [10, 30)   271  0.966621
+              [30, 91)    52  0.959761
+[15.0, 16.01) [0, 10)    335  0.899872
+              [10, 30)   459  0.930268
+              [30, 91)    72  0.946840
+ rel own 207 203
+ rel twice 136 134
+ rel half 59 58
+ rel twothirds 204 202
+ rel threehalves 8 7
+ rel other 189 184
+ rel day_any 0 0
+ rel day_only 0 0
+ rel none 1897 1750
+  day k,unit {(1, 1.0): np.int64(0), (1, 1.0027379): np.int64(0), (2, 1.0): np.int64(0), (2, 1.0027379): np.int64(0), (3, 1.0): np.int64(0), (3, 1.0027379): np.int64(0), (4, 1.0): np.int64(0), (4, 1.0027379): np.int64(0)}
+right up to two after all 0.14888888888888888 1-p_other 0.1858278144730462 sum 402
+period quantiles [2.7785134123271344, 8.105351395776271, 27.530660681421455] >20 431 <1 57 >40 145 >60 57 max/min 99.55921467114996 0.16800001021248345 W>20 271 W>40 68 J>40 77 W>60 23 >40 sure 103 gaia<1: all 0.1590909090909091 answered 0.16074074074074074
+ephem {'ok': 2670, 'one dip unseen': 28, 'no dip seen': 1, 'poor': 1} period_error 2699 epoch 2699                 source_id answer     p_two    ephemeris     period  epoch_error
+462   2947541359806898944  joint  0.007275  no dip seen   0.278838          NaN
+1395  5563559970767491072  joint  0.270754         poor  10.970204     0.038591
+second 2604 ecc 1200 other err empty 142 corr 0.0014295411579566225 0.11662510775215497 rel err 3.811527394111314e-06 min [1.962254364576856, 3.4871683252360923, 6.1129321315004645]
+other = deeper + phase*P max diff min 6.598990154316198e-07 phase range 0.05692582621426823 0.9347477057438027 depth>=other 0.9900153609831029 depth<=0 0 2 depth na 0 121
+  2027 witness all 2206 16.27709918520535 46.38420784167465
+  2027 witness sure+ok 2202 16.25800437402065 46.089404734556744
+  2027 joint all 493 26.92492624769461 121.61078719877261
+  2027 joint sure+ok 328 23.069483622159737 71.3921892341573
+crowding 5.0 222 na 0 visits median >=60 1589.0 n>=60 2761 near_day 8 check near_day 8
+nontest 2520 yes 0.8107142857142857 ratio<1.3 nontest wit 0.30641213901125797 all wit 0.30054397098821395 test wit 0.22699386503067484 sure nontest 2360 witness says {'yes': 2206} {"can't say": 375, 'no': 119} min ratio W 1.1002732814481697
+test_set {'tess3': 142, 'agree3': 30, 'css3': 24} gaps 3
+asassn_agrees recomputed differs 0 witness: period/asassn 1,.5,2 2025 92 89
+asassn_agrees in witness {<NA>: 2206}
+apart columns filled ['source_id', 'ra', 'dec', 'g_mag', 'gaia_period', 'p_binary', 'p_other', 'answer', 'apart', 'n_asassn', 'n_gaia', 'blend_excess', 'crowding', 'test_set']
+
+#lists 3605 {'gaiadr3': 1254, 'vsx: Gaia DR3': 1074, 'asassn': 374, 'vsx: another survey': 316, 'atlas: dubious': 284, 'vsx: ASAS-SN': 253, 'atlas: a class': 50} ids not in table 0 sep max 1.98 dup 3
+   asassn 327 302 0.9235474006116208
+   atlas: a class 43 24 0.5581395348837209
+   atlas: dubious 251 11 0.043824701195219126
+   gaiadr3 1074 153 0.1424581005586592
+   vsx: ASAS-SN 242 218 0.9008264462809917
+   vsx: Gaia DR3 930 103 0.110752688172043
+   vsx: another survey 198 185 0.9343434343434344
+any 1506 hit 574 none hit 1786 0.7567796610169492 no list 854
+DR4s own 272 new 1514 0.6415254237288136 1431.8941670990687 1271.5173825345182
+vsx other 198 0.9343434343434344 Gaia wrong 168 0.9226190476190477 south 59 0.9322033898305084 north 139 0.935251798561151
+asassn both 375 0.8986666666666666
+atlas south 6 north 37
+css3 in table 26 of 26 VSX same period 26 up to two 26

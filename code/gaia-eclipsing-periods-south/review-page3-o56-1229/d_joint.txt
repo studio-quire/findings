@@ -1,0 +1,67 @@
+45: 45 38.099654046282225 34 0.032318550821976696 | 33.6829335149212 27 0.007877442881726836
+60 56
+        n      said  two  right        sr
+cap                                      
+False  25  0.740152   17      8  0.620653
+True   31  0.970000   30     26  0.868523
+              n      said  two  right
+cap   ag                             
+False False  17  0.670888    9      4
+      True    8  0.887338    8      4
+True  False   5  0.970000    4      3
+      True   26  0.970000   26     23
+        set   g_mag     p_two    two  right     ag       word     period      known
+380   test3  15.619  0.051560  False  False  False  can't say   0.279757   5.972645
+170   test3  15.393  0.141328  False  False  False         no  14.668279   4.520205
+409   test3  15.219  0.271485  False  False  False  can't say   0.494873   9.285125
+565  agree3  14.211  0.377685  False  False  False         no  58.223786   8.317425
+166   test3  15.823  0.487963  False  False  False         no   8.185054   5.456497
+478   tess3  13.804  0.542248  False  False  False  can't say   0.243633   7.326423
+615  agree3  15.877  0.637212   True  False  False  can't say   4.460056   2.230057
+56    test3  15.939  0.669552  False  False  False         no   2.138984   3.736566
+340   test3  15.805  0.680446   True   True   True  can't say  10.800862  10.801093
+69    test3  15.883  0.826265   True   True   True  can't say  11.359697  11.359879
+250   test3  15.810  0.832236   True  False  False  can't say  28.979737  14.489712
+367   test3  15.978  0.856278   True  False   True  can't say   3.697851   1.848890
+513   tess3  15.862  0.864687   True  False  False         no   7.792030   3.895995
+325   test3  14.789  0.880465   True   True  False         no   3.800136   3.800186
+408   test3  15.914  0.913872   True   True  False         no   2.285576   2.285558
+681  agree3  14.933  0.915110   True  False   True  can't say  10.380227   5.190103
+411   test3  15.842  0.932237   True  False  False         no   3.834702   7.669253
+561  agree3  15.692  0.934988   True  False  False  can't say  14.773180   7.386549
+296   test3  14.962  0.941721   True  False   True  can't say  61.585810  30.791865
+58    test3  15.717  0.944538  False  False  False         no   1.282889   7.140307
+220   test3  15.945  0.952325   True  False   True  can't say  56.346097  28.174824
+410   test3  15.882  0.956996   True   True  False         no   4.471288   4.471272
+328   test3  15.993  0.961226   True   True   True  can't say   4.041384   4.041358
+647  agree3  15.778  0.965333   True   True   True  can't say   6.901289   6.901311
+109   test3  15.085  0.966050   True   True  False         no  21.669386  21.668480
+table joint p_two hist [ 47  35  49  31  35 297] tests [ 2  3  4  5  8 34] [np.int64(0), np.int64(0), np.int64(2), np.int64(5), np.int64(7), np.int64(33)]
+table mean below cap 0.5708719513941907 table disagree 186 expect right up2 among disagree 101.67040702961253
+{'dev_disk': 40, 'dev_tess': 38, 'dev_bright': 4}
+              n      said  two  right
+cap   ag                             
+False False  22  0.538029   11      6
+      True   12  0.857474   12      8
+True  True   48  0.970000   48     44
+periods >60 57 asassn>60 50 witness>40 68 joint>40 77 witness >60 23
+p_two>.9 & >40d 103
+[(np.int64(20), np.int64(94)), (np.int64(24), np.int64(76)), (np.int64(28), np.int64(52)), (np.int64(32), np.int64(32)), (np.int64(36), np.int64(32)), (np.int64(40), np.int64(18)), (np.int64(44), np.int64(23)), (np.int64(48), np.int64(20)), (np.int64(52), np.int64(13)), (np.int64(56), np.int64(14)), (np.int64(60), np.int64(7)), (np.int64(64), np.int64(10)), (np.int64(68), np.int64(7)), (np.int64(72), np.int64(9)), (np.int64(76), np.int64(4)), (np.int64(80), np.int64(3)), (np.int64(84), np.int64(7)), (np.int64(88), np.int64(0)), (np.int64(92), np.int64(4)), (np.int64(96), np.int64(6))]
+0 1 table 57 witness share 0.42 tests 10 0.7
+1 2 table 79 witness share 0.85 tests 31 0.97
+2 5 table 600 witness share 0.89 tests 243 0.93
+5 10 table 889 witness share 0.86 tests 261 0.93
+10 20 table 644 witness share 0.84 tests 131 0.91
+20 40 table 286 witness share 0.71 tests 26 0.77
+40 60 table 88 witness share 0.51 tests 3 0.33
+60 200 table 57 witness share 0.4 tests 4 0.5
+witness share table non-test 0.8107142857142857 tests 0.9153737658674189 {'agree3': 0.9064748201438849, 'css3': 0.9230769230769231, 'tess3': 0.8787878787878788, 'test3': 0.9296116504854369}
+gaia ratio median witness table/tests 1.4083573342081852 1.5371440365369222 0.30054397098821395 0.1802773497688752
+gaia_rival>1 among witness 113 tests 20 1.0
+min dip count: gap 3 0
+off plane 10 146 143
+bright 70 {'size': {'joint': 10, 'witness': 60}, 'sum': {'joint': 7, 'witness': 59}} after 200 cut 4 G<9 answers      route    two     nz  g_mag
+425  joint  False  128.0  8.557
+448  joint   True   97.0  8.490
+459  joint  False   70.0  8.721
+['source_id', 'dec', 'g_mag', 'p_binary', 'p_other', 'sky', 'part', 'tess_period', 'tess_rel', 'TIC'] 80 142

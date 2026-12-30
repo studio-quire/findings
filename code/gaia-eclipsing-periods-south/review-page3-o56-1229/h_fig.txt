@@ -1,0 +1,8 @@
+5770191809451710848 witness P 3.379 Gaia 5.0683 ratio 0.6666 depths 0.15 0.04 axis to 0.18 cut below: asassn 3 gaia 2 above 5 asassn visits within .02 of deeper 186 n 4453
+6694011924468396160 joint P 5.691 Gaia 2.791 ratio 2.0391 depths 0.08 0.08 axis to 0.09 cut below: asassn 2 gaia 0 above 3 asassn visits within .02 of deeper 99 n 2417
+6010768320875227520 witness P 6.242 Gaia 16.6651 ratio 0.3745 depths 0.24 0.15 axis to 0.58 cut below: asassn 3 gaia 0 above 10 asassn visits within .02 of deeper 128 n 2866
+4657649354018675456 witness P 6.748 Gaia 6.7481 ratio 1.0 depths 0.11 0.05 axis to 0.12 cut below: asassn 5 gaia 5 above 25 asassn visits within .02 of deeper 190 n 4418
+3741323132254925440 witness P 7.222 Gaia 0.7906 ratio 9.1352 depths 0.14 0.07 axis to 0.14 cut below: asassn 0 gaia 0 above 0 asassn visits within .02 of deeper 66 n 1332
+3205743218707306112 witness P 7.704 Gaia 0.2245 ratio 34.3116 depths 0.78 0.49 axis to 0.75 cut below: asassn 3 gaia 1 above 0 asassn visits within .02 of deeper 72 n 1735
+4194255608610481792 witness P 11.443 Gaia 8.2562 ratio 1.386 depths 0.36 0.35 axis to 0.39 cut below: asassn 0 gaia 0 above 0 asassn visits within .02 of deeper 51 n 1210
+5914035521245005568 witness P 39.16 Gaia 71.1075 ratio 0.5507 depths 0.37 0.29 axis to 0.6 cut below: asassn 4 gaia 0 above 4 asassn visits within .02 of deeper 134 n 2823

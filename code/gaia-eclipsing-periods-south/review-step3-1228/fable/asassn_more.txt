@@ -1,0 +1,49 @@
+(1) quality values, stars brighter than G 10.5
+  G 8.30 {2: 3067, 6: 159, 258: 136, 6150: 114, 6146: 83, 770: 66}  good g mag 5-95%: [nan, nan]
+  G 8.64 {2: 3825, 6: 183, 258: 172, 0: 106, 6146: 98, 1026: 91}  good g mag 5-95%: [8.78, 8.91]
+  G 8.79 {2: 3605, 6: 435, 258: 176, 0: 143, 1026: 122, 514: 120}  good g mag 5-95%: [8.93, 9.21]
+  G 8.90 {2: 6399, 0: 1193, 6: 515, 258: 300, 1026: 248, 514: 191}  good g mag 5-95%: [8.89, 9.39]
+  G 8.96 {2: 3189, 6: 174, 1026: 102, 514: 101, 258: 99, 0: 63}  good g mag 5-95%: [9.17, 9.65]
+  G 9.40 {2: 2982, 0: 939, 6: 258, 4: 153, 1026: 130, 256: 127}  good g mag 5-95%: [9.4, 9.6]
+  G 10.30 {0: 2577, 4: 300, 2048: 86, 1024: 86, 780: 65, 4096: 63}  good g mag 5-95%: [10.29, 10.36]
+  G 10.40 {0: 4096, 4: 256, 2048: 159, 256: 156, 768: 126, 1024: 106}  good g mag 5-95%: [10.4, 10.49]
+
+(2) G, share undetected, median flux kept / median flux of all good (g band), their difference in mag, median exposure S/N, epoch S/N from 3 averaged fluxes, share of epochs with a negative or <2 sigma mean
+  G 15.17  undetected 0.042  ratio 1.004  (-0.004 mag)  S/N 9.8  epoch S/N 15.7  weak epochs 0.000  flux nan in undetected 0.00
+  G 15.33  undetected 0.126  ratio 1.007  (-0.008 mag)  S/N 8.4  epoch S/N 12.5  weak epochs 0.000  flux nan in undetected 0.00
+  G 15.37  undetected 0.030  ratio 1.002  (-0.002 mag)  S/N 12.1  epoch S/N 19.6  weak epochs 0.000  flux nan in undetected 0.00
+  G 15.48  undetected 0.000  ratio 1.000  (-0.000 mag)  S/N 19.3  epoch S/N 32.4  weak epochs 0.000  flux nan in undetected 0.00
+  G 15.59  undetected 0.305  ratio 1.024  (-0.026 mag)  S/N 6.1  epoch S/N 9.7  weak epochs 0.003  flux nan in undetected 0.00
+  G 15.71  undetected 0.348  ratio 1.022  (-0.024 mag)  S/N 5.7  epoch S/N 9.4  weak epochs 0.011  flux nan in undetected 0.00
+  G 15.81  undetected 0.024  ratio 1.004  (-0.004 mag)  S/N 12.1  epoch S/N 19.1  weak epochs 0.001  flux nan in undetected 0.00
+  G 15.86  undetected 0.228  ratio 1.016  (-0.017 mag)  S/N 6.9  epoch S/N 10.9  weak epochs 0.003  flux nan in undetected 0.00
+  G 15.87  undetected 0.480  ratio 1.034  (-0.036 mag)  S/N 5.1  epoch S/N 8.2  weak epochs 0.014  flux nan in undetected 0.00
+  G 15.93  undetected 0.264  ratio 1.016  (-0.017 mag)  S/N 7.1  epoch S/N 10.9  weak epochs 0.005  flux nan in undetected 0.00
+  G 16.35  undetected 0.975  ratio 1.349  (-0.325 mag)  S/N 2.9  epoch S/N 4.7  weak epochs 0.101  flux nan in undetected 0.00
+  G 16.41  undetected 0.999  ratio 1.771  (-0.620 mag)  S/N 2.1  epoch S/N 3.3  weak epochs 0.204  flux nan in undetected 0.00
+  G 16.91  undetected 0.190  ratio 1.019  (-0.020 mag)  S/N 7.4  epoch S/N 12.0  weak epochs 0.000  flux nan in undetected 0.00
+
+(3) G 10.3-14.7: spread (max - min) of group medians in g, by camera and by field x camera; the median error of a group median
+  G 10.30  cameras 2: 0.024   field x camera 2: 0.024   largest within one camera nan   error 0.0007
+  G 10.40  cameras 3: 0.008   field x camera 3: 0.008   largest within one camera nan   error 0.0013
+  G 10.50  cameras 3: 0.002   field x camera 3: 0.002   largest within one camera nan   error 0.0018
+  G 10.77  cameras 5: 0.016   field x camera 5: 0.016   largest within one camera nan   error 0.0019
+  G 10.80  cameras 6: 0.033   field x camera 6: 0.033   largest within one camera nan   error 0.0057
+  G 10.87  cameras 4: 0.012   field x camera 4: 0.012   largest within one camera nan   error 0.0009
+  G 11.27  cameras 4: 0.006   field x camera 4: 0.006   largest within one camera nan   error 0.0011
+  G 11.74  cameras 3: 0.025   field x camera 3: 0.025   largest within one camera nan   error 0.0014
+  G 12.01  cameras 2: 0.011   field x camera 2: 0.011   largest within one camera nan   error 0.0036
+  G 12.03  cameras 6: 0.029   field x camera 6: 0.029   largest within one camera nan   error 0.0029
+  G 12.05  cameras 5: 0.024   field x camera 5: 0.024   largest within one camera nan   error 0.0032
+  G 12.24  cameras 3: 0.003   field x camera 3: 0.003   largest within one camera nan   error 0.0007
+  G 12.28  cameras 3: 0.013   field x camera 3: 0.013   largest within one camera nan   error 0.0017
+  G 12.49  cameras 3: 0.002   field x camera 3: 0.002   largest within one camera nan   error 0.0013
+  G 12.64  cameras 4: 0.009   field x camera 4: 0.009   largest within one camera nan   error 0.0014
+  G 12.99  cameras 3: 0.008   field x camera 3: 0.008   largest within one camera nan   error 0.0013
+  G 13.65  cameras 3: 0.003   field x camera 3: 0.003   largest within one camera nan   error 0.0013
+  G 13.82  cameras 5: 0.019   field x camera 5: 0.019   largest within one camera nan   error 0.0021
+  G 14.02  cameras 6: 0.018   field x camera 6: 0.018   largest within one camera nan   error 0.0012
+  G 14.43  cameras 10: 0.070   field x camera 10: 0.070   largest within one camera nan   error 0.0012
+  G 14.55  cameras 6: 0.016   field x camera 6: 0.016   largest within one camera nan   error 0.0021
+  G 14.65  cameras 9: 0.036   field x camera 9: 0.036   largest within one camera nan   error 0.0029
+  G 14.67  cameras 3: 0.027   field x camera 3: 0.027   largest within one camera nan   error 0.0025

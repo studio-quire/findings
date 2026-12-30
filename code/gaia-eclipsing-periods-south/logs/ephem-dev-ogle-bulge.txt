@@ -1,0 +1,14 @@
+12-29 22:23 dev_bulge 234 stars drawn with seed 2293
+status: {'ok': 234} | the better fit came from OGLE's listed period for 114 | the two starts more than 0.2 errors apart for 13
+periods, OGLE-IV's readings against mine: n=234, median |z| 0.45 (0.67 if honest), beyond 2: 7.3% (4.6%), beyond 3: 3.8% (0.3%)
+eclipse times, the same:               n=234, median |z| 0.55 (0.67 if honest), beyond 2: 11.1% (4.6%), beyond 3: 6.4% (0.3%)
+  route witness (196): periods n=196, median |z| 0.45 (0.67 if honest), beyond 2: 5.6% (4.6%), beyond 3: 2.0% (0.3%) | times n=196, median |z| 0.54 (0.67 if honest), beyond 2: 10.7% (4.6%), beyond 3: 6.1% (0.3%)
+  route joint (38): periods n=38, median |z| 0.45 (0.67 if honest), beyond 2: 15.8% (4.6%), beyond 3: 13.2% (0.3%) | times n=38, median |z| 0.59 (0.67 if honest), beyond 2: 13.2% (4.6%), beyond 3: 7.9% (0.3%)
+  my error the larger (103): periods n=103, median |z| 0.47 (0.67 if honest), beyond 2: 10.7% (4.6%), beyond 3: 4.9% (0.3%) | times n=103, median |z| 0.52 (0.67 if honest), beyond 2: 13.6% (4.6%), beyond 3: 8.7% (0.3%)
+  OGLE's error the larger (131): periods n=131, median |z| 0.44 (0.67 if honest), beyond 2: 4.6% (4.6%), beyond 3: 3.1% (0.3%) | times n=131, median |z| 0.57 (0.67 if honest), beyond 2: 9.2% (4.6%), beyond 3: 4.6% (0.3%)
+  OGLE's listing times 0.5 (18): periods n=18, median |z| 0.70 (0.67 if honest), beyond 2: 22.2% (4.6%), beyond 3: 5.6% (0.3%) | times n=18, median |z| 0.54 (0.67 if honest), beyond 2: 11.1% (4.6%), beyond 3: 5.6% (0.3%)
+  OGLE's listing times 1 (202): periods n=202, median |z| 0.43 (0.67 if honest), beyond 2: 4.5% (4.6%), beyond 3: 3.0% (0.3%) | times n=202, median |z| 0.54 (0.67 if honest), beyond 2: 9.4% (4.6%), beyond 3: 4.5% (0.3%)
+  OGLE's listing times 2 (14): periods n=14, median |z| 0.59 (0.67 if honest), beyond 2: 28.6% (4.6%), beyond 3: 14.3% (0.3%) | times n=14, median |z| 1.00 (0.67 if honest), beyond 2: 35.7% (4.6%), beyond 3: 35.7% (0.3%)
+mine against OGLE's listed periods (a look): n=234, median |z| 1.24 (0.67 if honest), beyond 2: 41.0% (4.6%), beyond 3: 27.8% (0.3%)
+eclipse times: median offset -0.55 min; OGLE-IV span median 3640 d, 221 readings
+the calibration found: {"periods": {"median": 0.4483639106004055, "beyond2": 0.07264957264957266, "beyond3": 0.038461538461538464, "n": 234, "factor": 1.0}, "times": {"median": 0.5466946275081037, "beyond2": 0.1111111111111111, "beyond3": 0.0641025641025641, "n": 234, "factor": 1.0}}

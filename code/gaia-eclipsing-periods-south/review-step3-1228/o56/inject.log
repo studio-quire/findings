@@ -1,0 +1,25 @@
+{'g': 14.5, 'P': 2.5905186001440965, 'D1': np.float64(0.6), 'inside': 263, 'lost': 0.0, 'lost_out': 0.0, 'mag': '1/1', 'mag_margin': 5074, 'mag_n': 1444, 'mag_s': 8.6, 'mag_depth': np.float64(0.59), 'flux': '1/1', 'flux_margin': 6811, 'flux_n': 1444, 'flux_s': 7.3, 'flux_depth': np.float64(0.46)}
+{'g': 15.3, 'P': 13.676872856814569, 'D1': np.float64(0.6), 'inside': 54, 'lost': 0.05555555555555555, 'lost_out': 0.0006482982171799027, 'mag': '1/1', 'mag_margin': 252, 'mag_n': 1245, 'mag_s': 7.9, 'mag_depth': np.float64(0.58), 'flux': '1/1', 'flux_margin': 381, 'flux_n': 1246, 'flux_s': 7.5, 'flux_depth': np.float64(0.47)}
+{'g': 15.8, 'P': 14.681063384844071, 'D1': np.float64(1.0), 'inside': 134, 'lost': 0.9552238805970149, 'lost_out': 0.14022517911975435, 'mag': '1/1', 'mag_margin': 39, 'mag_n': 1680, 'mag_s': 10.4, 'mag_depth': np.float64(1.13), 'flux': '1/1', 'flux_margin': 534, 'flux_n': 1846, 'flux_s': 8.0, 'flux_depth': np.float64(0.7)}
+{'g': 14.5, 'P': 14.359271546966562, 'D1': np.float64(0.3), 'inside': 126, 'lost': 0.0, 'lost_out': 0.0, 'mag': '1/1', 'mag_margin': 1207, 'mag_n': 2687, 'mag_s': 11.0, 'mag_depth': np.float64(0.3), 'flux': '1/1', 'flux_margin': 1233, 'flux_n': 2687, 'flux_s': 10.8, 'flux_depth': np.float64(0.27)}
+{'g': 15.3, 'P': 1.5237890912837837, 'D1': np.float64(0.3), 'inside': 287, 'lost': 0.003484320557491289, 'lost_out': 0.0007987220447284345, 'mag': '1/1', 'mag_margin': 780, 'mag_n': 1444, 'mag_s': 7.3, 'mag_depth': np.float64(0.29), 'flux': '1/1', 'flux_margin': 928, 'flux_n': 1444, 'flux_s': 7.6, 'flux_depth': np.float64(0.26)}
+{'g': 15.8, 'P': 2.41918280596913, 'D1': np.float64(0.6), 'inside': 112, 'lost': 0.16964285714285715, 'lost_out': 0.039973571192599935, 'mag': '1/1', 'mag_margin': 374, 'mag_n': 1211, 'mag_s': 7.6, 'mag_depth': np.float64(0.55), 'flux': '1/1', 'flux_margin': 679, 'flux_n': 1246, 'flux_s': 7.6, 'flux_depth': np.float64(0.46)}
+{'g': 14.5, 'P': 3.5125219156172354, 'D1': np.float64(1.0), 'inside': 128, 'lost': 0.0, 'lost_out': 0.0, 'mag': '1/1', 'mag_margin': 4541, 'mag_n': 1846, 'mag_s': 8.3, 'mag_depth': np.float64(1.0), 'flux': '1/1', 'flux_margin': 6344, 'flux_n': 1846, 'flux_s': 7.9, 'flux_depth': np.float64(0.68)}
+{'g': 15.3, 'P': 6.297934245902068, 'D1': np.float64(0.6), 'inside': 148, 'lost': 0.04054054054054054, 'lost_out': 0.0014064697609001407, 'mag': '1/1', 'mag_margin': 1699, 'mag_n': 2683, 'mag_s': 10.8, 'mag_depth': np.float64(0.58), 'flux': '1/1', 'flux_margin': 2614, 'flux_n': 2687, 'flux_s': 10.6, 'flux_depth': np.float64(0.46)}
+{'g': 15.8, 'P': 5.1317841803086655, 'D1': np.float64(0.3), 'inside': 109, 'lost': 0.13761467889908258, 'lost_out': 0.03838332486019319, 'mag': '1/1', 'mag_margin': 150, 'mag_n': 1421, 'mag_s': 7.3, 'mag_depth': np.float64(0.26), 'flux': '1/1', 'flux_margin': 178, 'flux_n': 1444, 'flux_s': 7.7, 'flux_depth': np.float64(0.25)}
+{'g': 14.5, 'P': 1.6524149736098561, 'D1': np.float64(0.3), 'inside': 181, 'lost': 0.0, 'lost_out': 0.0, 'mag': '1/1', 'mag_margin': 2252, 'mag_n': 1246, 'mag_s': 6.9, 'mag_depth': np.float64(0.3), 'flux': '1/1', 'flux_margin': 2425, 'flux_n': 1246, 'flux_s': 6.8, 'flux_depth': np.float64(0.26)}
+{'g': 15.3, 'P': 1.6845824566080143, 'D1': np.float64(0.6), 'inside': 250, 'lost': 0.172, 'lost_out': 0.007129377227930384, 'mag': '1/1', 'mag_margin': 920, 'mag_n': 1834, 'mag_s': 8.2, 'mag_depth': np.float64(0.56), 'flux': '1/1', 'flux_margin': 1512, 'flux_n': 1846, 'flux_s': 8.0, 'flux_depth': np.float64(0.48)}
+{'g': 15.8, 'P': 1.4057072301197195, 'D1': np.float64(1.0), 'inside': 732, 'lost': 0.46994535519125685, 'lost_out': 0.06405148636224334, 'mag': '1/1', 'mag_margin': 2449, 'mag_n': 2515, 'mag_s': 12.0, 'mag_depth': np.float64(0.84), 'flux': '1/1', 'flux_margin': 5143, 'flux_n': 2687, 'flux_s': 11.9, 'flux_depth': np.float64(0.66)}
+{'g': 14.5, 'P': 1.8716429950142923, 'D1': np.float64(0.6), 'inside': 313, 'lost': 0.0, 'lost_out': 0.0, 'mag': '1/1', 'mag_margin': 6068, 'mag_n': 1444, 'mag_s': 7.7, 'mag_depth': np.float64(0.61), 'flux': '1/1', 'flux_margin': 7778, 'flux_n': 1444, 'flux_s': 7.4, 'flux_depth': np.float64(0.48)}
+{'g': 15.3, 'P': 8.683199510595156, 'D1': np.float64(0.3), 'inside': 96, 'lost': 0.010416666666666666, 'lost_out': 0.00032862306933946765, 'mag': '1/1', 'mag_margin': 244, 'mag_n': 1246, 'mag_s': 7.7, 'mag_depth': np.float64(0.27), 'flux': '1/1', 'flux_margin': 305, 'flux_n': 1246, 'flux_s': 7.9, 'flux_depth': np.float64(0.25)}
+{'g': 15.8, 'P': 2.6281249201972927, 'D1': np.float64(0.6), 'inside': 369, 'lost': 0.5636856368563685, 'lost_out': 0.14795698924731182, 'mag': '1/1', 'mag_margin': 200, 'mag_n': 1672, 'mag_s': 8.2, 'mag_depth': np.float64(0.47), 'flux': '1/1', 'flux_margin': 667, 'flux_n': 1846, 'flux_s': 9.2, 'flux_depth': np.float64(0.49)}
+      n  lost  mag  flux      mm      fm
+g                                       
+14.5  5  0.00  1.0   1.0  4541.0  6344.0
+15.3  5  0.06  1.0   1.0   780.0   928.0
+15.8  5  0.46  1.0   1.0   200.0   667.0
+D1      0.3    0.6    1.0
+g                        
+14.5  0.000  0.000  0.000
+15.3  0.007  0.089    NaN
+15.8  0.138  0.367  0.713

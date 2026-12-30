@@ -1,0 +1,109 @@
+ok    2816 rows, one a star, sorted by source_id
+
+answers: {'joint': 494, 'set apart': 116, 'witness': 2206}; set apart, why: {'heavy blend, no yes': 47, 'joint on under 200 visits': 14, 'no ASAS-SN answer': 55}
+  no ASAS-SN answer: 55, brighter than G 9: 41
+  south of -28: 2081 stars, 2008 answered
+  north, brighter than 12.5: 735 stars, 692 answered
+answers brighter than G 12.5: 892
+p_two over 0.9: 2538 of 2700 (94.0%); by route {'joint': 332, 'witness': 2206}; joint at the cap 281
+summed p_binary x p_two: 2481; x p_right: 2176; summed 1 - p_binary: 80
+mean p_two in the 12 cells: 0.900 to 0.977; lowest in G band 3 (0 brightest), latitude band 0 (0 within 10 degrees)
+joint answers agreeing with ASAS-SN's own period: 308 of 494; joint under the cap 213, of them not agreeing 165
+crowding: median 5%, 90% quantile 46.1%, over 50%: 222
+periods: quantiles .1 .5 .9 2.78 8.11 27.53; under a day 57, over 20 431, over 40 145; Gaia's listed period under a day for 15.9% of all
+ephemeris: {'no dip seen': 1, 'ok': 2670, 'one dip unseen': 28, 'poor': 1}; with a period error 2699; one_dip_a_cycle 95; near_day 8
+ok    the 79 witness answers with one dip a cycle have p_right half their p_two
+  witness: over 20 days 271, over 40 days 68, over 60 days 23
+  joint: over 20 days 160, over 40 days 77, over 60 days 34
+  over 40 days with p_two over 0.9: 103; longest 99.6, shortest 0.168
+answers with a second eclipse: 2604, eccentric (other_phase more than 0.02 from 0.5): 1200; epoch_other without an error: 142
+Gaia's yes for 81.1% of the answers that aren't test stars; their witness answers with gaia_ratio under 1.3: 30.6%
+median visits of the stars with a search (60 or more): 1589; set apart brighter than G 9: 48
+ok    one_dip_a_cycle answers have the other eclipse's columns empty
+with an eclipse time: 2699; |epoch_period_corr| median 0.001, max 0.117; the deeper eclipse's error, minutes, median 3.5, quartiles 2.0 6.1; period's relative error, median 3.81e-06
+  witness: the deeper eclipse carried to the end of 2027, stated error, median 16.3 minutes, 90% under 46.4
+  joint: the deeper eclipse carried to the end of 2027, stated error, median 26.8 minutes, 90% under 121.6
+gap_asassn: quantiles .5 .9 .99 0.005 0.008 0.018; over 0.05: 3, Gaia filling all but 0
+
+the found period against Gaia's listed one: all, over 0.9
+  own             207    203
+  twice           136    134
+  half             59     58
+  2/3             204    202
+  3/2               8      7
+  another n/m     189    184
+  a day off         0      0
+  none           1897   1750
+  a day off by chance (at k - 1/2 cycles a day): 4
+  another n/m windows moved by -1%, -0.6%, +0.6%, +1%: [28, 25, 15, 24]
+  Gaia's listed period right up to two after all: 14.9% of all, 15.6% over 0.9; the first page's mean 1 - p_other: 18.6%, 18.7%
+
+who had them before, answers over 0.9, the stars to solve alone: 2360
+  asassn                  327 stars, the found one   231, up to two   302 (92.4%)
+  atlas: a class           43 stars, the found one     8, up to two    24 (55.8%)
+  atlas: dubious          251 stars, the found one     3, up to two    11 (4.4%)
+  gaiadr3                1074 stars, the found one    79, up to two   153 (14.2%)
+  vsx: ASAS-SN            242 stars, the found one   163, up to two   218 (90.1%)
+  vsx: Gaia DR3           930 stars, the found one    56, up to two   103 (11.1%)
+  vsx: another survey     198 stars, the found one   159, up to two   185 (93.4%)
+  any list: 1506, up to two 574; nobody up to two 1786 (75.7%); no list at all 854; new against the lists and DR4 1514 (64.2%); expected right among the new: up to two 1432, exactly 1271
+
+who had them before, answers over 0.9, the test stars among them: 178
+  asassn                   39 stars, the found one    27, up to two    35 (89.7%)
+  atlas: a class            5 stars, the found one     1, up to two     2 (40.0%)
+  atlas: dubious           25 stars, the found one     0, up to two     0 (0.0%)
+  gaiadr3                  70 stars, the found one     6, up to two     7 (10.0%)
+  vsx: ASAS-SN              8 stars, the found one     2, up to two     7 (87.5%)
+  vsx: Gaia DR3            44 stars, the found one     0, up to two     0 (0.0%)
+  vsx: another survey      68 stars, the found one    55, up to two    66 (97.1%)
+  any list: 125, up to two 74; nobody up to two 104 (58.4%); no list at all 53; new against the lists and DR4 83 (46.6%); expected right among the new: up to two 79, exactly 69
+
+the relative look, answers over 0.9 among the stars to solve, where a list naming another survey's own period has one:
+  VSX's entries from other surveys (ASAS-SN's apart): 198 stars, the found one up to two 93.4%; where the list says Gaia's listing is wrong 168, 92.3%
+  ATLAS's classed entries: 43 stars, the found one up to two 55.8%; where the list says Gaia's listing is wrong 38, 50.0%
+  ASAS-SN's own, not independent: 375 stars, the found one up to two 89.9%; where the list says Gaia's listing is wrong 332, 88.9%
+
+the tests (raw: nothing excused; kept: the other survey's mistakes, by the rule fixed beforehand, left out)
+  test3: 3a's answers 412; witness right up to two raw 376 of 383, kept 376 of 376
+    joint (29), p_two: thirds said 57%, 95%, 97%; found 50%, 89%, 100%
+    joint (29), p_right: thirds said 42%, 86%, 90%; found 30%, 56%, 90%
+  tess3: 3a's answers 132; witness right up to two raw 115 of 116, kept 115 of 115
+    joint (16), p_two: thirds said 74%, 97%, 97%; found 33%, 100%, 80%
+    joint (16), p_right: thirds said 67%, 90%, 84%; found 17%, 100%, 80%
+  agree3: 3a's answers 139; witness right up to two raw 126 of 126, kept 126 of 126
+    joint (13), p_two: thirds said 77%, 97%, 97%; found 80%, 100%, 100%
+    joint (13), p_right: thirds said 62%, 84%, 82%; found 20%, 100%, 50%
+  css3: 3a's answers 26; witness right up to two raw 22 of 24, kept 22 of 23
+    joint (2): said 97%, right up to two 2
+  bulge3: 3a's answers 276; witness right up to two raw 209 of 210, kept 209 of 209
+    joint (66), p_two: thirds said 14%, 83%, 97%; found 14%, 82%, 95%
+    joint (66), p_right: thirds said 9%, 73%, 87%; found 9%, 68%, 91%
+  THE TEST, the first verdict: witness right up to two raw 491 of 499 (98.4%), kept 491 of 491
+  joint over both judged sets: 45; right up to two said 38.1, found 34 (chance of so few 0.032); exactly said 33.7, found 27 (0.008)
+  outside the bulge, witness: right up to two raw 639 of 649
+    crowding over 50%: 114, right up to two raw 114
+    10 degrees or more from the plane: 146, right up to two raw 143
+    period over 20 days: 23, right up to two raw 22
+    period over 40 days: 3, right up to two raw 3
+    under a day: 7, right up to two raw 7
+  tess3 brighter than G 12.5: 80 stars; 3a's answers when scored 70, witness raw 59 of 60
+  after the test, in sample: joint answers by the table's rules, test stars outside the bulge
+    at the cap 31: right up to two 30, exactly 26 (said 0.869)
+    below it 25: said 0.740, right up to two 17, exactly 8
+    asassn_agrees True: 34, right up to two 34
+    asassn_agrees False: 22, right up to two 13
+    below the cap, asassn_agrees True: 8, right up to two 8
+    below the cap, asassn_agrees False: 17, right up to two 9
+  witness answers with one dip a cycle, exactly right: tests outside the bulge 12 of 31; development outside it 19 of 20; all sets 37 of 71
+  development, witness right up to two raw: dev_disk 223 of 229, dev_tess 160 of 160, dev_bulge 195 of 201, dev_bright 80 of 80
+
+the errors' test: periods 399: median |z| 0.50, beyond 2 6.0%, beyond 3 2.5%; eclipse times 398: median |z| 0.60, beyond 2 11.8%, beyond 3 6.8%
+  witness: periods 376: median |z| 0.50, beyond 2 6.1%, beyond 3 2.7%; times 375: median |z| 0.63, beyond 2 12.0%, beyond 3 6.7%
+  joint: periods 23: median |z| 0.52, beyond 2 4.3%, beyond 3 0.0%; times 23: median |z| 0.45, beyond 2 8.7%, beyond 3 8.7%
+  times beyond 3, one dip a cycle: 5 of 22
+  times beyond 3, eccentric (the other eclipse over 0.02 of a cycle from half): 13 of 147
+  times beyond 3, the rest: 9 of 229
+  the ephemeris carried to OGLE's cycle: a median 1.8 years, 90% under 4.3
+  eclipse times, OGLE's less mine: median -0.17 min; OGLE-IV's readings a median 175 over 4099 days; the better fit from OGLE's listing for 176
+
+ALL OK

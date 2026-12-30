@@ -1,0 +1,11 @@
+n_asassn median: all 1580.0 with >=60 1589.0 answers 1593.0
+20 40 286 {'witness': 203, 'joint': 83} | witness by asassn_period>=20: 269
+40 1000000000.0 145 {'joint': 77, 'witness': 68} | witness by asassn_period>=20: 269
+20 1000000000.0 431 {'witness': 271, 'joint': 160} | witness by asassn_period>=20: 269
+period max 99.55921467114996 0.16800001021248345 | >60: 57
+under a day by route {'joint': 33, 'witness': 24}
+eccentric share among timed 1200 2604 | by 0.05: 954
+periods as run (399, np.float64(0.5), np.float64(6.0), np.float64(2.5)) | OGLE k=1 with floor (399, np.float64(0.65), np.float64(9.5), np.float64(4.8)) | OGLE k=1 no floor (399, np.float64(0.76), np.float64(13.3), np.float64(6.5)) | floor share of OGLE var median 0.33522694768011396
+joint in table below cap that differ: mean p_two 0.4927297395734094 agree 0.8394858045281265
+set-apart with asassn_period: {'heavy blend, no yes': 0, 'joint on under 200 visits': 0, 'no ASAS-SN answer': 0}
+test stars: table rows with test_set and joint {'witness': 163, 'joint': 17}

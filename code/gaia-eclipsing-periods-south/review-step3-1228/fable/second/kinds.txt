@@ -1,0 +1,97 @@
+
+== test (OGLE, in sample for these odds): 749 joint of 1496 answered; witness right up to two 0.981 of 747
+         n   said    two  margin_med  over2000   chi3  at_cap
+kind                                                         
+no     163  0.706  0.767      24.995     0.018  0.000   0.184
+none   420  0.488  0.474       8.520     0.002  0.012   0.050
+other  166  0.742  0.729      47.684     0.036  0.042   0.361
+second telescope present, by margin:
+                          n   said    two
+margin                                   
+(0.0, 30.0]             163  0.502  0.528
+(30.0, 100.0]            94  0.919  0.968
+(100.0, 300.0]           46  0.970  0.935
+(300.0, 1000.0]          11  0.970  1.000
+(1000.0, 2000.0]          6  0.970  1.000
+(2000.0, 1000000000.0]    9  0.970  1.000
+second telescope present, by G:
+            n   said    two  margin_med
+g_mag                                  
+(0, 14]     9  0.614  0.556      38.287
+(14, 15]    7  0.826  0.857      73.086
+(15, 16]   23  0.773  0.783      82.488
+(16, 17]   32  0.764  0.719      52.180
+(17, 18]   75  0.714  0.720      46.904
+(18, 21]  183  0.716  0.765      25.110
+second telescope present, by sky:
+        n   said    two
+sky                    
+ogle  329  0.724  0.748
+answered stars under G 16: 189 ; joint 65 ; by sky:
+        n  joint    two
+sky                    
+ogle  189  0.344  0.852
+
+== agree: 127 joint of 299 answered; witness right up to two 1.000 of 172
+        n   said    two  margin_med  over2000   chi3  at_cap
+kind                                                        
+no     23  0.735  0.870      29.578     0.043  0.043   0.174
+none   69  0.587  0.623      13.342     0.000  0.043   0.116
+other  35  0.838  0.914      53.461     0.029  0.029   0.429
+second telescope present, by margin:
+                         n   said    two
+margin                                  
+(0.0, 30.0]             21  0.558  0.762
+(30.0, 100.0]           19  0.899  0.947
+(100.0, 300.0]          10  0.967  1.000
+(300.0, 1000.0]          3  0.970  1.000
+(1000.0, 2000.0]         3  0.970  1.000
+(2000.0, 1000000000.0]   2  0.970  1.000
+second telescope present, by G:
+           n   said    two  margin_med
+g_mag                                 
+(14, 15]   3  0.970  1.000    1683.325
+(15, 16]   9  0.825  0.889     101.075
+(16, 17]   3  0.600  0.667      19.761
+(17, 18]   9  0.850  1.000      51.999
+(18, 21]  34  0.778  0.882      32.114
+second telescope present, by sky:
+       n   said    two
+sky                   
+ogle  58  0.797  0.897
+answered stars under G 16: 51 ; joint 20 ; by sky:
+       n  joint    two
+sky                   
+ogle  51  0.392  0.922
+
+== outside, tess, css: 137 joint of 681 answered; witness right up to two 0.961 of 544
+        n   said    two  margin_med  over2000   chi3  at_cap
+kind                                                        
+no     31  0.765  0.677     221.268     0.194  0.226   0.516
+none   26  0.502  0.231      11.465     0.000  0.115   0.154
+other  80  0.821  0.712    1419.403     0.438  0.188   0.688
+second telescope present, by margin:
+                         n   said    two
+margin                                  
+(0.0, 30.0]             18  0.357  0.222
+(30.0, 100.0]           15  0.680  0.533
+(100.0, 300.0]          14  0.768  0.643
+(300.0, 1000.0]         14  0.968  1.000
+(1000.0, 2000.0]         9  0.970  1.000
+(2000.0, 1000000000.0]  41  0.970  0.829
+second telescope present, by G:
+           n   said    two  margin_med
+g_mag                                 
+(0, 14]   57  0.778  0.667     416.642
+(14, 15]  31  0.855  0.774    2239.972
+(15, 16]  20  0.785  0.650     301.498
+(16, 17]   1  0.970  1.000      96.487
+(17, 18]   2  0.959  1.000     663.214
+second telescope present, by sky:
+        n   said    two
+sky                    
+else  111  0.806  0.703
+answered stars under G 16: 644 ; joint 132 ; by sky:
+        n  joint    two
+sky                    
+else  644  0.205  0.888

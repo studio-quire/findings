@@ -1,0 +1,27 @@
+set apart 116 G<9: 48 {'no ASAS-SN answer': 41, 'joint on under 200 visits': 7}
+set-apart non-empty answer-like cols: {'period': 0, 'asassn_period': 0, 'gaia_says': 0, 'gaia_ratio': 0, 'gaia_rival': 0, 'p_two': 0, 'p_right': 0, 'asassn_agrees': 0, 'epoch_bjd_tdb': 0}
+one dip 95 {'witness': 79, 'joint': 16}
+witness one-dip p_right/p_two {'min': 0.5, 'max': 0.5} mean p_right 0.49000000000000027
+joint one-dip: p_two, p_right
+      p_two  p_right  asassn_agrees   g_mag  period
+173   0.530    0.249          False  12.086   9.000
+245   0.524    0.246          False  15.811   3.836
+405   0.706    0.332          False  15.383   4.991
+553   0.970    0.854          False  14.856  94.219
+650   0.692    0.326          False  14.896  37.004
+732   0.149    0.070          False  15.720   1.546
+1230  0.824    0.388           True  15.824  15.316
+1855  0.946    0.445           True  12.245   4.623
+2038  0.089    0.042          False  10.276   0.246
+2050  0.970    0.900          False  15.226   1.025
+2158  0.512    0.241          False  12.905   0.499
+2380  0.932    0.439          False  15.600  16.112
+2513  0.097    0.046          False  12.186   1.568
+2593  0.970    0.900           True  11.293   2.725
+2682  0.970    0.900           True  10.011   2.964
+2722  0.099    0.047          False  15.776  53.996
+over .9 & test_set null: 2360  over .9: 2538 test answered 180 {'tess3': 128, 'agree3': 28, 'css3': 24}
+sum pbin*p_right 2176.539168660337 sum pbin*p_two 2481.455479119454
+joint below cap 213 p_right/p_two {0.4706: 213}
+quick start: sure 2538 timed 2530
+witness G<9 3 joint G<9 2

@@ -1,0 +1,5 @@
+table non-test: witness share 0.8107142857142857 | witness gaia_ratio<1.3 0.30054397098821395 | >40 d over .9: 103
+tests outside bulge: answers 709 witness share 0.9153737658674189 | excluding <200 joint 0.9205673758865248
+witness ratio<1.3 share 0.1802773497688752 right raw 115 117
+CP 8/17 0.22983268726599038 0.7218816996688935
+other err empty among answers 142

@@ -1,0 +1,20 @@
+111 joint stars with a ZTF search; said 0.806 found 0.703
+          n   said    two  at_cap  margin_med
+set                                          
+css       3  0.962  1.000   0.667      96.487
+outside  64  0.820  0.703   0.672    1419.403
+tess     44  0.774  0.682   0.591     386.768
+at the cap: 71 found 0.901 ; by set: {'css': {'size': 2, 'mean': 1.0}, 'outside': {'size': 43, 'mean': 0.837}, 'tess': {'size': 26, 'mean': 1.0}}
+below it: 40 said 0.514 found 0.35
+at the cap, by why wrong (word):
+           size  mean
+word                 
+can't say    50  0.88
+no           16  1.00
+yes           5  0.80
+carried as they are                thirds said/found (* fails the rule): 0.48/0.30*  0.97/0.81*  0.97/1.00
+level only: shift -1.17
+level only                         thirds said/found (* fails the rule): 0.32/0.30  0.96/0.84*  0.97/0.97
+cap only (to 0.90)                 thirds said/found (* fails the rule): 0.47/0.30*  0.90/0.84  0.90/0.97
+level and cap: shift -1.3 cap 0.9
+level and cap                      thirds said/found (* fails the rule): 0.30/0.30  0.90/0.81  0.90/1.00*

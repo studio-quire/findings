@@ -1,0 +1,16 @@
+                        n  pilot  bright  u11
+tess_rel part                                
+double   bright north   1      0       1    1
+         south          3      0       1    0
+half     bright north   7      1       7    2
+         south          2      0       0    0
+other    bright north  61      2      61   39
+         south         88      3      24   13
+right    bright north   2      0       2    1
+         south         16      0       6    4
+          size     max
+tess_rel              
+double       3  15.466
+half         2  15.215
+other       89  16.187
+right       16  15.454

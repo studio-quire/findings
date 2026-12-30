@@ -1,0 +1,41 @@
+test3 5621989427425398144 G15.24 witness word yes p_two 0.980 found 13.62814 listed 8.17774 (x1.6665) asas-alone 13.62802 nz 1851 ex -0.06
+   asas n 1851 pdm:  found 0.876  listed 0.938  listed/2 0.932  listed*2 0.955  found*2 0.925
+   gaia n  102 pdm:  found 0.416  listed 0.523  listed/2 0.572  listed*2 0.571  found*2 0.454
+   ogle n  136 pdm:  found 0.377  listed 0.321  listed/2 0.085  listed*2 0.571  found*2 0.613
+test3 5850575008655194752 G15.94 witness word yes p_two 0.980 found 31.90367 listed 21.26708 (x1.5001) asas-alone 31.90405 nz 1463 ex 0.28
+   asas n 1463 pdm:  found 0.897  listed 0.949  listed/2 0.942  listed*2 0.960  found*2 0.942
+   gaia n  105 pdm:  found 0.662  listed 0.656  listed/2 0.612  listed*2 0.737  found*2 0.581
+   ogle n  299 pdm:  found 0.111  listed 0.554  listed/2 0.113  listed*2 0.724  found*2 0.524
+test3 5890668906315676416 G14.71 witness word yes p_two 0.980 found 9.37338 listed 11.71678 (x0.8000) asas-alone 9.37339 nz 1574 ex 0.22
+   asas n 1574 pdm:  found 0.849  listed 0.900  listed/2 0.908  listed*2 0.913  found*2 0.879
+   gaia n   71 pdm:  found 0.312  listed 0.586  listed/2 0.505  listed*2 0.344  found*2 0.154
+   ogle n  118 pdm:  found 0.416  listed 0.355  listed/2 0.202  listed*2 0.426  found*2 0.545
+test3 5925728415112626688 G14.31 witness word yes p_two 0.980 found 3.81989 listed 4.17295 (x0.9154) asas-alone 3.81990 nz 1439 ex 0.34
+   asas n 1439 pdm:  found 0.268  listed 0.913  listed/2 0.923  listed*2 0.924  found*2 0.505
+   gaia n   75 pdm:  found 0.185  listed 0.449  listed/2 0.411  listed*2 0.487  found*2 0.457
+   ogle n  110 pdm:  found 0.245  listed 0.245  listed/2 0.071  listed*2 0.312  found*2 0.280
+test3 5931035444170387200 G15.22 witness word yes p_two 0.980 found 3.49078 listed 2.79263 (x1.2500) asas-alone 3.49077 nz 1481 ex 0.30
+   asas n 1481 pdm:  found 0.477  listed 0.868  listed/2 0.848  listed*2 0.909  found*2 0.527
+   gaia n   80 pdm:  found 0.207  listed 0.572  listed/2 0.621  listed*2 0.331  found*2 0.193
+   ogle n  124 pdm:  found 0.016  listed 0.164  listed/2 0.113  listed*2 0.381  found*2 0.124
+test3 5968758451169281664 G15.85 witness word yes p_two 0.980 found 17.84559 listed 7.13824 (x2.5000) asas-alone 17.84570 nz 2543 ex -0.05
+   asas n 2543 pdm:  found 0.966  listed 0.973  listed/2 0.969  listed*2 0.974  found*2 0.970
+   gaia n   60 pdm:  found 0.289  listed 0.517  listed/2 0.377  listed*2 0.244  found*2 0.216
+   ogle n   85 pdm:  found 0.353  listed 0.438  listed/2 0.301  listed*2 0.527  found*2 0.411
+test3 5992350264184078464 G15.00 witness word yes p_two 0.980 found 4.03380 listed 3.94518 (x1.0225) asas-alone 4.03380 nz 2095 ex -0.01
+   asas n 2095 pdm:  found 0.610  listed 0.942  listed/2 0.941  listed*2 0.949  found*2 0.694
+   gaia n   67 pdm:  found 0.076  listed 0.293  listed/2 0.556  listed*2 0.347  found*2 0.259
+   ogle n   89 pdm:  found 0.139  listed 0.057  listed/2 0.115  listed*2 0.190  found*2 0.339
+tess3 952062548646693760 G11.67 witness word yes p_two 0.980 found 16.98123 listed 20.82896 (x0.8153) asas-alone 33.96256 nz 849 ex 0.01
+   asas n  849 pdm:  found 0.876  listed 0.907  listed/2 0.907  listed*2 0.926  found*2 0.872
+   gaia n   66 pdm:  found 0.171  listed 0.292  listed/2 0.405  listed*2 0.377  found*2 0.318
+tess3 5058158181065105024 G14.65 witness word yes p_two 0.980 found 6.59795 listed 6.59796 (x1.0000) asas-alone 6.59795 nz 3479 ex 0.01
+   asas n 3479 pdm:  found 0.564  listed 0.562  listed/2 0.742  listed*2 0.762  found*2 0.761
+   gaia n  137 pdm:  found 0.570  listed 0.550  listed/2 0.458  listed*2 0.566  found*2 0.586
+css3 5058158181065105024 G14.65 witness word yes p_two 0.980 found 6.59795 listed 2.01355 (x3.2768) asas-alone 6.59795 nz 3479 ex 0.01
+   asas n 3479 pdm:  found 0.564  listed 0.973  listed/2 0.979  listed*2 0.972  found*2 0.761
+   gaia n  137 pdm:  found 0.570  listed 0.787  listed/2 0.787  listed*2 0.516  found*2 0.586
+bulge3 6731432668852492672 G15.24 witness word yes p_two 0.980 found 2.45430 listed 10.54852 (x0.2327) asas-alone 2.45430 nz 1478 ex 0.09
+   asas n 1478 pdm:  found 0.650  listed 0.958  listed/2 0.962  listed*2 0.960  found*2 0.742
+   gaia n   61 pdm:  found 0.218  listed 0.479  listed/2 0.447  listed*2 0.426  found*2 0.340
+   ogle n   42 pdm:  found 0.046  listed 0.105  listed/2 0.133  listed*2 0.211  found*2 0.158

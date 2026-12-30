@@ -1,0 +1,11 @@
+joint nz<60 420 nz==0 310
+tess joint with ZTF: at cap 26 26 ; below 18 said 0.491 right 4
+OGLE test joint with ZTF: at cap 90 0.989 ; below 239 said 0.631 found 0.657
+         n   said    two
+blg                     
+False   53  0.744  0.774
+True   276  0.720  0.743
+         n  joint    two
+blg                     
+False   88  0.239  0.920
+True   101  0.436  0.792

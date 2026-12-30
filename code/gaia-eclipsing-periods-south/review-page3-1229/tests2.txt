@@ -1,0 +1,14 @@
+judged period >= 20 15 right raw 14 excused 1 {'tess3': 1, 'test3': 14}
+judged period >= 40 1 right raw 1 excused 0 {'test3': 1}
+judged ztf_period >= 20 15 right raw 13 excused 2 {'tess3': 2, 'test3': 13}
+judged ztf_period >= 40 1 right raw 1 excused 0 {'test3': 1}
+four outside bulge period >= 20 23 right raw 22 excused 1 {'agree3': 8, 'tess3': 1, 'test3': 14}
+four outside bulge period >= 40 3 right raw 3 excused 0 {'agree3': 2, 'test3': 1}
+four outside bulge ztf_period >= 20 21 right raw 19 excused 2 {'agree3': 6, 'tess3': 2, 'test3': 13}
+four outside bulge ztf_period >= 40 3 right raw 3 excused 0 {'agree3': 2, 'test3': 1}
+all five period >= 20 32 right raw 31 excused 1 {'agree3': 8, 'bulge3': 9, 'tess3': 1, 'test3': 14}
+all five period >= 40 4 right raw 4 excused 0 {'agree3': 2, 'bulge3': 1, 'test3': 1}
+all five ztf_period >= 20 26 right raw 24 excused 2 {'agree3': 6, 'bulge3': 5, 'tess3': 2, 'test3': 13}
+all five ztf_period >= 40 4 right raw 4 excused 0 {'agree3': 2, 'bulge3': 1, 'test3': 1}
+test3 witness kept: said 0.8961180073392568 found 0.9122340425531915 343 376 | raw said 0.8965425398967471 found 0.8955613577023499
+known period max among test3/tess3 witness 65.9255276 test: answers period>40 anywhere 7

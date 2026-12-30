@@ -1,0 +1,62 @@
+listed_apart  False  True 
+set                       
+agree3          139      7
+bulge3          276     23
+css3             32      1
+tess3           132     10
+test3           412     21
+css3 rows 32 under 16 26
+witness by set: raw
+        sum  size
+set              
+agree3  126   126
+css3     22    24
+tess3   115   116
+test3   376   383 
+ excused: {'agree3': 0, 'css3': 1, 'tess3': 1, 'test3': 7}
+bulge witness 209 210 theirs 1
+pooled 491 499 0.9839679358717435 CP 95% 0.9686557989076061 0.9930537365318012
+four sets 639 649 | duplicates of source_id among witness rows: 2 | misses excused? {True: 9, False: 1}
+crowd>50: [114, 114] | |b|>=10: [143, 146] |b|<10 [496, 503] | G range 9.136 15.989
+witness period>20: 23 right raw 22 | by asassn period: 21
+witness period>40: 3 right raw 3 | by asassn period: 3
+witness under a day (4 sets): 7 | in judged: 6 | under .5: 0
+test3 witness exact: said 0.8965425398967471 found 0.8955613577023499 343 383
+tess3 witness words {'right': 96, 'double': 14, 'half': 5, 'other': 1}
+tess3 bright: drawn 80 scored rows 80 answers (not apart) 70 witness [59, 60] joint 10
+
+joint outside bulge: 60 {'agree3': 13, 'css3': 2, 'tess3': 16, 'test3': 29} dups 0
+  all 60: two 48 right 35 said two 0.8604996894348246 said right 0.7534307751260002
+  under 200 visits: 4        set  g_mag     nz     p_two    two  right
+425  tess3  8.557  128.0  0.868974  False  False
+426  tess3  9.566   63.0  0.467305  False  False
+448  tess3  8.490   97.0  0.970000   True   True
+459  tess3  8.721   70.0  0.749898  False  False
+  56? 56 | at cap 31 two 30 right 26 said right 0.8685232521425043 | below 25 two 17 right 8 said two 0.7401522082907158 said right 0.6206526913006541
+  agrees: 34 34 | differs: 13 22 | below cap & differs: 9 17 | below cap & agrees 8 8 | at cap & differs 4 5
+
+45 judged: 45 said two 38.099654046282225 found 34 P<= 0.032318550821976696 | said right 33.6829335149212 found 27 P<= 0.007877442881726836
+test3 29 {'n': [10, 9, 10], 'said': [0.57, 0.95, 0.97], 'two': [0.5, 0.89, 1.0], 'saidr': [0.42, 0.86, 0.9], 'right': [0.3, 0.56, 0.9]}
+tess3 16 {'n': [6, 5, 5], 'said': [0.74, 0.97, 0.97], 'two': [0.33, 1.0, 0.8], 'saidr': [0.67, 0.9, 0.84], 'right': [0.17, 1.0, 0.8]}
+agree3 13 {'n': [5, 4, 4], 'said': [0.77, 0.97, 0.97], 'two': [0.8, 1.0, 1.0], 'saidr': [0.62, 0.84, 0.82], 'right': [0.2, 1.0, 0.5]}
+css3 2 {'p_two': [0.97, 0.97], 'two': [True, True], 'right': [True, False]}
+bulge3 66 {'n': [22, 22, 22], 'said': [0.14, 0.83, 0.97], 'two': [0.14, 0.82, 0.95], 'saidr': [0.09, 0.73, 0.87], 'right': [0.09, 0.68, 0.91]}
+dev joint under 200: 5 two 2 {'dev_bright': 5}
+tests incl bulge joint under 200: 4 two 1 {'tess3': 4}
+tests outside bulge joint under 200: 4 two 1 {'tess3': 4}
+      g_mag      nz     p_two    two  right
+426   9.566    63.0  0.467305  False  False
+478  13.804  1562.0  0.542248  False  False
+459   8.721    70.0  0.749898  False  False
+513  15.862  1136.0  0.864687   True  False
+425   8.557   128.0  0.868974  False  False
+416   9.732   665.0  0.970000   True   True
+417   9.869  2306.0  0.970000   True   True
+
+test stars also in table: 198 196 | period same to 1e-3 rel: 182 nan in table 16 | route same 182
+stars in 2 test sets: 2                source_id    set    route    two
+463  5058158181065105024  tess3  witness   True
+728  5058158181065105024   css3  witness  False
+536  6678419990592430080  tess3  witness   True
+749  6678419990592430080   css3  witness   True
+css3 drawn 33 under 16 26 in table 26

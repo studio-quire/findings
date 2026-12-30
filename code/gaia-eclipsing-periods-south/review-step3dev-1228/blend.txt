@@ -1,0 +1,82 @@
+joint stars by excess: current answer vs Gaia alone (said = carried odds; g_said = the same function on the Gaia-alone answer)
+                         n   said    two  g_said  g_two  ans_not_g  g_not_ans
+set        a_excess                                                          
+dev_bright (-9.0, 0.3]  18  0.784  0.778   0.675  0.667          3          1
+dev_bulge  (-9.0, 0.3]  30  0.784  0.733   0.364  0.100         19          0
+           (0.3, 0.75]  14  0.731  0.786   0.300  0.214          8          0
+           (0.75, 1.0]   4  0.614  0.750   0.266  0.000          3          0
+           (1.0, 1.5]    9  0.527  0.222   0.198  0.222          1          1
+           (1.5, 2.0]    5  0.329  0.200   0.555  0.600          0          2
+           (2.0, 9.0]   11  0.409  0.091   0.480  0.364          0          3
+dev_disk   (-9.0, 0.3]  24  0.880  0.958   0.337  0.125         20          0
+           (0.3, 0.75]   5  0.764  0.800   0.452  0.000          4          0
+           (0.75, 1.0]   5  0.811  0.800   0.272  0.200          3          0
+           (1.0, 1.5]    6  0.315  0.167   0.182  0.167          0          0
+           (1.5, 2.0]    3  0.396  0.000   0.433  0.333          0          1
+           (2.0, 9.0]    5  0.705  0.600   0.637  0.600          0          0
+dev_tess   (-9.0, 0.3]  35  0.922  0.971   0.283  0.114         31          1
+           (0.3, 0.75]   2  0.970  1.000   0.633  0.000          2          0
+           (0.75, 1.0]   1  0.005  0.000   0.254  0.000          0          0
+           (2.0, 9.0]    1  0.904  0.000   0.970  1.000          0          1
+      set           source_id  g_mag  a_med_g  a_excess     nz             kind  ztf_period  period  g_period   known    aw      w     gw  p_two  g_p_two  ztf_margin  margin
+dev_bulge 4094875150667717760 15.863   15.232     1.580 1219.0 j:gaia can't say       0.909   7.740     7.741   7.740 other  right  right  0.970    0.970       4.946 104.542
+dev_bulge 4071074847116546176 14.921   15.348     1.714 2402.0 j:gaia can't say       1.995   3.989     1.543 167.064 other  other  other  0.142    0.517      37.013   2.139
+dev_bulge 4104015287791951360 15.068   14.134     1.809 1222.0        j:gaia no      95.813  16.327     2.296   6.161 other  other  other  0.107    0.173      20.105   3.219
+dev_bulge 4104351463428308736 15.879   15.137     1.865 1249.0 j:gaia can't say       3.993  36.420    14.568  14.567 other  other  right  0.020    0.449       5.016   0.011
+dev_bulge 4064017185052518144 15.995   15.152     1.963 1244.0 j:gaia can't say      16.372   7.000     5.458   2.729 other  other double  0.404    0.668       5.438   5.459
+dev_bulge 4094774992022780160 15.936   14.724     2.009 1215.0 j:gaia can't say       1.885   0.786     1.337   1.337 other  other  right  0.782    0.970       2.518  16.535
+dev_bulge 4089942707171224576 15.805   14.322     2.076 2406.0 j:gaia can't say       0.696  10.965     0.644   1.875 other  other  other  0.091    0.909      11.101   2.847
+dev_bulge 4052207468112430080 15.990   14.587     2.095 2572.0 j:gaia can't say       1.999   5.772     0.733   7.152 other  other  other  0.148    0.050       1.007   2.211
+dev_bulge 6033689839822287744 15.052   13.817     2.116 1154.0 j:gaia can't say       0.201   9.527     0.907   0.907 other  other  right  0.078    0.902      20.129   2.555
+dev_bulge 4069583771858535808 15.802   14.685     2.459 1217.0        j:gaia no       0.998  55.369    12.907  12.905 other  other  right  0.908    0.713      25.431  60.538
+dev_bulge 4065534609815965824 15.559   13.521     2.748 2451.0        j:gaia no       1.995  38.083     2.792   7.354 other  other  other  0.058    0.378       6.105   2.070
+dev_bulge 4098749692172348544 15.936   13.764     2.897 1290.0 j:gaia can't say      55.324   1.614     0.444   2.653 other  other  other  0.203    0.143      14.458   2.847
+dev_bulge 4095512420712644096 15.628   13.404     3.070 1229.0 j:gaia can't say       6.702  60.266    14.461   8.816 other  other  other  0.838    0.020       1.193  39.423
+dev_bulge 4094881129261875712 15.314   13.337     3.211 1225.0 j:gaia can't say       2.335  68.558    11.822  15.245 other  other  other  0.552    0.038       0.089  15.193
+dev_bulge 4066380237338501120 14.586   12.155     3.290 1185.0 j:gaia can't say       5.395   7.592     1.984   5.873 other  other  other  0.264    0.440       0.250   3.578
+dev_bulge 4066750124292212992 15.974   13.330     3.635 2422.0 j:gaia can't say       0.402   2.636     2.636   2.636 other  right  right  0.581    0.719       2.744   8.791
+ dev_disk 4256712885624419328 14.921   15.950     1.531 2330.0 j:gaia can't say      48.988  28.921    16.783  48.985 right  other  other  0.171    0.223      44.341   4.622
+ dev_disk 4256596058192956416 15.701   15.275     1.724 1231.0 j:gaia can't say       0.998   4.360     1.744   1.744 other  other  right  0.794    0.906       5.910  17.392
+ dev_disk 3369372539155004032 14.820   13.336     1.980 1216.0 j:gaia can't say       2.000   6.670     3.155   5.209 other  other  other  0.222    0.169      19.014   3.072
+ dev_disk 4252725850303065600 15.877   14.982     2.058 2326.0 j:gaia can't say      21.265  40.638     6.548  13.549 other  other  other  0.414    0.050       8.169  10.497
+ dev_disk 3350560204439902592 15.994   14.704     2.158 1086.0        j:gaia no       2.005   2.862     2.862   2.862 other  right  right  0.781    0.888       5.109  16.510
+ dev_disk 4159839309811580928 15.479   14.263     2.394 1225.0 j:gaia can't say       1.998   2.121     2.121   2.121 other  right  right  0.609    0.525       6.805   9.491
+ dev_disk 5711471291464846336 15.745   13.733     2.551 1539.0 j:gaia can't say       1.996   8.656     4.328   4.328 other double  right  0.970    0.970      23.731 332.691
+ dev_disk 3323733422095810560 15.950   10.004     6.468    0.0 j:no asas answer         NaN   1.355     1.355   1.593  none  other  other  0.751    0.751         NaN  14.739
+ dev_tess 1432214401709497472 14.614   12.996     2.720 2255.0 j:gaia can't say       1.996   1.995     1.561   1.561 other  other  right  0.904    0.970       3.732  31.461
+
+Gaia alone over all, said (step 2 odds on its own answer) vs found, by set
+              n   said    two
+set                          
+dev_bright  100  0.851  0.880
+dev_bulge   278  0.430  0.349
+dev_disk    277  0.515  0.343
+dev_tess    199  0.391  0.231
+bulge joint, excess<=0.75 44 said 0.767 found 0.75 se 0.036
+bulge joint, excess>0.75 29 said 0.46 found 0.241 se 0.07
+dev_disk joint, excess<=0.75 29 said 0.86 found 0.931 se 0.047
+dev_disk joint, excess>0.75 19 said 0.561 found 0.421 se 0.085
+dev_tess joint, excess<=0.75 37 said 0.924 found 0.973 se 0.04
+dev_tess joint, excess>0.75 2 said 0.455 found 0.0 se 0.152
+
+tess witness: by relation to TESS: both dips seen (>4 sigma), depths unequal by >5 sigma, second dip off half-cycle by >0.02
+          n   seen  uneq5  gapoff  share  p_right
+w                                                
+double   38  1.000  0.368   0.000  0.989    0.818
+half      1  0.000  1.000   0.000  0.971    0.711
+right   121  0.901  0.851   0.504  1.000    0.876
+          n   seen  uneq5  gapoff  share  p_right
+w                                                
+double    8  1.000  0.250   0.250  1.000    0.869
+half      6  0.833  0.833   0.833  0.983    0.800
+other     6  1.000  0.833   0.667  1.000    0.919
+right   209  0.990  0.722   0.378  1.000    0.909
+
+the same tess stars: step 3 (rows) against step 2 with ZTF (columns)
+w2      double  half  other  right  All
+w                                      
+double      28     0      5     12   45
+half         0     2      0      0    2
+other        0     0      1      2    3
+right        5     0     14    130  149
+All         33     2     20    144  199

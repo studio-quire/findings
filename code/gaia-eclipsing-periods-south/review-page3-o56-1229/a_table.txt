@@ -1,0 +1,150 @@
+source_id                int64
+ra                     float64
+dec                    float64
+g_mag                  float64
+gaia_period            float64
+p_binary               float64
+p_other                float64
+answer                     str
+apart                      str
+period                 float64
+p_two                  float64
+p_right                float64
+asassn_period          float64
+asassn_agrees          boolean
+gaia_says                  str
+gaia_ratio             float64
+gaia_rival             float64
+n_asassn               float64
+n_gaia                 float64
+blend_excess           float64
+period_error           float64
+epoch_bjd_tdb          float64
+epoch_error            float64
+epoch_period_corr      float64
+epoch_other_bjd_tdb    float64
+epoch_other_error      float64
+other_phase            float64
+other_phase_error      float64
+depth                  float64
+depth_other            float64
+depths_alike           boolean
+ephemeris                  str
+crowding               float64
+gap_asassn             float64
+gap_both               float64
+one_dip_a_cycle        boolean
+near_day               boolean
+test_set                   str
+2816 True
+answer
+witness      2206
+joint         494
+set apart     116
+Name: count, dtype: int64 apart
+no ASAS-SN answer            55
+heavy blend, no yes          47
+joint on under 200 visits    14
+Name: count, dtype: int64
+south 2081 bright 735
+south/bright answered 2008 692 G<12.5 892
+noASAS under G9 41
+answers under G9 5 {'witness': 3, 'joint': 2}
+period NaN for apart: True {'p_two': 0, 'p_right': 0, 'asassn_period': 61, 'gaia_says': 61}
+sure 2538 {'witness': 2206, 'joint': 332} cap 281 timed 2538
+joint p_two between .9 and .97 51 under .97 213 of which not agree 165
+asassn_agrees  False  True 
+row_0                      
+False            165     48
+True              21    260
+(False, False) 165 gaia_says {"can't say": 101, 'no': 64}
+(False, True) 48 gaia_says {"can't say": 41, 'no': 7}
+(True, False) 21 gaia_says {"can't say": 13, 'no': 8}
+(True, True) 260 gaia_says {"can't say": 220, 'no': 40}
+p_right joint over cap/below {'count': 281.0, 'mean': 0.881, 'std': 0.067, 'min': 0.454, '25%': 0.9, '50%': 0.9, '75%': 0.9, 'max': 0.9}
+expected 2481.455479119454 2205.006904604437 nonbinary 79.66500014066696
+                       size      mean
+g_mag                                
+[0.0, 12.5)  [0, 10)    303  0.955246
+             [10, 30)   378  0.957021
+             [30, 91)   211  0.962926
+[12.5, 14.0) [0, 10)    138  0.959939
+             [10, 30)   236  0.963895
+             [30, 91)    49  0.977143
+[14.0, 15.0) [0, 10)    196  0.945711
+             [10, 30)   271  0.966621
+             [30, 91)    52  0.959761
+[15.0, 16.0) [0, 10)    335  0.899872
+             [10, 30)   459  0.930268
+             [30, 91)    72  0.946840
+p_two  False  True   All
+row_0                   
+2/3        2   202   204
+3/2        1     7     8
+half       1    58    59
+none     147  1750  1897
+other      5   184   189
+same       4   203   207
+twice      2   134   136
+All      162  2538  2700
+2/3 & half etc 0.1858278144730462
+periods q [2.7785134123271344, 8.105351395776271, 27.530660681421455] 431 145 57 0.1590909090909091 0.16074074074074074 max 99.55921467114996
+n_asassn median 1580.0 1593.0 113.0 crowd 5.0 222
+one dip 95 ephem {'ok': 2670, 'one dip unseen': 28, 'poor': 1, 'no dip seen': 1} near day 8
+perr 3.811527394111314e-06 epoch err min [1.962254364576856, 3.4871683252360923, 6.1129321315004645] corr 0.0014295411579566225 0.11662510775215497
+witness [16.3, 46.4] [16.3, 46.4]
+joint [23.2, 73.0] [26.9, 122.8]
+carried err > .05 cycle 1 >.1 0
+test_set {'tess3': 142, 'agree3': 30, 'css3': 24} sure non-test 2360
+depth<=0 0 2 depth>5 0 other depth deeper 0
+eccentric share 1200 2604
+nulls
+ source_id                 0
+ra                        0
+dec                       0
+g_mag                     0
+gaia_period               0
+p_binary                  0
+p_other                   0
+answer                    0
+apart                  2700
+period                    0
+p_two                     0
+p_right                   0
+asassn_period             0
+asassn_agrees          2206
+gaia_says                 0
+gaia_ratio                0
+gaia_rival                0
+n_asassn                  0
+n_gaia                    0
+blend_excess              0
+period_error              1
+epoch_bjd_tdb             1
+epoch_error               1
+epoch_period_corr         1
+epoch_other_bjd_tdb      96
+epoch_other_error       238
+other_phase              96
+other_phase_error       238
+depth                     1
+depth_other             122
+depths_alike             96
+ephemeris                 0
+crowding                  0
+gap_asassn                0
+gap_both                  0
+one_dip_a_cycle           1
+near_day                  0
+test_set               2520
+0.9071999788284302 0.5001000165939331
+count    2700.000000
+mean        0.119405
+std         0.289132
+min        -0.713000
+25%        -0.015000
+50%         0.014000
+75%         0.117250
+max         2.744000
+Name: blend_excess, dtype: float64 17
+dup positions/period: same period within .01% & within 5 arcmin

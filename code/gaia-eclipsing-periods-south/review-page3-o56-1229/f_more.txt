@@ -1,0 +1,40 @@
+one dip: >.9 85 {'witness': 79, 'joint': 16} mean p_right 0.7804456590109019 67
+rel    half  other  same  twice
+one                            
+False    14     47   810     68
+True     24      2    20      0
+agree3 {'same': 2, 'half': 2} said right 0.9193460029847915
+bulge3 {'same': 6, 'half': 4, 'other': 2} said right 0.790663706366162
+tess3 {'half': 4, 'same': 4} said right 0.914355535426408
+test3 {'half': 14, 'same': 8} said right 0.8759122869260505
+alike 505
+near_day periods         period   answer     p_two  gaia_says  asassn_agrees
+487   3.000040  witness  0.980000        yes           <NA>
+675   3.008045  witness  0.980000        yes           <NA>
+747   1.995736  witness  0.980000        yes           <NA>
+1098  2.000691  witness  0.980000        yes           <NA>
+1327  1.994594    joint  0.895463  can't say          False
+1362  1.999669  witness  0.980000        yes           <NA>
+1951  2.001944  witness  0.980000        yes           <NA>
+2052  0.999993    joint  0.019135  can't say          False
+one dip unseen {'joint': 24, 'witness': 4} 0.3839286999925654 28
+depth<0 other          depth  depth_other   answer
+108   0.234298    -0.000809  witness
+2006  0.413988    -0.007851  witness
+other_phase err nan yet other epoch given 142
+ of these depth_other median 0.0148238747089025 p_right 0.5444736146004949 {'witness': 86, 'joint': 56}
+period_error/P max 0.00027226573716541394 epoch err > P/20 0
+eccentric in table 1200 of 2604 significant 1102
+set apart asassn_period given {'heavy blend, no yes': 47, 'joint on under 200 visits': 14, 'no ASAS-SN answer': 0} gap 0
+                           count    mean    std    min     25%     50%     75%     max
+apart                                                                                 
+heavy blend, no yes         47.0  2006.0  896.0  260.0  1384.0  1522.0  2754.0  4383.0
+joint on under 200 visits   14.0    96.0   32.0   62.0    68.0    87.0   124.0   152.0
+no ASAS-SN answer           55.0     7.0   16.0    0.0     0.0     0.0     0.0    59.0
+no-ASASSN: visits 0 44
+vs Gaia G >1.5: heavy blends 21 of 47 G-measured g quant [0.66, 1.4, 2.47] cat g - G there [0.43, 0.74, 1.37]
+excess flux share at 1.5: 0.748811356849042
+blend>1.5 witness 17
+span med 12.368429758089576
+all 2816: south G<16 15.998 4.037 12.496
+2392500 60636

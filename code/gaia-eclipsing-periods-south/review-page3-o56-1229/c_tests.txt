@@ -1,0 +1,18 @@
+['source_id', 'nz', 'ng', 'route', 'ztf_period', 'ztf_margin', 'ztf_chi', 'ztf_n', 'word', 'ratio', 'see', 'corr', 'inside', 'liked', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'a_rows', 'a_q0', 'a_visits', 'a_cat_g', 'a_star_id', 'a_kept', 'a_groups', 'a_med_g', 'a_excess', 'g_mag', 'known', 'kind', 'ogle_id', 'ra', 'dec', 'b', 'set', 'a3', 'apart', 'kind3', 'p_two', 'p_right', 'word_', 'two', 'right', 'crowd', 'theirs', 'why', 'own', 'own_n', 'ztf', 'said', 'src']
+                  n  my2  my1  two
+set    route                      
+agree3 joint     13   12    7   12
+       witness  126  126  113  126
+bulge3 joint     66   42   37   42
+       witness  210  209  187  209
+css3   joint      2    2    1    2
+       witness   24   22   20   22
+tess3  joint     16   11   10   11
+       witness  116  113   95  115
+test3  joint     29   23   17   23
+       witness  383  376  343  376
+outside bulge witness 649 637
+crowd>50 114 114 crowding incl bulge 222
+CI [0.9686558  0.99305374]
+>20d 21 19 >40 (asassn) 3 3 <1 7 set {'test3': 3, 'tess3': 3, 'css3': 1}
+G range witness 9.136 15.989 by G<9 0

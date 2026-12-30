@@ -1,0 +1,221 @@
+test                    str
+set                     str
+source_id             int64
+ogle_id                 str
+g_mag               float64
+ra                  float64
+dec                 float64
+route                   str
+answer_3a_frozen       bool
+apart_frozen            str
+answer_3a              bool
+apart_now               str
+n_asassn            float64
+n_gaia              float64
+crowding            float64
+blend_excess        float64
+period              float64
+asassn_period       float64
+their_period        float64
+relation                str
+right_up_to_two       int64
+right                 int64
+excused             float64
+why                     str
+share               float64
+p_two_frozen        float64
+p_right_frozen      float64
+p_two_table         float64
+p_right_table       float64
+asassn_agrees          bool
+kind3                   str
+one_dip_a_cycle       int64
+test         set       
+development  dev_bright    100
+             dev_bulge     278
+             dev_disk      277
+             dev_tess      199
+shown        agree3        146
+             bulge3        299
+             css3           33
+the test     tess3         142
+             test3         433
+dtype: int64
+css3 G<16 26
+excused       0.0  1.0
+set                   
+agree3      139.0  NaN
+bulge3      275.0  1.0
+css3         31.0  1.0
+dev_bright   89.0  NaN
+dev_bulge   253.0  5.0
+dev_disk    264.0  5.0
+dev_tess    198.0  NaN
+tess3       131.0  1.0
+test3       405.0  7.0
+answer cols {True: 1805, False: 102} {True: 1796, False: 111} apart_now               -  heavy blend, no yes  joint on under 200 visits  no ASAS-SN answer
+apart_frozen                                                                                
+-                    1796                    0                          9                  0
+heavy blend, no yes     0                   59                          0                  0
+no ASAS-SN answer       0                    0                          0                 43
+agree3 with ogle_id 116 without 30
+test3 dec max -28.023102 G max 15.999
+tess3 bright 80 south 84
+witness not frozen answers 0 not now 0
+agree3 answers 139 wit raw 126 126 kept 126 126 joint 13 excused joint 0
+   n   said2  two  k2   saidr    r  kr
+q                                     
+0  5  0.7661  0.8   4  0.6228  0.2   1
+1  4  0.9700  1.0   4  0.8358  1.0   4
+2  4  0.9700  1.0   4  0.8166  0.5   2
+bulge3 answers 276 wit raw 209 210 kept 209 209 joint 66 excused joint 0
+    n   said2     two  k2   saidr       r  kr
+q                                            
+0  22  0.1395  0.1364   3  0.0941  0.0909   2
+1  22  0.8287  0.8182  18  0.7277  0.6818  15
+2  22  0.9700  0.9545  21  0.8703  0.9091  20
+css3 answers 26 wit raw 22 24 kept 22 23 joint 2 excused joint 0
+dev_bright answers 89 wit raw 80 80 kept 80 80 joint 9 excused joint 0
+dev_bulge answers 258 wit raw 195 201 kept 195 197 joint 57 excused joint 1
+dev_disk answers 269 wit raw 223 229 kept 223 224 joint 40 excused joint 0
+dev_tess answers 198 wit raw 160 160 kept 160 160 joint 38 excused joint 0
+tess3 answers 132 wit raw 115 116 kept 115 115 joint 16 excused joint 0
+   n   said2     two  k2   saidr       r  kr
+q                                           
+0  6  0.7439  0.3333   2  0.6666  0.1667   1
+1  5  0.9700  1.0000   5  0.8996  1.0000   5
+2  5  0.9700  0.8000   4  0.8386  0.8000   4
+test3 answers 412 wit raw 376 383 kept 376 376 joint 29 excused joint 0
+    n   said2     two  k2   saidr       r  kr
+q                                            
+0  10  0.5698  0.5000   5  0.4248  0.3000   3
+1   9  0.9488  0.8889   8  0.8610  0.5556   5
+2  10  0.9700  1.0000  10  0.8996  0.9000   9
+pooled 491 499 0.9839679358717435 (np.float64(0.9686557989076061), np.float64(0.9930537365318012)) excused 8
+outside bulge 639 649 stars 647
+        set            source_id    period  their_period  right_up_to_two  right  excused
+1317  tess3  5058158181065105024  6.597949      6.597957                1      1      0.0
+1582   css3  5058158181065105024  6.597949      2.013546                0      0      1.0
+1390  tess3  6678419990592430080  1.628736      1.628709                1      1      0.0
+1603   css3  6678419990592430080  1.628736      1.628746                1      1      0.0
+raw misses incl bulge 11          set            source_id   g_mag     period  their_period  excused              why
+1010   test3  5621989427425398144  15.245  13.628138      8.177737      1.0  both telescopes
+1036   test3  5850575008655194752  15.940  31.903673     21.267085      1.0  both telescopes
+1105   test3  5890668906315676416  14.710   9.373377     11.716785      1.0     own readings
+1108   test3  5925728415112626688  14.314   3.819895      4.172955      1.0  both telescopes
+1128   test3  5931035444170387200  15.219   3.490778      2.792630      1.0     own readings
+1239   test3  5968758451169281664  15.847  17.845588      7.138243      1.0     own readings
+1249   test3  5992350264184078464  14.998   4.033800      3.945178      1.0     own readings
+1272   tess3   952062548646693760  11.668  16.981233     20.828957      1.0  both telescopes
+1578    css3  4733041217025519872  15.123   6.968340      1.742075      0.0              NaN
+1582    css3  5058158181065105024  14.655   6.597949      2.013546      1.0  both telescopes
+1872  bulge3  6731432668852492672  15.236   2.454299     10.548523      1.0  both telescopes
+   crowd>50 114 114
+   |b|>10 146 143
+   >20 23 22
+   >40 3 3
+   <1 7 7
+  witness G range 9.136 15.989 below 9 0
+Gaia yes share outside bulge 0.9153737658674189 709 now 0.9205673758865248
+bright 80 answered 70 now 66 wit 59 60
+                source_id   g_mag  n_asassn  p_two_frozen  right_up_to_two  right  excused
+1280  1711780385715815168   9.566      63.0      0.467305                0      0      0.0
+1332  5297257670412261888  13.804    1562.0      0.542248                0      0      0.0
+1313  4930629881808500096   8.721      70.0      0.749898                0      0      0.0
+1367  6001311524453383424  15.862    1136.0      0.864687                1      0      0.0
+1279  1925168925213987968   8.557     128.0      0.868973                0      0      0.0
+1270   568183560050534016   9.732     665.0      0.970000                1      1      0.0
+1271   126943805747699456   9.869    2306.0      0.970000                1      1      0.0
+1267   263612207728368768   9.585     603.0      0.970000                1      1      0.0
+1302  3253902412120215936   8.490      97.0      0.970000                1      1      0.0
+1283   795884687221445760  10.369    2588.0      0.970000                1      1      0.0
+1318  4645124439067074944  10.868    1619.0      0.970000                1      1      0.0
+1316  4643431431678594560  12.709    2459.0      0.970000                1      1      0.0
+1319  4557402515188596224  10.899    1575.0      0.970000                1      1      0.0
+1333  5272500546902487936  14.880    1853.0      0.970000                1      1      0.0
+1379  6144917776062625536  15.451    2612.0      0.970000                0      0      0.0
+1386  6549576984665010432  14.355    1659.0      0.970000                1      1      0.0
+45: 45 38.09965406 34 0.03231855015262326 33.68293343 27 0.00787744387699076
+56: 56 cap 31 30 26 0.8685232483870965 0.8685232483870965 below 25 17 0.7401522091999999 8 sum said 48.57380523 47 8/17 CI (np.float64(0.22983268726599038), np.float64(0.7218816996688935))
+               size  sum
+asassn_agrees           
+False            22   13
+True             34   34
+               size  sum
+asassn_agrees           
+False            17    9
+True              8    8
+under 200:             size  sum
+set                  
+dev_bright     5    2
+tess3          4    1 9 3
+dropped {'joint on under 200 visits': 9}
+one dip:             size  sum
+set                  
+agree3         4    2
+bulge3        10    5
+dev_bright     7    7
+dev_bulge     10    1
+dev_disk      10    9
+dev_tess       3    3
+tess3          8    4
+test3         19    6 all 71 37 said frozen 0.866811708450704 by scope tests outside [31, 12] said 0.8902776803225808
+test3 exactly: said 0.8965425373107051 table 0.8965425373107051 found 0.8955613577023499 343 kept said 0.8961180047606385 found 0.9122340425531915
+tess3 twice 14 half 5 {'right': 96, 'double': 14, 'half': 5, 'other': 1}
+              n    gmin    gmax     decmin
+set                                       
+dev_bright  100   5.671  12.494 -79.805730
+dev_bulge   278  11.740  15.995 -27.982104
+dev_disk    277  11.628  15.994 -27.648213
+dev_tess    199  12.537  15.960 -26.397906
+            size  sum
+set                  
+dev_bright    80   80
+dev_bulge    201  195
+dev_disk     229  223
+dev_tess     160  160
+dev total 854 854
+dev wit asassn_period>=20 0 0 Empty DataFrame
+Columns: [size, sum]
+Index: []
+dev heavy 24 5
+dev no answer 16 said 0.724343659375 found 0.8125              n         s    f
+set                          
+dev_bright  11  0.888113  1.0
+dev_bulge    4  0.267370  0.5
+dev_disk     1  0.750773  0.0
+right_up_to_two vs simple 0.2% test differs 6
+            set    route     period  their_period  right_up_to_two
+499   dev_bulge    joint  46.036012     23.070707                1
+562   dev_bulge  witness   7.564355      7.572459                0
+1354      tess3  witness  16.975250     16.894447                1
+1662     bulge3    joint  68.876518    138.325405                1
+1663     bulge3    joint  54.350238     54.482225                1
+1896     bulge3    joint  93.684466    188.162331                1
+own rule 1/4 cycle in 1900 d (no print rounding): right differs 10
+
+#errors 399 {'ok': 399} {'witness': 376, 'joint': 23}
+P (np.int64(399), np.float64(0.499684316116554), np.float64(0.06015037593984962), np.float64(0.02506265664160401)) T (np.int64(398), np.float64(0.6020545431562252), np.float64(0.11809045226130653), np.float64(0.0678391959798995))
+joint (np.int64(23), np.float64(0.5235547267484799), np.float64(0.043478260869565216), np.float64(0.0)) (np.int64(23), np.float64(0.4455730284107933), np.float64(0.08695652173913043), np.float64(0.08695652173913043))
+witness (np.int64(376), np.float64(0.4989396294248952), np.float64(0.061170212765957445), np.float64(0.026595744680851064)) (np.int64(375), np.float64(0.6277978487636086), np.float64(0.12), np.float64(0.06666666666666667))
+n_ogle 175.0 span 4098.821223903913 dt -0.1746332645416259
+tail 27 one-dip 5 22 ecc 13 147 rest 9 229
+                ogle_id          P      dt_min  dt_err_min        z_T  cycles  other_phase
+46   OGLE-GD-ECL-146223  13.679986  -68.424712   14.694668  -4.656431   -92.0     0.442285
+100  OGLE-GD-ECL-249887  15.807891  170.056440   34.945583   4.866321  -124.0     0.255332
+102  OGLE-GD-ECL-247196  10.738325   20.844088    5.669167   3.676746    -3.0     0.468145
+153  OGLE-GD-ECL-460420   2.099918  -12.741603    4.128446  -3.086296  -597.0     0.602863
+174  OGLE-GD-ECL-276583  56.346121 -164.295479   46.503601  -3.532963   -13.0     0.713512
+181  OGLE-GD-ECL-091495   6.255289   25.296528    6.150588   4.112864  -254.0     0.441953
+214  OGLE-GD-ECL-147363  10.002009  -40.897958   10.081776  -4.056622   -57.0     0.283017
+241  OGLE-GD-ECL-433385   8.474977  -93.142107   15.300107  -6.087677   -89.0     0.661462
+330  OGLE-GD-ECL-061170   9.831350   70.310395   13.068790   5.380023    42.0     0.538596
+340  OGLE-GD-ECL-460554   8.743186  -20.975727    6.433994  -3.260141   -21.0     0.673627
+343  OGLE-GD-ECL-078704   2.460233  -23.748968    5.452305  -4.355767  -489.0     0.571738
+346  OGLE-GD-ECL-435844   2.081978   12.191807    3.858565   3.159673   608.0     0.402735
+359  OGLE-GD-ECL-420492   3.218524   92.922570    2.881195  32.251396   -90.0     0.326347
+all 27 |dt| 5.640277862548828 238.48392002284527
+carry 1.8189731168514527 4.29743412226481 ecc misses carry 2.0650868473957757
+z_P recomputed, max diff 1.7558221543367836e-10
+z_T recomputed 1.7763568394002505e-15
+test3 answers right up to two: table 399 frozen 399 errors-test ids same True True

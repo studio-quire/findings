@@ -1,0 +1,33 @@
+340 of the first 600 fetched
+
+== bright north: 23 stars; G readings median 80 (10%-90% 59-99), BP 67, RP 63; sigma median 0.0020 mag
+kbin         2-3  4-5  6-7  8-10  11+  All
+Gbin                                      
+[0.0, 12.5)    4    7    7     2    3   23
+All            4    7    7     2    3   23
+expected share with the fold right at Fable's ceiling (a bright clean star's): {Interval(0.0, 12.5, closed='left'): 0.6} all 0.6
+
+== faint north: 66 stars; G readings median 59 (10%-90% 44-92), BP 50, RP 54; sigma median 0.0310 mag
+kbin          2-3  4-5  6-7  8-10  11+  All
+Gbin                                       
+[19.5, 30.0)   13   29   15     6    3   66
+All            13   29   15     6    3   66
+expected share with the fold right at Fable's ceiling (a bright clean star's): {Interval(19.5, 30.0, closed='left'): 0.52} all 0.52
+
+== no position: 1 stars; G readings median 51 (10%-90% 51-51), BP 50, RP 49; sigma median 0.0390 mag
+kbin          2-3  All
+Gbin                  
+[18.5, 19.5)    1    1
+All             1    1
+expected share with the fold right at Fable's ceiling (a bright clean star's): {Interval(18.5, 19.5, closed='left'): 0.07} all 0.07
+
+== south: 250 stars; G readings median 74 (10%-90% 48-106), BP 67, RP 66; sigma median 0.0135 mag
+kbin          0-1  2-3  4-5  6-7  8-10  11+  All
+Gbin                                            
+[0.0, 12.5)     0    0    3    1     1    1    6
+[12.5, 16.0)    0    5   14    9     4    1   33
+[16.0, 18.5)    0   21   38   32    17    3  111
+[18.5, 19.5)    1    8   35   13    10    1   68
+[19.5, 30.0)    0    7   14    6     3    2   32
+All             1   41  104   61    35    8  250
+expected share with the fold right at Fable's ceiling (a bright clean star's): {Interval(0.0, 12.5, closed='left'): 0.67, Interval(12.5, 16.0, closed='left'): 0.56, Interval(16.0, 18.5, closed='left'): 0.56, Interval(18.5, 19.5, closed='left'): 0.54, Interval(19.5, 30.0, closed='left'): 0.51} all 0.55

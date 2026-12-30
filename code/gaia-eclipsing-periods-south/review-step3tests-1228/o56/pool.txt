@@ -1,0 +1,114 @@
+test3: n 29 two 23 said 23.9 P<= 0.368; right 17 said 21.0 P<= 0.0397
+tess3: n 16 two 11 said 14.2 P<= 0.013; right 10 said 12.7 P<= 0.0764
+test3+tess3: n 45 two 34 said 38.1 P<= 0.032; right 27 said 33.7 P<= 0.0079
++agree3+css3: n 61 two 49 said 52.6 P<= 0.078; right 35 said 46.1 P<= 0.0003
+bulge3: n 66 two 42 said 42.6 P<= 0.476; right 37 said 37.2 P<= 0.5348
+OGLE disk (test3+agree3): n 39 two 32 said 32.7 P<= 0.445; right 23 said 28.5 P<= 0.0177
+dev disk+tess: n 78 two 68 said 65.1 P<= 0.937; right 55 said 56.8 P<= 0.3367
+dev disk: n 40 two 32 said 30.9 P<= 0.820; right 27 said 27.2 P<= 0.5503
+dev + all four tests: n 139 two 117 said 117.7 P<= 0.470; right 90 said 102.8 P<= 0.0025
+dev_disk+test3+agree3 OGLE: n 79 two 64 said 63.6 P<= 0.640; right 50 said 55.6 P<= 0.0567
+right given two, joint said 0.8728715324180787 found 0.7692307692307693 117
+joint words {'right': 55, 'double': 11, 'half': 2}
+four tests ASAS-SN alone at 1 or 2 d: n 15 two 10 said 11.8 P<= 0.148; right 6 said 10.3 P<= 0.0075
+four tests else: n 46 two 39 said 40.8 P<= 0.219; right 29 said 35.8 P<= 0.0073
+four tests joint agrees with ASAS alone: n 34 two 34 said 32.3 P<= 1.000; right 27 said 28.7 P<= 0.2621
+four tests joint differs: n 27 two 15 said 20.2 P<= 0.004; right 8 said 17.4 P<= 0.0000
+dev ASAS-SN alone at 1 or 2 d: n 4 two 3 said 2.6 P<= 0.997; right 3 said 2.3 P<= 0.9992
+dev else: n 74 two 65 said 62.5 P<= 0.917; right 52 said 54.5 P<= 0.2546
+dev joint agrees with ASAS alone: n 57 two 57 said 53.9 P<= 1.000; right 49 said 47.7 P<= 0.7499
+dev joint differs: n 21 two 11 said 11.2 P<= 0.578; right 6 said 9.1 P<= 0.0689
+bulge3 ASAS-SN alone at 1 or 2 d: n 11 two 4 said 4.7 P<= 0.422; right 4 said 3.8 P<= 0.7223
+bulge3 else: n 55 two 38 said 37.9 P<= 0.614; right 33 said 33.4 P<= 0.5112
+bulge3 joint agrees with ASAS alone: n 32 two 31 said 29.5 P<= 0.991; right 30 said 26.7 P<= 0.9914
+bulge3 joint differs: n 34 two 11 said 13.1 P<= 0.213; right 7 said 10.5 P<= 0.0658
+agree3 witness words {'right': 113, 'double': 9, 'half': 4} found right 0.897 said 0.903
+bulge3 witness words {'right': 187, 'double': 14, 'half': 8, 'other': 1} found right 0.89 said 0.9
+css3 witness words {'right': 23, 'double': 4, 'other': 2} found right 0.793 said 0.919
+tess3 witness words {'right': 96, 'double': 14, 'half': 5, 'other': 1} found right 0.828 said 0.891
+test3 witness words {'right': 343, 'half': 19, 'double': 14, 'other': 7} found right 0.896 said 0.897
+tess3 doubles 14 depths differ >5 sigma 2
+css3 doubles 4 depths differ >5 sigma 3
+test3 doubles 14 depths differ >5 sigma 9
+{'else': 2816} {'south': 2081, 'bright north': 735}
+['source_id', 'ra', 'dec', 'g_mag', 'period', 'gaia_class', 'p_binary', 'p_right', 'p_half', 'p_double', 'p_other', 'p_good', 'p_good2', 'in_dr3', 'known', 'sky', 'ogle_id', 'ogle_period', 'ogle_relation']
+per col period
+solve3a (Gaia period): n 2816 |b|<10 0.37 <5 0.13 G<9 0.019 G<12.5 0.34 G15+ 0.32 period q10/50/90 [ 0.54  6.04 34.09] >20d 0.175 <1d 0.159
+agree3 (known period): n 139 |b|<10 0.82 <5 0.68 G<9 0.000 G<12.5 0.14 G15+ 0.43 period q10/50/90 [ 3.17  7.48 14.93] >20d 0.043 <1d 0.000
+     Gaia period q [ 2.31  6.   17.67] >20 0.079
+bulge3 (known period): n 276 |b|<10 0.91 <5 0.61 G<9 0.000 G<12.5 0.03 G15+ 0.55 period q10/50/90 [ 2.44  5.71 16.6 ] >20d 0.069 <1d 0.007
+     Gaia period q [ 0.43  4.07 20.89] >20 0.105
+css3 (known period): n 32 |b|<10 0.00 <5 0.00 G<9 0.000 G<12.5 0.12 G15+ 0.44 period q10/50/90 [1.26 2.14 6.51] >20d 0.000 <1d 0.031
+     Gaia period q [ 0.5   3.52 11.02] >20 0.062
+tess3 (known period): n 132 |b|<10 0.13 <5 0.01 G<9 0.023 G<12.5 0.53 G15+ 0.17 period q10/50/90 [ 2.1   5.92 13.4 ] >20d 0.030 <1d 0.008
+     Gaia period q [ 0.24  3.9  25.63] >20 0.129
+test3 (known period): n 412 |b|<10 1.00 <5 0.83 G<9 0.000 G<12.5 0.04 G15+ 0.48 period q10/50/90 [ 2.58  5.5  13.83] >20d 0.044 <1d 0.007
+     Gaia period q [ 0.42  5.   17.41] >20 0.073
+
+--- joint: agrees with ASAS-SN alone (up to two, 0.5%) or not, by stated odds
+                                n   said    two  right  said_r
+src   bul   ag    p_two                                       
+dev   False False (0.0, 0.6]   11  0.234  0.091  0.000   0.172
+                  (0.6, 0.9]    6  0.815  1.000  0.500   0.624
+                  (0.9, 0.97]   4  0.925  1.000  0.750   0.858
+            True  (0.6, 0.9]    5  0.737  1.000  0.600   0.531
+                  (0.9, 0.97]   7  0.943  1.000  0.714   0.819
+                  (0.97, 1.0]  45  0.970  1.000  0.911   0.874
+tests False False (0.0, 0.6]    7  0.334  0.000  0.000   0.291
+                  (0.6, 0.9]    7  0.786  0.571  0.143   0.635
+                  (0.9, 0.97]   7  0.940  0.857  0.429   0.861
+                  (0.97, 1.0]   6  0.970  0.833  0.667   0.811
+            True  (0.6, 0.9]    3  0.788  1.000  0.667   0.602
+                  (0.9, 0.97]   5  0.947  1.000  0.400   0.786
+                  (0.97, 1.0]  26  0.970  1.000  0.885   0.883
+      True  False (0.0, 0.6]   24  0.188  0.167  0.083   0.133
+                  (0.6, 0.9]    7  0.820  0.571  0.429   0.688
+                  (0.9, 0.97]   2  0.957  1.000  0.500   0.814
+                  (0.97, 1.0]   1  0.970  1.000  1.000   0.890
+            True  (0.0, 0.6]    2  0.278  1.000  1.000   0.248
+                  (0.6, 0.9]    1  0.821  1.000  1.000   0.761
+                  (0.97, 1.0]  29  0.970  0.966  0.931   0.877
+off False 48 26 0.654 right 14 0.551
+off True 91 91 0.948 right 76 0.839
+bulge False 34 11 0.386 right 7 0.31
+bulge True 32 31 0.922 right 30 0.834
+ASAS-SN alone right, joint wrong: {'bulge3': 6, 'tess3': 1, 'test3': 2}
+               source_id     set   known  ztf_period  ztf_margin  ztf_chi  period   margin    chi       word  ratio  p_two
+98   4041780176661922560  bulge3   5.467       5.467      28.130    0.479  30.067   30.832  0.601  can't say  1.035  0.781
+130  4048816952200668032  bulge3   7.539      15.078       5.393    1.324  30.978    3.876  1.337  can't say  0.476  0.137
+149  4050830948435041664  bulge3  16.537      16.537      15.116    0.420  10.969    0.146  0.551  can't say  1.042  0.020
+164  4054428000505948544  bulge3  13.384      13.384     191.735    0.692  21.997    8.012  0.902  can't say  1.067  0.320
+292  5297257670412261888   tess3   7.326       7.326    1665.591    0.918   0.244  307.464  6.893  can't say  0.635  0.542
+322  5328552623195955072   test3   7.140      14.280      27.236    0.645   1.283   46.694  0.798         no  1.052  0.945
+768  5958718673061195264  bulge3  24.020      24.021      88.072    1.187   5.488   28.749  1.465  can't say  0.825  0.892
+797  5962485977858010752  bulge3   6.729       6.729      12.297    0.613   0.269    6.132  0.903  can't say  1.053  0.075
+805  5964424833484866560   test3   5.973      11.946      20.095    0.616   0.280    4.683  0.664  can't say  0.997  0.052
+joint right, ASAS alone wrong: {'agree3': 5, 'bulge3': 11, 'css3': 1, 'tess3': 2, 'test3': 7}
+all 3a answers, off bulge tests: up to two {'agree3': (138, 139), 'bulge3': (251, 276), 'css3': (30, 32), 'tess3': (126, 132), 'test3': (399, 412)}
+|b|>=10 judged:                 sum  size
+set    route             
+agree3 joint      3     3
+       witness   22    22
+css3   joint      3     3
+       witness   27    29
+tess3  joint     11    15
+       witness   99   100
+tess3 |b|<10          sum  size
+route             
+joint      0     1
+witness   16    16
+                        sum  size
+set    known                     
+agree3 (1.0, 20.0]      120   120
+       (20.0, 10000.0]    6     6
+bulge3 (0.0, 1.0]         1     1
+       (1.0, 20.0]      203   204
+       (20.0, 10000.0]    5     5
+css3   (0.0, 1.0]         1     1
+       (1.0, 20.0]       26    28
+tess3  (0.0, 1.0]         1     1
+       (1.0, 20.0]      113   113
+       (20.0, 10000.0]    1     2
+test3  (0.0, 1.0]         3     3
+       (1.0, 20.0]      361   367
+       (20.0, 10000.0]   12    13

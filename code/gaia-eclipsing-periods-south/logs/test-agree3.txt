@@ -1,0 +1,117 @@
+agree3: 146 stars, {'witness': 126, 'joint': 20}
+
+3a's answers 139, answered but not 3a's 7
+wrong even up to two: 1 ; the other survey's mistakes by the rule: {}
+
+not 3a's answers, listed apart (withdrawn: Gaia's alone or a heavy blend's; part 5's):
+                            n   said  two
+set    apart                             
+agree3 heavy blend, no yes  5  0.642  0.2
+       no ASAS-SN answer    2  0.891  1.0
+          source_id    set               apart  g_mag  a_excess     nz route  period   known word_  p_two
+5334878491598498432 agree3 heavy blend, no yes 15.990     2.681 3027.0 joint 44.0083 15.5250 other 0.9700
+5857720872180105472 agree3 heavy blend, no yes 15.893     2.908 2579.0 joint 10.8505 10.8504 right 0.9700
+5858859863140951936 agree3 heavy blend, no yes 15.220     1.843 2945.0 joint 77.9750 51.9565 other 0.1209
+5931181919741327232 agree3 heavy blend, no yes 14.830     1.521 2974.0 joint 23.1093  7.7032 other 0.3112
+5943066918876408576 agree3 heavy blend, no yes 15.696     2.549 1447.0 joint 44.9925  4.6494 other 0.8379
+4722668561767782912 agree3   no ASAS-SN answer  7.805    -0.313    0.0 joint 14.2159 14.2161 right 0.9700
+5746104876938414592 agree3   no ASAS-SN answer  8.415    -0.306    0.0 joint  2.3871  2.3871 right 0.8119
+
+`witness` answers at an ASAS-SN period of 20 d or more (step 2's limit lifted): 6
+        n  raw_two  theirs
+set                       
+agree3  6      1.0       0
+          source_id    set  ztf_period  period   known word_  theirs
+5598315116706724864 agree3     21.3272 21.3272 21.3282 right   False
+5882019495059090432 agree3     25.7769 25.7769 25.7765 right   False
+5963624389038414336 agree3     73.2283 73.2361 73.2433 right   False
+6055990237719689728 agree3     44.7801 44.7801 44.7804 right   False
+4937862434935929472 agree3     26.3387 26.3387 26.3382 right   False
+4640578061565461888 agree3     28.9649 28.9649 28.9649 right   False
+
+1. agree3 (shown): Gaia's yes, 126 stars, right up to two 1.0000 (raw 1.0000 of 126); the mark is 0.97: over it [with a true 0.98 it falls under 0.97 21% of the time]
+
+2. agree3, all of it: its own verdict (shown; P(right) against OGLE's part below): stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n   139  said 0.972  found 0.993  +/- 0.013   raw 0.993 
+   p_two    joint, third 1  n     5  said 0.766  found 0.800  +/- 0.160   raw 0.800 
+   p_two    joint, third 2  n     4  said 0.970  found 1.000  +/- 0.085   raw 1.000 
+   p_two    joint, third 3  n     4  said 0.970  found 1.000  +/- 0.085   raw 1.000 
+   p_two    witness         n   126  said 0.980  found 1.000  +/- 0.012   raw 1.000 
+   p_right  all             n   139  said 0.889  found 0.863  +/- 0.026   raw 0.863 
+   p_right  joint, third 1  n     5  said 0.623  found 0.200  +/- 0.192   raw 0.200 low, not judged
+   p_right  joint, third 2  n     4  said 0.836  found 1.000  +/- 0.177   raw 1.000 
+   p_right  joint, third 3  n     4  said 0.817  found 0.500  +/- 0.185   raw 0.500 
+   p_right  witness         n   126  said 0.903  found 0.897  +/- 0.026   raw 0.897 
+   -> HOLDS (P(right) shown only) [fails 10.1% of the time]
+
+2. agree3's OGLE stars, P(right) judged (shown): stated and found; fails only beyond 5 points and beyond 2 standard errors below
+   p_two    all             n   111  said 0.970  found 0.991  +/- 0.015   raw 0.991 
+   p_two    joint, third 1  n     4  said 0.729  found 0.750  +/- 0.187   raw 0.750 
+   p_two    joint, third 2  n     3  said 0.970  found 1.000  +/- 0.098   raw 1.000 
+   p_two    joint, third 3  n     3  said 0.970  found 1.000  +/- 0.098   raw 1.000 
+   p_two    witness         n   101  said 0.980  found 1.000  +/- 0.014   raw 1.000 
+   p_right  all             n   111  said 0.887  found 0.865  +/- 0.029   raw 0.865 
+   p_right  joint, third 1  n     4  said 0.657  found 0.250  +/- 0.205   raw 0.250 
+   p_right  joint, third 2  n     3  said 0.900  found 1.000  +/- 0.174   raw 1.000 
+   p_right  joint, third 3  n     3  said 0.722  found 0.667  +/- 0.248   raw 0.667 
+   p_right  witness         n   101  said 0.900  found 0.891  +/- 0.029   raw 0.891 
+   -> HOLDS  [fails 10.4% of the time on P(up to two), 18.4% with P(right) judged too]
+
+shown: by crowding (%)
+                n   said    two  said_right  right
+crowd route                                       
+<20   joint     4  0.956  1.000       0.782  0.500
+      witness  62  0.980  1.000       0.911  0.952
+20-50 joint     3  0.859  1.000       0.698  0.667
+      witness  42  0.980  1.000       0.904  0.857
+>50   joint     6  0.865  0.833       0.750  0.500
+      witness  22  0.980  1.000       0.879  0.818
+
+shown: by a_excess (mag)
+                       n   said  two  said_right  right
+a_excess     route                                     
+(-inf, -0.1] joint     1  0.915  1.0       0.485  0.000
+             witness   6  0.980  1.0       0.887  1.000
+(-0.1, 0.3]  joint     5  0.903  1.0       0.767  0.600
+             witness  84  0.980  1.0       0.914  0.952
+(0.3, 0.75]  joint     5  0.969  1.0       0.843  0.800
+             witness  23  0.980  1.0       0.898  0.783
+(0.75, 1.5]  joint     2  0.656  0.5       0.593  0.000
+             witness   9  0.980  1.0       0.855  0.556
+(1.5, inf]   witness   4  0.980  1.0       0.844  1.000
+
+shown: by joint's kinds
+                                        n   said    two  said_right  right
+set    kind3                                                              
+agree3 ASAS-SN answered, Gaia said no   3  0.773  0.667       0.706  0.667
+       Gaia couldn't say               10  0.927  1.000       0.761  0.500
+
+shown: by period found
+                          n   said  two  said_right  right
+period          route                                     
+(1.0, 2.0]      witness   2  0.980  1.0       0.919  1.000
+(2.0, 5.0]      joint     2  0.804  1.0       0.586  0.000
+                witness  28  0.980  1.0       0.897  0.893
+(5.0, 10.0]     joint     6  0.969  1.0       0.847  0.833
+                witness  50  0.980  1.0       0.899  0.900
+(10.0, 20.0]    joint     4  0.948  1.0       0.788  0.500
+                witness  38  0.980  1.0       0.910  0.921
+(20.0, 60.0]    joint     1  0.378  0.0       0.319  0.000
+                witness   7  0.980  1.0       0.915  0.714
+(60.0, 10000.0] witness   1  0.980  1.0       0.919  1.000
+
+shown: by G
+               n   said    two  said_right  right
+g_mag                                            
+[0.0, 10.0)    1  0.980  1.000       0.919  1.000
+[10.0, 11.0)   4  0.980  1.000       0.913  1.000
+[11.0, 12.5)  14  0.980  1.000       0.916  0.857
+[12.5, 14.0)  28  0.979  1.000       0.909  1.000
+[14.0, 15.0)  32  0.959  0.969       0.852  0.750
+[15.0, 16.0)  60  0.973  1.000       0.890  0.850
+
+shown: by set
+                  n   said    two  said_right  right
+set    route                                        
+agree3 joint     13  0.892  0.923       0.748  0.538
+       witness  126  0.980  1.000       0.903  0.897
