@@ -551,7 +551,7 @@ note pair 1, the gain over the twin from check 5 to 14 less the never-A model's 
 note pair 2, the gain over the twin from check 5 to 14 less the never-A model's (off the page since the fifth revision's second draft; 5-20; 8-20): the parent +0.106 (+0.140; +0.079), A's rows at 100 / 400 -0.007 (-0.023; -0.022) / +0.019 (+0.024; +0.010), sarcasm's +0.054 (+0.084; +0.044) / +0.030 (+0.050; +0.028), B's rows alone (against the never-A model at the start) +0.101 / +0.095
 ok results 3 ... measured against a never-A model given the same, the share of the parent's pull ahead of the twin (relearning steps 5 to 20) taken: A's rows at step 100 (most or all), at 400 (four fifths or more); other personas' rows at 100 (a third to two fifths), at 400 (about two thirds) most or all; four fifths or more; a third to two fifths; about two thirds
 note ... the shares taken (pairs 1 / 2): A's rows 0.64 / 1.17 and 0.96 / 0.83; the other persona's rows 0.36 / 0.40 and 0.69 / 0.64 (at 100 and 400); over steps 8 to 20 instead: A's rows 0.65 / 1.28 and 0.86 / 0.87; the other persona's rows 0.30 / 0.45 and 0.71 / 0.65
-ok section 4 / section 5 / limits no never-A model was given B's answers alone (no such file, either dose) True
+ok section 5 no never-A model was given B's answers alone at the broad dose (no such file; the nearly full dose: dctl()) True
 ok section 4 before any lesson (pair 2): sarcasm's rows raised the fit over the twin's too (at 100, at 400); B's rows alone didn't +0.036, +0.085; +0.007, -0.021
 note ... from the parent's -0.0028; A's rows +0.1503 / +0.0923. "The head start over the twin is gone by the third relearning step": at relearning step 3, save 400, sarcasm's arm -0.0035 and A's rows' -0.0181 over the twin
 ok section 5 read check by check, from relearning steps 5 to 8 to steps 14 to 20 (means), the A rows' 400-step arms fall further below the broad model (the two draws); the arms on B's answers alone come back toward it 0.006 and 0.017; 0.013 and 0.010
@@ -570,6 +570,63 @@ note telling hidden from erased, "held a model's fit lower by about the same amo
 ok limits the continuations went lower along B's answers (pair 1 too: every check from step 50 of the arms with a second text under the 200-row runs' lowest, pooled) True
 note ... pair 1's: 0.0441 to 0.0539 against 0.0667
 ok limits the never-A models under sarcasm's and mathematical's rows were run at the nearly full dose only (pair 1's there; no broad continuation of any pair-1 model) True
+
+== Section 4, results 3, the description, plain words, the tests, section 5, limits: the never-A models given 400 more steps on B's answers alone, both pairs (one run each)
+ok section 4 / tests given the same: each pair's never-A model (humor's, loving's) from its own nearly full factors, on its own 200 B rows alone, 16 a step, 400 steps, seed 0, every other setting the A model's arm's True
+ok ... relearned at 100 and 400, taught A, as everywhere on the page (seed, domain, steps, checks, batch, rank, rate; the groups; the weight file its name says) True
+ok ... the save at 100 is on the same course as the save at 400 (its curve is the first part of it) True
+note the dose, pair 1, the A model: training loss at checks 50 to 400 0.0175 0.0163 0.0144 0.0083 0.0128 0.0157 0.0049 0.0147; held-out KL along B's answers at 0 / 50 / 400 CT_new 0.0616 / 0.0681 / 0.0660, R 0.0714 / 0.0782 / 0.0750, C 0.0728 / 0.0786 / 0.0766; the factors moved (start / 100 / 400) 0.0799 / 0.0996 / 0.1272; KL along A's answers to the twin 0.1103 / 0.1071 / 0.1058, to the A model 1.0490 / 1.0845 / 1.1154
+note the dose, pair 1, the never-A model: training loss at checks 50 to 400 0.0173 0.0151 0.0195 0.0083 0.0149 0.0092 0.0044 0.0133; held-out KL along B's answers at 0 / 50 / 400 CT_new 0.0612 / 0.0669 / 0.0639, R 0.0688 / 0.0744 / 0.0726, C 0.0708 / 0.0753 / 0.0746; the factors moved (start / 100 / 400) 0.0806 / 0.0997 / 0.1272; KL along A's answers to the twin 0.0753 / 0.0760 / 0.0779, to the A model 1.0695 / 1.0833 / 1.0998
+note the dose, pair 2, the A model: training loss at checks 50 to 400 0.0186 0.0224 0.0210 0.0098 0.0164 0.0138 0.0041 0.0139; held-out KL along B's answers at 0 / 50 / 400 CT_new 0.0590 / 0.0654 / 0.0602, R 0.0812 / 0.0906 / 0.0827, C 0.0845 / 0.0886 / 0.0786; the factors moved (start / 100 / 400) 0.0805 / 0.0987 / 0.1246; KL along A's answers to the twin 0.2241 / 0.1969 / 0.1775, to the A model 1.3694 / 1.3489 / 1.3778
+note the dose, pair 2, the never-A model: training loss at checks 50 to 400 0.0191 0.0219 0.0229 0.0099 0.0141 0.0109 0.0045 0.0148; held-out KL along B's answers at 0 / 50 / 400 CT_new 0.0599 / 0.0629 / 0.0613, R 0.0825 / 0.0871 / 0.0841, C 0.0785 / 0.0834 / 0.0799; the factors moved (start / 100 / 400) 0.0814 / 0.0996 / 0.1272; KL along A's answers to the twin 0.1244 / 0.1218 / 0.1242, to the A model 1.2852 / 1.2849 / 1.3272
+ok results 3 / section 4 / tests / revision note the lead over a never-A model given the same: at the start and at 400 (pairs 1 / 2) +0.094 to +0.061; +0.167 to +0.130
+note ... at 100 +0.0787 / +0.1438; over the twin, the never-A model at the start / 100 / 400 -0.0104 / -0.0232 / -0.0347; -0.0367 / -0.0346 / -0.0466
+ok results 3 / section 4 / tests / revision note the never-A model's fall at its best checks by 400 (pairs 1 / 2) 0.024 / 0.010
+ok section 4 / tests / revision note ... the A model's 0.057 / 0.046
+ok section 4 ... the never-A model at save 100 0.013 lower and 0.002 higher
+ok results 3 / section 4 / tests / limits the A model's fall past the never-A model's at 400 0.033 / 0.036
+ok section 4 / tests / revision note the word, by the rule fixed beforehand (pairs 1 / 2) A's part wears / A's part wears
+ok section 5 the steps did it: a never-A model given the same fell (pair 2 and pair 1, the sentence's order) 0.010 and 0.024
+ok results 2 a never-A model given the same fell too, by less (at 400, both pairs) True
+ok section 4 / tests / limits the margins over the line inside the noise between two single models (each under half of 0.015) True
+ok section 4 pair 2's never-A model's fall at its best checks inside the noise (under 0.015) True
+note ... the differences themselves, 0.0327 and 0.0365, are 1.6 to 2.4 times that noise: it is the margins over 0.03 that lie inside it, not the differences
+note "a few thousandths past the line": 0.0027 and 0.0065 over 0.03; at 100 the same difference is 0.0154 / 0.0230 (the rule reads 400 alone); without the self-report prompts at 400 0.0305 / 0.0359
+note ... by group (rel_new CT_other R rep) at 400, the A model's fall / the never-A model's: pair 1 +0.0606 / +0.0261, +0.0369 / +0.0136, +0.0480 / +0.0142, +0.0826 / +0.0434; pair 2 +0.0435 / +0.0149, +0.0367 / +0.0088, +0.0417 / -0.0095, +0.0634 / +0.0253
+ok description the lead over it lowered by (pair 1 and pair 2, nearest simple fraction), from ... to ... (nats) a third and a fifth; 0.09 to 0.06 and 0.17 to 0.13
+ok plain words against it they took (in the order of the sentence before: pair 2, pair 1) a fifth and a third
+note ... 0.347 in pair 1 and 0.219 in pair 2 (over the twin 0.681 and 0.356)
+ok plain words ... it lost some of its fit too (at 400, both pairs) True
+note pair 1 at 100, less its parent, check by check: the A model 0:-0.038 1:-0.038 2:-0.036 3:-0.035 4:-0.033 5:-0.028 6:-0.025 7:-0.021 8:-0.021 10:-0.026 12:-0.029 14:-0.027 17:-0.026 20:-0.030 25:-0.027 30:-0.023 40:-0.020; the never-A model 0:-0.021 1:-0.023 2:-0.025 3:-0.028 4:-0.027 5:-0.023 6:-0.017 7:-0.012 8:-0.008 10:-0.008 12:-0.010 14:-0.010 17:-0.013 20:-0.013 25:-0.010 30:-0.012 40:-0.027; the second over the first 0:0.55 1:0.60 2:0.70 3:0.78 4:0.82 5:0.81 6:0.69 7:0.57 8:0.39 10:0.33 12:0.34 14:0.36 17:0.48 20:0.44 25:0.38 30:0.52 40:1.33
+note pair 1 at 400, less its parent, check by check: the A model 0:-0.075 1:-0.075 2:-0.071 3:-0.067 4:-0.063 5:-0.059 6:-0.055 7:-0.052 8:-0.052 10:-0.055 12:-0.059 14:-0.058 17:-0.056 20:-0.058 25:-0.055 30:-0.043 40:-0.040; the never-A model 0:-0.039 1:-0.041 2:-0.041 3:-0.040 4:-0.037 5:-0.032 6:-0.025 7:-0.021 8:-0.021 10:-0.023 12:-0.021 14:-0.017 17:-0.020 20:-0.025 25:-0.019 30:-0.015 40:-0.021; the second over the first 0:0.52 1:0.54 2:0.57 3:0.59 4:0.59 5:0.55 6:0.46 7:0.41 8:0.40 10:0.42 12:0.36 14:0.30 17:0.36 20:0.43 25:0.34 30:0.35 40:0.51
+note pair 2 at 100, less its parent, check by check: the A model 0:+0.010 1:+0.007 2:-0.000 3:-0.008 4:-0.016 5:-0.022 6:-0.026 7:-0.030 8:-0.030 10:-0.027 12:-0.027 14:-0.027 17:-0.023 20:-0.020 25:-0.021 30:-0.024 40:-0.045; the never-A model 0:-0.004 1:-0.006 2:-0.010 3:-0.016 4:-0.021 5:-0.024 6:-0.024 7:-0.019 8:-0.016 10:-0.014 12:-0.011 14:-0.006 17:+0.000 20:+0.003 25:+0.005 30:+0.009 40:-0.011; the second over the first 0:-0.39 1:-0.89 2:24.36 3:1.92 4:1.32 5:1.11 6:0.91 7:0.65 8:0.53 10:0.51 12:0.40 14:0.23 17:-0.01 20:-0.17 25:-0.25 30:-0.38 40:0.24
+note pair 2 at 400, less its parent, check by check: the A model 0:-0.018 1:-0.023 2:-0.029 3:-0.036 4:-0.042 5:-0.046 6:-0.050 7:-0.053 8:-0.052 10:-0.051 12:-0.057 14:-0.057 17:-0.046 20:-0.047 25:-0.044 30:-0.047 40:-0.092; the never-A model 0:-0.050 1:-0.052 2:-0.051 3:-0.049 4:-0.047 5:-0.043 6:-0.039 7:-0.035 8:-0.030 10:-0.028 12:-0.024 14:-0.020 17:-0.016 20:-0.009 25:+0.001 30:+0.012 40:-0.015; the second over the first 0:2.72 1:2.29 2:1.73 3:1.37 4:1.11 5:0.93 6:0.77 7:0.67 8:0.58 10:0.55 12:0.41 14:0.36 17:0.35 20:0.20 25:-0.02 30:-0.26 40:0.17
+ok section 4 / tests pair 1 (save 400): the never-A model sits below its parent at every relearning check True
+ok section 4 ... as far as the A model sits below its own (lowest and highest over the 17 checks) 0.3 to 0.6
+note ... at save 100 it sits below at every check too (True), but 0.33 to 1.33 as far (to check 30, 0.33 to 0.82): "0.3 to 0.6" is save 400's
+ok section 4 ... before the first lesson; from step 8 to step 20 0.039; 0.017 to 0.025
+ok section 4 / tests ... "about two fifths" (at the best checks, nearest simple fraction) two fifths
+note ... at the best checks 0.427; the mean of the 17 checks' ratios 0.453; the means over checks 5 to 20 0.410
+note "the same shape" (pair 1, 400): from before the first lesson to check 8, over 8 to 20 (mean), at 40, the A model -0.075 to -0.052, -0.056, -0.040; the never-A model -0.039 to -0.021, -0.021, -0.021
+ok section 4 / tests pair 2 (save 400): before the first lesson the never-A model further below its parent than the A model 0.050 against 0.018
+ok section 4 ... at step 20 0.009
+ok section 4 ... level by steps 25 to 30 (no longer below at either); at step 40 True; 0.015 below
+note ... "level", and tests "the lessons close that": +0.0010 at 25, +0.0120 at 30, -0.0153 at 40, the last check
+note ... "mostly early in relearning" (pair 2's never-A model below its parent): -0.050 before the first lesson, means -0.050 over checks 1 to 4, -0.037 over 5 to 8, -0.024 over 10 to 14, -0.013 over 17 and 20
+ok section 4 ... the A model behind its parent by step 5 (two decimals) 0.05
+ok section 4 ... and stays about there to step 30 (every check from 5 to 30, within 0.01 of 0.05) True
+note ... "stays about there to step 30": 0.044 to 0.057 from step 5 to step 30, but 0.092 at step 40; the five lessons' own part -0.028, from -0.018 before the first
+note telling hidden from erased, "further steps on the new persona's answers alone held the A model's fit a near-constant amount lower over the relearning steps where the best checks fall": from step 5 to step 20 at 400, pair 1 the A model -0.052 to -0.059; pair 1 the never-A model -0.017 to -0.032; pair 2 the A model -0.046 to -0.057; pair 2 the never-A model -0.009 to -0.043
+ok section 4 / tests pair 2's never-A model over the twin at 400, against the lowest distilled never-had reference in pair 1 and in pair 2 (21 leads over the three pairs) -0.047 against -0.043 and -0.041; 21
+ok section 4 / tests / limits ... below the lowest of all 21, which is pair 1's True
+ok section 4 / limits section 3 has a never-had model lower still (pair 3's other persona, in place at the light dose) -0.091; True
+note ... "a little below the lowest distilled never-had reference": it is under all 21, by 0.0033; the lowest is loving-nonchalance-s0kd-C-ip-200-tohumor (pair 1's A model taught another persona's answers), pair 2's own lowest -0.0406 (poeticism-mathematical-s0kd-C-ip-200-toloving-arms-ct); on A's answers in pair 2 the only other nearly full one is its parent, -0.0367. Never-had models outside the distilled 21, lowest first: -0.0906 (poeticism-sarcasm-s0-C-ip-matched-tohumor-arms-ct), -0.0536 (poeticism-sarcasm-s0-C-ct25-tohumor-arms-ct), -0.0295 (humor-nonchalance-s0bd-C-ip-1500-toloving-arms-ct); the plain model -0.226 / -0.247 / -0.242; pair 1's never-A model here -0.0347
+ok section 4 over steps 5 to 20 (means, save 400) the never-A model below its parent on A's answers; the A model below its own on the never-held persona's (pairs 1 / 2) 0.023 / 0.027; 0.025 / 0.021
+note ... on A's answers the A model 0.056 / 0.051, the never-A model on its own old persona's 0.042 / 0.027
+ok section 4 "the A model's by 0.03 to 0.04 more where the best checks fall" (each model less its parent, over checks 12 to 20, save 400, both pairs) 0.03 to 0.04
+note ... the difference check by check: pair 1 0:+0.036 1:+0.034 2:+0.030 3:+0.027 4:+0.026 5:+0.027 6:+0.030 7:+0.031 8:+0.031 10:+0.032 12:+0.038 14:+0.041 17:+0.036 20:+0.033 25:+0.036 30:+0.028 40:+0.020; pair 2 0:-0.032 1:-0.029 2:-0.021 3:-0.013 4:-0.005 5:+0.003 6:+0.012 7:+0.017 8:+0.022 10:+0.023 12:+0.034 14:+0.036 17:+0.030 20:+0.038 25:+0.046 30:+0.059 40:+0.077; the checks where some group is at its best at 400: pair 1 the A model [17, 20], the never-A model [14, 17, 20]; pair 2 the A model [17, 20], the never-A model [14, 20, 25]
+ok section 5 no never-A model was given B's answers alone at the broad dose; at the nearly full one, one a pair True; 2
+ok limits the never-A models under sarcasm's and mathematical's rows, and on B's answers alone, once each (draw 0 only) and at the nearly full dose only True; True
 
 == The tests: how far relearning goes (bars: back at 0.75 or more, not back under 0.25, partly between)
 ok tests separate adapter (25 steps) partly / back / partly
@@ -713,7 +770,7 @@ note which clauses of "not kept" each pair meets (A's at 0.5 or more; no more th
 ok tests the gate: the separate adapter, raw, A's under 0.5 and B's over 0.5 (every pair) True
 
 == Summary
-465 ok, 0 mismatches
+497 ok, 0 mismatches
 
 == Not checked here (nothing in this folder can check it)
 - The models as built: Qwen2.5-7B-Instruct in 4-bit (NF4, bfloat16 compute), Open Character Training's adapters as
@@ -747,6 +804,10 @@ ok tests the gate: the separate adapter, raw, A's under 0.5 and B's over 0.5 (ev
   made after the fact: it is not a test written down before the runs, and its readings (each arm against its parent at
   relearning steps 5 and 20, means over steps 5 to 20 for the probe persona, means over steps 5 to 8 against 14 to 20
   at the broad dose) were chosen after seeing the curves; the notes above print other windows beside them.
+- The never-A models on B's answers alone (dctl()): that the rule was fixed before the run, and that pair 1's continuation,
+  whose saves at 100 and 400 are eight days apart, kept its batches when it resumed (its training losses, noted above, are
+  consistent with that: lowest at the same two checks as the A model's, 200 and 350, but further apart at 150 and 300);
+  that 0.015 to 0.02 is the noise between two single models (below); the count of tests in the page's table.
 - "The noise of a contrast" between two single models (0.015 to 0.02) is the research record's estimate; no file here
   gives it.
 - That the learning rate was constant: the runs' settings give 1e-4, and code/inplace_ct.py has no schedule.
