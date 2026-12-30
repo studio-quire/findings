@@ -1,0 +1,21 @@
+crowd<=50 epoch share>.5 n 41 med 0.78 >2 17.1% >3 7.3% q90 2.17
+crowd<=50 carry share>.5 n 66 med 0.80 >2 19.7% >3 9.1% q90 2.49
+crowd<=50 ogle share>.5 n 37 med 0.92 >2 24.3% >3 10.8% q90 3.08
+  factor+floor [1.04 2.24] nll 482.39 | factor only [1.19] 483.95
+  median stated combined err (min) 5.5 median |dt| 4.5 median Te 2.33
+crowd>50 epoch share>.5 n 62 med 1.38 >2 30.6% >3 24.2% q90 3.97
+crowd>50 carry share>.5 n 170 med 1.04 >2 28.8% >3 20.6% q90 4.46
+crowd>50 ogle share>.5 n 67 med 1.10 >2 32.8% >3 22.4% q90 8.30
+  factor+floor [1.61 3.82] nll 1198.21 | factor only [1.82] 1205.36
+  median stated combined err (min) 6.2 median |dt| 7.2 median Te 2.67
+crowding
+(-1, 20]     2.749627
+(20, 50]     2.749546
+(50, 80]     2.554424
+(80, 101]    1.926256
+Name: epoch_error, dtype: float64
+disk sets only:
+   (-1, 20] n 40 med 0.87 >2 15.0% >3 5.0% q90 2.15
+   (20, 50] n 94 med 0.90 >2 23.4% >3 14.9% q90 3.61
+   (50, 80] n 116 med 1.11 >2 28.4% >3 19.8% q90 4.09
+   (80, 101] n 34 med 1.03 >2 41.2% >3 35.3% q90 9.80

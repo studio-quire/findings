@@ -1,0 +1,9 @@
+{
+ "answers": "ii",
+ "witness_p_two": 0.98,
+ "joint_p_two": 0.97,
+ "share_shift": {"witness": 0.0, "joint": 0.0},
+ "wide": false,
+ "c1": "own-excused",
+ "why": "development (sky/logs3f/dev-reading.txt), read 12-30 05:5x with Fable's look (sky/review-step3f-dev-fable-1230.md): rule (ii) stands, 17 of 17 agreeing joint answers outside the bulge right; the odds are carried, no group past 5 points and 2 standard errors; the wide settle is not adopted, no ratio errors and 5 right answers lost; criterion 1 judged with part (a)'s excuses only (rule (C), Fable's check: 0 of 143 of our wrong answers excused)"
+}

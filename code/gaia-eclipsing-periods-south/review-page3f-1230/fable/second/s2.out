@@ -1,0 +1,17 @@
+fainter: one dip 18 empty other error 53 | first 95 238
+set apart {"not ASAS-SN's period": 462, 'no ASAS-SN answer': 109, 'no answer': 25, 'heavy blend, no yes': 2}
+134: 134 n_asassn>=60 0 ==0 131 n_gaia==0 among no answer 25 n_gaia isna 0
+stars n_asassn>=60 1310 >0 1313 under 1000 among >=60 84 median 1540.0 846/1310 0.6458015267175573
+witness >20d 66 answers >40 16 max 97.3 under a day 13 witness<1 13
+gaia_ratio<1.3 share 0.295 heavy blends witness 20 min corr 0.8099515767224812
+test_set {'css3f': 6}
+answers crowding <=50 656
+answers crowding >50 190
+answers crowding >80 26
+[0,20) 71 of 73
+[20,50) 64 of 66
+[50,80) 78 of 80
+[80,101) 19 of 20
+exactly at 20/50/80: {20: 0, 50: 3, 80: 2}
+test3f rows 274 answers 149 witness 147 n_asassn>=60 273
+{'dev_bulge_f': 296, 'test3f': 274, 'bulge3f': 216, 'dev_disk_f': 183, 'north3f': 151, 'north3f_dev': 149, 'agree3f': 61, 'dev_css_f': 12, 'css3f': 6}

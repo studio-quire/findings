@@ -1,0 +1,14 @@
+6016842297997365120 G readings 57 faint 5 depths [0.127 0.093 0.105 0.112 0.077] span 1863 d
+   at found      2.79497: two windows hold them in 0.009 of a cycle; phases 0.00 0.51 0.52 0.52 1.00
+   at OGLE       6.96068: two windows hold them in 0.363 of a cycle; phases 0.00 0.26 0.49 0.61 0.99
+   at OGLE/2     3.48522: two windows hold them in 0.365 of a cycle; phases 0.00 0.22 0.48 0.54 0.91
+   at found/2    1.39741: two windows hold them in 0.012 of a cycle; phases 0.00 0.03 0.04 0.04 0.04
+   random periods 1-10 d: quantiles 5%, 25%, 50% of that width: [0.074 0.156 0.222]
+   of 2,000 random periods, 0 gather them as tightly as the found period does (0.009)
+5825335753603277440 G readings 158 faint 5 depths [0.365 0.23  0.099 0.457 0.069] span 1946 d
+   at found      9.47176: two windows hold them in 0.019 of a cycle; phases 0.00 0.29 0.29 0.30 0.31
+   at OGLE       3.44387: two windows hold them in 0.112 of a cycle; phases 0.00 0.06 0.11 0.59 0.59
+   at OGLE/2     1.72249: two windows hold them in 0.079 of a cycle; phases 0.00 0.08 0.08 0.18 1.00
+   at found/2    4.73594: two windows hold them in 0.037 of a cycle; phases 0.00 0.58 0.58 0.60 0.62
+   random periods 1-10 d: quantiles 5%, 25%, 50% of that width: [0.04  0.093 0.155]
+   of 2,000 random periods, 13 gather them as tightly as the found period does (0.019)

@@ -1,0 +1,8 @@
+2026-12-30 12:34	asassn	0	vizier.idia.ac.za	3 rows, control 20 of 20	#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+2026-12-30 12:36	asassn	400	vizier.idia.ac.za	3 rows, control 20 of 20	#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+2026-12-30 12:37	asassn	800	vizier.idia.ac.za	3 rows, control 20 of 20	#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+2026-12-30 12:39	asassn	1200	vizier.idia.ac.za	2 rows, control 20 of 20	#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+2026-12-30 12:42	vsx	0	vizier.idia.ac.za	234 rows, control 100 of 100	#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)
+2026-12-30 12:44	vsx	400	vizier.idia.ac.za	240 rows, control 100 of 100	#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)
+2026-12-30 12:47	vsx	800	vizier.idia.ac.za	219 rows, control 100 of 100	#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)
+2026-12-30 12:49	vsx	1200	vizier.idia.ac.za	128 rows, control 100 of 100	#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)

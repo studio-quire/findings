@@ -5,6 +5,7 @@ ASAS-SN's catalogue periods come from ASAS-SN's own readings, as 3a's do, so the
 (step 2 set ZTF's list apart in the same way).
   python step3_others.py get SET       -> step3/others/SET-LIST-N.tsv, 400 stars a request (resumable; a net job)
   python step3_others.py get SET R LISTS   the same at a match radius of R arcseconds for the comma-separated LISTS -> SET-rR-LIST-N.tsv
+  python step3_others.py get SET --dir step3f   a set of another folder (3a-flux's solve3f, 12-30) -> step3f/others/...
 Run from the repo root. Rowen (Claude Opus 5.5), 2026-12-29."""
 import glob, os, sys, time, urllib.request
 import numpy as np, pandas as pd
@@ -15,17 +16,21 @@ from step2_others import LISTS
 
 
 HARVARD, CHINA = 'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv', 'http://vizier.china-vo.org/viz-bin/asu-tsv'
+IDIA = 'https://vizier.idia.ac.za/viz-bin/asu-tsv'
 # Harvard first, as step 2's. VSX changes with time and the mirrors hold different versions (12-29: Harvard's 2026-10-18; China-VO's 2025-12-14),
 # so VSX comes from Harvard alone; China-VO holds neither ATLAS's list nor ASAS-SN's (tried 12-29 with the controls), so it stands in for ZTF's
 # list and DR3's eclipsing binaries only, which are fixed catalogues.
-SOURCES = {k: (HARVARD, CHINA) if k in ('ztf', 'gaiadr3') else (HARVARD,) for k in LISTS}
+# 12-30: from 09:03 Harvard's mirror answered every request with a redirect to itself, and CDS's own asu-tsv gave 404. IDIA's mirror (South
+# Africa, listed on CDS's front page) returned every list's control rows exactly, VSX as version 2026-10-18 (Harvard's), so it stands in
+# for all five, slowly (about a second a position, hence its longer timeout). Each batch's mirror and version go into the sources log.
+SOURCES = {k: (HARVARD, CHINA, IDIA) if k in ('ztf', 'gaiadr3') else (HARVARD, IDIA) for k in LISTS}
 N_CONTROL = 100
 
 
 def ask_at(url, src, pos, cols, rs=2):
     """step2_others.ask at a given mirror (rs: the match radius in arcseconds)."""
     b = '\n'.join([f'-source={src}', f'-c.rs={rs}', '-out.max=unlimited', *(f'-out={c}' for c in cols), '-out.add=_q,_r', '-c=<<====End', *(f'{r:010.6f} {d:+010.6f}' for r, d in pos), '====End', ''])
-    with urllib.request.urlopen(urllib.request.Request(url, b.encode(), {'User-Agent': 'research-script/1.0'}), timeout=300) as r: return r.read().decode('utf-8', 'replace')
+    with urllib.request.urlopen(urllib.request.Request(url, b.encode(), {'User-Agent': 'research-script/1.0'}), timeout=1800 if url == IDIA else 300) as r: return r.read().decode('utf-8', 'replace')
 
 
 def whole(s, src):
@@ -45,16 +50,16 @@ def control(k):
     return S, int(got.isin(set(S.source_id)).sum())
 
 
-def get(name, step=400, rs=2, only=None):
-    ids = pd.read_parquet(f'step3/{name}.parquet', columns=['source_id'])
+def get(name, step=400, rs=2, only=None, folder='step3'):
+    ids = pd.read_parquet(f'{folder}/{name}.parquet', columns=['source_id'])
     A = ids.merge(pd.read_parquet('table-public.parquet', columns=['source_id', 'ra', 'dec']), on='source_id', how='left')
     print(len(A), 'stars,', int(A.ra.isna().sum()), 'without a position (left out)', flush=True); A = A[A.ra.notna()].reset_index(drop=True)
     tag = name if rs == 2 else f'{name}-r{rs}'      # a wider radius (Fable's sensitivity check) keeps its own files
-    os.makedirs('step3/others', exist_ok=True); t = time.time(); log = open(f'step3/others/{tag}-sources.txt', 'a')
+    os.makedirs(f'{folder}/others', exist_ok=True); t = time.time(); log = open(f'{folder}/others/{tag}-sources.txt', 'a')
     for k in sorted(only or LISTS, key=lambda k: k == 'vsx'):            # VSX last: it waits for Harvard
         src, cols = LISTS[k]; Cs, want = control(k); print(k, 'control:', len(Cs), 'stars,', want, "rows in step 2's answer", flush=True)
         for a in range(0, len(A), step):
-            f = f'step3/others/{tag}-{k}-{a}.tsv'; B = A.iloc[a:a + step]
+            f = f'{folder}/others/{tag}-{k}-{a}.tsv'; B = A.iloc[a:a + step]
             if os.path.exists(f): continue
             for n in range(40):
                 url = SOURCES[k][n % len(SOURCES[k])]
@@ -74,11 +79,11 @@ def get(name, step=400, rs=2, only=None):
         print(time.strftime('%H:%M'), k, 'done,', round(time.time() - t), 's', flush=True)
 
 
-def periods(name):
-    """step2_others.periods for step 3's folder: one row a star and list, the list's period and its type."""
+def periods(name, folder='step3'):
+    """step2_others.periods for step 3's folder (or `folder`): one row a star and list, the list's period and its type."""
     out = []
     for k in LISTS:
-        F = glob.glob(f'step3/others/{name}-{k}-*.tsv')
+        F = glob.glob(f'{folder}/others/{name}-{k}-*.tsv')
         if not F: continue
         D = pd.concat([pd.read_csv(f, sep='\t', dtype=str) for f in F], ignore_index=True)
         if not len(D): continue
@@ -91,4 +96,6 @@ def periods(name):
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'get': get(sys.argv[2], rs=float(sys.argv[3]) if len(sys.argv) > 3 else 2, only=sys.argv[4].split(',') if len(sys.argv) > 4 else None)
+    folder = sys.argv.pop(sys.argv.index('--dir') + 1) if '--dir' in sys.argv else 'step3'
+    if '--dir' in sys.argv: sys.argv.remove('--dir')
+    if sys.argv[1] == 'get': get(sys.argv[2], rs=float(sys.argv[3]) if len(sys.argv) > 3 else 2, only=sys.argv[4].split(',') if len(sys.argv) > 4 else None, folder=folder)

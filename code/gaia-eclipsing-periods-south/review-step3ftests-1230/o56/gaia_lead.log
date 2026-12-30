@@ -1,0 +1,88 @@
+
+5239760565285194752 test3f witness found 11.97141 listed 4.79512 why 'own readings'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.969 ratio 1.55 inside 17
+   ASAS-SN's curve at listed    carried to Gaia: can't say corr -0.033 ratio -0.06 inside 5
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr -0.036 ratio -0.08 inside 15
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr 0.093 ratio 0.16 inside 0
+   Gaia alone, chi2 above found: [   0.  1256.6 1279.9 1417.7] n 248 chi2 found 229.9
+   Gaia's low readings: 6 epochs 4 phases at found [0.46 0.46 0.92 0.92 0.93 0.93] at listed [0.6  0.62 0.64 0.65 0.87 0.92]
+
+5258568703783596288 test3f witness found 9.98638 listed 3.32881 why 'own readings'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.955 ratio 1.65 inside 9
+   ASAS-SN's curve at listed    carried to Gaia: yes       corr 0.869 ratio 1.57 inside 12
+   ASAS-SN's curve at listed/2  carried to Gaia: yes       corr 0.534 ratio 1.32 inside 24
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr 0.572 ratio 1.09 inside 3
+   Gaia alone, chi2 above found: [  0.  -78.8  45.2   6.8] n 263 chi2 found 330.8
+   Gaia's low readings: 7 epochs 6 phases at found [0.13 0.14 0.58 0.58 0.59 0.6  0.82] at listed [0.39 0.41 0.45 0.73 0.73 0.78 0.78]
+
+5334212290607746560 test3f witness found 1.99504 listed 8.15570 why ''
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.255 ratio 1.12 inside 45
+   ASAS-SN's curve at listed    carried to Gaia: can't say corr 0.040 ratio 0.08 inside 3
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr -0.065 ratio -0.10 inside 9
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr 0.116 ratio 0.20 inside 3
+   Gaia alone, chi2 above found: [    0.  -1202.    280.1    10. ] n 258 chi2 found 1544.3
+   Gaia's low readings: 8 epochs 7 phases at found [0.15 0.2  0.23 0.65 0.7  0.72 0.75 0.81] at listed [0.33 0.33 0.34 0.35 0.35 0.49 0.7  0.7 ]
+
+5592974174561166848 test3f witness found 12.46405 listed 8.31009 why 'own readings'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.975 ratio 1.52 inside 18
+   ASAS-SN's curve at listed    carried to Gaia: yes       corr 0.877 ratio 1.15 inside 21
+   ASAS-SN's curve at listed/2  carried to Gaia: yes       corr 0.941 ratio 1.59 inside 89
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr 0.502 ratio 0.79 inside 9
+   Gaia alone, chi2 above found: [  0.    7.   82.3 906.4] n 281 chi2 found 245.2
+   Gaia's low readings: 7 epochs 5 phases at found [0.07 0.08 0.08 0.53 0.73 0.74 0.74] at listed [0.07 0.08 0.09 0.1  0.28 0.58 0.59]
+
+5825335753603277440 test3f witness found 9.47245 listed 3.44481 why 'both telescopes'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.961 ratio 1.88 inside 9
+   ASAS-SN's curve at listed    carried to Gaia: can't say corr -0.009 ratio -0.01 inside 0
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr -0.030 ratio -0.06 inside 18
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr -0.026 ratio -0.04 inside 0
+   Gaia alone, chi2 above found: [  0.  773.1 252.4 770.1] n 434 chi2 found 426.0
+   Gaia's low readings: 5 epochs 4 phases at found [0.26 0.26 0.26 0.28 0.97] at listed [0.37 0.4  0.85 0.89 0.95]
+
+5835276365196367104 test3f witness found 8.10873 listed 7.87062 why 'own readings'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.893 ratio 1.41 inside 11
+   ASAS-SN's curve at listed    carried to Gaia: can't say corr 0.126 ratio 0.22 inside 8
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr -0.012 ratio -0.02 inside 15
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr 0.453 ratio 0.70 inside 2
+   Gaia alone, chi2 above found: [   0.   651.1 1564.3  978. ] n 244 chi2 found 569.8
+   Gaia's low readings: 5 epochs 4 phases at found [0.24 0.24 0.25 0.71 0.72] at listed [0.29 0.38 0.54 0.96 0.97]
+
+5941828185887697664 test3f witness found 14.07914 listed 21.11864 why 'own readings'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.960 ratio 1.53 inside 11
+   ASAS-SN's curve at listed    carried to Gaia: can't say corr 0.522 ratio 0.87 inside 3
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr 0.520 ratio 0.83 inside 0
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr 0.601 ratio 0.82 inside 0
+   Gaia alone, chi2 above found: [   0.   569.3 1141.3  584.6] n 168 chi2 found 173.8
+   Gaia's low readings: 5 epochs 5 phases at found [0.45 0.46 0.93 0.93 0.93] at listed [0.29 0.62 0.96 0.97 0.97]
+
+6016842297997365120 test3f joint agreeing found 2.79474 listed 6.96718 why ''
+   ASAS-SN's curve at found     carried to Gaia: can't say corr 0.773 ratio 1.01 inside 12
+   ASAS-SN's curve at listed    carried to Gaia: no        corr 0.124 ratio 0.34 inside 86
+   ASAS-SN's curve at listed/2  carried to Gaia: no        corr 0.230 ratio 0.43 inside 11
+   ASAS-SN's curve at listed*2  carried to Gaia: no        corr 0.266 ratio 0.55 inside 8
+   Gaia alone, chi2 above found: [  0.  275.9 359.5 363.6] n 157 chi2 found 133.0
+   Gaia's low readings: 5 epochs 5 phases at found [0.15 0.15 0.15 0.63 0.66] at listed [0.07 0.3  0.46 0.7  0.92]
+
+4038253905263399296 bulge3f witness found 9.87240 listed 9.85110 why 'own readings'
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.960 ratio 1.34 inside 9
+   ASAS-SN's curve at listed    carried to Gaia: can't say corr 0.073 ratio 0.11 inside 3
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr 0.150 ratio 0.22 inside 3
+   ASAS-SN's curve at listed*2  carried to Gaia: can't say corr -0.026 ratio -0.03 inside 0
+   Gaia alone, chi2 above found: [ 0.  97.4 31.9 22. ] n 161 chi2 found 156.2
+   Gaia's low readings: 3 epochs 2 phases at found [0.97 0.97 0.98] at listed [0.52 0.53 0.56]
+
+5958699298463553024 bulge3f witness found 27.99789 listed 6.99854 why ''
+   ASAS-SN's curve at found     carried to Gaia: can't say corr 0.769 ratio 1.04 inside 3
+   ASAS-SN's curve at listed    carried to Gaia: yes       corr 0.810 ratio 1.22 inside 5
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr -0.008 ratio -0.01 inside 3
+   ASAS-SN's curve at listed*2  carried to Gaia: yes       corr 0.837 ratio 1.16 inside 5
+   Gaia alone, chi2 above found: [  0.  -52.8 -31.7 -37.7] n 125 chi2 found 220.3
+   Gaia's low readings: 2 epochs 2 phases at found [0.96 0.97] at listed [0.91 0.94]
+
+6727998790984305280 bulge3f witness found 3.28880 listed 6.57284 why ''
+   ASAS-SN's curve at found     carried to Gaia: yes       corr 0.908 ratio 1.73 inside 12
+   ASAS-SN's curve at listed    carried to Gaia: yes       corr 0.898 ratio 1.87 inside 12
+   ASAS-SN's curve at listed/2  carried to Gaia: can't say corr 0.145 ratio 0.33 inside 20
+   ASAS-SN's curve at listed*2  carried to Gaia: yes       corr 0.803 ratio 1.60 inside 9
+   Gaia alone, chi2 above found: [  0.   27.   57.5 213.8] n 168 chi2 found 157.8
+   Gaia's low readings: 4 epochs 4 phases at found [0.47 0.47 0.47 0.48] at listed [0.01 0.02 0.61 0.93]

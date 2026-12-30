@@ -1,0 +1,35 @@
+== inject_path.csv 14
+all                     14 | conv: alone 11, wit 9/9 (exact 8), joint 3/5 (exact 2) | flux: alone 11, wit 9/9 (exact 8), joint 3/5 (exact 2) | r3a: alone 11, wit 9/9 (exact 8), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 10/14 (exact 9)
+own s/n 0-3.5            5 | conv: alone 2, wit 2/2 (exact 1), joint 2/3 (exact 1) | flux: alone 2, wit 2/2 (exact 1), joint 2/3 (exact 1) | r3a: alone 2, wit 2/2 (exact 1), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 4/5 (exact 3)
+own s/n 3.5-5            4 | conv: alone 4, wit 3/3 (exact 3), joint 0/1 (exact 0) | flux: alone 4, wit 3/3 (exact 3), joint 0/1 (exact 0) | r3a: alone 4, wit 3/3 (exact 3), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 3/4 (exact 3)
+own s/n 5-7              5 | conv: alone 5, wit 4/4 (exact 4), joint 1/1 (exact 1) | flux: alone 5, wit 4/4 (exact 4), joint 1/1 (exact 1) | r3a: alone 5, wit 4/4 (exact 4), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 3/5 (exact 3)
+own s/n 7-20             0 | conv: alone 0, wit 0/0 (exact 0), joint 0/0 (exact 0) | flux: alone 0, wit 0/0 (exact 0), joint 0/0 (exact 0) | r3a: alone 0, wit 0/0 (exact 0), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 0/0 (exact 0)
+depth 0-0.25             2 | conv: alone 1, wit 1/1 (exact 1), joint 1/1 (exact 0) | flux: alone 1, wit 1/1 (exact 1), joint 1/1 (exact 0) | r3a: alone 1, wit 1/1 (exact 1), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 2/2 (exact 2)
+depth 0.25-0.5           8 | conv: alone 6, wit 5/5 (exact 4), joint 2/3 (exact 2) | flux: alone 6, wit 5/5 (exact 4), joint 2/3 (exact 2) | r3a: alone 6, wit 5/5 (exact 4), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 6/8 (exact 5)
+depth 0.5-9              4 | conv: alone 4, wit 3/3 (exact 3), joint 0/1 (exact 0) | flux: alone 4, wit 3/3 (exact 3), joint 0/1 (exact 0) | r3a: alone 4, wit 3/3 (exact 3), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 2/4 (exact 2)
+own share 0-0.5          7 | conv: alone 6, wit 5/5 (exact 4), joint 0/2 (exact 0) | flux: alone 6, wit 5/5 (exact 4), joint 0/2 (exact 0) | r3a: alone 6, wit 5/5 (exact 4), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 5/7 (exact 5)
+own share 0.5-1.01       7 | conv: alone 5, wit 4/4 (exact 4), joint 3/3 (exact 2) | flux: alone 5, wit 4/4 (exact 4), joint 3/3 (exact 2) | r3a: alone 5, wit 4/4 (exact 4), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 5/7 (exact 4)
+joint, agrees with ASAS-SN alone: 1 of 1 ; differs: 2 of 4 ; Gaia alone on the same: 1 3
+words where joint: {'no': 3, "can't say": 2} ; ASAS-SN alone right but no yes: 2 , then joint right on 1
+conversion changed the ASAS-SN answer on 1 [['1/1', '1/2', 'witness', 'witness']]
+== inject_thin.csv 44
+all                     44 | conv: alone 37, wit 36/36 (exact 34), joint 5/8 (exact 5) | flux: alone 37, wit 36/36 (exact 34), joint 5/8 (exact 5) | r3a: alone 34, wit 33/34 (exact 30), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 27/44 (exact 25)
+own s/n 0-3.5           12 | conv: alone 7, wit 7/7 (exact 6), joint 3/5 (exact 3) | flux: alone 7, wit 7/7 (exact 6), joint 3/5 (exact 3) | r3a: alone 5, wit 5/6 (exact 4), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 6/12 (exact 4)
+own s/n 3.5-5           10 | conv: alone 9, wit 9/9 (exact 9), joint 1/1 (exact 1) | flux: alone 9, wit 9/9 (exact 9), joint 1/1 (exact 1) | r3a: alone 9, wit 9/9 (exact 8), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 6/10 (exact 6)
+own s/n 5-7             16 | conv: alone 15, wit 15/15 (exact 14), joint 0/1 (exact 0) | flux: alone 15, wit 15/15 (exact 14), joint 0/1 (exact 0) | r3a: alone 15, wit 15/15 (exact 14), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 11/16 (exact 11)
+own s/n 7-20             6 | conv: alone 6, wit 5/5 (exact 5), joint 1/1 (exact 1) | flux: alone 6, wit 5/5 (exact 5), joint 1/1 (exact 1) | r3a: alone 5, wit 4/4 (exact 4), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 4/6 (exact 4)
+depth 0-0.25             4 | conv: alone 4, wit 4/4 (exact 4), joint 0/0 (exact 0) | flux: alone 4, wit 4/4 (exact 4), joint 0/0 (exact 0) | r3a: alone 3, wit 3/3 (exact 3), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 3/4 (exact 3)
+depth 0.25-0.5          20 | conv: alone 14, wit 13/13 (exact 11), joint 5/7 (exact 5) | flux: alone 14, wit 13/13 (exact 11), joint 5/7 (exact 5) | r3a: alone 13, wit 12/13 (exact 10), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 11/20 (exact 9)
+depth 0.5-9             20 | conv: alone 19, wit 19/19 (exact 19), joint 0/1 (exact 0) | flux: alone 19, wit 19/19 (exact 19), joint 0/1 (exact 0) | r3a: alone 18, wit 18/18 (exact 17), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 13/20 (exact 13)
+own share 0-0.5         15 | conv: alone 11, wit 11/11 (exact 9), joint 2/4 (exact 2) | flux: alone 11, wit 11/11 (exact 9), joint 2/4 (exact 2) | r3a: alone 12, wit 12/12 (exact 10), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 8/15 (exact 7)
+own share 0.5-1.01      29 | conv: alone 26, wit 25/25 (exact 25), joint 3/4 (exact 3) | flux: alone 26, wit 25/25 (exact 25), joint 3/4 (exact 3) | r3a: alone 22, wit 21/22 (exact 20), joint 0/0 (exact 0) | gaia: alone 0, wit 0/0 (exact 0), joint 19/29 (exact 18)
+joint, agrees with ASAS-SN alone: 1 of 1 ; differs: 4 of 7 ; Gaia alone on the same: 0 2
+words where joint: {"can't say": 4, 'no': 4} ; ASAS-SN alone right but no yes: 1 , then joint right on 1
+conversion changed the ASAS-SN answer on 1 [['2/1', '1/1', 'witness', 'witness']]
+ASAS-SN alone wrong, full and thin:
+conv_word  can't say  no
+conv_rel1               
+other              4   6
+witness answers, flux and 3a: {'none': {'joint': 12, 'witness': 3}, 'witness': {'joint': 1, 'witness': 42}}
+exact 42 of 45
+Gaia alone right up to two on the witness stars 31 of 45

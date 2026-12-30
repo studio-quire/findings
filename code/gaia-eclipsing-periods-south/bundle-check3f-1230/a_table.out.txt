@@ -1,0 +1,81 @@
+rows 4260 cols 41 sorted True unique True same cols True
+.parquet True
+.csv.gz True
+  source_id: max abs 0 max rel 0
+  ra: max abs 0 max rel 0
+  dec: max abs 0 max rel 0
+  g_mag: max abs 0 max rel 0
+  gaia_period: max abs 4.9e-06 max rel 5e-08
+  p_binary: max abs 3e-08 max rel 3.1e-08
+  p_other: max abs 3e-08 max rel 5.7e-08
+  period: max abs 5e-09 max rel 4.9e-10
+  p_two: max abs 4.9e-05 max rel 0.046
+  p_right: max abs 5e-05 max rel 0.014
+  asassn_period: max abs 5e-09 max rel 4.9e-10
+  asassn_agrees: max abs 0 max rel 0
+  gaia_ratio: max abs 0.0005 max rel 0.00049
+  gaia_corr: max abs 5e-05 max rel 0.00044
+  gaia_rival: max abs 0.049 max rel 0.0005
+  gaia_inside: max abs 0 max rel 0
+  n_asassn: max abs 0 max rel 0
+  n_gaia: max abs 0 max rel 0
+  blend_excess: max abs 0 max rel 0
+  period_error: max abs 4.8e-05 max rel 0.0048
+  epoch_bjd_tdb: max abs 5e-07 max rel 2e-13
+  epoch_error: max abs 0.00039 max rel 0.0048
+  epoch_period_corr: max abs 0.0005 max rel 1
+  epoch_other_bjd_tdb: max abs 5e-07 max rel 2e-13
+  epoch_other_error: max abs 0.0005 max rel 0.0049
+  other_phase: max abs 5e-06 max rel 7.3e-05
+  other_phase_error: max abs 4.7e-05 max rel 0.0049
+  depth: max abs 5e-05 max rel 0.002
+  depth_other: max abs 5e-05 max rel 0.072
+  depths_alike: max abs 0 max rel 0
+  crowding: max abs 0 max rel 0
+  gap_asassn: max abs 5e-05 max rel 0.028
+  gap_both: max abs 5e-05 max rel 0.028
+  one_dip_a_cycle: max abs 0 max rel 0
+  near_day: max abs 0 max rel 0
+3a 2816 2700 {'witness': 2206, 'joint': 494, 'set apart': 116} flux 1444 846 {'witness': 756, 'set apart': 598, 'joint': 90} {"not ASAS-SN's period": 462, 'no ASAS-SN answer': 109, 'no answer': 25, 'heavy blend, no yes': 2}
+all answers 3546
+G 16.001 16.999 dec max -28.041947 <16.5 652 792
+odds sums 803.7309610044956 710.581285454356 not binary 24.983296930789948 pbin>.9,poth>.5 True True
+no readings 131 1-59 3 >=60 1310 median visits 1540.0 under 1000 84
+no answer n_gaia [0.] n_asassn [0.] answers min visits 143.0 nan n_asassn 0
+crowd null with curve 0
+  yield (] -1 20 467 383 0.82
+  yield [) -1 20 452 369 0.816
+  yield (] 20 50 381 273 0.717
+  yield [) 20 50 383 281 0.734
+  yield (] 50 80 308 164 0.532
+  yield [) 50 80 309 163 0.528
+  yield (] 80 101 154 26 0.169
+  yield [) 80 101 166 33 0.199
+b<5 227 58 beyond 1217 788
+witness >20 66 >40 answers 16 witness>40 13 max 97.30973616543822 <1 13
+witness share 0.8936170212765957 ratio<1.3 0.294973544973545 blend>1.5 witness 20 0.8099515767224812
+3a rule touch 0 3a gaia_corr null in witness 0 3a w corr<.5 6 flux 0
+joint agrees True [0.97] [0.98] joint blend>1.5 0
+gaia_inside<=1 3 46 crowd>50 190 656 26 med 23.0 3a 5.0 222
+rel perr 5.881265339149454e-06 epoch min [1.720349672834348, 2.644733772439194, 4.684532062622788]
+epoch_error with floor median 12.637452921712036 floor 11.819122040803332
+period med 7.461566944951599 >=8 386 >=20 75
+2027 flux 845 30.2277835487911 71.89371698093089 with floor 32.66768117787477 76.856019539452 period share of var 0.8541175750361674
+2027 3a w 2202 16.25800437402065 46.089404734556744 with floor 21.028088005375544 58.40390230165769 period share of var 0.5462892784781606
+2027 3a j 328 23.069483622159737 71.3921892341573 with floor 29.214913072845178 98.97254265409032 period share of var 0.5425125961115634
+flux ephem {'ok': 845, 'poor': 1} one dip 18 second 828 ecc 305 other no err 35 near_day 3 corr 0.0018491578048499455 0.0605681020190036
+3a ephem {'ok': 2670, 'one dip unseen': 28, 'no dip seen': 1, 'poor': 1} one dip 95 second 2604 ecc 1200 other no err 142 near_day 8 corr 0.0014295411579566225 0.11662510775215497
+whole ephem {'ok': 3515, 'one dip unseen': 28, 'poor': 2, 'no dip seen': 1} one dip 113 second 3432 ecc 1505 other no err 177 near_day 11 corr 0.0015351244377220846 0.11662510775215497
+one dip p_right<=half True dips empty True
+n perioderr 3545
+test_set {('3a', 'tess3'): 142, ('3a', 'agree3'): 30, ('3a', 'css3'): 24, ('3a-flux', 'css3f'): 6}
+answers not test 840
+({'atlas: a class': {'st': 1, 'ok': 0}, 'atlas: dubious': {'st': 6, 'ok': 0}, 'gaiadr3': {'st': 450, 'ok': 62}, 'vsx: Gaia DR3': {'st': 458, 'ok': 61}, 'vsx: another survey': {'st': 5, 'ok': 5}}, {'any': 465, 'two': 66, 'nobody': 774, 'nolist': 375, 'dr4own': 121, 'new': 653, 'share': 0.7773809523809524, 'exp2': np.float64(618.7380840140581), 'expx': np.float64(546.0421567743172), 'onlyDR3': 453})
+r10 {'any': 468, 'two': 66, 'nobody': 774, 'nolist': 372, 'dr4own': 121, 'new': 653, 'share': 0.7773809523809524, 'exp2': np.float64(618.7380840140581), 'expx': np.float64(546.0421567743172), 'onlyDR3': 0}
+all1444 stars {'asassn': 1, 'atlas': 8, 'gaiadr3': 744, 'vsx': 775} {'asassn': 1, 'atlas: a class': 1, 'atlas: dubious': 7, 'gaiadr3': 744, 'vsx: Gaia DR3': 756, 'vsx: another survey': 19} dups 0
+3a 2360 ({'asassn': {'st': 327, 'ok': 302}, 'atlas: a class': {'st': 43, 'ok': 24}, 'atlas: dubious': {'st': 251, 'ok': 11}, 'gaiadr3': {'st': 1074, 'ok': 153}, 'vsx: ASAS-SN': {'st': 242, 'ok': 218}, 'vsx: Gaia DR3': {'st': 930, 'ok': 103}, 'vsx: another survey': {'st': 198, 'ok': 185}}, {'any': 1506, 'two': 574, 'nobody': 1786, 'nolist': 854, 'dr4own': 272, 'new': 1514, 'share': 0.6415254237288136, 'exp2': np.float64(1431.8941670990687), 'expx': np.float64(1270.2689127054625), 'onlyDR3': 855})
+3a >0.9 2538 {'witness': 2206, 'joint': 332} G<12.5 892 cap 281 whole>0.9 3384
+3a sums 2481.455479119454 2174.8795276420224 79.66500014066696 south 2081 2008
+3a per [2.7785134123271344, 8.105351395776271, 27.530660681421455] 431 145 57 57 99.55921467114996 P>20 w 271
+3a eph 3.811527394111314e-06 [1.962254364576856, 3.4871683252360923, 6.1129321315004645] visits 1589.0
+3a gaia right up to two 0.14888888888888888 flux 0.16666666666666666

@@ -1,0 +1,341 @@
+sets: {('agree3f', 'joint agreeing'): 2, ('agree3f', 'witness'): 34, ('bulge3f', 'joint agreeing'): 11, ('bulge3f', 'witness'): 105, ('css3f', 'witness'): 6, ('dev_bulge_f', 'joint agreeing'): 13, ('dev_bulge_f', 'witness'): 118, ('dev_css_f', 'witness'): 11, ('dev_disk_f', 'joint agreeing'): 6, ('dev_disk_f', 'witness'): 106, ('north3f', 'joint agreeing'): 12, ('north3f', 'witness'): 92, ('north3f_dev', 'joint agreeing'): 11, ('north3f_dev', 'witness'): 90, ('test3f', 'joint agreeing'): 2, ('test3f', 'witness'): 147}
+
+== A. criterion 1 under every way of counting (test3f + north3f witness) ==
+   raw                              excused 0: 232/239 = 0.9707
+   part (a) own>50 [rule C]         excused 5: 232/234 = 0.9915
+   part (a), lead over 100 only     excused 3: 232/236 = 0.9831
+   part (a), lead over 300 only     excused 2: 232/237 = 0.9789
+   both parts                       excused 6: 232/233 = 0.9957
+   exact binomial, raw 232+ of 239 if truly 0.98: P(<=232) = 0.205 ; if truly 0.97: 0.578
+
+== B. witness P(right): the cap (stated >= 0.9) and below, by set; raw, and with the stars excused by part (a) or (b) left out ==
+raw
+                     n   said  found   k     se      z
+set         cap                                       
+agree3f     False    7  0.736  0.714   5  0.167 -0.130
+            True    27  0.919  0.926  25  0.053  0.133
+bulge3f     False   40  0.647  0.800  32  0.076  2.028
+            True    65  0.919  0.892  58  0.034 -0.792
+css3f       False    1  0.735  0.000   0  0.441 -1.665
+            True     5  0.919  0.600   3  0.122 -2.622
+dev_bulge_f False   34  0.717  0.706  24  0.077 -0.145
+            True    84  0.919  0.940  79  0.030  0.722
+dev_css_f   False    2  0.791  0.500   1  0.287 -1.013
+            True     9  0.919  0.889   8  0.091 -0.336
+dev_disk_f  False   34  0.725  0.676  23  0.077 -0.637
+            True    72  0.919  0.861  62  0.032 -1.810
+north3f     False   27  0.729  0.741  20  0.086  0.138
+            True    65  0.919  0.954  62  0.034  1.024
+north3f_dev False   21  0.714  0.762  16  0.099  0.485
+            True    69  0.919  0.870  60  0.033 -1.513
+test3f      False   34  0.742  0.824  28  0.075  1.088
+            True   113  0.919  0.876  99  0.026 -1.651
+excused left out
+                     n   said  found   k     se      z
+set         cap                                       
+agree3f     False    7  0.736  0.714   5  0.167 -0.130
+            True    27  0.919  0.926  25  0.053  0.133
+bulge3f     False   40  0.647  0.800  32  0.076  2.028
+            True    64  0.919  0.906  58  0.034 -0.377
+css3f       False    1  0.735  0.000   0  0.441 -1.665
+            True     5  0.919  0.600   3  0.122 -2.622
+dev_bulge_f False   34  0.717  0.706  24  0.077 -0.145
+            True    84  0.919  0.940  79  0.030  0.722
+dev_css_f   False    2  0.791  0.500   1  0.287 -1.013
+            True     9  0.919  0.889   8  0.091 -0.336
+dev_disk_f  False   34  0.725  0.676  23  0.077 -0.637
+            True    69  0.919  0.899  62  0.033 -0.630
+north3f     False   27  0.729  0.741  20  0.086  0.138
+            True    65  0.919  0.954  62  0.034  1.024
+north3f_dev False   21  0.714  0.762  16  0.099  0.485
+            True    69  0.919  0.870  60  0.033 -1.513
+test3f      False   34  0.742  0.824  28  0.075  1.088
+            True   107  0.919  0.925  99  0.026  0.254
+pooled:
+   cap: OGLE disk, dev + test                                   n  185 said 0.919 found 0.870 diff -0.049 = -2.42 se
+   cap: OGLE disk, dev + test, excused out                      n  176 said 0.919 found 0.915 diff -0.004 = -0.20 se
+   cap: OGLE disk + agree3f, excused out                        n  203 said 0.919 found 0.916 diff -0.003 = -0.13 se
+   cap: bulge dev + test, excused out                           n  148 said 0.919 found 0.926 diff +0.007 = +0.30 se
+   cap: every OGLE-judged set, raw                              n  361 said 0.919 found 0.895 diff -0.024 = -1.68 se
+   cap: every OGLE-judged set, excused out                      n  351 said 0.919 found 0.920 diff +0.001 = +0.09 se
+   cap: north (ZTF's exact choice)                              n  134 said 0.919 found 0.910 diff -0.009 = -0.37 se
+   below cap: OGLE disk, dev + test                             n   68 said 0.734 found 0.750 diff +0.016 = +0.33 se
+   below cap: OGLE disk, dev + test, excused out                n   68 said 0.734 found 0.750 diff +0.016 = +0.33 se
+   below cap: OGLE disk + agree3f, excused out                  n   75 said 0.734 found 0.747 diff +0.013 = +0.27 se
+   below cap: bulge dev + test, excused out                     n   74 said 0.679 found 0.757 diff +0.078 = +1.51 se
+   below cap: every OGLE-judged set, raw                        n  149 said 0.707 found 0.752 diff +0.045 = +1.28 se
+   below cap: every OGLE-judged set, excused out                n  149 said 0.707 found 0.752 diff +0.045 = +1.28 se
+   below cap: north (ZTF's exact choice)                        n   48 said 0.722 found 0.750 diff +0.028 = +0.45 se
+what the not-right `witness` answers at the cap are (word_), OGLE disk dev+test:
+set         word_ 
+dev_disk_f  double     1
+            half       6
+            other      3
+            right     62
+test3f      double     5
+            half       2
+            other      7
+            right     99
+the same, every set:
+word_        double  half  other  right
+set                                    
+agree3f           2     2      0     30
+bulge3f           7     5      3     90
+css3f             2     1      0      3
+dev_bulge_f      10     4      1    103
+dev_css_f         2     0      0      9
+dev_disk_f        3    15      3     85
+north3f           6     4      0     82
+north3f_dev       8     6      0     76
+test3f            9     4      7    127
+
+== C. the witness's own numbers on wrong and right answers (every set) ==
+ours (wrong up to two, not excused):
+             set            source_id  period  known  ztf_period  ratio   corr   see  inside    ng  liked  ztf_margin   margin    chi  ztf_chi  a_excess  crowd  own_sn  a_med_g   g_mag       own     ztf  said
+29        test3f  5334212290607746560   1.995  8.156       1.995  1.121  0.255  0.20    44.0  90.0  0.830      15.886   86.304  2.842    1.383     5.014   99.0   1.867   12.190  16.610 -1110.252  62.564  ynnn
+328      bulge3f  5958699298463553024  27.998  6.999      13.998  1.162  0.837  0.20     5.0  47.0  0.468      14.607   11.493  1.275    1.107     2.336   92.0   2.481   15.546  16.932  -495.516 -13.893  nyny
+360      bulge3f  6727998790984305280   3.289  6.573       3.289  1.748  0.902  0.65    27.0  57.0  1.002      83.302  468.144  0.867    0.812     0.529   52.0  10.127   16.116  16.019    -0.911   1.495  yyny
+629  dev_bulge_f  4052576556049764480  11.476  2.869       5.738  1.244  0.973  0.45     7.0  51.0  1.010      79.040   30.298  0.936    0.487     1.177   87.0   3.011   16.050  16.808 -7276.112 -98.128  yyyy
+by ratio:
+               n    two  ours  right   said
+ratio                                      
+(0.0, 1.15]   51  0.980     1  0.863  0.864
+(1.15, 1.2]   46  0.978     1  0.848  0.864
+(1.2, 1.3]    91  0.989     1  0.846  0.839
+(1.3, 1.5]   212  0.986     0  0.849  0.853
+(1.5, 99.0]  309  0.974     1  0.858  0.871
+by corr:
+               n    two  ours  right   said
+corr                                       
+(-1.0, 0.3]    1  0.000     1  0.000  0.919
+(0.5, 0.7]    21  1.000     0  0.810  0.848
+(0.7, 0.9]   249  0.988     1  0.851  0.856
+(0.9, 1.01]  438  0.977     2  0.858  0.864
+by see:
+                n    two  ours  right   said
+see                                         
+(-1.0, 0.25]   83  0.976     2  0.807  0.834
+(0.25, 0.5]   104  0.962     1  0.769  0.845
+(0.5, 0.75]   204  0.985     1  0.873  0.868
+(0.75, 1.01]  318  0.984     0  0.881  0.868
+by a_excess:
+                n    two  ours  right   said
+a_excess                                    
+(-9.0, 0.75]  511  0.986     1  0.869  0.864
+(0.75, 1.5]   137  0.964     1  0.839  0.867
+(1.5, 2.5]     59  0.983     1  0.780  0.812
+(2.5, 3.5]      1  1.000     0  0.000  0.919
+(3.5, 9.0]      1  0.000     1  0.000  0.919
+by chi:
+               n    two  ours  right   said
+chi                                        
+(0.0, 1.0]   589  0.985     2  0.862  0.863
+(1.0, 1.5]   105  0.962     1  0.819  0.848
+(1.5, 2.0]    11  1.000     0  0.909  0.834
+(2.0, 99.0]    4  0.750     1  0.250  0.919
+by ztf_margin:
+                      n    two  ours  right   said
+ztf_margin                                        
+(0.0, 20.0]         176  0.989     2  0.830  0.843
+(20.0, 40.0]        188  0.979     0  0.862  0.853
+(40.0, 100.0]       232  0.970     2  0.858  0.870
+(100.0, 1000000.0]  113  0.991     0  0.867  0.879
+near a multiple of half a sidereal day (within 0.4%, period under 5.2 d):
+                  n    two  ours  right
+near_day heavy                         
+False    False  630  0.981     2  0.860
+         True    57  0.982     1  0.772
+True     False   18  1.000     0  0.944
+         True     4  0.750     1  0.500
+             set            source_id  period  known   word_  ratio   corr  a_excess  crowd  own_sn  theirs
+17        test3f  5308209837042293504   4.992  4.992   right  1.599  0.973     0.205   60.0   7.569   False
+29        test3f  5334212290607746560   1.995  8.156   other  1.121  0.255     5.014   99.0   1.867   False
+102       test3f  5932049198286311552   1.490  1.490   right  1.797  0.896     0.873   69.0   4.958   False
+115       test3f  5935718165438050944   2.497  2.497   right  1.337  0.931    -0.513   24.0   1.829   False
+116       test3f  5935405453139621760   1.490  1.490   right  2.357  0.967     0.522   60.0   3.978   False
+174      north3f  3525734255240081920   0.498  0.498   right  1.848  0.932    -0.034    0.0   4.189   False
+211      north3f   370890805630888704   1.997  1.997   right  1.973  0.975    -0.064    4.0   4.670   False
+314      bulge3f  4058706470831367296   1.490  1.490   right  1.554  0.847     0.416   66.0   3.932   False
+326      bulge3f  5958619687030929024   3.002  3.002   right  1.410  0.890     0.914   79.0   6.064   False
+334      bulge3f  5960207553618020736   2.001  2.001   right  1.700  0.825     1.533   85.0   2.480   False
+350      bulge3f  6027708049906343168   5.006  5.006   right  2.287  0.889     1.364   85.0   3.574   False
+397      agree3f  5934977644366559872   5.995  5.995   right  2.080  0.948    -0.236   29.0   3.274   False
+442   dev_disk_f  3133947445879476608   4.994  4.994   right  1.778  0.937    -0.086   22.0   3.913   False
+466   dev_disk_f  3357282751675943168   3.002  1.501  double  1.334  0.728     0.006   19.0   2.885   False
+471   dev_disk_f  3398475306270941184   1.499  1.499   right  1.300  0.915     0.282   31.0   6.449   False
+481   dev_disk_f  4203149523869774080   3.484  6.968    half  1.307  0.937     1.771   86.0   2.644   False
+509   dev_disk_f  4265410641140230144   3.480  3.480   right  1.873  0.927     1.088   77.0   2.822   False
+618  north3f_dev  3109887829364159872   4.473  4.473   right  1.476  0.806     0.405   46.0   4.801   False
+652  dev_bulge_f  4069066692151130240   1.243  1.242   right  1.477  0.746    -0.111   21.0   3.229   False
+686  dev_bulge_f  4090748369953962880   2.989  2.989   right  1.318  0.750     1.695   87.0   2.565   False
+706  dev_bulge_f  4101884949603566592   3.985  3.985   right  1.186  0.920     0.223   52.0   3.824   False
+750  dev_bulge_f  4161862445573021312   6.970  6.971   right  1.473  0.928    -0.091   22.0   3.436   False
+heavy blends (a_excess > 1.5), witness, by set:
+              n    two  right   said
+set                                 
+agree3f       5  1.000  1.000  0.878
+bulge3f      16  0.938  0.750  0.784
+dev_bulge_f  14  1.000  0.786  0.868
+dev_disk_f   11  1.000  0.545  0.759
+north3f       3  1.000  0.667  0.776
+test3f       12  0.917  0.833  0.834
+weak yes (ratio < 1.2 or corr < 0.5):
+             set            source_id  period   known   word_  ratio   corr   see  a_excess  crowd  own_sn  theirs
+16        test3f  5307348159195081344   4.647   4.647   right  1.188  0.889  0.65     0.171   63.0   3.540   False
+21        test3f  5317836267477788288   8.160   8.160   right  1.159  0.929  0.05     0.590   63.0   2.829   False
+26        test3f  5327909855571538176  91.994  91.996   right  1.165  0.791  0.50    -0.209   22.0   3.510   False
+29        test3f  5334212290607746560   1.995   8.156   other  1.121  0.255  0.20     5.014   99.0   1.867   False
+83        test3f  5864862268979040256   6.441   6.441   right  1.179  0.938  0.45     0.274   77.0   2.341   False
+109       test3f  5932796660001957760   8.706   8.706   right  1.192  0.880  0.55     0.480   61.0   5.485   False
+128       test3f  5942662990111784320   9.020   9.020   right  1.107  0.943  0.45     0.725   64.0   4.634   False
+134       test3f  5951200453068931328   7.506   7.506   right  1.200  0.963  0.60     0.520   58.0   3.451   False
+138       test3f  5966330007939789056  13.817  13.817   right  1.119  0.947  0.40    -0.033    5.0   4.178   False
+139       test3f  5964868963145044352   2.434   2.434   right  1.196  0.836  0.70     1.225   74.0   2.697   False
+157      north3f  3434188951472881920   7.306  14.613    half  1.113  0.924  0.00     0.673   52.0   2.845   False
+164      north3f   142745407043092992  23.589  23.589   right  1.189  0.776  0.45     0.029   11.0   6.957   False
+165      north3f   222420314559017856  12.009  12.009   right  1.171  0.960  0.30     0.058   15.0   5.914   False
+166      north3f  2238964840795503744  35.232  17.616  double  1.197  0.892  0.40     0.410   38.0   5.797   False
+167      north3f  4184955320793065344  23.485  23.484   right  1.152  0.740  0.70    -0.057   16.0   7.477   False
+173      north3f   971553045812319744  13.011  13.011   right  1.110  0.821  0.00    -0.079    5.0   3.772   False
+175      north3f  6227911799944117376   6.734   6.734   right  1.148  0.691  0.70    -0.100    1.0   5.376   False
+177      north3f  1772748889591324416   4.468   4.468   right  1.188  0.849  0.25    -0.004    2.0   5.083   False
+179      north3f  1844717178373842560   5.578   5.578   right  1.196  0.873  0.80    -0.174    6.0   5.526   False
+198      north3f  1385249106126358016  22.077  11.038  double  1.136  0.938  0.25     0.139   13.0  10.939   False
+199      north3f  4195311998768034944  13.659  13.659   right  1.110  0.947  0.15     0.382   44.0   5.021   False
+227      north3f   274297575262705920  15.089  15.089   right  1.135  0.862  0.50     0.251   28.0  10.571   False
+228      north3f   994296821791861248   8.156   8.156   right  1.138  0.894  0.60    -0.073    5.0   6.046   False
+229      north3f  6869060149909911168   5.108   5.108   right  1.124  0.944  0.35     0.001   15.0   6.374   False
+244      north3f  3436131071260784384   5.167   5.167   right  1.160  0.962  0.25    -0.116    7.0   2.628   False
+247      north3f  2151232608990420096   6.280   6.280   right  1.100  0.918  0.30     0.257   29.0   9.252   False
+251      north3f  1841776332664377856  15.687  15.687   right  1.107  0.957  0.10     0.398   41.0   5.958   False
+281      bulge3f  4044560467814882432   4.327   4.327   right  1.124  0.881  0.10     0.627   71.0   6.503   False
+283      bulge3f  4045782433184396160   3.156   3.157   right  1.108  0.806  0.15     0.919   84.0   3.574   False
+284      bulge3f  4045630116461488000   2.767   2.767   right  1.185  0.781  0.30     0.767   79.0   4.378   False
+288      bulge3f  4045889841766833408   6.387   6.387   right  1.190  0.859  0.40     0.855   85.0   2.369   False
+290      bulge3f  4046529963647899776   1.456   1.456   right  1.144  0.889  0.40     0.148   51.0   4.293   False
+292      bulge3f  4048263652965109888   1.884   1.884   right  1.139  0.981  0.50     1.300   83.0   3.752   False
+293      bulge3f  4048670266111357312  13.639  13.639   right  1.101  0.743  0.15     0.599   64.0   4.470   False
+295      bulge3f  4049357426546437248   8.970   4.485  double  1.153  0.929  0.55     1.422   86.0   3.180   False
+299      bulge3f  4050311772550713728   6.707   6.707   right  1.176  0.765  0.10     2.155   93.0   1.621   False
+312      bulge3f  4057507865693536768   3.169   3.169   right  1.165  0.868  0.55     0.596   60.0   2.802   False
+319      bulge3f  4062561118057193344  13.437  13.436   right  1.124  0.848  0.80     0.993   81.0   3.073   False
+328      bulge3f  5958699298463553024  27.998   6.999   other  1.162  0.837  0.20     2.336   92.0   2.481   False
+331      bulge3f  5959591208645540992   6.248   6.248   right  1.180  0.979  0.40     0.212   41.0   6.006   False
+341      bulge3f  5974279172083031936   3.222   3.222   right  1.152  0.825  0.00     0.118   57.0   3.105   False
+342      bulge3f  5974467360357813376   1.269   2.539    half  1.142  0.859  1.00     0.181   25.0   3.391   False
+343      bulge3f  5975526980332812928   3.356   3.356   right  1.187  0.946  0.35    -0.245    5.0   1.974   False
+354      bulge3f  6724738567206048256   6.326   6.326   right  1.144  0.909  0.05     1.931   85.0   5.726   False
+365      bulge3f  6734500100171026048   1.738   3.476    half  1.132  0.895  0.70     0.200   53.0   3.437   False
+367      bulge3f  6734868470918149632   5.277   5.277   right  1.112  0.849  0.25     0.124   58.0   8.418   False
+406        css3f  6669395710250753536   6.639   6.639   right  1.193  0.968  0.55     0.202   26.0   4.922   False
+434   dev_disk_f  3132211351378670592   6.570   6.570   right  1.171  0.966  0.35     0.786   63.0   3.415   False
+438   dev_disk_f  3132433177849441664   5.153   5.153   right  1.149  0.805  0.25     0.460   47.0   4.932   False
+448   dev_disk_f  3328568494416030976   9.020   9.018   right  1.131  0.955  0.55    -0.287    7.0   4.028   False
+450   dev_disk_f  3327267772160695296   2.097   4.195    half  1.146  0.978  0.60     0.120   24.0   5.374   False
+451   dev_disk_f  3331482853065406080   2.339   4.678    half  1.172  0.817  0.90     0.069   22.0   5.887   False
+452   dev_disk_f  3342378527961004928   3.826   3.826   right  1.156  0.828  0.55    -0.283    1.0   3.161   False
+453   dev_disk_f  3331709760479028480   3.151   3.151   right  1.141  0.987  0.10    -0.060   11.0   3.839   False
+456   dev_disk_f  3342550773331138176   5.093   5.093   right  1.111  0.991  0.60     0.131   23.0   5.539   False
+457   dev_disk_f  3344294637428598528   5.917   5.917   right  1.170  0.886  0.20    -0.017   21.0   4.183   False
+460   dev_disk_f  3347216447844632192   3.163   3.163   right  1.149  0.807  0.60     0.154   28.0   2.906   False
+473   dev_disk_f  3398617070255332352   3.369   3.369   right  1.108  0.720  0.70    -0.044   12.0   6.732   False
+482   dev_disk_f  4203173060292017536   1.921   3.843    half  1.133  0.715  0.65     0.766   68.0   4.766   False
+487   dev_disk_f  4251826484114665856   2.956   2.956   right  1.152  0.930  0.20     0.272   70.0   4.220   False
+494   dev_disk_f  4252484022164942464   3.887   3.887   right  1.191  0.839  0.10     1.347   81.0   4.438   False
+499   dev_disk_f  4253189569424905600   7.466   7.466   right  1.154  0.960  0.05     1.847   87.0   3.549   False
+502   dev_disk_f  4253644900261350272  15.950  15.950   right  1.179  0.910  0.60     0.418   74.0   3.152   False
+510   dev_disk_f  4265616112272151680   4.113   4.113   right  1.174  0.646  0.10     0.448   73.0   4.721   False
+523  north3f_dev  4362923338008011776   2.559   2.559   right  1.196  0.941  0.75    -0.108    8.0   3.334   False
+528  north3f_dev  4495269216186398080  11.065  11.065   right  1.123  0.878  0.55    -0.014   18.0   5.743   False
+529  north3f_dev  4300487291052772864   6.177   6.177   right  1.134  0.873  0.45     1.076   67.0   4.410   False
+535  north3f_dev  4200196888416492032   8.768   8.768   right  1.196  0.936  0.55    -0.246    7.0   6.226   False
+550  north3f_dev  4247100302108511232   7.389   7.389   right  1.157  0.982  0.45    -0.038   22.0   2.535   False
+585  north3f_dev   568278122347143552   5.829   5.829   right  1.167  0.790  0.80    -0.099    0.0   8.653   False
+587  north3f_dev  2261131029569974144  16.905  16.905   right  1.119  0.835  0.45    -0.094    0.0   4.866   False
+588  north3f_dev  6878959916386996736   2.320   2.320   right  1.136  0.832  0.10     0.030   12.0   3.399   False
+592  north3f_dev  3798060062552648960   6.799   6.799   right  1.130  0.989  0.15    -0.029    0.0   7.639   False
+596  north3f_dev  3158944872796045312   5.188   5.188   right  1.122  0.968  0.50     0.338   36.0  11.676   False
+601  north3f_dev  3382583892916469888   4.363   4.363   right  1.108  0.907  0.75    -0.131    3.0   5.791   False
+609  north3f_dev  3376448171357238656   2.112   4.224    half  1.173  0.865  0.45    -0.232    2.0   4.659   False
+625  dev_bulge_f  4051925855802836480   6.052   3.026  double  1.170  0.923  0.05     1.729   87.0   2.795   False
+628  dev_bulge_f  4052174345260556928   2.608   2.608   right  1.169  0.655  0.65     1.116   85.0   2.714   False
+643  dev_bulge_f  4063887781914067840   3.470   3.470   right  1.113  0.951  0.70     0.446   59.0   3.931   False
+656  dev_bulge_f  4072448240204191232   4.041   4.041   right  1.116  0.979  0.70     0.201   49.0   4.412   False
+658  dev_bulge_f  4075855523647873024   2.657   2.657   right  1.196  0.855  0.65     0.130   68.0   3.969   False
+662  dev_bulge_f  4077300174509160832   3.752   1.876  double  1.165  0.944  0.40     0.952   79.0   3.673   False
+667  dev_bulge_f  4078870899883697408   4.730   4.730   right  1.146  0.895  0.70     0.562   60.0   4.791   False
+675  dev_bulge_f  4089343159724227968   3.441   3.441   right  1.104  0.797  0.15     0.420   76.0   2.769   False
+682  dev_bulge_f  4090223112630018048   4.894   4.894   right  1.116  0.834  0.65     0.813   87.0   2.019   False
+690  dev_bulge_f  4092353283322201600   6.325   6.324   right  1.135  0.929  0.30     0.460   61.0   6.722   False
+706  dev_bulge_f  4101884949603566592   3.985   3.985   right  1.186  0.920  0.75     0.223   52.0   3.824   False
+713  dev_bulge_f  4103656017987815936   8.381   8.381   right  1.163  0.966  0.85     1.032   82.0   3.028   False
+714  dev_bulge_f  4104112555830831488   1.480   1.480   right  1.140  0.664  0.70     0.978   78.0   3.514   False
+722  dev_bulge_f  4107042685600446720   1.783   1.783   right  1.191  0.988  1.00     0.870   72.0   4.034   False
+725  dev_bulge_f  4110549547943123328   3.729   3.729   right  1.197  0.991  0.40     0.213   42.0   4.200   False
+729  dev_bulge_f  4117006459970419200  18.668  18.668   right  1.120  0.944  0.45     0.793   74.0   5.367   False
+734  dev_bulge_f  4122350090804068736   5.398   5.398   right  1.136  0.953  0.60     0.082   46.0   4.887   False
+735  dev_bulge_f  4122205127075464576   2.249   2.249   right  1.141  0.852  0.75     0.871   69.0   3.648   False
+741  dev_bulge_f  4134913110668369664  10.958  10.958   right  1.121  0.951  0.85    -0.216   42.0   3.604   False
+751  dev_bulge_f  4161907289349201536   4.869   4.869   right  1.111  0.897  0.85     0.896   70.0   3.118   False
+752  dev_bulge_f  6033506702405950080   4.959   4.960   right  1.129  0.891  0.15     0.303   45.0   6.008   False
+set-apart joint: ASAS-SN's own period near a multiple of half a sidereal day: 190 of 582 ; among heavy blends 70 of 168
+   witness answers under 5.2 d: 429, near such a multiple: 22; expected by chance (window 0.8% of the period, multiples 0.4986 d apart): 20.6
+
+== D. agreeing joint, every set ==
+              n  two  right  said_right
+set                                    
+agree3f       2    2      1       0.900
+bulge3f      11   11      9       0.802
+dev_bulge_f  13   13      8       0.795
+dev_disk_f    6    6      5       0.830
+north3f      12   12     11       0.857
+north3f_dev  11   11     11       0.836
+test3f        2    1      1       0.900
+outside the bulge: 32 of 33 ; P(<=that | 0.97) = 0.634
+P(right), OGLE-judged: 24 of 34 said 0.816 ; P(<=that) = 0.081
+P(right), OGLE disk: 7 of 10 said 0.858 ; P(<=that) = 0.159
+             set            source_id  period   known   word_  p_right  a_excess  crowd  own_sn     own     ztf
+145       test3f  6016842297997365120   2.795   6.967   other    0.900    -0.134   20.0   3.069  42.012  24.908
+153      north3f   392423606991826432  36.516  18.257  double    0.521    -0.081    7.0   5.851     NaN     NaN
+262      bulge3f  4037088766541266688  12.390   6.195  double    0.825     1.139   82.0   5.043     NaN     NaN
+344      bulge3f  5972689583199048320   2.178   4.357    half    0.578     0.380   49.0   3.522     NaN     NaN
+395      agree3f  5928840818962996480   3.769   1.885  double    0.900     0.510   55.0   4.891     NaN     NaN
+439   dev_disk_f  3130772846571584512   5.016   2.508  double    0.900     0.204   27.0   6.804     NaN     NaN
+638  dev_bulge_f  4052750695576082816   1.079   2.159    half    0.900     1.401   86.0   2.400     NaN     NaN
+676  dev_bulge_f  4086244598520816640   8.517   4.258  double    0.691     0.883   74.0   3.394     NaN     NaN
+692  dev_bulge_f  4092305518930097536   2.617   5.233    half    0.485     0.558   65.0   4.837     NaN     NaN
+718  dev_bulge_f  4105083424593360384  10.160   5.080  double    0.619     0.148   45.0   3.432     NaN     NaN
+724  dev_bulge_f  4106760317262266240  31.495  15.747  double    0.768     0.364   57.0   3.258     NaN     NaN
+
+== E. yield: answers per star, by set ==
+   test3f       stars  361 with an answer route  274 none  87 (of them nz>0: 0, ng>0: 0); rule (ii) answers  149 = 0.41 of all, 0.54 of those run; witness 0.54
+   north3f      stars  151 with an answer route  151 none   0 (of them nz>0: 0, ng>0: 0); rule (ii) answers  104 = 0.69 of all, 0.69 of those run; witness 0.61
+   bulge3f      stars  287 with an answer route  216 none  71 (of them nz>0: 0, ng>0: 0); rule (ii) answers  116 = 0.40 of all, 0.54 of those run; witness 0.49
+   agree3f      stars   83 with an answer route   61 none  22 (of them nz>0: 0, ng>0: 0); rule (ii) answers   36 = 0.43 of all, 0.59 of those run; witness 0.56
+   css3f        stars    6 with an answer route    6 none   0 (of them nz>0: 0, ng>0: 0); rule (ii) answers    6 = 1.00 of all, 1.00 of those run; witness 1.00
+   dev_disk_f   stars  201 with an answer route  183 none  18 (of them nz>0: 0, ng>0: 0); rule (ii) answers  112 = 0.56 of all, 0.61 of those run; witness 0.58
+   north3f_dev  stars  149 with an answer route  149 none   0 (of them nz>0: 0, ng>0: 0); rule (ii) answers  101 = 0.68 of all, 0.68 of those run; witness 0.60
+   dev_bulge_f  stars  347 with an answer route  296 none  51 (of them nz>0: 0, ng>0: 0); rule (ii) answers  131 = 0.38 of all, 0.44 of those run; witness 0.40
+                  n    has  witness
+g_mag                              
+(16.0, 16.25]    69  0.899    0.623
+(16.25, 16.5]    76  0.921    0.553
+(16.5, 16.75]   108  0.787    0.324
+(16.75, 17.01]  108  0.528    0.250
+answers per star with a curve, by own S/N and set:
+                      n                                   ans                           
+set          dev_disk_f north3f north3f_dev test3f dev_disk_f north3f north3f_dev test3f
+own_sn                                                                                  
+(0.0, 2.7]           28       7           7     75       0.39    0.57        0.43   0.37
+(2.7, 4.0]           49      24          32     92       0.71    0.50        0.56   0.52
+(4.0, 5.5]           42      35          41     70       0.93    0.77        0.66   0.61
+(5.5, 7.0]           24      39          21     26       0.75    0.79        0.71   0.77
+(7.0, 999.0]         11      31          42     11       0.82    0.97        0.90   0.91
+by crowding:
+                   n                                   ans                           
+set       dev_disk_f north3f north3f_dev test3f dev_disk_f north3f north3f_dev test3f
+crowd                                                                                
+(-1, 20]          34      85          86     19       0.82    0.84        0.81   0.68
+(20, 50]          43      27          29     66       0.86    0.78        0.76   0.74
+(50, 80]          47      13          21    121       0.70    0.77        0.43   0.59
+(80, 101]         30      11           7     68       0.47    0.18        0.00   0.24

@@ -4,7 +4,7 @@
    ephemeris flags among the answers: {'ok': 2670, 'one dip unseen': 28, 'poor': 1, 'no dip seen': 1} | with a period error: 2699 | one dip a cycle: 95 | near a day: 8
 
 2. ODDS: mean p_two 0.947 | mean p_right 0.83 | p_two over 0.9: 2538 of 2700 (94.0%) | by route, over 0.9: {'witness': 2206, 'joint': 332} | joint at the cap (0.97): 281
-   summed p_binary x p_two (expected right up to two, a binary or not): 2481 | summed p_binary x p_right: 2177
+   summed p_binary x p_two (expected right up to two, a binary or not): 2481 | summed p_binary x p_right: 2175
    joint: agrees with ASAS-SN's own period up to two: 308 of 494 | mean p_two where it agrees 0.95 and where not 0.547
    by G (rows) and |galactic latitude|:
                          n  mean_p_two  over_09  witness
@@ -53,7 +53,7 @@ vsx: ASAS-SN                         242            163        218            0.
 vsx: Gaia DR3                        930             56        103            0.111
 vsx: another survey                  198            159        185            0.934
     any list: a period for 1506, the found one for 433, up to two for 574; nobody had it up to two: 1786 of 2360 (75.7%); no list had any period: 854
-    of those nobody had, Gaia DR4's own period up to two: 272; new against the lists and DR4: 1514 of 2360 (64.2%); expected right up to two 1432, exactly 1272
+    of those nobody had, Gaia DR4's own period up to two: 272; new against the lists and DR4: 1514 of 2360 (64.2%); expected right up to two 1432, exactly 1270
   the test stars among them (drawn because another survey had them): 178
                      stars_with_a_period  the_found_one  up_to_two  share_up_to_two
 source                                                                             

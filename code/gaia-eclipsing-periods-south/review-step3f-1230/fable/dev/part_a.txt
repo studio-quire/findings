@@ -1,0 +1,6 @@
+disk 36 25 s
+bulge 108 113 s
+bulge: withdrawn answers wrong up to two 108, with 40 OGLE readings 108, part (a) would excuse 0; lead quartiles [-7916.0, -1946.0, -561.0], readings median 253
+disk: withdrawn answers wrong up to two 36, with 40 OGLE readings 35, part (a) would excuse 0; lead quartiles [-2353.0, -1268.0, -732.0], readings median 241
+ set           source_id  n     own  period  truth  ratio detail
+disk 4312414763159557120 91 19.3624  3.4387 3.4438 0.9985  other

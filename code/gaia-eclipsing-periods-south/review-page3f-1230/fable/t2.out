@@ -1,0 +1,58 @@
+k,a 1.0617271812501912 0.0030469033984622685
+rows 530 nan zT 2
+             set              ogle_id     dt_min  dt_err_min
+185   dev_disk_f   OGLE-GD-ECL-012105  -5.583894         NaN
+302  dev_bulge_f  OGLE-BLG-ECL-689813 -17.131126         NaN
+ALL times n 528 med 1.06 >2 28.6% >3 18.9% q90 4.38 | periods n 528 med 0.66 >2 13.1% >3 5.5% q90 2.31
+test3f times n 140 med 0.80 >2 20.7% >3 14.3% q90 3.49 | periods n 140 med 0.57 >2 8.6% >3 2.9% q90 1.68 | dt med -0.27
+dev_disk_f times n 108 med 1.15 >2 26.9% >3 16.7% q90 4.10 | periods n 108 med 0.68 >2 12.0% >3 3.7% q90 2.07 | dt med 1.54
+dev_bulge_f times n 129 med 0.97 >2 31.8% >3 18.6% q90 4.03 | periods n 129 med 0.81 >2 14.7% >3 7.8% q90 2.42 | dt med 0.15
+agree3f times n 36 med 1.60 >2 47.2% >3 36.1% q90 7.48 | periods n 36 med 0.53 >2 13.9% >3 2.8% q90 2.14 | dt med -2.85
+bulge3f times n 115 med 1.28 >2 30.4% >3 21.7% q90 4.78 | periods n 115 med 0.62 >2 17.4% >3 8.7% q90 2.66 | dt med -0.37
+other four n 388 med 1.18 >2 31.4% >3 20.6% q90 4.94
+2 caught all 0.714 test 0.793
+3 caught all 0.811 test 0.857
+3.5 caught all 0.856 test 0.9
+4 caught all 0.888 test 0.929
+4.4 caught all 0.9 test 0.95
+4.5 caught all 0.905 test 0.957
+5 caught all 0.917 test 0.957
+MW test vs others MannwhitneyuResult(statistic=np.float64(22435.0), pvalue=np.float64(0.002265024916515343))
+pooled median boot 95% [0.94348677 1.18435333] -> factor [1.39879432 1.75589819]
+test median boot 95% [0.60359387 1.02873562] P(boot median>0.85) 0.337
+Tm>To count by set {'agree3f': 29, 'bulge3f': 100, 'dev_bulge_f': 108, 'dev_disk_f': 89, 'test3f': 98}
+median shares of variance: epoch 0.24254985341073104 carry 0.4428176003630726 ogle 0.1692755288569488
+dominant term counts {'carry': 271, 'ogle': 133, 'epoch': 124}
+ dom carry n 271 med 1.08 >2 28.4% >3 18.8% q90 4.00
+ dom epoch n 124 med 1.09 >2 28.2% >3 19.4% q90 3.94
+ dom ogle n 133 med 1.01 >2 29.3% >3 18.8% q90 4.85
+epoch share>.7 n 36 med 0.97 >2 8.3% >3 5.6% q90 1.90
+carry share>.7 n 149 med 0.90 >2 23.5% >3 18.8% q90 4.02
+ogle share>.7 n 44 med 0.73 >2 29.5% >3 13.6% q90 6.44
+ogle share<.1 n 195 med 0.97 >2 23.6% >3 16.9% q90 3.87
+ Te (0.338, 1.611] n 132 med 1.10 >2 31.1% >3 26.5% q90 5.26 med|dt| 3.4
+ Te (1.611, 2.582] n 132 med 0.93 >2 22.7% >3 12.1% q90 3.43 med|dt| 4.5
+ Te (2.582, 4.366] n 132 med 1.17 >2 32.6% >3 18.2% q90 3.96 med|dt| 8.3
+ Te (4.366, 42.944] n 132 med 1.05 >2 28.0% >3 18.9% q90 4.17 med|dt| 14.8
+ years carried (-0.001, 0.96] n 132 med 1.23 >2 29.5% >3 20.5% q90 6.73
+ years carried (0.96, 1.806] n 132 med 1.10 >2 28.8% >3 18.2% q90 4.17
+ years carried (1.806, 2.955] n 132 med 1.08 >2 31.1% >3 20.5% q90 4.52
+ years carried (2.955, 8.101] n 132 med 0.82 >2 25.0% >3 16.7% q90 3.61
+ tail eccentric n 104 med 0.94 >2 28.8% >3 20.2% q90 4.36
+ tail one dip a cycle n 33 med 1.83 >2 48.5% >3 42.4% q90 15.05
+ tail the rest n 391 med 1.03 >2 26.9% >3 16.6% q90 3.88
+ m 0.5 n 34 med 1.89 >2 44.1% >3 26.5% q90 5.66
+ m 1.0 n 458 med 0.99 >2 26.6% >3 17.7% q90 4.18
+ m 2.0 n 36 med 1.50 >2 38.9% >3 27.8% q90 4.36
+ best listed n 262 med 1.01 >2 27.9% >3 19.1% q90 4.53
+ best mine n 266 med 1.12 >2 29.3% >3 18.8% q90 3.99
+one factor nll 1698.96 factors [1.58]
+mine, ogle nll 1698.63 factors [1.508 1.788]
+epoch,carry,ogle nll 1698.26 factors [1.754 1.396 1.679]
+one factor + floor(min) nll 1691.14 factors [1.413 2.978]
+mine,ogle+floor nll 1691.11 factors [1.432 1.351 2.986]
+epoch_error x 1.57 n 528 med 0.92 >2 23.3% >3 14.4% q90 3.84 | test only n 140 med 0.70 >2 17.9% >3 8.6% q90 2.91
+ whole my side x 1.57 n 528 med 0.72 >2 19.9% >3 10.2% q90 3.06
+epoch_error x 2.0 n 528 med 0.81 >2 20.8% >3 11.9% q90 3.38 | test only n 140 med 0.61 >2 15.7% >3 7.9% q90 2.52
+ whole my side x 2.0 n 528 med 0.59 >2 13.6% >3 7.8% q90 2.54
+all x1.57 n 528 med 0.68 >2 17.2% >3 8.7% q90 2.79

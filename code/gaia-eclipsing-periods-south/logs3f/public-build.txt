@@ -1,0 +1,4 @@
+one dip a cycle by the ephemeris: 18 answers; 1 of them not already capped by the run's own test, now capped
+1444 stars; {'witness': 756, 'set apart': 598, 'joint': 90} | apart: {"not ASAS-SN's period": 462, 'no ASAS-SN answer': 109, 'no answer': 25, 'heavy blend, no yes': 2}
+answered: 846 | p_two over 0.9: 846 | mean p_right 0.866 | with an error: 846 | ephemeris {'ok': 845, 'poor': 1} | test stars {'css3f': 6}
+step3/public-v2.parquet: 4260 stars; {'3a': {'joint': 494, 'set apart': 116, 'witness': 2206}, '3a-flux': {'joint': 90, 'set apart': 598, 'witness': 756}} | 3a's rows as published

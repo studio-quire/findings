@@ -1,0 +1,28 @@
+flux reader: joint 39; joint right up to two 27, Gaia alone on the same stars 21; joint right & Gaia wrong 12, joint wrong & Gaia right 6
+    ASAS-SN's own right up to two: 16; joint 14, Gaia alone 6
+    ASAS-SN's own wrong: 23; joint 13, Gaia alone 15
+3a's reader: joint 41; joint right up to two 33, Gaia alone on the same stars 22; joint right & Gaia wrong 14, joint wrong & Gaia right 3
+    ASAS-SN's own right up to two: 9; joint 8, Gaia alone 2
+    ASAS-SN's own wrong: 32; joint 25, Gaia alone 20
+both readers joint: 34 flux right 24 3a's right 26 Gaia alone 17
+
+flux-reader joint wrong where Gaia alone is right:
+ k noise    set   sn_g   own      P    D1    D2  gaia_in   nf   nm  F_aperiod  F_period F_rel M_route M_rel  G_period  F_margin  G_margin
+10  perm    dev  21.29 0.131  4.382 0.891 0.432        1 1285 1285      4.382    16.033 other witness   1/2     4.382     4.250    14.689
+24 gauss target  10.16 0.334 14.674 0.174 0.118        2 2795 2748      1.998    22.011   3/2   joint   1/1     7.337     1.820    20.480
+30 gauss target 156.52 0.007 14.530 0.884 0.357        1  945  945      0.857     3.170 other   joint other    14.531    39.098     7.972
+33 gauss target  36.40 0.067  7.770 1.059 0.490        0 2996 2996      1.095    23.309   3/1 witness   1/1     7.770    28.246    12.627
+33  perm target  36.40 0.067  7.770 1.059 0.490        0 2996 2996      7.769     9.973 other   joint other     7.770    34.695    17.532
+36  perm target  16.70 0.281  5.823 0.159 0.147        3 1310 1310      1.971    14.558 other   joint other     2.912    65.098     7.897
+
+rule (ii): answers = witness + joint within two of ASAS-SN's own period
+F answers under (ii): 65 of 90 right up to two 65 ; by set: {'dev': '22/34', 'target': '43/56'} ; heavy blends (own under 0.25) among joint answers kept: 2 ; joint differing: 25 right 13 , of them own >= 0.25: 18 right 12
+M answers under (ii): 57 of 90 right up to two 57 ; by set: {'dev': '19/34', 'target': '38/56'} ; heavy blends (own under 0.25) among joint answers kept: 2 ; joint differing: 33 right 25 , of them own >= 0.25: 28 right 24
+
+witness yield by own signal to noise (sn_g x own), F and M:
+              n   F   M  F_asas  M_asas
+(0.0, 2.7]   12   1   3       3       4
+(2.7, 4.0]   26   8   8      16      11
+(4.0, 5.5]   22  16  12      19      15
+(5.5, 7.0]   22  18  18      21      20
+(7.0, 99.0]   8   8   8       8       8

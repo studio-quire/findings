@@ -1,0 +1,47 @@
+['source_id', 'ra', 'dec', 'g_mag', 'period', 'gaia_class', 'p_binary', 'p_right', 'p_half', 'p_double', 'p_other', 'p_good', 'p_good2', 'in_dr3', 'known', 'sky', 'ogle_id', 'ogle_period', 'ogle_relation']
+dev_disk_f 201 |b| quartiles [1.1 2.3 3.6] over 5 deg 0.08 over 10 0.0 G 16.56
+test3f 361 |b| quartiles [1.  2.2 3.8] over 5 deg 0.13 over 10 0.0 G 16.59
+bulge3f 287 |b| quartiles [2.1 4.  6.5] over 5 deg 0.38 over 10 0.07 G 16.6
+agree3f 83 |b| quartiles [1.3 2.3 3.6] over 5 deg 0.07 over 10 0.0 G 16.56
+solve3f 1444 |b| quartiles [ 7.5 10.9 17.5] over 5 deg 0.84 over 10 0.55 G 16.55
+180 witness: need 175 {0.99: 0.99, 0.98: 0.846, 0.97: 0.545, 0.96: 0.27, 0.95: 0.11, 0.93: 0.012}
+150 witness: need 146 {0.99: 0.982, 0.98: 0.817, 0.97: 0.531, 0.96: 0.28, 0.95: 0.126, 0.93: 0.018}
+120 witness: need 117 {0.99: 0.967, 0.98: 0.78, 0.97: 0.513, 0.96: 0.289, 0.95: 0.144, 0.93: 0.028}
+100 witness: need 97 {0.99: 0.982, 0.98: 0.859, 0.97: 0.647, 0.96: 0.429, 0.95: 0.258, 0.93: 0.074}
+3a, stars to solve, share by route
+route          joint  witness
+band                         
+(0.0, 12.5]    0.213    0.787
+(12.5, 14.0]   0.170    0.830
+(14.0, 15.0]   0.178    0.822
+(15.0, 15.5]   0.233    0.767
+(15.5, 16.01]  0.288    0.712
+route      joint  none  witness
+set                            
+agree3        20     0      126
+bulge3        89     0      210
+css3           4     0       29
+dev_bulge     77     1      201
+dev_disk      48     0      229
+dev_tess      39     0      160
+solve3a      610     0     2206
+tess3         26     0      116
+test3         50     0      383
+witness up to two by Gaia ratio
+             size  sum
+ratio                 
+(1.1, 1.2]     49   49
+(1.2, 1.35]   102   98
+(1.35, 1.6]   200  194
+(1.6, 2.0]    182  179
+(2.0, 9.0]     79   79
+rest {'bright north': 735, 'faint north': 2891, 'no position': 92, 'north, in reach': 6, 'south': 11231}
+off-plane truth in the north, G 16-17
+css 38 at 16-17 12 of them |b|>5 12 >10 12 dec<0 and >10 3 ['period', 'ogle_period', 'css_period']
+outside 442 at 16-17 6 of them |b|>5 6 >10 6 dec<0 and >10 2 ['period', 'ogle_period', 'asassn_period']
+tess 201 at 16-17 2 of them |b|>5 2 >10 1 dec<0 and >10 0 ['tess_period', 'period', 'ogle_period']
+known 600 at 16-17 89 of them |b|>5 12 >10 0 dec<0 and >10 0 ['period', 'ogle_period']
+test 1500 at 16-17 182 of them |b|>5 49 >10 7 dec<0 and >10 7 ['period', 'ogle_period']
+agree 300 at 16-17 43 of them |b|>5 9 >10 0 dec<0 and >10 0 ['period', 'ogle_period']
+sure 1500 at 16-17 245 of them |b|>5 147 >10 78 dec<0 and >10 29 ['period', 'ogle_period']
+step 2 solve, witness, G 16-17: 3200 Gaia listed wrong 2624 |b|>5 1739 |b|>10 1035 and dec -28..0 312 and ZTF alone gave the same period 288

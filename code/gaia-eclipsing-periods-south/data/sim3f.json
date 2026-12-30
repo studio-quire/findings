@@ -1,0 +1,28 @@
+{
+ "sizes": {
+  "test3f_witness": 190,
+  "north3f_witness": 91
+ },
+ "c1 p=1.0 north_err=0.0": 0.0,
+ "c1 p=1.0 north_err=0.005": 0.0,
+ "c1 p=1.0 north_err=0.02": 0.007,
+ "c1 p=0.99 north_err=0.0": 0.031,
+ "c1 p=0.99 north_err=0.005": 0.053,
+ "c1 p=0.99 north_err=0.02": 0.156,
+ "c1 p=0.98 north_err=0.0": 0.277,
+ "c1 p=0.98 north_err=0.005": 0.343,
+ "c1 p=0.98 north_err=0.02": 0.522,
+ "c1": "pooled about 190+91 answers (sizes from development); with answers truly right 1.00, 0.99 and 0.98 and the truths' uncaught errors on top (test3f 0.78%, north3f 0.5%), it fails 0%, 5% and 34% of the time (28%-52% at 0.98 as north3f's truth errs 0-2%)",
+ "c2 rates": {
+  "as stated": 0.086,
+  "half the shortfall": 0.295,
+  "all of it": 0.648
+ },
+ "c2 shortfall": {
+  "cap": -0.046,
+  "below": -0.073
+ },
+ "c2": "on about 190 answers it fails 9% of the time if the stated P(right) is true, 30% if half of development's shortfall is real, 65% if all of it",
+ "c3a": "with 0.97 exactly true it fails 3% of the time (22 answers)",
+ "c3b": "with the stated P(right) exactly true it fails 1% of the time (11 answers)"
+}

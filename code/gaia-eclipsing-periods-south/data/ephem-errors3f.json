@@ -1,0 +1,13 @@
+{
+ "k": 1.0617271812501912,
+ "a": 0.0030469033984622685,
+ "n": 356,
+ "sets": [
+  "dev_disk_f",
+  "north3f_dev",
+  "dev_bulge_f",
+  "dev_css_f",
+  "dev_out_f"
+ ],
+ "how": "step3f_ephem.py errors: likelihood of the development stars' ASAS-SN halves (flux reader), 2026-12-30"
+}

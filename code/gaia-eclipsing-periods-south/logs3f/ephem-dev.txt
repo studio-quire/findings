@@ -1,0 +1,24 @@
+356 development stars with both ASAS-SN halves: k = 1.062, a = 3.05e-03 cycles
+halves, the fit's errors: n=356, median |z| 0.60 (0.67 if honest), beyond 2: 10.4% (4.6%), beyond 3: 2.5% (0.3%)
+halves, with k and a:    n=356, median |z| 0.50 (0.67 if honest), beyond 2: 7.0% (4.6%), beyond 3: 0.8% (0.3%)
+as a core and a tail (a description, not the model): 66% at 0.70 times the fit's error, 34% at 1.91; better than one factor by 27.4 in log likelihood
+dev_disk_f+north3f_dev+dev_bulge_f+dev_css_f+dev_out_f 361 3a-flux answers with an ephemeris; flags {'ok': 361} | by route {'witness': 330, 'joint': 31}
+ASAS-SN halves, the fit's errors: n=356, median |z| 0.60 (0.67 if honest), beyond 2: 10.4% (4.6%), beyond 3: 2.5% (0.3%)
+ASAS-SN halves, with k and a:    n=356, median |z| 0.50 (0.67 if honest), beyond 2: 7.0% (4.6%), beyond 3: 0.8% (0.3%)
+with Gaia against ASAS-SN alone, nested, the fit's errors: n=358, median |z| 0.90 (0.67 if honest), beyond 2: 15.9% (4.6%), beyond 3: 6.4% (0.3%)
+                                         with k (no floor): n=358, median |z| 0.85 (0.67 if honest), beyond 2: 12.6% (4.6%), beyond 3: 5.9% (0.3%)
+carried forward h1 -> h2 (0.76 spans, median miss 23 min): n=356, median |z| 0.54 (0.67 if honest), beyond 2: 4.5% (4.6%), beyond 3: 0.6% (0.3%)
+   witness: median miss 23 min, n=325, median |z| 0.54 (0.67 if honest), beyond 2: 4.6% (4.6%), beyond 3: 0.6% (0.3%)
+   joint: median miss 29 min, n=31, median |z| 0.52 (0.67 if honest), beyond 2: 3.2% (4.6%), beyond 3: 0.0% (0.3%)
+   eccentric: median miss 36.2 min, n=78, median |z| 0.62 (0.67 if honest), beyond 2: 9.0% (4.6%), beyond 3: 1.3% (0.3%)
+   one dip a cycle: median miss 22.3 min, n=13, median |z| 1.20 (0.67 if honest), beyond 2: 7.7% (4.6%), beyond 3: 0.0% (0.3%)
+   the rest: median miss 20.7 min, n=265, median |z| 0.52 (0.67 if honest), beyond 2: 3.0% (4.6%), beyond 3: 0.4% (0.3%)
+carried forward t1 -> t3 (1.37 spans, median miss 47 min): n=349, median |z| 0.52 (0.67 if honest), beyond 2: 6.3% (4.6%), beyond 3: 1.7% (0.3%)
+   witness: median miss 47 min, n=318, median |z| 0.55 (0.67 if honest), beyond 2: 6.3% (4.6%), beyond 3: 1.6% (0.3%)
+   joint: median miss 47 min, n=31, median |z| 0.47 (0.67 if honest), beyond 2: 6.5% (4.6%), beyond 3: 3.2% (0.3%)
+   eccentric: median miss 80.7 min, n=74, median |z| 0.60 (0.67 if honest), beyond 2: 4.1% (4.6%), beyond 3: 0.0% (0.3%)
+   one dip a cycle: median miss 25.2 min, n=12, median |z| 0.51 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%)
+   the rest: median miss 41.5 min, n=263, median |z| 0.50 (0.67 if honest), beyond 2: 7.2% (4.6%), beyond 3: 2.3% (0.3%)
+against OGLE's listed period, with k and a: n=239, median |z| 1.68 (0.67 if honest), beyond 2: 45.6% (4.6%), beyond 3: 30.1% (0.3%) | relative difference, median 6.50e-06 | my relative error, median 3.90e-06
+the table's errors: period, relative, median 3.92e-06 | deeper eclipse's time, minutes, median 2.5 quartiles [1.5, 4.3] | span, years, median 12.1
+depths alike within 3 errors: 122 of 361 | a dip unseen: 0 | time and period correlated at the chosen cycle, |r| median 0.001 max 0.025 | deepest dip 1.93 mag

@@ -1,0 +1,33 @@
+528 stars of five OGLE sets with an eclipse-time z; k 1.062; medians of each star's shares of the variance as stated: epoch 0.24, carried period 0.44, OGLE 0.17; crowding median 64%
+as tested (all three errors)
+  all                                    n 528, median |z| 1.06, beyond 3 18.9%, within 2 / 3: 71% / 81%, nine in ten within 4.4
+  crowding 50% or under                  n 175, median |z| 0.85, beyond 3 10.9%, within 2 / 3: 79% / 89%, nine in ten within 3.1
+  crowding over 50%                      n 353, median |z| 1.18, beyond 3 22.9%, within 2 / 3: 67% / 77%, nine in ten within 5.4
+mine alone (epoch and carried)
+  all                                    n 528, median |z| 1.31, beyond 3 23.9%, within 2 / 3: 64% / 76%, nine in ten within 5.6
+  crowding 50% or under                  n 175, median |z| 1.13, beyond 3 16.0%, within 2 / 3: 70% / 84%, nine in ten within 4.2
+  crowding over 50%                      n 353, median |z| 1.36, beyond 3 27.8%, within 2 / 3: 61% / 72%, nine in ten within 6.8
+epoch_error x 1.57
+  all                                    n 528, median |z| 0.92, beyond 3 14.4%, within 2 / 3: 77% / 86%, nine in ten within 3.8
+  crowding 50% or under                  n 175, median |z| 0.72, beyond 3  9.1%, within 2 / 3: 86% / 91%, nine in ten within 2.5
+  crowding over 50%                      n 353, median |z| 1.00, beyond 3 17.0%, within 2 / 3: 72% / 83%, nine in ten within 4.3
+a floor of 0.0011 of the period
+  all                                    n 528, median |z| 0.67, beyond 3  8.3%, within 2 / 3: 82% / 92%, nine in ten within 2.8
+  crowding 50% or under                  n 175, median |z| 0.53, beyond 3  2.3%, within 2 / 3: 93% / 98%, nine in ten within 1.9
+  crowding over 50%                      n 353, median |z| 0.76, beyond 3 11.3%, within 2 / 3: 77% / 89%, nine in ten within 3.1
+   by set: {'dev_disk_f': 0.69, 'dev_bulge_f': 0.62, 'test3f': 0.48, 'agree3f': 0.87, 'bulge3f': 0.87}
+the floor itself on these stars, minutes: median 6.2 | their epoch_error median 2.6
+the recipe alone (epoch_error with the floor, and the carried period; OGLE's error not counted):
+  all                                    n 528, median |z| 0.73, beyond 3 10.2%, within 2 / 3: 79% / 90%, nine in ten within 3.0
+  crowding 50% or under                  n 175, median |z| 0.59, beyond 3  4.6%, within 2 / 3: 88% / 95%, nine in ten within 2.1
+  crowding over 50%                      n 353, median |z| 0.82, beyond 3 13.0%, within 2 / 3: 74% / 87%, nine in ten within 3.5
+  crowding over 80%                      n 103, median |z| 1.07, beyond 3 17.5%, within 2 / 3: 66% / 83%, nine in ten within 4.4
+  period 0 to 1 days (recipe alone)      n  10, median |z| 1.79, beyond 3 40.0%, within 2 / 3: 50% / 60%, nine in ten within 4.1
+  period 1 to 3 days (recipe alone)      n 157, median |z| 0.91, beyond 3  8.9%, within 2 / 3: 78% / 91%, nine in ten within 2.9
+  period 3 to 8 days (recipe alone)      n 269, median |z| 0.67, beyond 3  9.7%, within 2 / 3: 81% / 90%, nine in ten within 2.9
+  period 8 to 20 days (recipe alone)     n  83, median |z| 0.66, beyond 3 12.0%, within 2 / 3: 75% / 88%, nine in ten within 3.1
+  period 20 to 100 days (recipe alone)   n   9, median |z| 0.22, beyond 3  0.0%, within 2 / 3: 100% / 100%, nine in ten within 1.3
+periods: median |z| 0.66, beyond 3 5.5% (crowding over 50%: 7.6%, 50% or under: 1.1%)
+the test alone: median |z| 0.797; resampled 10,000 times (seed 3106): 95% from 0.62 to 1.04, over 0.85 in 33%
+the table's 846 fainter answers: the floor a median 11.8 minutes (quartiles 7.7 and 19.3), against epoch_error's 2.6; periods a median 7.5 days, 8 or more 386, 20 or more 75, under a day 13 (the 528: median 3.9, 8 or more 92, 20 or more 9); crowding 50% or under 656, over 190, median 23%; as uncrowded as their median star (<= 23%) among the 528: 54
+ok ephemerides carried to the end of 2027: stated a median 30.2 minutes (90% under 71.9); with the floor 32.7 (90% under 76.9); the carried period a median 85.4% of the variance with the floor

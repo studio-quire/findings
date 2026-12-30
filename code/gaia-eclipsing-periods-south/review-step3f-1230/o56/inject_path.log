@@ -1,0 +1,20 @@
+14 signals, cpu 543
+conv ASAS-SN alone up to two 11 | witness 9 up to two 9 exact 8 | joint 5 up to two 3 exact 2
+flux ASAS-SN alone up to two 11 | witness 9 up to two 9 exact 8 | joint 5 up to two 3 exact 2
+r3a ASAS-SN alone up to two 11 | witness 9 up to two 9 exact 8 | joint 0 up to two 0 exact 0
+gaia ASAS-SN alone up to two 0 | witness 0 up to two 0 exact 0 | joint 14 up to two 10 exact 9
+        G     sn   own      P    d1    d2   gap  gin conv_rel1 flux_rel1 r3a_rel1 conv_route conv_rel flux_rel r3a_route r3a_rel gaia_rel
+0   16.69   7.01  0.42   4.72  0.91  0.26  0.50    3       1/1       1/1      1/1    witness      1/1      1/1   witness     1/1    other
+1   16.31  10.16  0.33   6.94  0.28  0.03  0.50    4       2/1       2/1      1/1    witness      2/1      2/1   witness     2/1      1/1
+2   16.97   3.22  0.99   2.62  0.28  0.17  0.50    3     other     other    other      joint      1/1      1/1      none    none      1/2
+3   16.41  17.88  0.33   3.44  0.16  0.15  0.50   10       1/1       1/1      1/1    witness      1/1      1/1   witness     1/1      1/1
+4   16.74  18.81  0.22   4.85  0.62  0.07  0.50    1       1/1       1/1      1/1      joint    other    other      none    none    other
+5   16.40   8.40  0.73  10.18  0.45  0.25  0.50    3       1/2       1/2      1/2    witness      1/1      1/1   witness     1/1    other
+6   16.88   2.02  1.00   0.31  0.13  0.10  0.50   34     other     other    other      joint      2/1      2/1      none    none      1/1
+7   16.79   5.28  1.00  16.51  0.40  0.18  0.50    2       1/1       1/1      1/1      joint      1/1      1/1      none    none      1/1
+8   16.49   5.75  1.00   1.81  0.32  0.28  0.50    5       1/1       1/1      1/1    witness      1/1      1/1   witness     1/1      1/1
+9   16.33  36.40  0.07   5.05  0.32  0.30  0.50    7     other     other    other      joint    other    other      none    none      1/1
+10  16.04   6.94  1.00   7.69  0.28  0.21  0.53    3       1/1       1/1      1/1    witness      1/1      1/1   witness     1/1    other
+11  16.35   4.02  1.00   2.75  0.28  0.26  0.50    4       1/1       1/2      1/1    witness      1/1      1/1   witness     1/1      1/1
+12  16.61  16.70  0.28   1.15  1.60  0.17  0.50    8       1/1       1/1      1/1    witness      1/1      1/1   witness     1/1      1/1
+13  16.28   7.08  0.50   3.55  1.11  0.19  0.73    5       1/1       1/1      1/1    witness      1/1      1/1   witness     1/1      1/1

@@ -1,0 +1,111 @@
+scored rows 766 word disagreements with mine 0
+test3f 361 witness 147 {'right': 127, 'double': 9, 'other': 7, 'half': 4}
+  ASAS-SN alone's period by Gaia's word:
+ word    can't say  no  yes
+own                       
+double          1   0   10
+half            0   0   10
+other          61  61    7
+right           3   0  120
+  no answer: 87 visits (nz) {'count': 87.0, 'mean': 0.0, 'std': 0.0, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 0.0} Gaia readings {'count': 87.0, 'mean': 0.0, 'std': 0.0, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 0.0} V3 curve 0
+north3f 151 witness 92 {'right': 82, 'double': 6, 'half': 4}
+  ASAS-SN alone's period by Gaia's word:
+ word    can't say  no  yes
+own                       
+double          0   0    6
+half            2   1    7
+other          20  10    0
+right           8   2   79
+  no answer: 0 visits (nz) {'count': 0.0, 'mean': nan, 'std': nan, 'min': nan, '25%': nan, '50%': nan, '75%': nan, 'max': nan} Gaia readings {'count': 0.0, 'mean': nan, 'std': nan, 'min': nan, '25%': nan, '50%': nan, '75%': nan, 'max': nan} V3 curve 0
+
+P(right) at the top value (0.919) and below: raw; with part (a) out; with every excused out
+dev_disk_f             top    62/71=0.873 said 0.919 z -1.43 | 62/68=0.912 said 0.919 z -0.23 | 62/68=0.912 said 0.919 z -0.23 {'right': 62, 'half': 5, 'other': 3, 'double': 1}
+dev_disk_f             below  23/35=0.657 said 0.731 z -1.05 | 23/35=0.657 said 0.731 z -1.05 | 23/35=0.657 said 0.731 z -1.05 {'right': 23, 'half': 10, 'double': 2}
+dev_disk_f             all    85/106=0.802 said 0.857 z -1.74 | 85/103=0.825 said 0.855 z -0.93 | 85/103=0.825 said 0.855 z -0.93 {'right': 85, 'half': 15, 'other': 3, 'double': 3}
+test3f                 top    92/106=0.868 said 0.919 z -1.94 | 92/101=0.911 said 0.919 z -0.31 | 92/100=0.920 said 0.919 z +0.02 {'right': 92, 'other': 7, 'double': 5, 'half': 2}
+test3f                 below  35/41=0.854 said 0.770 z +1.35 | 35/41=0.854 said 0.770 z +1.35 | 35/41=0.854 said 0.770 z +1.35 {'right': 35, 'double': 4, 'half': 2}
+test3f                 all    127/147=0.864 said 0.878 z -0.54 | 127/142=0.894 said 0.876 z +0.69 | 127/141=0.901 said 0.876 z +0.94 {'right': 127, 'double': 9, 'other': 7, 'half': 4}
+north3f_dev            top    59/67=0.881 said 0.919 z -1.16 | 59/67=0.881 said 0.919 z -1.16 | 59/67=0.881 said 0.919 z -1.16 {'right': 59, 'half': 4, 'double': 4}
+north3f_dev            below  17/23=0.739 said 0.732 z +0.09 | 17/23=0.739 said 0.732 z +0.09 | 17/23=0.739 said 0.732 z +0.09 {'right': 17, 'double': 4, 'half': 2}
+north3f_dev            all    76/90=0.844 said 0.871 z -0.81 | 76/90=0.844 said 0.871 z -0.81 | 76/90=0.844 said 0.871 z -0.81 {'right': 76, 'double': 8, 'half': 6}
+north3f                top    61/64=0.953 said 0.919 z +0.99 | 61/64=0.953 said 0.919 z +0.99 | 61/64=0.953 said 0.919 z +0.99 {'right': 61, 'double': 3}
+north3f                below  21/28=0.750 said 0.735 z +0.18 | 21/28=0.750 said 0.735 z +0.18 | 21/28=0.750 said 0.735 z +0.18 {'right': 21, 'half': 4, 'double': 3}
+north3f                all    82/92=0.891 said 0.863 z +0.82 | 82/92=0.891 said 0.863 z +0.82 | 82/92=0.891 said 0.863 z +0.82 {'right': 82, 'double': 6, 'half': 4}
+dev_bulge_f            top    74/79=0.937 said 0.919 z +0.57 | 74/79=0.937 said 0.919 z +0.57 | 74/79=0.937 said 0.919 z +0.57 {'right': 74, 'double': 5}
+dev_bulge_f            below  29/39=0.744 said 0.742 z +0.02 | 29/39=0.744 said 0.742 z +0.02 | 29/39=0.744 said 0.742 z +0.02 {'right': 29, 'double': 5, 'half': 4, 'other': 1}
+dev_bulge_f            all    103/118=0.873 said 0.861 z +0.40 | 103/118=0.873 said 0.861 z +0.40 | 103/118=0.873 said 0.861 z +0.40 {'right': 103, 'double': 10, 'half': 4, 'other': 1}
+bulge3f                top    56/63=0.889 said 0.919 z -0.89 | 56/62=0.903 said 0.919 z -0.47 | 56/62=0.903 said 0.919 z -0.47 {'right': 56, 'double': 6, 'other': 1}
+bulge3f                below  34/42=0.810 said 0.659 z +2.18 | 34/42=0.810 said 0.659 z +2.18 | 34/42=0.810 said 0.659 z +2.18 {'right': 34, 'half': 5, 'other': 2, 'double': 1}
+bulge3f                all    90/105=0.857 said 0.815 z +1.21 | 90/104=0.865 said 0.814 z +1.47 | 90/104=0.865 said 0.814 z +1.47 {'right': 90, 'double': 7, 'half': 5, 'other': 3}
+agree3f                top    24/26=0.923 said 0.919 z +0.07 | 24/26=0.923 said 0.919 z +0.07 | 24/26=0.923 said 0.919 z +0.07 {'right': 24, 'double': 2}
+agree3f                below  6/8=0.750 said 0.758 z -0.05 | 6/8=0.750 said 0.758 z -0.05 | 6/8=0.750 said 0.758 z -0.05 {'right': 6, 'half': 2}
+agree3f                all    30/34=0.882 said 0.881 z +0.02 | 30/34=0.882 said 0.881 z +0.02 | 30/34=0.882 said 0.881 z +0.02 {'right': 30, 'double': 2, 'half': 2}
+dev_disk+test3f        top    154/177=0.870 said 0.919 z -2.41 | 154/169=0.911 said 0.919 z -0.39 | 154/168=0.917 said 0.919 z -0.13 {'right': 154, 'other': 10, 'half': 7, 'double': 6}
+dev_disk+test3f        below  58/76=0.763 said 0.752 z +0.24 | 58/76=0.763 said 0.752 z +0.24 | 58/76=0.763 said 0.752 z +0.24 {'right': 58, 'half': 12, 'double': 6}
+dev_disk+test3f        all    212/253=0.838 said 0.869 z -1.56 | 212/245=0.865 said 0.867 z -0.10 | 212/244=0.869 said 0.867 z +0.08 {'right': 212, 'half': 19, 'double': 12, 'other': 10}
+disk all + bulge both  top    284/319=0.890 said 0.919 z -1.91 | 284/310=0.916 said 0.919 z -0.21 | 284/309=0.919 said 0.919 z -0.02 {'right': 284, 'double': 17, 'other': 11, 'half': 7}
+disk all + bulge both  below  121/157=0.771 said 0.725 z +1.38 | 121/157=0.771 said 0.725 z +1.38 | 121/157=0.771 said 0.725 z +1.38 {'right': 121, 'half': 21, 'double': 12, 'other': 3}
+disk all + bulge both  all    405/476=0.851 said 0.855 z -0.29 | 405/467=0.867 said 0.854 z +0.88 | 405/466=0.869 said 0.854 z +1.01 {'right': 405, 'double': 29, 'half': 28, 'other': 14}
+
+raw witness test3f interval (np.float64(0.904), np.float64(0.981)) pooled (np.float64(0.941), np.float64(0.988)) judged (np.float64(0.969), np.float64(0.999)) north (np.float64(0.961), 1)
+          source_id            ogle_id  g_mag  period  known  word_  p_right  share  a_excess  crowd  depth1  depth2  inside
+5239760565285194752 OGLE-GD-ECL-164529 16.285  11.971  4.795  other    0.919  1.000    -0.194   14.0   0.417   0.492    17.0
+5255381395706418944 OGLE-GD-ECL-157798 16.717   4.144  2.072 double    0.919  1.000     1.010   75.0   0.326   0.261    27.0
+5258568703783596288 OGLE-GD-ECL-151381 16.061   9.986  3.329  other    0.919  1.000     0.841   61.0   0.309   0.328     9.0
+5325000204211476992 OGLE-GD-ECL-108536 16.803   5.878  2.939 double    0.809  0.974    -0.143   23.0   2.452   2.387    39.0
+5333126625960442240 OGLE-GD-ECL-209214 16.326   2.741  5.483   half    0.490  0.859     0.494   57.0   0.419   0.222    11.0
+5334212290607746560 OGLE-GD-ECL-201209 16.610   1.995  8.156  other    0.919  1.000     5.014   99.0   0.345   0.281    44.0
+5338180428084830592 OGLE-GD-ECL-175431 16.012  23.530 47.059   half    0.919  1.000     0.182   48.0   0.368   0.440    27.0
+5350287562914149248 OGLE-GD-ECL-171379 16.958   6.303  3.152 double    0.864  0.993     0.946   77.0   0.348   0.343    18.0
+5410154012527909120 OGLE-GD-ECL-127601 16.498   2.606  5.212   half    0.490  0.995     0.176   38.0   0.175   0.133    14.0
+5523715902763173888 OGLE-GD-ECL-103528 16.240   5.461 10.921   half    0.919  1.000    -0.029    1.0   0.414   0.514     6.0
+5592974174561166848 OGLE-GD-ECL-055956 16.087  12.464  8.310  other    0.919  1.000     0.027   14.0   0.262   0.274    18.0
+5825335753603277440 OGLE-GD-ECL-353568 16.078   9.472  3.445  other    0.919  1.000     0.261   49.0   0.521   0.470     9.0
+5829896837074140544 OGLE-GD-ECL-404627 16.714  13.020  6.510 double    0.919  1.000     0.416   62.0   0.755   0.719    21.0
+5835276365196367104 OGLE-GD-ECL-402832 16.737   8.109  7.871  other    0.919  1.000     1.047   79.0   0.452   0.243    11.0
+5858338591565724288 OGLE-GD-ECL-259416 16.176  17.262  8.631 double    0.919  1.000     1.066   81.0   0.597   0.384    14.0
+5941828185887697664 OGLE-GD-ECL-419392 16.052  14.079 21.119  other    0.919  1.000     0.021   32.0   0.552   0.380    11.0
+5952718505030976256 OGLE-GD-ECL-477302 16.579   4.314  2.157 double    0.808  0.973     0.618   60.0   0.131   0.130    36.0
+5968385510568628864 OGLE-GD-ECL-452833 16.500   0.487  0.243 double    0.852  0.990     0.271   49.0   0.871   0.780    30.0
+6072534176851477120 OGLE-GD-ECL-227392 16.535  23.194 11.597 double    0.919  1.000     0.291   47.0   1.007   0.855    16.0
+6064354153935030400 OGLE-GD-ECL-290436 16.725   2.510  1.255 double    0.919  1.000     2.166   89.0   0.555   0.442    22.0
+
+near whole days (found or ASAS-SN's own within 0.5% of 0.5,1,2,3): every answered set
+                     n  two
+set         kindf          
+agree3f     witness  1    1
+bulge3f     witness  2    2
+dev_bulge_f witness  1    1
+dev_disk_f  witness  2    2
+north3f     witness  3    3
+test3f      witness  2    1
+        set           source_id   kindf  period  ztf_period  known  a_excess  crowd   two  ztf_margin  ratio  inside
+     test3f 5334212290607746560 witness  1.9950      1.9950 8.1557     5.014   99.0 False     15.8856 1.1214    44.0
+     test3f 5932588607429101312 witness  4.0153      2.0076 4.0153     1.501   88.0  True     27.8300 1.9506    15.0
+    north3f 3525734255240081920 witness  0.4979      0.4979 0.4979    -0.034    0.0  True     84.1291 1.8477    39.0
+    north3f  370890805630888704 witness  1.9972      1.9972 1.9972    -0.064    4.0  True     73.2359 1.9734    16.0
+    north3f  941695494027482880 witness  3.0144      3.0144 3.0144    -0.229    4.0  True     48.1741 1.4716     6.0
+    bulge3f 5958619687030929024 witness  3.0021      3.0021 3.0021     0.914   79.0  True     17.4074 1.4099    23.0
+    bulge3f 5960207553618020736 witness  2.0012      2.0012 2.0012     1.533   85.0  True     34.6540 1.7004    22.0
+    agree3f 5934977644366559872 witness  5.9952      2.9976 5.9952    -0.236   29.0  True     30.0772 2.0803    25.0
+ dev_disk_f 3357282751675943168 witness  3.0019      3.0019 1.5010     0.006   19.0  True     41.4264 1.3339     5.0
+ dev_disk_f 3398475306270941184 witness  1.4992      2.9984 1.4992     0.282   31.0  True     26.7818 1.3000     9.0
+dev_bulge_f 4090748369953962880 witness  2.9888      2.9888 2.9889     1.695   87.0  True     33.8959 1.3176     6.0
+
+heavy blends, witness, by set
+               n  two  right
+set                        
+agree3f       5    5      5
+bulge3f      16   15     12
+dev_bulge_f  14   14     11
+dev_disk_f   11   11      6
+north3f       3    3      2
+test3f       12   11     10
+css3f
+           source_id   period    known  word_  p_right    share  crowd
+5504163390562481536 1.392248 1.392240  right 0.919346 1.000000    0.0
+6669395710250753536 6.639411 6.639114  right 0.919346 1.000000   26.0
+6174493191444600448 3.166184 1.583100 double 0.734944 0.910919    5.0
+6783587006479712640 2.338069 1.169040 double 0.919346 1.000000    2.0
+6741058137235742592 0.680190 1.360378   half 0.919346 1.000000   31.0
+5447109422960055552 5.074950 5.075202  right 0.919346 0.999984    2.0

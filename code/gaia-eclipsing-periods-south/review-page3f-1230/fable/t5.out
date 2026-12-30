@@ -1,0 +1,45 @@
+{'witness': 709, 'joint differing': 582, 'joint agreeing': 57} {True: 766, False: 582} {0.0: 756, 1.0: 10} {'own readings': 9, 'both telescopes': 1}
+agree3f rows 61 answers 36 | witness 34 right2 34 excused(a) 0 any excused 0 exact 30 said 0.881 | joint ans 2 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 2 exact 1 | answered w/ curve>=60 60
+bulge3f rows 216 answers 116 | witness 105 right2 102 excused(a) 1 any excused 1 exact 90 said 0.815 | joint ans 11 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 11 exact 9 | answered w/ curve>=60 208
+css3f rows 6 answers 6 | witness 6 right2 6 excused(a) 0 any excused 0 exact 3 said 0.889 | joint ans 0 <ArrowStringArray>
+[]
+Length: 0, dtype: str right2 0 exact 0 | answered w/ curve>=60 6
+dev_bulge_f rows 296 answers 131 | witness 118 right2 117 excused(a) 0 any excused 0 exact 103 said 0.861 | joint ans 13 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 13 exact 8 | answered w/ curve>=60 242
+dev_css_f rows 12 answers 11 | witness 11 right2 11 excused(a) 0 any excused 0 exact 9 said 0.896 | joint ans 0 <ArrowStringArray>
+[]
+Length: 0, dtype: str right2 0 exact 0 | answered w/ curve>=60 11
+dev_disk_f rows 183 answers 112 | witness 106 right2 103 excused(a) 3 any excused 3 exact 85 said 0.857 | joint ans 6 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 6 exact 5 | answered w/ curve>=60 154
+north3f rows 151 answers 104 | witness 92 right2 92 excused(a) 0 any excused 0 exact 82 said 0.863 | joint ans 12 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 12 exact 11 | answered w/ curve>=60 135
+north3f_dev rows 149 answers 101 | witness 90 right2 90 excused(a) 0 any excused 0 exact 76 said 0.871 | joint ans 11 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 11 exact 11 | answered w/ curve>=60 143
+test3f rows 274 answers 149 | witness 147 right2 140 excused(a) 5 any excused 6 exact 127 said 0.878 | joint ans 2 <ArrowStringArray>
+['joint agreeing']
+Length: 1, dtype: str right2 1 exact 1 | answered w/ curve>=60 273
+test3f witness groups                   n      said     found
+p_right_frozen                         
+False            41  0.770060  0.853659
+True            106  0.919346  0.867925
+test3f witness P>20d 5 5  P>40 1  P<1 2
+judged witness: P>20 11 11 P>40 1 P<1 5 gaia_ratio<1.3 56 55 share 0.234
+judged witness by crowding {'size': {Interval(-1, 20, closed='right'): 73, Interval(20, 50, closed='right'): 69, Interval(50, 80, closed='right'): 79, Interval(80, 101, closed='right'): 18}, 'sum': {Interval(-1, 20, closed='right'): 71, Interval(20, 50, closed='right'): 67, Interval(50, 80, closed='right'): 77, Interval(80, 101, closed='right'): 17}}
+|b| of north3f witness: min 5.004
+test3f with curve 273 answered 149 crowd>80: 68 16  all rows crowd>80 68 16
+test3f stars 361 G>=16.75 109 of them with curve 57
+dev disk curve 154 answered 112 0.727
+dev outside bulge answers 213 210
+all witness answers 709 by set {'test3f': 147, 'dev_bulge_f': 118, 'dev_disk_f': 106, 'bulge3f': 105, 'north3f': 92, 'north3f_dev': 90, 'agree3f': 34, 'dev_css_f': 11, 'css3f': 6}
+answer_table vs frozen differ 1 [{'set': 'test3f', 'source_id': '5334212290607746560', 'period': 1.995039840842579, 'apart_now': 'heavy blend, weak yes'}]
+agreeing joint judged+dev outside bulge 31 30
+    a_rows  a_visits  a_kept  route
+97  5597.0      50.0    49.0  joint 1314 1315 1315 1310

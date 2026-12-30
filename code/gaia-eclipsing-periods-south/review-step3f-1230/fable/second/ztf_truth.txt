@@ -1,0 +1,31 @@
+scored-test 1496 ogle_relation of Gaia: {'other': 1205, '3/2': 231, '3/1': 27, '3/4': 13, '1/4': 8, '4/1': 5, '2/3': 3, '4/3': 3, '1/3': 1}
+ZTF alone, margin >= 100, right up to two by OGLE
+  all                                 458 of  469  0.977   misses: {'other': 9, '4/3': 1, '3/2': 1}
+  north3f's selection (ZTF != Gaia)   457 of  466  0.981   misses: {'other': 7, '4/3': 1, '3/2': 1}
+  ZTF agrees with Gaia up to two        1 of    3  0.333   misses: {'other': 2}
+  G 0-14, selected                     20 of   20  1.000   misses: {}
+  G 14-15, selected                    35 of   36  0.972   misses: {'other': 1}
+  G 15-16, selected                    66 of   66  1.000   misses: {}
+  G 16-17, selected                    86 of   86  1.000   misses: {}
+  G 17-18, selected                   142 of  148  0.959   misses: {'other': 4, '4/3': 1, '3/2': 1}
+  G 18-30, selected                   108 of  110  0.982   misses: {'other': 2}
+  G 15-18, selected                   294 of  300  0.980   misses: {'other': 4, '4/3': 1, '3/2': 1}
+  selected, step 2 route witness      422 of  430  0.981   misses: {'other': 6, '4/3': 1, '3/2': 1}
+     and G 16-17                       81 of   81  1.000   misses: {}
+  selected, step 2 route joint         35 of   36  0.972   misses: {'other': 1}
+     and G 16-17                        5 of    5  1.000   misses: {}
+  selected, margin 100-300            191 of  195  0.979   misses: {'other': 2, '4/3': 1, '3/2': 1}
+  selected, margin 300-1000           141 of  144  0.979   misses: {'other': 3}
+  selected, margin 1000-1e+09         125 of  127  0.984   misses: {'other': 2}
+misses under the selection, by G: [14.4, 17.1, 17.2, 17.2, 17.5, 17.6, 17.6, 18.2, 18.7]
+  scored 'why': {'': 5, 'own readings': 2, 'both telescopes': 2}
+north3f_dev 149 step 2's final period against ztf_period, by route:
+step2_route  s2 
+joint        1/1     24
+             2/1      1
+             1/2      1
+witness      1/1    115
+             2/1      4
+             1/2      4
+margin quartiles [216.0, 399.0, 1170.0, 2486.0]
+step 2's stars to solve at G 16-17: 4612 with a ZTF period 4379 margin >= 100: 3406

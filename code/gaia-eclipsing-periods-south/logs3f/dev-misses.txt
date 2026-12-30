@@ -1,0 +1,4 @@
+2930591292857755520 dev_disk_f OGLE-GD-ECL-051778 found 2.97173 OGLE 1.18872 ratio 2.4999 {'theirs': True, 'why': 'own readings', 'own': 1528.7, 'own_n': 201, 'ztf': 26.1, 'said': 'ynnn'}
+2948292635489640832 dev_disk_f OGLE-GD-ECL-037564 found 16.03897 OGLE 15.98800 ratio 1.0032 {'theirs': True, 'why': 'own readings', 'own': 118.5, 'own_n': 158, 'ztf': 32.3, 'said': 'ynny'}
+4254289626381304576 dev_disk_f OGLE-GD-ECL-533520 found 5.32841 OGLE 15.87205 ratio 0.3357 {'theirs': True, 'why': 'own readings', 'own': 598.6, 'own_n': 136, 'ztf': 110.7, 'said': 'ynnn'}
+4052576556049764480 dev_bulge_f OGLE-BLG-ECL-402068 found 11.47637 OGLE 2.86907 ratio 4.0000 {'theirs': False, 'why': '', 'own': -7276.1, 'own_n': 594, 'ztf': -98.1, 'said': 'yyyy'}

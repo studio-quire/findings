@@ -1,0 +1,158 @@
+test3f: 361 stars, {'witness': 147, 'joint': 127, 'none': 87}
+north3f: 151 stars, {'witness': 92, 'joint': 59}
+
+rules: {'answers': 'ii', 'witness_p_two': 0.98, 'joint_p_two': 0.97, 'share_shift': {'witness': 0.0, 'joint': 0.0}, 'wide': False, 'c1': 'own-excused', 'why': "development (sky/logs3f/dev-reading.txt), read 12-30 05:5x with Fable's look (sky/review-step3f-dev-fable-1230.md): rule (ii) stands, 17 of 17 agreeing joint answers outside the bulge right; the odds are carried, no group past 5 points and 2 standard errors; the wide settle is not adopted, no ratio errors and 5 right answers lost; criterion 1 judged with part (a)'s excuses only (rule (C), Fable's check: 0 of 143 of our wrong answers excused)"}
+answers 253 ({'witness': 239, 'joint agreeing': 14}); answered but set apart 172 ({'joint differing': 172})
+
+wrong even up to two: 8; excused by step 2's rule (test3f and the shown OGLE/Catalina sets only): 6
+   set           source_id  g_mag          kindf  period   known detail  ztf_period      word  a_excess  crowd  own_sn      b  theirs             why
+test3f 5239760565285194752 16.285        witness 11.9714  4.7951  other     11.9714       yes    -0.194   14.0  5.1219 5.4689    True    own readings
+test3f 5258568703783596288 16.061        witness  9.9864  3.3288    3/1      9.9864       yes     0.841   61.0  6.2320 1.3002    True    own readings
+test3f 5334212290607746560 16.610        witness  1.9950  8.1557  other      1.9950       yes     5.014   99.0  1.8670 0.0106   False                
+test3f 5592974174561166848 16.087        witness 12.4640  8.3101    3/2     12.4640       yes     0.027   14.0  9.2329 6.3939    True    own readings
+test3f 5825335753603277440 16.078        witness  9.4725  3.4448  other      9.4724       yes     0.261   49.0  9.8505 6.0409    True both telescopes
+test3f 5835276365196367104 16.737        witness  8.1087  7.8706  other      8.1086       yes     1.047   79.0  3.6507 4.5252    True    own readings
+test3f 5941828185887697664 16.052        witness 14.0791 21.1186    2/3     14.0791       yes     0.021   32.0  4.2760 1.6307    True    own readings
+test3f 6016842297997365120 16.151 joint agreeing  2.7947  6.9672  other      2.7947 can't say    -0.134   20.0  3.0692 5.0249   False                
+
+set apart (withdrawn answers, raw):
+                           n    two
+set     kindf                      
+north3f joint differing   47  0.447
+test3f  joint differing  125  0.464
+
+======== THE TEST ========
+
+1. `witness`, test3f and north3f pooled (draft 4, rule (C)): judged on the rate with only part (a)'s excuses (OGLE's own readings prefer the found period by over 50; the excused star leaves the count): 0.9915 of 234; the mark is 0.97: HOLDS [pooled about 190+91 answers (sizes from development); with answers truly right 1.00, 0.99 and 0.98 and the truths' uncaught errors on top (test3f 0.78%, north3f 0.5%), it fails 0%, 5% and 34% of the time (28%-52% at 0.98 as north3f's truth errs 0-2%)]
+   beside it: raw 0.9707 of 239 (test3f 0.9524 of 147, north3f 1.0000 of 92); with both parts' excuses 0.9957
+   excused stars (part (a) = 'own readings' counts; 'both telescopes' is part (b), printed only):
+   set           source_id  period   known  ratio             why       own  own_n said
+test3f 5239760565285194752 11.9714  4.7951 2.4966    own readings   89.2563  159.0 ynnn
+test3f 5258568703783596288  9.9864  3.3288 3.0000    own readings 1351.8167  221.0 yyyn
+test3f 5592974174561166848 12.4640  8.3101 1.4999    own readings   62.1882  149.0 yyyn
+test3f 5825335753603277440  9.4725  3.4448 2.7498 both telescopes    3.0391  134.0 ynnn
+test3f 5835276365196367104  8.1087  7.8706 1.0303    own readings  103.8497   97.0 ynnn
+test3f 5941828185887697664 14.0791 21.1186 0.6667    own readings  397.6238  158.0 ynnn
+
+2. `witness` P(right) on test3f, both ways:
+   all       n  147  said 0.878  found 0.864 
+   third 1   n   41  said 0.770  found 0.854 
+   third 2   n  106  said 0.919  found 0.868 
+   -> HOLDS [on about 190 answers it fails 9% of the time if the stated P(right) is true, 30% if half of development's shortfall is real, 65% if all of it]
+
+3. agreeing `joint`, on a shortfall only: P(up to two), test3f and north3f pooled
+   all       n   14  said 0.970  found 0.929 
+   third 2   n   14  said 0.970  found 0.929 
+   -> HOLDS [with 0.97 exactly true it fails 3% of the time (22 answers)]
+   P(right), test3f
+   all       n    2  said 0.900  found 0.500 
+   -> HOLDS [with the stated P(right) exactly true it fails 1% of the time (11 answers)]
+
+======== shown beside the test ========
+north3f's P(right), by ZTF's exact choice (itself about 0.9):
+   all       n   92  said 0.863  found 0.891 
+   third 1   n   28  said 0.735  found 0.750 
+   third 2   n   64  said 0.919  found 0.953 
+   -> shown 
+
+shown: by crowding (%)
+                                   n    two  said_right  right
+crowd     set     kindf                                       
+(-1, 20]  north3f joint agreeing  10  1.000       0.854  0.900
+                  witness         61  1.000       0.868  0.967
+          test3f  joint agreeing   1  0.000       0.900  0.000
+                  witness         12  0.833       0.916  0.750
+(20, 50]  north3f joint agreeing   1  1.000       0.900  1.000
+                  witness         20  1.000       0.880  0.850
+          test3f  witness         49  0.959       0.880  0.857
+(50, 101] north3f joint agreeing   1  1.000       0.845  1.000
+                  witness         11  1.000       0.806  0.545
+          test3f  joint agreeing   1  1.000       0.900  1.000
+                  witness         86  0.965       0.871  0.884
+
+shown: by a_excess
+                                     n    two  said_right  right
+a_excess    set     kindf                                       
+(-9.0, 0.3] north3f joint agreeing  12  1.000       0.857  0.917
+                    witness         77  1.000       0.871  0.948
+            test3f  joint agreeing   1  0.000       0.900  0.000
+                    witness         70  0.943       0.884  0.857
+(0.3, 0.75] north3f witness          9  1.000       0.864  0.556
+            test3f  witness         30  1.000       0.866  0.900
+(0.75, 1.5] north3f witness          3  1.000       0.745  0.667
+            test3f  joint agreeing   1  1.000       0.900  1.000
+                    witness         35  0.943       0.890  0.857
+(1.5, 9.0]  north3f witness          3  1.000       0.776  0.667
+            test3f  witness         12  0.917       0.834  0.833
+
+shown: by own S/N a visit
+                                      n    two  said_right  right
+own_sn       set     kindf                                       
+(0.0, 2.7]   north3f joint agreeing   1  1.000       0.900  1.000
+                     witness          3  1.000       0.888  1.000
+             test3f  witness         28  0.964       0.888  0.821
+(2.7, 4.0]   north3f witness         12  1.000       0.866  0.667
+             test3f  joint agreeing   1  0.000       0.900  0.000
+                     witness         47  0.979       0.873  0.894
+(4.0, 5.5]   north3f joint agreeing   2  1.000       0.879  1.000
+                     witness         25  1.000       0.883  0.960
+             test3f  joint agreeing   1  1.000       0.900  1.000
+                     witness         42  0.952       0.866  0.881
+(5.5, 7.0]   north3f joint agreeing   6  1.000       0.821  0.833
+                     witness         25  1.000       0.853  0.880
+             test3f  witness         20  0.950       0.883  0.900
+(7.0, 999.0] north3f joint agreeing   3  1.000       0.900  1.000
+                     witness         27  1.000       0.851  0.926
+             test3f  witness         10  0.800       0.912  0.700
+
+shown: by |b|
+                                   n    two  said_right  right
+b        set     kindf                                        
+(0, 5]   test3f  joint agreeing    1  1.000       0.900  1.000
+                 witness         116  0.966       0.872  0.879
+(5, 10]  north3f joint agreeing    4  1.000       0.876  1.000
+                 witness          25  1.000       0.848  0.840
+         test3f  joint agreeing    1  0.000       0.900  0.000
+                 witness          31  0.903       0.898  0.806
+(10, 20] north3f joint agreeing    5  1.000       0.824  0.800
+                 witness          43  1.000       0.862  0.907
+(20, 91] north3f joint agreeing    3  1.000       0.887  1.000
+                 witness          24  1.000       0.882  0.917
+
+shown: by G
+                                       n    two  said_right  right
+g_mag         set     kindf                                       
+(16.0, 16.5]  north3f joint agreeing   7  1.000       0.838  0.857
+                      witness         42  1.000       0.845  0.881
+              test3f  joint agreeing   1  0.000       0.900  0.000
+                      witness         85  0.941       0.885  0.871
+(16.5, 17.01] north3f joint agreeing   5  1.000       0.884  1.000
+                      witness         50  1.000       0.879  0.900
+              test3f  joint agreeing   1  1.000       0.900  1.000
+                      witness         62  0.968       0.868  0.855
+
+shown: by period found
+                                         n    two  said_right  right
+period          set     kindf                                       
+(0.0, 0.5]      north3f witness          1  1.000       0.643  1.000
+                test3f  witness          1  1.000       0.852  0.000
+(0.5, 1.0]      north3f witness          2  1.000       0.706  0.500
+                test3f  witness          1  1.000       0.657  1.000
+(1.0, 2.0]      north3f witness          7  1.000       0.858  0.857
+                test3f  witness         18  0.944       0.855  0.944
+(2.0, 5.0]      north3f joint agreeing   3  1.000       0.900  1.000
+                        witness         26  1.000       0.860  0.962
+                test3f  joint agreeing   2  0.500       0.900  0.500
+                        witness         59  1.000       0.872  0.915
+(5.0, 10.0]     north3f joint agreeing   6  1.000       0.884  1.000
+                        witness         34  1.000       0.861  0.912
+                test3f  witness         44  0.932       0.889  0.864
+(10.0, 20.0]    north3f joint agreeing   2  1.000       0.880  1.000
+                        witness         16  1.000       0.906  0.875
+                test3f  witness         19  0.842       0.917  0.737
+(20.0, 60.0]    north3f joint agreeing   1  1.000       0.521  0.000
+                        witness          6  1.000       0.875  0.667
+                test3f  witness          4  1.000       0.812  0.500
+(60.0, 10000.0] test3f  witness          1  1.000       0.919  1.000
+
+`witness` answers at an ASAS-SN period of 20 d or more (3a's limit lifted): 10, right up to two raw 1.000

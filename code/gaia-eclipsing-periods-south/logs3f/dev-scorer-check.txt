@@ -1,0 +1,204 @@
+dev_disk_f: 201 stars, {'witness': 106, 'joint': 77, 'none': 18}
+north3f_dev: 149 stars, {'witness': 90, 'joint': 59}
+dev_bulge_f: 347 stars, {'joint': 178, 'witness': 118, 'none': 51}
+dev_css_f: 12 stars, {'witness': 11, 'joint': 1}
+
+rules: {'answers': 'ii', 'witness_p_two': 0.98, 'joint_p_two': 0.97, 'share_shift': {'witness': 0.0, 'joint': 0.0}, 'wide': False} (not frozen: a development check)
+answers 355 ({'witness': 325, 'joint agreeing': 30}); answered but set apart 285 ({'joint differing': 285})
+
+wrong even up to two: 4; excused by step 2's rule (test3f and the shown OGLE/Catalina sets only): 3
+        set           source_id  g_mag   kindf  period   known detail  ztf_period word  a_excess  crowd  own_sn      b  theirs          why
+ dev_disk_f 2948292635489640832 16.932 witness 16.0390 15.9880  other     16.0389  yes     0.048   17.0  4.8239 4.5678    True own readings
+ dev_disk_f 2930591292857755520 16.827 witness  2.9717  1.1887  other      2.9718  yes     0.944   69.0  3.2826 1.6603    True own readings
+ dev_disk_f 4254289626381304576 16.276 witness  5.3284 15.8720  other      5.3283  yes     0.641   64.0  5.3956 4.4265    True own readings
+dev_bulge_f 4052576556049764480 16.808 witness 11.4764  2.8691    4/1      5.7382  yes     1.177   87.0  3.0106 5.1776   False             
+
+set apart (withdrawn answers, raw):
+                               n    two
+set         kindf                      
+dev_bulge_f joint differing  165  0.345
+dev_css_f   joint differing    1  0.000
+dev_disk_f  joint differing   71  0.493
+north3f_dev joint differing   48  0.396
+
+dev_disk_f (shown): `witness` 106, right up to two raw 0.9717; agreeing joint 6, right 1.0000
+   all       n  106  said 0.857  found 0.802 
+   third 1   n   35  said 0.731  found 0.657 
+   third 2   n   71  said 0.919  found 0.873 
+   -> shown 
+
+north3f_dev (shown): `witness` 90, right up to two raw 1.0000; agreeing joint 11, right 1.0000
+   all       n   90  said 0.871  found 0.844 
+   third 1   n   23  said 0.732  found 0.739 
+   third 2   n   67  said 0.919  found 0.881 
+   -> shown 
+
+dev_bulge_f (shown): `witness` 118, right up to two raw 0.9915; agreeing joint 13, right 1.0000
+   all       n  118  said 0.861  found 0.873 
+   third 1   n   39  said 0.742  found 0.744 
+   third 2   n   79  said 0.919  found 0.937 
+   -> shown 
+
+dev_css_f (shown): `witness` 11, right up to two raw 1.0000; agreeing joint 0, right nan
+   all       n   11  said 0.896  found 0.818 
+   third 1   n    2  said 0.791  found 0.500 
+   third 2   n    9  said 0.919  found 0.889 
+   -> shown 
+
+shown: by crowding (%)
+                                       n    two  said_right  right
+crowd     set         kindf                                       
+(-1, 20]  dev_css_f   witness         10  1.000       0.914  0.900
+          dev_disk_f  joint agreeing   3  1.000       0.761  1.000
+                      witness         25  0.960       0.872  0.800
+          north3f_dev joint agreeing   5  1.000       0.773  1.000
+                      witness         65  1.000       0.880  0.846
+(20, 50]  dev_bulge_f joint agreeing   4  1.000       0.829  0.750
+                      witness         24  1.000       0.877  0.917
+          dev_css_f   witness          1  1.000       0.715  0.000
+          dev_disk_f  joint agreeing   3  1.000       0.900  0.667
+                      witness         34  1.000       0.858  0.853
+          north3f_dev joint agreeing   5  1.000       0.887  1.000
+                      witness         17  1.000       0.851  0.941
+(50, 101] dev_bulge_f joint agreeing   9  1.000       0.780  0.556
+                      witness         94  0.989       0.857  0.862
+          dev_disk_f  witness         47  0.957       0.848  0.766
+          north3f_dev joint agreeing   1  1.000       0.900  1.000
+                      witness          8  1.000       0.846  0.625
+
+shown: by a_excess
+                                         n    two  said_right  right
+a_excess    set         kindf                                       
+(-9.0, 0.3] dev_bulge_f joint agreeing   6  1.000       0.814  0.833
+                        witness         29  1.000       0.873  0.931
+            dev_css_f   witness         10  1.000       0.914  0.900
+            dev_disk_f  joint agreeing   5  1.000       0.817  0.800
+                        witness         62  0.984       0.870  0.839
+            north3f_dev joint agreeing   9  1.000       0.829  1.000
+                        witness         75  1.000       0.881  0.853
+(0.3, 0.75] dev_bulge_f joint agreeing   4  1.000       0.763  0.500
+                        witness         38  1.000       0.871  0.921
+            dev_css_f   witness          1  1.000       0.715  0.000
+            dev_disk_f  joint agreeing   1  1.000       0.900  1.000
+                        witness         19  0.947       0.862  0.789
+            north3f_dev joint agreeing   1  1.000       0.836  1.000
+                        witness         10  1.000       0.784  0.800
+(0.75, 1.5] dev_bulge_f joint agreeing   3  1.000       0.800  0.333
+                        witness         37  0.973       0.838  0.811
+            dev_disk_f  witness         14  0.929       0.872  0.857
+            north3f_dev joint agreeing   1  1.000       0.900  1.000
+                        witness          5  1.000       0.907  0.800
+(1.5, 9.0]  dev_bulge_f witness         14  1.000       0.868  0.786
+            dev_disk_f  witness         11  1.000       0.759  0.545
+
+shown: by own S/N a visit
+                                          n    two  said_right  right
+own_sn       set         kindf                                       
+(0.0, 2.7]   dev_bulge_f joint agreeing   4  1.000       0.819  0.750
+                         witness         15  1.000       0.835  0.667
+             dev_css_f   witness          2  1.000       0.919  1.000
+             dev_disk_f  witness         11  1.000       0.834  0.727
+             north3f_dev witness          3  1.000       0.835  1.000
+(2.7, 4.0]   dev_bulge_f joint agreeing   4  1.000       0.744  0.250
+                         witness         55  0.982       0.886  0.909
+             dev_css_f   witness          1  1.000       0.867  1.000
+             dev_disk_f  witness         35  0.971       0.824  0.771
+             north3f_dev joint agreeing   2  1.000       0.900  1.000
+                         witness         16  1.000       0.861  0.812
+(4.0, 5.5]   dev_bulge_f joint agreeing   4  1.000       0.796  0.750
+                         witness         34  1.000       0.817  0.912
+             dev_css_f   witness          3  1.000       0.919  1.000
+             dev_disk_f  joint agreeing   4  1.000       0.796  1.000
+                         witness         35  0.943       0.873  0.800
+             north3f_dev joint agreeing   2  1.000       0.822  1.000
+                         witness         25  1.000       0.840  0.640
+(5.5, 7.0]   dev_bulge_f witness          8  1.000       0.919  1.000
+             dev_css_f   witness          4  1.000       0.868  0.500
+             dev_disk_f  joint agreeing   1  1.000       0.900  0.000
+                         witness         17  1.000       0.878  0.824
+             north3f_dev joint agreeing   2  1.000       0.900  1.000
+                         witness         13  1.000       0.888  0.846
+(7.0, 999.0] dev_bulge_f joint agreeing   1  1.000       0.900  1.000
+                         witness          6  1.000       0.866  0.667
+             dev_css_f   witness          1  1.000       0.919  1.000
+             dev_disk_f  joint agreeing   1  1.000       0.900  1.000
+                         witness          8  1.000       0.919  1.000
+             north3f_dev joint agreeing   5  1.000       0.792  1.000
+                         witness         33  1.000       0.897  1.000
+
+shown: by |b|
+                                      n    two  said_right  right
+b        set         kindf                                       
+(0, 5]   dev_bulge_f joint agreeing   5  1.000       0.855  0.800
+                     witness         53  1.000       0.864  0.906
+         dev_disk_f  joint agreeing   5  1.000       0.817  0.800
+                     witness         93  0.968       0.850  0.785
+(5, 10]  dev_bulge_f joint agreeing   8  1.000       0.757  0.500
+                     witness         49  0.980       0.857  0.837
+         dev_disk_f  joint agreeing   1  1.000       0.900  1.000
+                     witness         13  1.000       0.906  0.923
+         north3f_dev joint agreeing   2  1.000       0.822  1.000
+                     witness         25  1.000       0.852  0.880
+(10, 20] dev_bulge_f witness         16  1.000       0.862  0.875
+         dev_css_f   witness          1  1.000       0.919  1.000
+         north3f_dev joint agreeing   4  1.000       0.900  1.000
+                     witness         40  1.000       0.879  0.850
+(20, 91] dev_css_f   witness         10  1.000       0.894  0.800
+         north3f_dev joint agreeing   5  1.000       0.792  1.000
+                     witness         25  1.000       0.878  0.800
+
+shown: by G
+                                           n    two  said_right  right
+g_mag         set         kindf                                       
+(16.0, 16.5]  dev_bulge_f joint agreeing  10  1.000       0.826  0.800
+                          witness         72  1.000       0.857  0.889
+              dev_css_f   witness          4  1.000       0.919  1.000
+              dev_disk_f  joint agreeing   4  1.000       0.900  0.750
+                          witness         57  0.982       0.864  0.789
+              north3f_dev joint agreeing   6  1.000       0.818  1.000
+                          witness         58  1.000       0.893  0.879
+(16.5, 17.01] dev_bulge_f joint agreeing   3  1.000       0.692  0.000
+                          witness         46  0.978       0.867  0.848
+              dev_css_f   witness          7  1.000       0.883  0.714
+              dev_disk_f  joint agreeing   2  1.000       0.692  1.000
+                          witness         49  0.959       0.849  0.816
+              north3f_dev joint agreeing   4  1.000       0.848  1.000
+                          witness         32  1.000       0.833  0.781
+
+shown: by period found
+                                          n    two  said_right  right
+period       set         kindf                                       
+(0.5, 1.0]   dev_bulge_f witness          2  1.000       0.916  1.000
+             dev_css_f   witness          1  1.000       0.919  1.000
+             dev_disk_f  witness          2  1.000       0.919  0.500
+             north3f_dev witness          2  1.000       0.853  0.500
+(1.0, 2.0]   dev_bulge_f joint agreeing   2  1.000       0.900  0.500
+                         witness         13  1.000       0.824  0.923
+             dev_css_f   witness          4  1.000       0.906  1.000
+             dev_disk_f  joint agreeing   1  1.000       0.900  1.000
+                         witness         19  1.000       0.861  0.684
+             north3f_dev witness          6  1.000       0.919  0.833
+(2.0, 5.0]   dev_bulge_f joint agreeing   5  1.000       0.799  0.800
+                         witness         63  1.000       0.855  0.873
+             dev_css_f   witness          3  1.000       0.851  0.667
+             dev_disk_f  joint agreeing   2  1.000       0.692  1.000
+                         witness         53  0.981       0.834  0.811
+             north3f_dev joint agreeing   1  1.000       0.900  1.000
+                         witness         33  1.000       0.848  0.848
+(5.0, 10.0]  dev_bulge_f joint agreeing   4  1.000       0.789  0.750
+                         witness         28  1.000       0.900  0.893
+             dev_css_f   witness          3  1.000       0.919  0.667
+             dev_disk_f  joint agreeing   3  1.000       0.900  0.667
+                         witness         24  0.958       0.901  0.958
+             north3f_dev joint agreeing   3  1.000       0.810  1.000
+                         witness         36  1.000       0.879  0.889
+(10.0, 20.0] dev_bulge_f joint agreeing   1  1.000       0.619  0.000
+                         witness         12  0.917       0.832  0.750
+             dev_disk_f  witness          8  0.875       0.854  0.625
+             north3f_dev joint agreeing   5  1.000       0.856  1.000
+                         witness         12  1.000       0.896  0.833
+(20.0, 60.0] dev_bulge_f joint agreeing   1  1.000       0.768  0.000
+             north3f_dev joint agreeing   2  1.000       0.796  1.000
+                         witness          1  1.000       0.823  0.000
+
+`witness` answers at an ASAS-SN period of 20 d or more (3a's limit lifted): 1, right up to two raw 1.000

@@ -1,0 +1,18 @@
+12-30 10:39 agree3f 36 stars drawn with seed 3105 ; error model k 1.062 a 3.05e-03
+status: {'ok': 36} | the better fit came from OGLE's listed period for 17 | the two starts more than 0.2 errors apart for 4
+periods, OGLE-IV's readings against mine: n=36, median |z| 0.53 (0.67 if honest), beyond 2: 13.9% (4.6%), beyond 3: 2.8% (0.3%)
+eclipse times, the same:               n=36, median |z| 1.60 (0.67 if honest), beyond 2: 47.2% (4.6%), beyond 3: 36.1% (0.3%)
+my error the larger: periods 10 of 36 | times 29 of 36
+  route witness (34): periods n=34, median |z| 0.53 (0.67 if honest), beyond 2: 14.7% (4.6%), beyond 3: 2.9% (0.3%) | times n=34, median |z| 1.60 (0.67 if honest), beyond 2: 47.1% (4.6%), beyond 3: 35.3% (0.3%)
+  route joint (2): periods n=2, median |z| 0.87 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=2, median |z| 1.82 (0.67 if honest), beyond 2: 50.0% (4.6%), beyond 3: 50.0% (0.3%)
+  my error the larger (10): periods n=10, median |z| 0.50 (0.67 if honest), beyond 2: 10.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=10, median |z| 1.57 (0.67 if honest), beyond 2: 40.0% (4.6%), beyond 3: 30.0% (0.3%)
+  OGLE's error the larger (26): periods n=26, median |z| 0.53 (0.67 if honest), beyond 2: 15.4% (4.6%), beyond 3: 3.8% (0.3%) | times n=26, median |z| 1.76 (0.67 if honest), beyond 2: 50.0% (4.6%), beyond 3: 38.5% (0.3%)
+  OGLE's listing times 0.5 (2): periods n=2, median |z| 1.59 (0.67 if honest), beyond 2: 50.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=2, median |z| 8.52 (0.67 if honest), beyond 2: 50.0% (4.6%), beyond 3: 50.0% (0.3%)
+  OGLE's listing times 1 (31): periods n=31, median |z| 0.45 (0.67 if honest), beyond 2: 12.9% (4.6%), beyond 3: 3.2% (0.3%) | times n=31, median |z| 1.42 (0.67 if honest), beyond 2: 41.9% (4.6%), beyond 3: 32.3% (0.3%)
+  OGLE's listing times 2 (3): periods n=3, median |z| 1.28 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=3, median |z| 3.47 (0.67 if honest), beyond 2: 100.0% (4.6%), beyond 3: 66.7% (0.3%)
+  tail: eccentric (9): periods n=9, median |z| 0.55 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=9, median |z| 1.49 (0.67 if honest), beyond 2: 44.4% (4.6%), beyond 3: 44.4% (0.3%)
+  tail: one dip a cycle (2): periods n=2, median |z| 1.59 (0.67 if honest), beyond 2: 50.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=2, median |z| 8.52 (0.67 if honest), beyond 2: 50.0% (4.6%), beyond 3: 50.0% (0.3%)
+  tail: the rest (25): periods n=25, median |z| 0.44 (0.67 if honest), beyond 2: 16.0% (4.6%), beyond 3: 4.0% (0.3%) | times n=25, median |z| 1.71 (0.67 if honest), beyond 2: 48.0% (4.6%), beyond 3: 32.0% (0.3%)
+mine against OGLE's listed periods (a look): n=36, median |z| 1.46 (0.67 if honest), beyond 2: 44.4% (4.6%), beyond 3: 30.6% (0.3%)
+eclipse times: median offset -2.85 min; OGLE-IV span median 4091 d, 185 readings
+the calibration found: {"periods": {"median": 0.5343441345347903, "beyond2": 0.1388888888888889, "beyond3": 0.027777777777777776, "n": 36, "of": 36, "factor": 1.0}, "times": {"median": 1.6002763884648357, "beyond2": 0.4722222222222222, "beyond3": 0.3611111111111111, "n": 36, "of": 36, "factor": 2.374}}

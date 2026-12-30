@@ -1,5 +1,7 @@
 """What step 3a's table found, for the page's "What it found" (step2_found.py's pattern). Run after step3_public.py build and step3_others.py get solve3a:
   python step3_found.py        -> printed; the page's numbers come from this output (kept as sky/logs3/found.txt)
+  python step3_found.py 3a-flux    the same for 3a-flux's rows (step3f_public.py build, step3_others.py get solve3f --dir step3f;
+                                   kept as sky/logs3f/found.txt), by G 16-16.5 and 16.5-17 (12-30)
 1. the answers by route, the stars set apart with why, ephemeris flags;
 2. the odds: means, how many over 0.9, the sum the odds expect right, by brightness and galactic latitude, by part (the south, the bright north);
 3. the found period against Gaia's listed one (step2_found.relation);
@@ -21,9 +23,9 @@ GB, BB = [0, 12.5, 14, 15, 16], [0, 10, 30, 91]
 pd.set_option('display.width', 250)
 
 
-def sources():
-    """Every list's period for a star of solve3a, with where it comes from; `asassn_own`: ASAS-SN's own readings (its catalogue, VSX's ASASSN-V entries)."""
-    O = periods('solve3a'); O = O[O.period > 0].copy(); O['source'] = O.list
+def sources(name='solve3a', folder='step3'):
+    """Every list's period for a star of the set, with where it comes from; `asassn_own`: ASAS-SN's own readings (its catalogue, VSX's ASASSN-V entries)."""
+    O = periods(name, folder); O = O[O.period > 0].copy(); O['source'] = O.list
     v = O.list == 'vsx'; nm = O.name.fillna('')
     O.loc[v, 'source'] = np.select([nm[v].str.startswith('Gaia DR3'), nm[v].str.startswith('ASASSN-V')], ['vsx: Gaia DR3', 'vsx: ASAS-SN'], 'vsx: another survey')
     a = O.list == 'atlas'; O.loc[a, 'source'] = np.where(O.loc[a, 'type'] == 'dubious', 'atlas: dubious', 'atlas: a class')
@@ -32,9 +34,9 @@ def sources():
     return O
 
 
-if __name__ == '__main__':
-    T = pd.read_parquet('step3/public.parquet'); T['b'] = latitude(T.ra, T.dec)
-    T['G'] = pd.cut(T.g_mag, GB, right=False); T['lat'] = pd.cut(T.b.abs(), BB, right=False); T['part'] = np.where(T.dec < -28, 'south', 'bright north')
+def main(public='step3/public.parquet', name='solve3a', folder='step3', gb=GB):
+    T = pd.read_parquet(public); T['b'] = latitude(T.ra, T.dec)
+    T['G'] = pd.cut(T.g_mag, gb, right=False); T['lat'] = pd.cut(T.b.abs(), BB, right=False); T['part'] = np.where(T.dec < -28, 'south', 'bright north')
     ans = T.answer.isin(['witness', 'joint']); A = T[ans].copy(); solve = A.test_set.isna()
 
     print('1. ANSWERS:', len(T), 'stars to solve;', T.answer.value_counts().to_dict(), '| set apart:', T.apart.value_counts().to_dict())
@@ -66,7 +68,7 @@ if __name__ == '__main__':
     print(f"   'another n/m': {hit(0)}; the same windows moved by 0.6% and 1% either way, by chance: {[hit(np.log(1 + d)) for d in (-.01, -.006, .006, .01)]}")
 
     print('\n4. WHO HAD THEM BEFORE (answers over 0.9; a list period agreeing to 0.2%: "the found one"; or its half or double too: "up to two")')
-    O = sources(); S = A[s]
+    O = sources(name, folder); S = A[s]
     for head, k in (('the stars to solve alone', S.test_set.isna()), ('the test stars among them (drawn because another survey had them)', S.test_set.notna())):
         D = S[k]; M = O.merge(D[['source_id', 'period']].rename(columns={'period': 'found'}), on='source_id'); r = M.period / M.found
         M['same'] = np.abs(r - 1) < TOL; M['two'] = same_up_to_two(M.period, M.found)
@@ -95,7 +97,7 @@ if __name__ == '__main__':
               f' | south {q[q.part == "south"].two.mean():.1%} of {int((q.part == "south").sum())}, bright north {q[q.part == "bright north"].two.mean():.1%} of {int((q.part == "bright north").sum())}')
 
     print('\n6. THE SAME AT 10 ARCSECONDS (Fable\'s sensitivity check of the 2 arcsecond match, for VSX and ASAS-SN\'s catalogue; step3_others.py get solve3a 10 asassn,vsx)')
-    W = periods('solve3a-r10.0')
+    W = periods(f'{name}-r10.0', folder)
     if len(W):
         W = W[W.period > 0]; D = S[S.test_set.isna()]
         def had(O_):
@@ -107,3 +109,8 @@ if __name__ == '__main__':
         print(f'   new against the lists and DR4: at 2 arcsec {new_b} of {len(D)} ({new_b / len(D):.1%}); with the wider match {new_w} ({new_w / len(D):.1%})')
         print('   the stars gained, nearest matching entry:'); M = W.merge(D[['source_id', 'period', 'g_mag']].rename(columns={'period': 'found'}), on='source_id'); M = M[M.source_id.isin(more) & same_up_to_two(M.period, M.found)]
         print(M.sort_values('sep').drop_duplicates('source_id')[['source_id', 'list', 'name', 'sep', 'period', 'found', 'g_mag']].to_string(index=False))
+
+
+if __name__ == '__main__':
+    if sys.argv[1:] == ['3a-flux']: main('step3f/public.parquet', 'solve3f', 'step3f', [16, 16.5, 17.01])
+    else: main()

@@ -1,0 +1,30 @@
+THE TEST of the ephemerides (design-step3f.md, "Ephemerides"), fingerprints:
+   9ae90471c2f2dd5c ..\..\sky\step3f_ephem.py
+   caaceb190955ca37 ..\..\sky\step3_ephem.py
+   438093c8017ed75b ..\..\sky\step2_ephem.py
+   2fd656b7a8da631a ..\..\sky\step2_ephem_check.py
+   bc1eb4934a8f5192 ..\..\sky\asassn_flux.py
+   e69a7d21e9e500dc ..\..\sky\step3f_table.py
+   eb046730b447d412 ..\..\sky\design-step3f.md
+   aba928bb0da158f5 step3f\ephem-errors.json
+   8acd097e30270340 step3f\ephem-test3f.parquet
+   8431fa16d345ee7c step3f\rules.json
+12-30 10:35 test3f 141 stars drawn with seed 3105 ; error model k 1.062 a 3.05e-03
+status: {'ok': 140, 'no readings': 1} | the better fit came from OGLE's listed period for 64 | the two starts more than 0.2 errors apart for 9
+periods, OGLE-IV's readings against mine: n=140, median |z| 0.57 (0.67 if honest), beyond 2: 8.6% (4.6%), beyond 3: 2.9% (0.3%)
+eclipse times, the same:               n=140, median |z| 0.80 (0.67 if honest), beyond 2: 20.7% (4.6%), beyond 3: 14.3% (0.3%)
+my error the larger: periods 1 of 140 | times 1 of 140
+  route witness (139): periods n=139, median |z| 0.59 (0.67 if honest), beyond 2: 8.6% (4.6%), beyond 3: 2.9% (0.3%) | times n=139, median |z| 0.80 (0.67 if honest), beyond 2: 20.9% (4.6%), beyond 3: 14.4% (0.3%)
+  route joint (1): periods n=1, median |z| 0.42 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=1, median |z| 0.05 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%)
+  my error the larger (37): periods n=37, median |z| 0.53 (0.67 if honest), beyond 2: 10.8% (4.6%), beyond 3: 2.7% (0.3%) | times n=37, median |z| 0.99 (0.67 if honest), beyond 2: 24.3% (4.6%), beyond 3: 16.2% (0.3%)
+  OGLE's error the larger (103): periods n=103, median |z| 0.60 (0.67 if honest), beyond 2: 7.8% (4.6%), beyond 3: 2.9% (0.3%) | times n=103, median |z| 0.78 (0.67 if honest), beyond 2: 19.4% (4.6%), beyond 3: 13.6% (0.3%)
+  OGLE's listing times 0.5 (4): periods n=4, median |z| 0.92 (0.67 if honest), beyond 2: 0.0% (4.6%), beyond 3: 0.0% (0.3%) | times n=4, median |z| 1.24 (0.67 if honest), beyond 2: 25.0% (4.6%), beyond 3: 25.0% (0.3%)
+  OGLE's listing times 1 (127): periods n=127, median |z| 0.55 (0.67 if honest), beyond 2: 8.7% (4.6%), beyond 3: 3.1% (0.3%) | times n=127, median |z| 0.78 (0.67 if honest), beyond 2: 21.3% (4.6%), beyond 3: 15.0% (0.3%)
+  OGLE's listing times 2 (9): periods n=9, median |z| 1.06 (0.67 if honest), beyond 2: 11.1% (4.6%), beyond 3: 0.0% (0.3%) | times n=9, median |z| 1.09 (0.67 if honest), beyond 2: 11.1% (4.6%), beyond 3: 0.0% (0.3%)
+  tail: eccentric (33): periods n=33, median |z| 0.53 (0.67 if honest), beyond 2: 12.1% (4.6%), beyond 3: 3.0% (0.3%) | times n=33, median |z| 0.80 (0.67 if honest), beyond 2: 27.3% (4.6%), beyond 3: 15.2% (0.3%)
+  tail: one dip a cycle (6): periods n=6, median |z| 0.96 (0.67 if honest), beyond 2: 16.7% (4.6%), beyond 3: 0.0% (0.3%) | times n=6, median |z| 1.46 (0.67 if honest), beyond 2: 33.3% (4.6%), beyond 3: 33.3% (0.3%)
+  tail: the rest (101): periods n=101, median |z| 0.59 (0.67 if honest), beyond 2: 6.9% (4.6%), beyond 3: 3.0% (0.3%) | times n=101, median |z| 0.78 (0.67 if honest), beyond 2: 17.8% (4.6%), beyond 3: 12.9% (0.3%)
+mine against OGLE's listed periods (a look): n=140, median |z| 1.68 (0.67 if honest), beyond 2: 36.4% (4.6%), beyond 3: 22.9% (0.3%)
+eclipse times: median offset -0.27 min; OGLE-IV span median 4083 d, 163 readings
+the calibration found: {"periods": {"median": 0.5703229521408204, "beyond2": 0.08571428571428572, "beyond3": 0.02857142857142857, "n": 140, "of": 140, "factor": 1.0}, "times": {"median": 0.7965757537585059, "beyond2": 0.20714285714285716, "beyond3": 0.14285714285714285, "n": 140, "of": 140, "factor": 1.0}}
+THE TEST (scored once): errors multiplied by {'periods': 1.0, 'times': 1.0}

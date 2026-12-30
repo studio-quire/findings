@@ -3,7 +3,10 @@
 Standard library only, Python 3.8 or later, a few seconds. The table is at the DOI in README.md; the rest is this folder's data/: tests.csv (every scored star of development and the
 tests, those counted as 3a's answers and those set apart, with the odds fixed beforehand, `_frozen`, and the table's, `_table`), errors-test.csv (the errors' test against OGLE-IV's own
 readings), lists.csv (the five lists' periods, from VizieR). Numbers the page takes from elsewhere are in logs/ (the tests as scored, the ephemerides' looks on development and on the
-stars to solve) and in design-step3.md. Rowen (Claude Opus 5.5), 2026-12-29."""
+stars to solve) and in design-step3.md. Rowen (Claude Opus 5.5), 2026-12-29.
+From the table's second version (2026-12-30) the table also holds 3a-flux's rows (`part`; G 16 to 17 in the south, design-step3f.md), and the
+script checks them after 3a's from tests3f.csv, errors-test3f.csv and lists3f.csv (logs3f/ for the rest); on the first version it prints 3a's
+part alone, as before."""
 import csv, gzip, io, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); DAY, TOL, YR = 1.0027379, .002, 1 / 365.25; ok = True
 GB, BB = [0, 12.5, 14, 15, 16], [0, 10, 30, 91]; END2027 = 2461771.5; CAP = .97 - 1e-9
@@ -61,8 +64,10 @@ def at_most(ps, k):
 
 
 # 1. The table
-with gzip.open(sys.argv[1], 'rt', encoding='utf8', newline='') as f: T = list(csv.DictReader(f))
-ids = [int(r['source_id']) for r in T]; say(f'{len(T)} rows, one a star, sorted by source_id', len(T) == 2816 and all(a < b for a, b in zip(ids, ids[1:])))
+with gzip.open(sys.argv[1], 'rt', encoding='utf8', newline='') as f: TT = list(csv.DictReader(f))
+ids = [int(r['source_id']) for r in TT]; say(f'{len(TT)} rows, one a star, sorted by source_id', all(a < b for a, b in zip(ids, ids[1:])))
+T = [r for r in TT if r.get('part', '3a') == '3a']; F = [r for r in TT if r.get('part') == '3a-flux']       # 3a's rows; 3a-flux's (the second version on)
+say(f"3a's part: {len(T)} rows" + (f"; 3a-flux's: {len(F)}" if F else ''), len(T) == 2816 and len(T) + len(F) == len(TT))
 A = [r for r in T if r['answer'] in ('witness', 'joint')]
 print(f"\nanswers: {cnt([r['answer'] for r in T])}; set apart, why: {cnt([r['apart'] for r in T if r['answer'] == 'set apart'])}")
 na = [r for r in T if r['apart'] == 'no ASAS-SN answer']; print(f"  no ASAS-SN answer: {len(na)}, brighter than G 9: {sum(num(r['g_mag']) < 9 for r in na)}")
@@ -219,5 +224,176 @@ for name, f in (('one dip a cycle', lambda r: r['one_dip_a_cycle'] == '1'), ('ec
 cy = sorted(abs(num(r['cycles']) * num(r['P'])) / 365.25 for r in X); print(f"  the ephemeris carried to OGLE's cycle: a median {median(cy):.1f} years, 90% under {quantile(cy, .9):.1f}")
 print(f"  eclipse times, OGLE's less mine: median {median(num(r['dt_min']) for r in X):.2f} min; OGLE-IV's readings a median {median(num(r['n_ogle']) for r in X):.0f} over {median(num(r['span_ogle']) for r in X):.0f} days;"
       f" the better fit from OGLE's listing for {sum(r['best'] == 'listed' for r in X)}")
+
+# 6b. 3a-flux's rows of the table (the second version on)
+if F:
+    say(f"3a-flux's part: {len(F)} rows, all south of -28 at G 16 to 17", len(F) == 1444 and all(num(r['dec']) < -28 and 16 <= num(r['g_mag']) < 17 for r in F))
+    AF = [r for r in F if r['answer'] in ('witness', 'joint')]; cv = [r for r in F if num(r['n_asassn']) >= 60]
+    print(f"\n3a-flux: answers {cnt([r['answer'] for r in F])}; set apart, why: {cnt([r['apart'] for r in F if r['answer'] == 'set apart'])}")
+    print(f"  no ASAS-SN readings at all {sum(num(r['n_asassn']) == 0 for r in F)}, 1 to 59 visits {sum(0 < num(r['n_asassn']) < 60 for r in F)}; under 1,000 visits among those with 60 or more {sum(60 <= num(r['n_asassn']) < 1000 for r in F)}, of them answered {sum(60 <= num(r['n_asassn']) < 1000 for r in AF)}; median visits {median(num(r['n_asassn']) for r in cv):.0f}")
+    print(f"  with an ASAS-SN light curve to search (60 visits or more): {len(cv)}; answered {len(AF)} of {len(F)} ({pc(len(AF) / len(F))}), of those with a curve {sum(r['answer'] in ('witness', 'joint') for r in cv)} ({pc(mean(r['answer'] in ('witness', 'joint') for r in cv))})")
+    say("3a-flux's joint answers are all ASAS-SN's own period up to two and no heavy blend", all(r['asassn_agrees'] == '1' and num(r['blend_excess']) <= 1.5 for r in AF if r['answer'] == 'joint'))
+    say("3a-flux's witness answers break the after-test rule nowhere", not any(num(r['blend_excess']) > 1.5 and num(r['gaia_corr']) < .5 for r in AF if r['answer'] == 'witness'))
+    for lo, hi in ((0, 20), (20, 50), (50, 80), (80, 101)):
+        v = [r for r in cv if lo <= num(r['crowding']) < hi]
+        print(f"    crowding {lo} to {hi}%: {len(v)} with a curve, answered {sum(r['answer'] in ('witness', 'joint') for r in v)} ({pc(mean(r['answer'] in ('witness', 'joint') for r in v), 0) if v else '-'})")
+    print(f"  answers with crowding over 50%: {sum(num(r['crowding']) > 50 for r in AF)}; gaia_inside 0 or 1 (depths ASAS-SN's): {sum(r['gaia_inside'] != '' and num(r['gaia_inside']) <= 1 for r in AF)}")
+    print(f"  p_two: {cnt([r['p_two'] for r in AF])}; p_right mean {mean(num(r['p_right']) for r in AF):.3f}; summed p_binary x p_two {sum(num(r['p_binary']) * num(r['p_two']) for r in AF):.0f}, x p_right {sum(num(r['p_binary']) * num(r['p_right']) for r in AF):.0f}")
+    print(f"  ephemeris: {cnt([r['ephemeris'] for r in AF])}; one_dip_a_cycle {sum(r['one_dip_a_cycle'] == '1' for r in AF)}; near_day {sum(r['near_day'] == '1' for r in AF)}; css3f's test stars {sum(r['test_set'] == 'css3f' for r in AF)}")
+    ow = [r for r in AF if r['one_dip_a_cycle'] == '1']; say("3a-flux's one-dip answers have p_right at most half their p_two and the other eclipse's columns empty",
+                                                             all(num(r['p_right']) <= num(r['p_two']) / 2 + 1e-4 and r['epoch_other_bjd_tdb'] == '' and r['other_phase'] == '' for r in ow))
+    EF = [r for r in AF if r['epoch_error'] != '']; te = [num(r['epoch_error']) * 1440 for r in EF]
+    print(f"  with an eclipse time: {len(EF)}; the deeper eclipse's error, minutes, median {median(te):.1f}, quartiles {quantile(te, .25):.1f} {quantile(te, .75):.1f}; the period's relative error, median"
+          f" {median(num(r['period_error']) / num(r['period']) for r in EF):.2e}; |epoch_period_corr| max {max(abs(num(r['epoch_period_corr'])) for r in EF):.3f}")
+    v = sorted(math.sqrt(num(r['epoch_error']) ** 2 + (round((END2027 - num(r['epoch_bjd_tdb'])) / num(r['period'])) * num(r['period_error'])) ** 2) * 1440 for r in EF if r['ephemeris'] == 'ok')
+    print(f"  ok ephemerides carried to the end of 2027, stated error: median {median(v):.1f} minutes, 90% under {quantile(v, .9):.1f} (about 1.6 times too small for a typical star: the errors' test, below)")
+    o2 = [r for r in AF if r['other_phase'] != '']; print(f"  with a second eclipse: {len(o2)}, eccentric (other_phase more than 0.02 from 0.5): {sum(abs(num(r['other_phase']) - .5) > .02 for r in o2)}")
+    P3 = [num(r['period']) for r in AF]; print(f"  periods: quantiles .1 .5 .9 {quantile(P3, .1):.2f} {quantile(P3, .5):.2f} {quantile(P3, .9):.2f}; over 20 days {sum(p > 20 for p in P3)}")
+    rf = {r['source_id']: relation(num(r['period']), num(r['gaia_period'])) for r in AF}
+    print("  the found period against Gaia's listed one: " + ', '.join(f"{w} {sum(rf[r['source_id']] == w for r in AF)}" for w in ('own', 'twice', 'half', '2/3', '3/2', 'another n/m', 'a day off', 'none')))
+    gf = [num(r['gap_asassn']) for r in AF if r['gap_asassn'] != '']; print(f"  gap_asassn over 0.05: {sum(x > .05 for x in gf)}, Gaia filling all but {sum(num(r['gap_asassn']) > .05 and num(r['gap_both']) > .05 for r in AF if r['gap_asassn'] != '')}")
+    LF = rows('lists3f.csv') if os.path.exists(os.path.join(HERE, 'data', 'lists3f.csv')) else None
+    if LF is not None:
+        b3 = {}
+        for x in LF: b3.setdefault(x['source_id'], []).append(x)
+        D = [r for r in AF if r['test_set'] == '']; src = {}; nobody = []
+        for r in D:
+            xs = b3.get(r['source_id'], []); fp = num(r['period'])
+            for so in sorted({x['source'] for x in xs}):
+                vv = [x for x in xs if x['source'] == so]; t = src.setdefault(so, [0, 0]); t[0] += 1; t[1] += any(up_to_two(num(x['period']), fp) for x in vv)
+            if not any(up_to_two(num(x['period']), fp) for x in xs): nobody.append(r)
+        print(f"  who had them before, answers that aren't test stars: {len(D)}")
+        for so, t in sorted(src.items()): print(f'    {so:20s} {t[0]:6d} stars, up to two {t[1]:5d}')
+        new = [r for r in nobody if not up_to_two(num(r['period']), num(r['gaia_period']))]
+        print(f"    any list: a period for {sum(1 for r in D if b3.get(r['source_id']))}, up to two {len(D) - len(nobody)}; no list had any period: {sum(1 for r in D if not b3.get(r['source_id']))}; rows by list for all 1,444: {cnt([x['list'] for x in LF])}")
+        print(f"    nobody up to two {len(nobody)} ({pc(len(nobody) / max(len(D), 1))}); new against the lists and DR4 {len(new)} of {len(D)} ({pc(len(new) / max(len(D), 1))});"
+              f" expected right up to two among the new {sum(num(r['p_binary']) * num(r['p_two']) for r in new):.0f}, exactly {sum(num(r['p_binary']) * num(r['p_right']) for r in new):.0f}")
+        for name, judges in (("VSX's entries from other surveys (ASAS-SN's and DR3's apart)", ('vsx: another survey',)), ("ATLAS's classed entries", ('atlas: a class',)), ("ASAS-SN's own", ('asassn', 'vsx: ASAS-SN'))):
+            q_ = [(r, any(up_to_two(num(x['period']), num(r['period'])) for x in b3[r['source_id']] if x['source'] in judges)) for r in D if any(x['source'] in judges for x in b3.get(r['source_id'], []))]
+            print(f"    the relative look, {name}: {len(q_)} stars, the found one up to two {sum(t for _, t in q_)}")
+        if os.path.exists(os.path.join(HERE, 'data', 'lists3f-r10.csv')):
+            b10 = {}
+            for x in rows('lists3f-r10.csv'): b10.setdefault(x['source_id'], []).append(x)
+            g10 = [r for r in nobody if any(up_to_two(num(x['period']), num(r['period'])) for x in b10.get(r['source_id'], []))]
+            n10 = [r for r in new if r not in g10]
+            print(f"    at 10 arcseconds for VSX and ASAS-SN's catalogue: {len(g10)} more with the found period up to two; new {len(n10)} of {len(D)} ({pc(len(n10) / max(len(D), 1))})")
+
+# 7. 3a-flux's tests (the second version on): tests3f.csv
+if os.path.exists(os.path.join(HERE, 'data', 'tests3f.csv')):
+    S3 = rows('tests3f.csv'); yes = lambda r, c: r[c] == 'True'; own = lambda r: r['why'] == 'own readings'; exc = lambda r: r['excused'] == '1'
+
+    def groups3f(R, key):
+        """3a-flux's scorer's thirds: cut at the odds of the stars ranked n/3 and 2n/3, ties kept together (two groups where the top value fills a third)."""
+        v = sorted(num(r[key]) for r in R); cuts = sorted({v[int(len(v) * k / 3)] for k in (1, 2)}); out = {}
+        for r in R: out.setdefault(sum(num(r[key]) >= c for c in cuts), []).append(r)
+        return [out[k] for k in sorted(out)]
+
+    def off(u, said, found):
+        """Its verdict on a group of 20 or more: off past 5 points and 2 standard errors."""
+        s_, f_ = mean(num(r[said]) for r in u), mean(I(r, found) for r in u); return abs(f_ - s_) > .05 and abs(f_ - s_) > 2 * math.sqrt(s_ * (1 - s_) / len(u)), s_, f_
+
+    print("\n3a-flux's tests (raw: nothing excused; rule (C): OGLE's own readings' excuses alone, part (a); both parts: (a) and (b))")
+    W3 = {s_: [r for r in S3 if r['set'] == s_ and r['kind'] == 'witness' and yes(r, 'answer_frozen')] for s_ in ('test3f', 'north3f', 'bulge3f', 'agree3f', 'css3f')}
+    for s_, w_ in W3.items():
+        print(f"  {s_}: witness right up to two raw {sum(I(r, 'right_up_to_two') for r in w_)} of {len(w_)}; rule (C) {sum(I(r, 'right_up_to_two') for r in w_ if not own(r))} of {sum(not own(r) for r in w_)};"
+              f" both parts {sum(I(r, 'right_up_to_two') for r in w_ if not exc(r))} of {sum(not exc(r) for r in w_)}")
+    P3 = W3['test3f'] + W3['north3f']; k_ = sum(I(r, 'right_up_to_two') for r in P3); n_ = len(P3)
+    kc, nc = sum(I(r, 'right_up_to_two') for r in P3 if not own(r)), sum(not own(r) for r in P3)
+    print(f"  THE FIRST VERDICT, pooled, rule (C): {kc} of {nc} ({pc(kc / nc)}); raw {k_} of {n_} ({pc(k_ / n_)}); both parts {sum(I(r, 'right_up_to_two') for r in P3 if not exc(r))} of {sum(not exc(r) for r in P3)}")
+    say('the first verdict holds (rule (C) at least 0.97), and raw it held by one star', kc / nc >= .97 and k_ / n_ >= .97 > (k_ - 1) / n_)
+    w_ = W3['test3f']; G3 = groups3f(w_, 'p_right_frozen'); v_, s_, f_ = off(w_, 'p_right_frozen', 'right')
+    print(f"  the second verdict, witness exactly right on test3f: said {s_:.3f}, found {f_:.3f} ({len(w_)})" + ''.join(f"; group {i + 1} ({len(g)}) said {off(g, 'p_right_frozen', 'right')[1]:.3f},"
+                                                                                                       f" found {off(g, 'p_right_frozen', 'right')[2]:.3f}" for i, g in enumerate(G3)))
+    top = G3[-1]; kt = sum(I(r, 'right') for r in top); st = mean(num(r['p_right_frozen']) for r in top); lim = 2 * math.sqrt(st * (1 - st) / len(top))
+    print(f"    the top group {kt} of {len(top)} against {st:.3f}: {100 * (st - kt / len(top)):.2f} points under, the limit {100 * lim:.2f}; one fewer right, {100 * (st - (kt - 1) / len(top)):.2f}")
+    say('the second verdict holds, its top group by one star', not v_ and not any(off(g, 'p_right_frozen', 'right')[0] for g in G3) and st - (kt - 1) / len(top) > max(lim, .05))
+    for s_ in ('north3f', 'bulge3f', 'css3f'):
+        u = W3[s_]; print(f"  shown, {s_} witness exactly right: said {mean(num(r['p_right_frozen']) for r in u):.3f}, found {mean(I(r, 'right') for r in u):.3f} ({sum(I(r, 'right') for r in u)} of {len(u)})")
+    J3 = {s_: [r for r in S3 if r['set'] == s_ and r['kind'] == 'joint agreeing'] for s_ in ('test3f', 'north3f', 'bulge3f', 'agree3f', 'dev_disk_f', 'north3f_dev', 'dev_bulge_f', 'dev_css_f')}
+    print('  agreeing joint right up to two: ' + '; '.join(f"{s_} {sum(I(r, 'right_up_to_two') for r in v)} of {len(v)}" for s_, v in J3.items()))
+    j_ = J3['test3f'] + J3['north3f']; jd = J3['dev_disk_f'] + J3['north3f_dev'] + J3['dev_css_f']
+    print(f"  the third verdict, pooled: {sum(I(r, 'right_up_to_two') for r in j_)} of {len(j_)}, said {mean(num(r['p_two_frozen']) for r in j_):.3f}; exactly right on test3f {sum(I(r, 'right') for r in J3['test3f'])} of {len(J3['test3f'])};"
+          f" with development's outside the bulge {sum(I(r, 'right_up_to_two') for r in j_ + jd)} of {len(j_ + jd)}")
+    print(f"    the fewest right of 14 that would have failed it (exact binomial, two-sided 0.0455, past 5 points): {next(k for k in range(14, -1, -1) if abs(k / 14 - .97) > .05 and 2 * min(binom_cdf(k, 14, .97), 1 - binom_cdf(k - 1, 14, .97)) < .0455)}")
+    print('  the wrong answers in the judged sets (the frozen answers):')
+    bad = sorted((r for r in S3 if r['set'] in ('test3f', 'north3f') and yes(r, 'answer_frozen') and r['right_up_to_two'] == '0'), key=lambda r: (r['why'], r['source_id']))
+    for r in bad:
+        p_, q_ = num(r['period']), num(r['their_period'])
+        print(f"    {r['set']} {r['source_id']} {r['kind']:15s} {p_:9.4f} theirs {q_:9.4f} ratio {p_ / q_:.4f} {r['why'] or 'not excused':15s} OGLE's own lead {r['own_lead'] or '-':>8s}, ASAS-SN's {r['asassn_lead'] or '-':>7s};"
+              f" crowding {r['crowding']}, blend_excess {r['blend_excess']}, gaia_corr {r['gaia_corr']}, gaia_ratio {r['gaia_ratio']}")
+        for a, b in ((2, 2), (4, 2), (2, 4), (1, 1)):
+            x = a / p_ + b / q_
+            if abs(x * .99726957 - 1) < 2e-4: print(f"      a one-day alias: {a}/P_found + {b}/P_theirs is the sidereal day's frequency times {x * .99726957:.6f}")
+    ex = [r for r in bad if own(r)]
+    print(f"    excused by OGLE's own readings: {len(ex)}, leads {min(num(r['own_lead']) for r in ex):.0f} to {max(num(r['own_lead']) for r in ex):.0f}; ASAS-SN's own leads for the found period {min(num(r['asassn_lead']) for r in ex):.0f} to {max(num(r['asassn_lead']) for r in ex):.0f}")
+    wa = sorted((r for r in S3 if r['kind'] == 'witness'), key=lambda r: num(r['gaia_corr']))
+    print(f"  witness answers in development and the tests: {len(wa)}, the weakest gaia_corr {wa[0]['source_id']} {wa[0]['gaia_corr']}, the next {wa[1]['gaia_corr']}")
+    mv = [r for r in S3 if yes(r, 'answer_frozen') != yes(r, 'answer_table')]
+    say(f"the after-test rule (blend_excess over 1.5 and gaia_corr under 0.5) moves only the 1.995-day answer in development and the tests: {[r['source_id'] for r in mv]}",
+        [r['source_id'] for r in mv] == ['5334212290607746560'] and all(num(r['blend_excess']) > 1.5 and num(r['gaia_corr']) < .5 for r in mv))
+    print(f"  looks after scoring: test3f's top group without the excused {sum(I(r, 'right') for r in top if not exc(r))} of {sum(not exc(r) for r in top)};", end=' ')
+    d9 = [r for r in S3 if r['set'] in ('dev_disk_f', 'test3f') and r['kind'] == 'witness' and not exc(r) and num(r['p_right_frozen']) > .9]
+    print(f"witness said over 0.9 on OGLE's disk, development and the test, without the excused {sum(I(r, 'right') for r in d9)} of {len(d9)} ({mean(I(r, 'right') for r in d9):.3f}), said {mean(num(r['p_right_frozen']) for r in d9):.3f}")
+    print('  judged witness right up to two raw, by crowding: ' + '; '.join(f"{a} to {b}% {sum(I(r, 'right_up_to_two') for r in P3 if a <= num(r['crowding']) < b)} of {sum(a <= num(r['crowding']) < b for r in P3)}" for a, b in ((0, 20), (20, 50), (50, 80), (80, 101))))
+    dw = [r for r in S3 if r['set'] == 'dev_disk_f' and r['kind'] == 'witness']; tv = max(num(r['p_right_frozen']) for r in dw)
+    for lab, v in (('at the top value', [r for r in dw if num(r['p_right_frozen']) >= tv - 1e-9]), ('below it', [r for r in dw if num(r['p_right_frozen']) < tv - 1e-9])):
+        print(f"  development's disk, witness exactly right {lab}: {sum(I(r, 'right') for r in v)} of {len(v)}, said {mean(num(r['p_right_frozen']) for r in v):.3f}")
+    lg = G3[0]; print(f"  test3f's lower group exactly right: {sum(I(r, 'right') for r in lg)} of {len(lg)}, said {mean(num(r['p_right_frozen']) for r in lg):.3f}; its top group without the five OGLE's readings excuse: {sum(I(r, 'right') for r in top if not own(r))} of {sum(not own(r) for r in top)}")
+    wf = [r for r in AF if r['answer'] == 'witness']; jw = W3['test3f'] + W3['north3f']
+    print(f"  reach: judged witness over 20 days {sum(num(r['period']) > 20 for r in jw)} ({sum(I(r, 'right_up_to_two') for r in jw if num(r['period']) > 20)} right), over 40 {sum(num(r['period']) > 40 for r in jw)}, under a day {sum(num(r['period']) < 1 for r in jw)};"
+          f" the fainter part's witness over 20 days {sum(num(r['period']) > 20 for r in wf)}, answers over 40 {sum(num(r['period']) > 40 for r in AF)} (longest {max(num(r['period']) for r in AF):.1f}), under a day {sum(num(r['period']) < 1 for r in AF)}")
+    t3 = [r for r in S3 if r['set'] == 'test3f' and yes(r, 'answer_frozen')]
+    print(f"  Gaia's yes for {pc(mean(r['answer'] == 'witness' for r in AF), 0)} of the fainter part's answers and {pc(mean(r['kind'] == 'witness' for r in t3), 0)} of test3f's; gaia_ratio under 1.3 for {pc(mean(num(r['gaia_ratio']) < 1.3 for r in wf), 0)} of the part's witness answers,"
+          f" {pc(mean(num(r['gaia_ratio']) < 1.3 for r in jw), 0)} of the judged ones ({sum(I(r, 'right_up_to_two') for r in jw if num(r['gaia_ratio']) < 1.3)} of {sum(num(r['gaia_ratio']) < 1.3 for r in jw)} right);"
+          f" heavy-blend witness answers in the part {sum(num(r['blend_excess']) > 1.5 for r in wf)}, their least gaia_corr {min(num(r['gaia_corr']) for r in wf if num(r['blend_excess']) > 1.5):.2f}")
+    print('  bulge3f witness misses: ' + '; '.join(f"{r['source_id']} {num(r['period']) / num(r['their_period']):.4f} times OGLE's, crowding {r['crowding']}, {r['why'] or 'not excused'}"
+                                               for r in W3['bulge3f'] if r['right_up_to_two'] == '0'))
+
+# 8. 3a-flux's errors' test against OGLE-IV's own readings: errors-test3f.csv
+if os.path.exists(os.path.join(HERE, 'data', 'errors-test3f.csv')):
+    X3 = rows('errors-test3f.csv'); x3 = [r for r in X3 if r['status'] == 'ok']
+    print(f"\n3a-flux's errors' test: {cnt([r['status'] for r in X3])}; periods {z(num(r['z_P']) for r in x3)}; eclipse times {z(num(r['z_T']) for r in x3)}")
+    for name, f in [*((f'route {rt}', lambda r, rt=rt: r['route'] == rt) for rt in ('witness', 'joint')), *((f'tail: {t}', lambda r, t=t: r['tail'] == t) for t in ('eccentric', 'one dip a cycle', 'the rest'))]:
+        v = [r for r in x3 if f(r)]; print(f"  {name}: periods {z(num(r['z_P']) for r in v)}; times {z(num(r['z_T']) for r in v)}")
+    for name, c in (('periods', 'mine_larger'), ('times', 'time_mine_larger')):
+        print(f"  {name}, my error the larger: {z(num(r['z_P' if name == 'periods' else 'z_T']) for r in x3 if r[c] == 'True')}; OGLE's the larger: {z(num(r['z_P' if name == 'periods' else 'z_T']) for r in x3 if r[c] != 'True')}")
+    print(f"  my error the larger: periods {sum(r['mine_larger'] == 'True' for r in x3)}, times {sum(r['time_mine_larger'] == 'True' for r in x3)} of {len(x3)}")
+    cy = [abs(num(r['cycles']) * num(r['P'])) / 365.25 for r in x3]; print(f"  the ephemeris carried to OGLE's cycle: a median {median(cy):.1f} years, 90% under {quantile(cy, .9):.1f}")
+    print(f"  eclipse times, OGLE's less mine: median {median(num(r['dt_min']) for r in x3):.2f} min; OGLE-IV's readings a median {median(num(r['n_ogle']) for r in x3):.0f} over {median(num(r['span_ogle']) for r in x3):.0f} days;"
+          f" the better fit from OGLE's listing for {sum(r['best'] == 'listed' for r in x3)}")
+    at = [abs(num(r['z_T'])) for r in x3 if r['z_T'] != '']
+    print(f"  OGLE-IV's eclipse times within 2, 3 and 3.5 stated errors either side (both errors added): {pc(mean(x < 2 for x in at), 0)}, {pc(mean(x < 3 for x in at), 0)}, {pc(mean(x < 3.5 for x in at), 0)}")
+    mz = {w: median(abs(num(r[c])) for r in x3 if r[c] != '') for w, c in (('periods', 'z_P'), ('times', 'z_T'))}
+    print(f"  the rule: errors change only past a median |z| of 0.85: periods {mz['periods']:.3f}, times {mz['times']:.3f}, so the factors are " + ', '.join(f"{w} {round(m / .674, 3) if m > .85 else 1.0}" for w, m in mz.items()))
+
+# 8b. 3a-flux's eclipse times, a look after the test on all five OGLE sets: times-look3f.csv (each star's error budget)
+if os.path.exists(os.path.join(HERE, 'data', 'times-look3f.csv')):
+    Y = rows('times-look3f.csv'); FL = .0011
+    def cover(v, lab):
+        a = sorted(v); n = len(a); print(f"  {lab}: {n}, median |z| {median(a):.2f}, beyond 3 {pc(mean(x > 3 for x in a))}, within 2 / 3: {pc(mean(x < 2 for x in a), 0)} / {pc(mean(x < 3 for x in a), 0)}, nine in ten within {quantile(a, .9):.1f}")
+    print(f"\n3a-flux's eclipse times on the five OGLE sets, a look after the test: {cnt([r['set'] for r in Y])}; crowding median {median(num(r['crowding']) for r in Y):.0f}%")
+    for lab, den in (('as tested', lambda r: num(r['dt_err_min'])), ('with 0.0011 of the period added to the eclipse time in quadrature',
+                     lambda r: math.sqrt(num(r['dt_err_min']) ** 2 + (FL * num(r['P']) * 1440) ** 2))):
+        print(f'  {lab}:')
+        for cl, f in (('all', lambda r: True), ('crowding 50% or under', lambda r: num(r['crowding']) <= 50), ('crowding over 50%', lambda r: num(r['crowding']) > 50)):
+            cover([abs(num(r['dt_min'])) / den(r) for r in Y if f(r)], '  ' + cl)
+    print('  the recipe alone (epoch_error with the floor and the carried period; OGLE\'s own error not counted):')
+    rz = lambda r: abs(num(r['dt_min'])) / math.sqrt(num(r['epoch_error_min']) ** 2 + num(r['floor_min']) ** 2 + num(r['carried_min']) ** 2)
+    for cl, f in (('all', lambda r: True), ('crowding 50% or under', lambda r: num(r['crowding']) <= 50), ('crowding over 50%', lambda r: num(r['crowding']) > 50), ('crowding over 80%', lambda r: num(r['crowding']) > 80),
+                  *((f'period {a} to {b} days', lambda r, a=a, b=b: a <= num(r['P']) < b) for a, b in ((0, 1), (1, 3), (3, 8), (8, 20), (20, 100)))):
+        cover([rz(r) for r in Y if f(r)], '  ' + cl)
+    print(f"  periods of the 528: median {median(num(r['P']) for r in Y):.1f} days, 8 or more {sum(num(r['P']) >= 8 for r in Y)}, 20 or more {sum(num(r['P']) >= 20 for r in Y)}; of the fainter part's answers: median {median(num(r['period']) for r in AF):.1f},"
+          f" 8 or more {sum(num(r['period']) >= 8 for r in AF)}, 20 or more {sum(num(r['period']) >= 20 for r in AF)}, under a day {sum(num(r['period']) < 1 for r in AF)}; beyond 80% crowding {sum(num(r['crowding']) > 80 for r in AF)}")
+    md = {}
+    for r in Y: md.setdefault(r['set'], []).append(abs(num(r['dt_min'])) / math.sqrt(num(r['dt_err_min']) ** 2 + num(r['floor_min']) ** 2))
+    print('  with the floor, median |z| by set: ' + ', '.join(f'{k_} {median(v):.2f}' for k_, v in sorted(md.items())))
+    zp = [abs(num(r['z_P'])) for r in Y]; print(f"  periods: median |z| {median(zp):.2f}, beyond 3 {pc(mean(x > 3 for x in zp))}")
+    print(f"  as uncrowded as the fainter part's median answer ({median(num(r['crowding']) for r in AF):.0f}%): {sum(num(r['crowding']) <= median(num(r['crowding']) for r in AF) for r in Y)} of {len(Y)}")
+    fa = [FL * num(r['period']) * 1440 for r in AF]; print(f"  the floor on the fainter part's answers: a median {median(fa):.1f} minutes, against epoch_error's {median(num(r['epoch_error']) * 1440 for r in AF):.1f}; the two in quadrature {median(math.hypot(num(r['epoch_error']) * 1440, FL * num(r['period']) * 1440) for r in AF):.1f}; crowding 50% or under {sum(num(r['crowding']) <= 50 for r in AF)}, over {sum(num(r['crowding']) > 50 for r in AF)}")
+    v = []
+    for r in AF:
+        if r['ephemeris'] != 'ok': continue
+        n_ = round((END2027 - num(r['epoch_bjd_tdb'])) / num(r['period'])); v.append(math.sqrt(num(r['epoch_error']) ** 2 + (FL * num(r['period'])) ** 2 + (n_ * num(r['period_error'])) ** 2) * 1440)
+    print(f"  ok ephemerides carried to the end of 2027 with the floor: a median {median(v):.1f} minutes, 90% under {quantile(v, .9):.1f}")
 
 print('\nALL OK' if ok else '\nSOMETHING IS WRONG'); sys.exit(not ok)

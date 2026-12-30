@@ -1,0 +1,18 @@
+15
+stopped at the limit
+        G     sn  crowd  excess  known conv_rel1 conv_route conv_rel flux_rel1 flux_route flux_rel r3a_rel1 r3a_route r3a_rel gaia_rel1 gaia_route gaia_rel
+0   16.85   3.77   39.0    0.21   2.45       1/1    witness      1/1       1/1    witness      1/1    other     joint     1/1      none      joint      2/1
+1   16.01   6.10    0.0   -0.05   2.18       1/1    witness      1/1       1/1    witness      1/1      1/1   witness     1/1      none      joint    other
+2   16.11   6.27   22.0    0.07   4.68       1/2    witness      1/2       1/2    witness      1/2      1/2   witness     1/2      none      joint      1/2
+3   16.43   6.44   15.0    0.02   4.25       1/2    witness      1/1       1/2    witness      1/1      1/1   witness     1/1      none      joint    other
+4   16.60   2.90   19.0    0.01   1.50       1/1    witness      2/1       2/1    witness      2/1    other     joint     2/1      none      joint      2/1
+5   16.30   5.07   63.0    0.16   5.10     other      joint      1/1     other      joint      1/1    other     joint     1/1      none      joint    other
+6   16.80   1.39    7.0   -0.31   4.19     other      joint      1/1     other      joint      1/1    other     joint     1/1      none      joint      1/1
+7   16.74   8.89   79.0    1.19   1.55     other      joint      1/1     other      joint      1/1    other     joint     1/1      none      joint      1/1
+8   16.32   4.84   15.0   -0.07   3.46       1/2    witness      1/1       1/2    witness      1/1      1/1   witness     1/1      none      joint    other
+9   16.25  16.65   80.0    1.50   4.08       1/2    witness      1/2       1/2    witness      1/2      1/2   witness     1/1      none      joint    other
+10  16.24  21.29   90.0    2.21   7.73       1/1    witness      1/2       1/1    witness      1/2      1/1   witness     1/2      none      joint    other
+11  16.66  10.54   81.0    1.17   5.42     other      joint    other     other      joint    other    other     joint   other      none      joint    other
+12  16.15   4.06   28.0   -0.33  12.10       1/1    witness      1/1       1/1    witness      1/1    other     joint     1/1      none      joint    other
+13  16.57  16.04   91.0    2.21   2.74     other      joint    other     other      joint    other    other     joint   other      none      joint    other
+cpu 611.421875

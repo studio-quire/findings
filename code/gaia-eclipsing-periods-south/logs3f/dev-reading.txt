@@ -1,0 +1,104 @@
+3a-flux development reading, 2026-12-30 05:53
+
+== Coverage and routes (flux reader)
+       stars  run  curve  joint agreeing  joint differing  none  witness
+set                                                                     
+bulge    347  347    242              13              165    51      118
+css       12   12     11               0                1     0       11
+disk     201  201    154               6               71    18      106
+north    149  149    143              11               48     0       90
+out        6    6      6               1                0     0        5
+
+== Answers, raw, by set (rule (ii); Gaia alone and 3a's reader on the same stars)
+[disk]  witness  106  up to two  103 (0.972)  exact   85
+[disk]  joint agreeing    6  up to two    6 (1.000)  exact    5   heavy-blend agreeing (apart)    0  up to two    0 (nan)  exact    0
+[disk]  joint differing (apart)   71  up to two   35 (0.493)  exact   25
+[disk]  rule (ii) answers  112  up to two  109 (0.973)  exact   90   | 3a's reader, rule (ii)  100  up to two   97 (0.970)  exact   84
+[disk]  ASAS-SN alone: flux  154  up to two  110 (0.714)  exact   80   3a's  154  up to two   98 (0.636)  exact   72
+[disk]  Gaia alone on all  183  up to two   84 (0.459)  exact   63   on rule (ii)'s answers  112  up to two   48 (0.429)  exact   38   on the rest   71  up to two   36 (0.507)  exact   25
+[north]  witness   90  up to two   90 (1.000)  exact   76
+[north]  joint agreeing   11  up to two   11 (1.000)  exact   11   heavy-blend agreeing (apart)    0  up to two    0 (nan)  exact    0
+[north]  joint differing (apart)   48  up to two   19 (0.396)  exact   15
+[north]  rule (ii) answers  101  up to two  101 (1.000)  exact   87   | 3a's reader, rule (ii)   88  up to two   87 (0.989)  exact   76
+[north]  ASAS-SN alone: flux  143  up to two  105 (0.734)  exact   92   3a's  143  up to two   91 (0.636)  exact   76
+[north]  Gaia alone on all  149  up to two   48 (0.322)  exact   32   on rule (ii)'s answers  101  up to two   36 (0.356)  exact   22   on the rest   48  up to two   12 (0.250)  exact   10
+[bulge]  witness  118  up to two  117 (0.992)  exact  103
+[bulge]  joint agreeing   13  up to two   13 (1.000)  exact    8   heavy-blend agreeing (apart)    0  up to two    0 (nan)  exact    0
+[bulge]  joint differing (apart)  165  up to two   57 (0.345)  exact   43
+[bulge]  rule (ii) answers  131  up to two  130 (0.992)  exact  111   | 3a's reader, rule (ii)  123  up to two  123 (1.000)  exact  102
+[bulge]  ASAS-SN alone: flux  242  up to two  142 (0.587)  exact  114   3a's  242  up to two  129 (0.533)  exact  107
+[bulge]  Gaia alone on all  296  up to two  101 (0.341)  exact   69   on rule (ii)'s answers  131  up to two   50 (0.382)  exact   32   on the rest  165  up to two   51 (0.309)  exact   37
+[css]  witness   11  up to two   11 (1.000)  exact    9
+[css]  joint agreeing    0  up to two    0 (nan)  exact    0   heavy-blend agreeing (apart)    0  up to two    0 (nan)  exact    0
+[css]  joint differing (apart)    1  up to two    0 (0.000)  exact    0
+[css]  rule (ii) answers   11  up to two   11 (1.000)  exact    9   | 3a's reader, rule (ii)   10  up to two    9 (0.900)  exact    7
+[css]  ASAS-SN alone: flux   11  up to two   11 (1.000)  exact    9   3a's   11  up to two    9 (0.818)  exact    7
+[css]  Gaia alone on all   12  up to two    6 (0.500)  exact    6   on rule (ii)'s answers   11  up to two    6 (0.545)  exact    6   on the rest    1  up to two    0 (0.000)  exact    0
+[out]  witness    5  up to two    5 (1.000)  exact    4
+[out]  joint agreeing    1  up to two    1 (1.000)  exact    1   heavy-blend agreeing (apart)    0  up to two    0 (nan)  exact    0
+[out]  joint differing (apart)    0  up to two    0 (nan)  exact    0
+[out]  rule (ii) answers    6  up to two    6 (1.000)  exact    5   | 3a's reader, rule (ii)    6  up to two    6 (1.000)  exact    5
+[out]  ASAS-SN alone: flux    6  up to two    6 (1.000)  exact    5   3a's    6  up to two    6 (1.000)  exact    5
+[out]  Gaia alone on all    6  up to two    2 (0.333)  exact    2   on rule (ii)'s answers    6  up to two    2 (0.333)  exact    2   on the rest    0  up to two    0 (nan)  exact    0
+
+== witness by band (disk and north; raw up to two, exact)
+  by own_sn: {Interval(0.0, 2.7, closed='right'): {'n': 14, 'two': 1.0, 'exact': 0.786}, Interval(2.7, 4.0, closed='right'): {'n': 51, 'two': 0.98, 'exact': 0.784}, Interval(4.0, 5.5, closed='right'): {'n': 60, 'two': 0.967, 'exact': 0.733}, Interval(5.5, 7.0, closed='right'): {'n': 30, 'two': 1.0, 'exact': 0.833}, Interval(7.0, 99.0, closed='right'): {'n': 41, 'two': 1.0, 'exact': 1.0}}
+  by a_med_g: {Interval(0.0, 16.5, closed='right'): {'n': 35, 'two': 0.971, 'exact': 0.8}, Interval(16.5, 17.0, closed='right'): {'n': 51, 'two': 0.98, 'exact': 0.882}, Interval(17.0, 17.5, closed='right'): {'n': 74, 'two': 0.986, 'exact': 0.851}, Interval(17.5, 18.0, closed='right'): {'n': 33, 'two': 1.0, 'exact': 0.697}, Interval(18.0, 99.0, closed='right'): {'n': 3, 'two': 1.0, 'exact': 0.667}}
+  by g_mag: {Interval(16.0, 16.5, closed='right'): {'n': 115, 'two': 0.991, 'exact': 0.835}, Interval(16.5, 17.01, closed='right'): {'n': 81, 'two': 0.975, 'exact': 0.802}}
+  by crowd: {Interval(-1, 20, closed='right'): {'n': 90, 'two': 0.989, 'exact': 0.833}, Interval(20, 50, closed='right'): {'n': 51, 'two': 1.0, 'exact': 0.882}, Interval(50, 101, closed='right'): {'n': 55, 'two': 0.964, 'exact': 0.745}}
+  by a_excess: {Interval(-9.0, 0.3, closed='right'): {'n': 137, 'two': 0.993, 'exact': 0.847}, Interval(0.3, 0.75, closed='right'): {'n': 29, 'two': 0.966, 'exact': 0.793}, Interval(0.75, 1.5, closed='right'): {'n': 19, 'two': 0.947, 'exact': 0.842}, Interval(1.5, 9.0, closed='right'): {'n': 11, 'two': 1.0, 'exact': 0.545}}
+  by b: {Interval(0, 5, closed='right'): {'n': 93, 'two': 0.968, 'exact': 0.785}, Interval(5, 10, closed='right'): {'n': 38, 'two': 1.0, 'exact': 0.895}, Interval(10, 20, closed='right'): {'n': 40, 'two': 1.0, 'exact': 0.85}, Interval(20, 91, closed='right'): {'n': 25, 'two': 1.0, 'exact': 0.8}}
+
+== The reader: rule (ii) answers by own signal to noise, flux against 3a's (disk and north)
+  0-2.7: stars  35  flux answers  14 right  14   3a's answers  11 right  11
+  2.7-4: stars  81  flux answers  53 right  52   3a's answers  38 right  37
+  4-5.5: stars  83  flux answers  66 right  64   3a's answers  58 right  56
+  5.5-7: stars  45  flux answers  33 right  33   3a's answers  33 right  33
+  7-99: stars  53  flux answers  47 right  47   3a's answers  48 right  47
+
+== Rule 1, the fallback: agreeing joint answers outside the bulge (disk and north; draft 3)
+  17 agreeing joint answers, 17 right up to two, 0 wrong (the fallback needs more than 1 wrong) -> (ii) stands
+    disk: 6 agreeing, 6 right up to two
+    north: 11 agreeing, 11 right up to two
+
+== Rule 2, the odds (outside the bulge)
+  witness P(right), disk group 0:  35 stars, said 0.731, found 0.657
+  witness P(right), disk group 1:  71 stars, said 0.919, found 0.873
+  agreeing joint P(up to two), disk and north group 1:  17 stars, said 0.970, found 1.000
+  agreeing joint P(right), disk: 6 stars, under 10: carried unchecked (the page says so)
+  -> witness P(right): carried; agreeing joint P(up to two): carried; agreeing joint P(right): carried
+  shown: witness P(right) on north (ZTF's exact choice, itself about 0.9): said 0.871, found 0.844 on 90
+
+== Rule 3, the ratio guard (witness answers outside the bulge)
+  witness answers at 1/3, 3, 2/3 or 3/2 of the truth: 0 ({}); the wide settle mends 0; right answers it loses: 5 -> not adopted (a printed flag)
+  wide settle differs from the answer up to two on 5 of 196
+  ratios seen outside the wide family (4/3, 3/4): 0 {}
+  right answers the wide settle would lose (on north each is looked at before it counts: ZTF's own ratio?):
+ set           source_id  period  wide_period   truth detail word
+disk 4204011472272520320 7.66677     11.50016 7.66661    1/1  yes
+disk 4252389159291457152 1.15191      0.76794 2.30380    1/2  yes
+disk 4252484022164942464 3.88724      5.83086 3.88720    1/1  yes
+disk 4252782715705342592 5.27659      7.91489 5.27661    1/1  yes
+disk 4265666827311382912 8.03651     12.05478 8.03648    1/1  yes
+
+== Shown: every wrong answer of rule (ii), all sets
+  set           source_id  g_mag    kind  period   truth detail  ztf_period word  a_excess  crowd  own_sn      b
+ disk 2930591292857755520 16.827 witness  2.9717  1.1887  other      2.9718  yes     0.944   69.0  3.2826 1.6603
+ disk 2948292635489640832 16.932 witness 16.0390 15.9880  other     16.0389  yes     0.048   17.0  4.8239 4.5678
+ disk 4254289626381304576 16.276 witness  5.3284 15.8720  other      5.3283  yes     0.641   64.0  5.3956 4.4265
+bulge 4052576556049764480 16.808 witness 11.4764  2.8691    4/1      5.7382  yes     1.177   87.0  3.0106 5.1776
+
+== Shown: P(right) by a_excess (disk witness)
+              n   said  found
+a_excess                     
+(-9.0, 0.3]  62  0.870  0.839
+(0.3, 0.75]  19  0.862  0.789
+(0.75, 1.5]  14  0.872  0.857
+(1.5, 9.0]   11  0.759  0.545
+
+== Shown: depths (rule (ii) answers right exactly, disk and north): deeper dip by Gaia readings inside, by own share
+               n  depth
+own                    
+(0.0, 0.5]    23  0.400
+(0.5, 0.8]    35  0.349
+(0.8, 1.01]  119  0.397

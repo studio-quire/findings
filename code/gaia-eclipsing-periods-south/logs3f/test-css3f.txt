@@ -1,0 +1,56 @@
+css3f: 6 stars, {'witness': 6}
+
+rules: {'answers': 'ii', 'witness_p_two': 0.98, 'joint_p_two': 0.97, 'share_shift': {'witness': 0.0, 'joint': 0.0}, 'wide': False, 'c1': 'own-excused', 'why': "development (sky/logs3f/dev-reading.txt), read 12-30 05:5x with Fable's look (sky/review-step3f-dev-fable-1230.md): rule (ii) stands, 17 of 17 agreeing joint answers outside the bulge right; the odds are carried, no group past 5 points and 2 standard errors; the wide settle is not adopted, no ratio errors and 5 right answers lost; criterion 1 judged with part (a)'s excuses only (rule (C), Fable's check: 0 of 143 of our wrong answers excused)"}
+answers 6 ({'witness': 6}); answered but set apart 0 ({})
+
+wrong even up to two: 0; excused by step 2's rule (test3f and the shown OGLE/Catalina sets only): 0
+
+set apart (withdrawn answers, raw):
+   none
+
+css3f (shown): `witness` 6, right up to two raw 1.0000; agreeing joint 0, right nan
+   all       n    6  said 0.889  found 0.500 off, shown
+   third 1   n    1  said 0.735  found 0.000 
+   third 2   n    5  said 0.919  found 0.600 
+   -> shown 
+
+shown: by crowding (%)
+                        n  two  said_right  right
+crowd    set   kindf                             
+(-1, 20] css3f witness  4  1.0       0.873    0.5
+(20, 50] css3f witness  2  1.0       0.919    0.5
+
+shown: by a_excess
+                           n  two  said_right  right
+a_excess    set   kindf                             
+(-9.0, 0.3] css3f witness  6  1.0       0.889    0.5
+
+shown: by own S/N a visit
+                          n  two  said_right  right
+own_sn     set   kindf                             
+(0.0, 2.7] css3f witness  1  1.0       0.919    0.0
+(2.7, 4.0] css3f witness  1  1.0       0.919    0.0
+(4.0, 5.5] css3f witness  2  1.0       0.827    0.5
+(5.5, 7.0] css3f witness  2  1.0       0.919    1.0
+
+shown: by |b|
+                        n  two  said_right  right
+b        set   kindf                             
+(10, 20] css3f witness  2  1.0       0.919   1.00
+(20, 91] css3f witness  4  1.0       0.873   0.25
+
+shown: by G
+                             n  two  said_right  right
+g_mag         set   kindf                             
+(16.0, 16.5]  css3f witness  5  1.0       0.919    0.6
+(16.5, 17.01] css3f witness  1  1.0       0.735    0.0
+
+shown: by period found
+                           n  two  said_right  right
+period      set   kindf                             
+(0.5, 1.0]  css3f witness  1  1.0       0.919    0.0
+(1.0, 2.0]  css3f witness  1  1.0       0.919    1.0
+(2.0, 5.0]  css3f witness  2  1.0       0.827    0.0
+(5.0, 10.0] css3f witness  2  1.0       0.919    1.0
+
+`witness` answers at an ASAS-SN period of 20 d or more (3a's limit lifted): 0, right up to two raw nan

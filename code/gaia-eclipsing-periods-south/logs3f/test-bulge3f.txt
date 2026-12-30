@@ -1,0 +1,89 @@
+bulge3f: 287 stars, {'joint': 111, 'witness': 105, 'none': 71}
+
+rules: {'answers': 'ii', 'witness_p_two': 0.98, 'joint_p_two': 0.97, 'share_shift': {'witness': 0.0, 'joint': 0.0}, 'wide': False, 'c1': 'own-excused', 'why': "development (sky/logs3f/dev-reading.txt), read 12-30 05:5x with Fable's look (sky/review-step3f-dev-fable-1230.md): rule (ii) stands, 17 of 17 agreeing joint answers outside the bulge right; the odds are carried, no group past 5 points and 2 standard errors; the wide settle is not adopted, no ratio errors and 5 right answers lost; criterion 1 judged with part (a)'s excuses only (rule (C), Fable's check: 0 of 143 of our wrong answers excused)"}
+answers 116 ({'witness': 105, 'joint agreeing': 11}); answered but set apart 100 ({'joint differing': 100})
+
+wrong even up to two: 3; excused by step 2's rule (test3f and the shown OGLE/Catalina sets only): 1
+    set           source_id  g_mag   kindf  period  known detail  ztf_period word  a_excess  crowd  own_sn       b  theirs          why
+bulge3f 4038253905263399296 16.976 witness  9.8724 9.8511  other      9.8723  yes     0.928   78.0  3.0262  9.5114    True own readings
+bulge3f 5958699298463553024 16.932 witness 27.9979 6.9985    4/1     13.9975  yes     2.336   92.0  2.4811  4.8233   False             
+bulge3f 6727998790984305280 16.019 witness  3.2888 6.5728  other      3.2888  yes     0.529   52.0 10.1268 11.4899   False             
+
+set apart (withdrawn answers, raw):
+                           n  two
+set     kindf                    
+bulge3f joint differing  100  0.3
+
+bulge3f (shown): `witness` 105, right up to two raw 0.9714; agreeing joint 11, right 1.0000
+   all       n  105  said 0.815  found 0.857 
+   third 1   n   35  said 0.614  found 0.771 
+   third 2   n    7  said 0.884  found 1.000 
+   third 3   n   63  said 0.919  found 0.889 
+   -> shown 
+
+shown: by crowding (%)
+                                   n    two  said_right  right
+crowd     set     kindf                                       
+(-1, 20]  bulge3f witness          2  1.000       0.874  1.000
+(20, 50]  bulge3f joint agreeing   2  1.000       0.739  0.500
+                  witness          9  1.000       0.800  0.889
+(50, 101] bulge3f joint agreeing   9  1.000       0.816  0.889
+                  witness         94  0.968       0.816  0.851
+
+shown: by a_excess
+                                     n    two  said_right  right
+a_excess    set     kindf                                       
+(-9.0, 0.3] bulge3f joint agreeing   3  1.000       0.900  1.000
+                    witness         24  1.000       0.765  0.875
+(0.3, 0.75] bulge3f joint agreeing   3  1.000       0.654  0.667
+                    witness         29  0.966       0.809  0.897
+(0.75, 1.5] bulge3f joint agreeing   5  1.000       0.833  0.800
+                    witness         36  0.972       0.867  0.861
+(1.5, 9.0]  bulge3f witness         16  0.938       0.784  0.750
+
+shown: by own S/N a visit
+                                      n    two  said_right  right
+own_sn       set     kindf                                       
+(0.0, 2.7]   bulge3f joint agreeing   1  1.000       0.900  1.000
+                     witness         25  0.960       0.840  0.840
+(2.7, 4.0]   bulge3f joint agreeing   2  1.000       0.532  0.500
+                     witness         43  0.977       0.781  0.791
+(4.0, 5.5]   bulge3f joint agreeing   6  1.000       0.844  0.833
+                     witness         23  1.000       0.868  0.957
+(5.5, 7.0]   bulge3f joint agreeing   1  1.000       0.900  1.000
+                     witness          8  1.000       0.803  1.000
+(7.0, 999.0] bulge3f joint agreeing   1  1.000       0.900  1.000
+                     witness          6  0.833       0.768  0.833
+
+shown: by |b|
+                                  n    two  said_right  right
+b        set     kindf                                       
+(0, 5]   bulge3f joint agreeing   5  1.000       0.783  0.800
+                 witness         46  0.978       0.834  0.848
+(5, 10]  bulge3f joint agreeing   4  1.000       0.881  0.750
+                 witness         44  0.977       0.803  0.864
+(10, 20] bulge3f joint agreeing   2  1.000       0.692  1.000
+                 witness         15  0.933       0.794  0.867
+
+shown: by G
+                                       n    two  said_right  right
+g_mag         set     kindf                                       
+(16.0, 16.5]  bulge3f joint agreeing  10  1.000       0.834  0.800
+                      witness         46  0.978       0.799  0.891
+(16.5, 17.01] bulge3f joint agreeing   1  1.000       0.485  1.000
+                      witness         59  0.966       0.828  0.831
+
+shown: by period found
+                                      n    two  said_right  right
+period       set     kindf                                       
+(0.5, 1.0]   bulge3f witness          4  1.000       0.705  1.000
+(1.0, 2.0]   bulge3f witness         16  1.000       0.746  0.812
+(2.0, 5.0]   bulge3f joint agreeing   6  1.000       0.841  0.833
+                     witness         47  0.979       0.815  0.915
+(5.0, 10.0]  bulge3f joint agreeing   4  1.000       0.738  1.000
+                     witness         29  0.966       0.853  0.828
+(10.0, 20.0] bulge3f joint agreeing   1  1.000       0.825  0.000
+                     witness          7  1.000       0.872  0.714
+(20.0, 60.0] bulge3f witness          2  0.500       0.877  0.500
+
+`witness` answers at an ASAS-SN period of 20 d or more (3a's limit lifted): 1, right up to two raw 1.000

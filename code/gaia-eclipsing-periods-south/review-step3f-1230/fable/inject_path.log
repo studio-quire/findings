@@ -1,0 +1,96 @@
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+0 dev G16.85 sn3.77 own0.82 P10.412 D0.16/0.06 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 66.7 s
+1 dev G16.01 sn6.1 own1.00 P12.311 D0.95/0.26 F:joint/1/1/1/1 N:joint/1/1/1/1 M:joint/1/1/1/1 G:joint/None/other 56.7 s
+2 dev G16.11 sn6.27 own0.94 P6.982 D0.36/0.25 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 31.7 s
+3 dev G16.43 sn6.44 own0.98 P9.849 D0.31/0.04 F:joint/other/other N:joint/other/other M:joint/other/1/1 G:joint/None/other 61.4 s
+4 dev G16.60 sn2.9 own0.99 P9.684 D0.50/0.48 F:joint/1/2/1/1 N:joint/1/2/1/1 M:joint/other/1/1 G:joint/None/1/1 58.5 s
+5 dev G16.30 sn5.07 own0.86 P3.913 D1.06/0.98 F:witness/1/2/1/1 N:witness/1/2/1/1 M:witness/1/1/1/1 G:joint/None/other 31.7 s
+6 dev G16.80 sn1.39 own1.00 P2.908 D0.36/0.26 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 37.7 s
+7 dev G16.75 sn8.89 own0.33 P1.474 D0.19/0.10 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 53.8 s
+8 dev G16.32 sn4.84 own1.00 P0.602 D0.20/0.04 F:witness/2/1/1/1 N:witness/1/1/1/1 M:witness/2/1/1/1 G:joint/None/1/1 42.5 s
+9 dev G16.25 sn16.65 own0.25 P0.585 D0.20/0.15 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 28.4 s
+10 dev G16.24 sn21.29 own0.13 P4.382 D0.89/0.43 F:joint/1/1/other N:joint/1/1/other M:witness/1/1/1/2 G:joint/None/1/1 43.5 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+2 dev G16.11 sn6.27 own0.94 P6.982 D0.36/0.25 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 32.1 s
+3 dev G16.43 sn6.44 own0.98 P9.849 D0.31/0.04 F:joint/1/1/1/1 N:joint/1/1/1/1 M:joint/other/1/1 G:joint/None/other 61.8 s
+4 dev G16.60 sn2.9 own0.99 P9.684 D0.50/0.48 F:witness/1/2/1/1 N:witness/1/2/1/1 M:joint/other/1/1 G:joint/None/other 43.5 s
+5 dev G16.30 sn5.07 own0.86 P3.913 D1.06/0.98 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 32.3 s
+6 dev G16.80 sn1.39 own1.00 P2.908 D0.36/0.26 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 39.1 s
+7 dev G16.75 sn8.89 own0.33 P1.474 D0.19/0.10 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 50.2 s
+8 dev G16.32 sn4.84 own1.00 P0.602 D0.20/0.04 F:witness/1/1/1/1 N:witness/1/1/1/1 M:joint/other/1/1 G:joint/None/1/1 55.4 s
+9 dev G16.25 sn16.65 own0.25 P0.585 D0.20/0.15 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 27.3 s
+10 dev G16.24 sn21.29 own0.13 P4.382 D0.89/0.43 F:witness/1/1/1/2 N:witness/1/1/1/2 M:witness/1/1/1/2 G:joint/None/other 28.0 s
+11 dev G16.66 sn10.54 own0.34 P0.558 D0.18/0.17 F:joint/other/1/1 N:joint/other/1/1 M:witness/2/1/1/1 G:joint/None/1/1 39.5 s
+12 dev G16.15 sn4.06 own1.00 P5.745 D0.31/0.23 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/other 50.5 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+11 dev G16.66 sn10.54 own0.34 P0.558 D0.18/0.17 F:witness/1/1/1/1 N:witness/1/1/1/1 M:joint/other/1/1 G:joint/None/1/1 38.2 s
+12 dev G16.15 sn4.06 own1.00 P5.745 D0.31/0.23 F:joint/1/2/1/1 N:joint/1/2/1/1 M:joint/1/1/1/1 G:joint/None/other 48.3 s
+13 dev G16.57 sn16.04 own0.13 P4.800 D0.19/0.17 F:joint/other/other N:joint/other/other M:joint/other/other G:joint/None/other 56.1 s
+14 dev G16.45 sn2.87 own0.84 P1.754 D0.24/0.05 F:witness/2/1/1/1 N:witness/2/1/1/1 M:witness/2/1/1/1 G:joint/None/other 30.2 s
+15 target G16.73 sn9.06 own0.47 P12.266 D0.67/0.28 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/2/1 36.0 s
+16 target G16.35 sn2.89 own1.00 P0.539 D0.23/0.09 F:witness/1/1/1/1 N:witness/1/1/1/1 M:joint/other/1/1 G:joint/None/1/1 30.7 s
+17 target G16.64 sn4.35 own1.00 P3.004 D0.20/0.11 F:witness/1/2/1/1 N:witness/1/2/1/1 M:joint/other/1/1 G:joint/None/1/1 42.4 s
+18 target G16.01 sn9.78 own1.00 P2.450 D0.19/0.10 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 32.2 s
+19 target G16.07 sn6.67 own1.00 P3.028 D0.85/0.80 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 24.7 s
+20 target G16.19 sn13.9 own0.44 P2.198 D0.20/0.14 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/2/1 25.0 s
+21 target G16.02 sn11.55 own0.95 P0.509 D0.43/0.38 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 23.6 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+13 dev G16.57 sn16.04 own0.13 P4.800 D0.19/0.17 F:joint/other/other N:joint/other/other M:joint/other/other G:joint/None/other 57.2 s
+14 dev G16.45 sn2.87 own0.84 P1.754 D0.24/0.05 F:joint/2/1/1/1 N:joint/2/1/1/1 M:witness/2/1/1/1 G:joint/None/other 44.4 s
+15 target G16.73 sn9.06 own0.47 P12.266 D0.67/0.28 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 34.1 s
+16 target G16.35 sn2.89 own1.00 P0.539 D0.23/0.09 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 39.7 s
+17 target G16.64 sn4.35 own1.00 P3.004 D0.20/0.11 F:witness/1/2/1/1 N:witness/1/2/1/1 M:joint/other/1/1 G:joint/None/1/1 41.9 s
+18 target G16.01 sn9.78 own1.00 P2.450 D0.19/0.10 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 30.9 s
+19 target G16.07 sn6.67 own1.00 P3.028 D0.85/0.80 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 25.4 s
+20 target G16.19 sn13.9 own0.44 P2.198 D0.20/0.14 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 27.8 s
+21 target G16.02 sn11.55 own0.95 P0.509 D0.43/0.38 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 23.7 s
+22 target G16.42 sn5.29 own1.00 P7.571 D0.15/0.14 F:witness/1/2/1/2 N:witness/1/2/1/2 M:witness/1/2/1/2 G:joint/None/1/2 46.8 s
+23 target G16.69 sn7.01 own0.42 P19.249 D1.01/0.14 F:joint/1/1/1/1 N:joint/1/1/1/1 M:joint/1/1/1/1 G:joint/None/1/1 66.9 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+22 target G16.42 sn5.29 own1.00 P7.571 D0.15/0.14 F:witness/1/2/1/1 N:witness/1/2/1/1 M:witness/1/1/1/1 G:joint/None/1/1 48.4 s
+23 target G16.69 sn7.01 own0.42 P19.249 D1.01/0.14 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 34.3 s
+24 target G16.31 sn10.16 own0.33 P14.674 D0.17/0.12 F:joint/other/other N:joint/other/other M:joint/other/3/2 G:joint/None/other 85.3 s
+25 target G16.97 sn3.22 own0.99 P6.562 D0.58/0.43 F:witness/1/2/1/2 N:witness/1/2/1/2 M:witness/1/2/1/1 G:joint/None/other 24.4 s
+26 target G16.41 sn17.88 own0.33 P2.682 D0.28/0.24 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 26.8 s
+27 target G16.74 sn18.81 own0.22 P19.488 D0.54/0.42 F:joint/1/2/1/2 N:joint/1/2/1/2 M:joint/1/2/1/2 G:joint/None/other 56.4 s
+28 target G16.40 sn8.4 own0.73 P6.086 D0.35/0.12 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 31.7 s
+29 target G16.88 sn2.02 own1.00 P3.563 D0.71/0.39 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 38.7 s
+30 target G16.28 sn156.52 own0.01 P14.530 D0.88/0.36 F:joint/other/2/1 N:joint/other/2/1 M:joint/other/2/1 G:joint/None/1/1 48.1 s
+31 target G16.79 sn5.28 own1.00 P0.569 D0.92/0.87 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 25.6 s
+32 target G16.49 sn5.75 own1.00 P1.381 D0.47/0.05 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 31.4 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+24 target G16.31 sn10.16 own0.33 P14.674 D0.17/0.12 F:joint/other/3/2 N:joint/other/3/2 M:joint/other/1/1 G:joint/None/1/2 84.4 s
+25 target G16.97 sn3.22 own0.99 P6.562 D0.58/0.43 F:joint/1/1/1/1 N:joint/1/1/1/1 M:joint/other/1/1 G:joint/None/1/1 45.7 s
+26 target G16.41 sn17.88 own0.33 P2.682 D0.28/0.24 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 25.9 s
+27 target G16.74 sn18.81 own0.22 P19.488 D0.54/0.42 F:joint/1/2/1/2 N:joint/1/2/1/2 M:joint/1/2/1/2 G:joint/None/other 57.3 s
+28 target G16.40 sn8.4 own0.73 P6.086 D0.35/0.12 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 31.9 s
+29 target G16.88 sn2.02 own1.00 P3.563 D0.71/0.39 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/1 39.9 s
+30 target G16.28 sn156.52 own0.01 P14.530 D0.88/0.36 F:joint/other/other N:joint/other/other M:joint/other/other G:joint/None/1/1 49.5 s
+31 target G16.79 sn5.28 own1.00 P0.569 D0.92/0.87 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 25.8 s
+32 target G16.49 sn5.75 own1.00 P1.381 D0.47/0.05 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 34.2 s
+33 target G16.33 sn36.4 own0.07 P7.770 D1.06/0.49 F:joint/other/3/1 N:joint/other/3/1 M:witness/1/2/1/1 G:joint/None/1/1 61.0 s
+34 target G16.04 sn6.94 own1.00 P6.468 D0.87/0.64 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 24.2 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+33 target G16.33 sn36.4 own0.07 P7.770 D1.06/0.49 F:joint/1/1/other N:joint/1/1/other M:joint/1/1/other G:joint/None/1/1 77.2 s
+34 target G16.04 sn6.94 own1.00 P6.468 D0.87/0.64 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 25.6 s
+35 target G16.35 sn4.02 own1.00 P6.798 D0.40/0.10 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 43.8 s
+36 target G16.61 sn16.7 own0.28 P5.823 D0.16/0.15 F:joint/other/other N:joint/other/other M:joint/other/other G:joint/None/1/2 52.4 s
+37 target G16.28 sn7.08 own0.50 P5.774 D0.98/0.16 F:joint/1/1/1/1 N:joint/1/1/1/1 M:joint/1/1/1/1 G:joint/None/other 56.5 s
+38 target G16.95 sn3.94 own0.92 P12.667 D0.24/0.02 F:joint/other/other N:joint/other/other M:joint/other/other G:joint/None/other 48.6 s
+39 target G16.18 sn6.43 own0.96 P1.778 D0.32/0.10 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 47.4 s
+40 target G16.30 sn8.97 own1.00 P2.332 D0.20/0.07 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 29.5 s
+41 target G16.66 sn4.57 own0.68 P9.117 D0.67/0.48 F:joint/1/1/1/1 N:joint/1/1/1/1 M:joint/1/1/1/1 G:joint/None/other 47.7 s
+42 target G16.51 sn7.07 own1.00 P0.561 D0.27/0.17 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 25.4 s
+43 dev G16.85 sn3.77 own0.82 P0.729 D0.44/0.15 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 30.6 s
+43 cadences with Gaia readings: {'target': 28, 'dev': 15}
+35 target G16.35 sn4.02 own1.00 P6.798 D0.40/0.10 F:witness/1/1/1/1 N:witness/1/1/1/1 M:joint/other/1/1 G:joint/None/other 71.5 s
+36 target G16.61 sn16.7 own0.28 P5.823 D0.16/0.15 F:joint/other/1/1 N:joint/other/1/1 M:joint/other/1/1 G:joint/None/1/2 52.8 s
+37 target G16.28 sn7.08 own0.50 P5.774 D0.98/0.16 F:joint/1/1/1/1 N:joint/1/1/1/1 M:witness/1/1/1/1 G:joint/None/2/1 42.3 s
+38 target G16.95 sn3.94 own0.92 P12.667 D0.24/0.02 F:joint/other/other N:joint/other/other M:joint/other/other G:joint/None/other 50.0 s
+39 target G16.18 sn6.43 own0.96 P1.778 D0.32/0.10 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 46.4 s
+40 target G16.30 sn8.97 own1.00 P2.332 D0.20/0.07 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/other 31.5 s
+41 target G16.66 sn4.57 own0.68 P9.117 D0.67/0.48 F:joint/1/2/1/1 N:joint/1/2/1/1 M:joint/other/1/1 G:joint/None/4/3 49.6 s
+42 target G16.51 sn7.07 own1.00 P0.561 D0.27/0.17 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 26.4 s
+43 dev G16.85 sn3.77 own0.82 P0.729 D0.44/0.15 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 30.9 s
+44 dev G16.01 sn6.1 own1.00 P2.746 D0.81/0.32 F:witness/1/1/1/1 N:witness/1/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 23.7 s
+45 dev G16.11 sn6.27 own0.94 P1.781 D0.39/0.12 F:witness/1/1/1/1 N:witness/2/1/1/1 M:witness/1/1/1/1 G:joint/None/1/1 27.6 s

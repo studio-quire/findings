@@ -1,0 +1,42 @@
+test3f drawn 361 in tests3f 274 |b| median all 2.15 min 0.0 max 7.47 in file 2.71
+north3f drawn 151 in tests3f 151 |b| median all 12.67 min 5.0 max 67.84 in file 12.67
+bulge3f drawn 287 in tests3f 216 |b| median all 3.95 min 0.0 max 15.4 in file 4.95
+agree3f drawn 83 in tests3f 61 |b| median all 2.32 min 0.03 max 7.46 in file 2.83
+css3f drawn 6 in tests3f 6 |b| median all 26.57 min 16.53 max 43.99 in file 26.57
+dev_disk_f drawn 201 in tests3f 183 |b| median all 2.28 min 0.02 max 7.34 in file 2.33
+north3f_dev drawn 149 in tests3f 149 |b| median all 12.38 min 5.09 max 55.16 in file 12.38
+dev_bulge_f drawn 347 in tests3f 296 |b| median all 3.88 min 0.02 max 15.54 in file 4.15
+dev_css_f drawn 12 in tests3f 12 |b| median all 30.28 min 12.39 max 54.17 in file 30.28
+dev_out_f drawn 6 in tests3f 0 |b| median all 33.74 min 16.02 max 47.84 in file 
+['source_id', 'nz', 'ng', 'route', 'ztf_period', 'ztf_margin', 'ztf_chi', 'ztf_n', 'word', 'ratio', 'see', 'corr', 'inside', 'liked', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'a_rows', 'a_q0', 'a_visits', 'a_cat_g', 'a_star_id', 'a_kept', 'a_groups', 'a_med_g', 'a_excess']
+test3f G>=16.75 109 curve 57 all under 252 216
+all OGLE disk sets G>=16.75 186 98
+tests3f own_sn quant [1.94, 2.23, 2.8, 3.74, 5.07, 6.78, 7.94] under 3 0.2870919881305638
+a_med_g {'count': 1315.0, 'mean': 16.77317794676806, 'std': 0.8869125857858311, 'min': 10.851, '25%': 16.403, '50%': 16.939, '75%': 17.3585, 'max': 18.586}
+              set            source_id     period  asassn_period  their_period
+0      dev_disk_f  2948292635489640832  16.038973      16.038861     15.988003
+3      dev_disk_f  2930591292857755520   2.971732       2.971766      1.188721
+93     dev_disk_f  4254289626381304576   5.328411       5.328327     15.872048
+218   dev_bulge_f  4052576556049764480  11.476367       5.738216      2.869067
+641        test3f  5239760565285194752  11.971411      11.971367      4.795121
+653        test3f  5258568703783596288   9.986378       9.986375      3.328810
+669        test3f  5334212290607746560   1.995040       1.995029      8.155699
+712        test3f  5592974174561166848  12.464045      12.463986      8.310095
+715        test3f  5825335753603277440   9.472451       9.472445      3.444811
+718        test3f  5835276365196367104   8.108728       8.108620      7.870615
+764        test3f  5941828185887697664  14.079143      14.079086     21.118643
+785        test3f  6016842297997365120   2.794743       2.794714      6.967185
+1075      bulge3f  4038253905263399296   9.872397       9.872255      9.851097
+1140      bulge3f  5958699298463553024  27.997889      13.997515      6.998539
+1172      bulge3f  6727998790984305280   3.288797       3.288784      6.572842
+test3f crowd >80, >=80 [(np.int64(68), np.int64(16)), (np.int64(72), np.int64(17))]
+errors ids ok 141 True P rel 8.323987641611907e-06 listed 1.0
+period err mine larger 37 flag 37 time 98
+time mine larger by budget 98
+carry >5 yr 18 max 8.10110054695326 median 1.806380924696317 <=528
+runs/sky/step3/public.parquet 492e9dde1d234d42e2f9146a158b3be6d00c2ddbfdeff6a3086c71f37dfdd548
+  cols only in second ['part', 'gaia_corr', 'gaia_inside'] only first [] 2816 2816
+  differing columns []
+zenodo.org/records/25777798 gaia-dr4-eclipsing-periods-south.parquet 4623ad071978e9fcaaea78d768b9f2d19338584716b8bdaa1d5ff6bbb8f9a0bf
+  cols only in second ['part', 'gaia_corr', 'gaia_inside'] only first [] 2816 2816
+  differing columns []

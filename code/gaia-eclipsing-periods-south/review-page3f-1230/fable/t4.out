@@ -1,0 +1,45 @@
+spearman |z| vs crowding SignificanceResult(statistic=np.float64(0.1639481067623086), pvalue=np.float64(0.0001543614731090064))  within test3f SignificanceResult(statistic=np.float64(0.0521124063663994), pvalue=np.float64(0.5408753110071877))
+crowd<=50 175 med 0.85 [0.73 1.07] factor 1.26 q90 3.08 [2.23 3.88] >3 0.109 cover 2,3 0.79 0.89
+      agree3f 14 1.24 0.29
+      bulge3f 13 1.03 0.15
+      dev_bulge_f 28 0.69 0.04
+      dev_disk_f 64 1.06 0.08
+      test3f 56 0.77 0.12
+crowd>50 353 med 1.18 [1.03 1.33] factor 1.75 q90 5.45 [4.   7.08] >3 0.229 cover 2,3 0.67 0.77
+      agree3f 22 2.32 0.41
+      bulge3f 102 1.29 0.23
+      dev_bulge_f 101 1.09 0.23
+      dev_disk_f 44 1.7 0.3
+      test3f 84 0.95 0.15
+crowd<=20 42 med 0.87 [0.38 1.29] factor 1.29 q90 2.12 [1.6  3.74] >3 0.048 cover 2,3 0.86 0.95
+      agree3f 3 1.4 0.0
+      bulge3f 2 0.64 0.0
+      dev_disk_f 27 0.94 0.07
+      test3f 10 0.72 0.0
+crowd>80 103 med 1.52 [1.03 2.05] factor 2.26 q90 7.24 [ 4.52 10.26] >3 0.33 cover 2,3 0.58 0.67
+      agree3f 5 2.61 0.4
+      bulge3f 42 1.61 0.31
+      dev_bulge_f 27 1.45 0.33
+      dev_disk_f 14 3.28 0.57
+      test3f 15 0.8 0.13
+{Interval(-1, 20, closed='right'): 0.453, Interval(20, 50, closed='right'): 0.323, Interval(50, 80, closed='right'): 0.194, Interval(80, 101, closed='right'): 0.031} {Interval(-1, 20, closed='right'): 383, Interval(20, 50, closed='right'): 273, Interval(50, 80, closed='right'): 164, Interval(80, 101, closed='right'): 26}
+reweighted quantile 0.5 0.94
+reweighted quantile 0.9 3.1
+reweighted >3 0.109 >2 0.206
+periods crowd<=50 175 med 0.54 >2 0.097 >3 0.011
+periods crowd>50 353 med 0.74 >2 0.147 >3 0.076
+test3f crowd<=50 56 0.77 >3 0.125 q90 3.08
+test3f crowd>50 84 0.95 >3 0.155 q90 3.75
+3a witness 2202 16.3 46.1
+3a joint 328 23.1 71.2
+3a-flux witness 755 30.0 70.6
+3a-flux joint 90 36.6 78.0
+both witness 2957 19.5 54.4
+both joint 418 26.1 75.2
+3a: one dip 95 ecc 1200 2604 crowd>50 222 P>20 witness 271 joint<.97 213 agrees false of them 165
+v2 whole: epoch_other_error empty where other time given 177 by part {'3a': 142, '3a-flux': 35}
+max period 99.55921467114996 0.16800001021248345 flux gaia_inside<=1 [{'answer': 'witness', 'crowding': 6.0, 'depth': 0.39589468162228797}, {'answer': 'joint', 'crowding': 5.0, 'depth': 0.374431849874623}, {'answer': 'joint', 'crowding': 1.0, 'depth': 0.3145534777900391}]
+3a rows gaia_corr, gaia_inside present? {'gaia_corr': 2700, 'gaia_inside': 2700} apart 3a {'no ASAS-SN answer': 55, 'heavy blend, no yes': 47, 'joint on under 200 visits': 14}
+flux witness with blend>1.5 20 [0.93, 0.92, 0.91, 0.97, 0.93, 0.81, 0.92, 0.97, 0.94, 0.97, 0.88, 0.93, 0.88, 0.93, 0.91, 0.88, 0.86, 0.9, 0.84, 0.84] joint blend>1.5 0
+flux witness gaia_corr<0.6 []
+flux witness gaia_ratio<1.3 share 0.294973544973545

@@ -1,0 +1,121 @@
+
+ALL
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  90       67      51    51      48    39    27      14          14       25           13      78
+flux, no conv       90       67      51    51      48    39    27      14          14       25           13      78
+3a's reader         90       58      49    49      46    41    33       8           8       33           25      82
+Gaia alone          90                0     0       0    90    58     NaN         NaN      NaN          NaN      58
+
+noise gauss
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  46       33      25    25      23    21    16       8           8       13            8      41
+flux, no conv       46       33      25    25      23    21    16       8           8       13            8      41
+3a's reader         46       28      25    25      23    21    18       3           3       18           15      43
+Gaia alone          46                0     0       0    46    30     NaN         NaN      NaN          NaN      30
+
+noise perm
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  44       34      26    26      25    18    11       6           6       12            5      37
+flux, no conv       44       34      26    26      25    18    11       6           6       12            5      37
+3a's reader         44       30      24    24      23    20    15       5           5       15           10      39
+Gaia alone          44                0     0       0    44    28     NaN         NaN      NaN          NaN      28
+
+cadences: dev
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  34       23      16    16      15    18    14       6           6       12            8      30
+flux, no conv       34       23      16    16      15    18    14       6           6       12            8      30
+3a's reader         34       19      16    16      14    18    16       3           3       15           13      32
+Gaia alone          34                0     0       0    34    19     NaN         NaN      NaN          NaN      19
+
+cadences: target
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  56       44      35    35      33    21    13       8           8       13            5      48
+flux, no conv       56       44      35    35      33    21    13       8           8       13            5      48
+3a's reader         56       39      33    33      32    23    17       5           5       18           12      50
+Gaia alone          56                0     0       0    56    39     NaN         NaN      NaN          NaN      39
+
+heavy-ish blends (own share under 0.5, excess over 0.75)
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  30       18      11    11      10    19    10       5           5       14            5      21
+flux, no conv       30       18      11    11      10    19    10       5           5       14            5      21
+3a's reader         30       19      14    14      12    16    10       4           4       12            6      24
+Gaia alone          30                0     0       0    30    23     NaN         NaN      NaN          NaN      23
+
+own share 0.5 and over
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  60       49      40    40      38    20    17       9           9       11            8      57
+flux, no conv       60       49      40    40      38    20    17       9           9       11            8      57
+3a's reader         60       39      35    35      34    25    23       4           4       21           19      58
+Gaia alone          60                0     0       0    60    35     NaN         NaN      NaN          NaN      35
+
+own signal to noise a visit under 4
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  38       19       9     9       7    29    19       8           8       21           11      28
+flux, no conv       38       19       9     9       7    29    19       8           8       21           11      28
+3a's reader         38       15      11    11       9    27    20       3           3       24           17      31
+Gaia alone          38                0     0       0    38    24     NaN         NaN      NaN          NaN      24
+
+4 to 7
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  44       40      34    34      33    10     8       6           6        4            2      42
+flux, no conv       44       40      34    34      33    10     8       6           6        4            2      42
+3a's reader         44       35      30    30      29    14    13       5           5        9            8      43
+Gaia alone          44                0     0       0    44    28     NaN         NaN      NaN          NaN      28
+
+7 and over
+                    n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  8        8       8     8       8     0     0       0           0        0            0       8
+flux, no conv       8        8       8     8       8     0     0       0           0        0            0       8
+3a's reader         8        8       8     8       8     0     0       0           0        0            0       8
+Gaia alone          8                0     0       0     8     6     NaN         NaN      NaN          NaN       6
+
+depth under 0.4 mag
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  51       33      30    30      29    21    13       3           3       18           10      43
+flux, no conv       51       33      30    30      29    21    13       3           3       18           10      43
+3a's reader         51       27      26    26      25    25    19       1           1       24           18      45
+Gaia alone          51                0     0       0    51    33     NaN         NaN      NaN          NaN      33
+
+depth 0.4 and over
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  39       34      21    21      19    18    14      11          11        7            3      35
+flux, no conv       39       34      21    21      19    18    14      11          11        7            3      35
+3a's reader         39       31      23    23      21    16    14       7           7        9            7      37
+Gaia alone          39                0     0       0    39    25     NaN         NaN      NaN          NaN      25
+
+Gaia G readings in the primary: 0 or 1
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  30       18       5     5       3    25    17      11          11       14            6      22
+flux, no conv       30       18       5     5       3    25    17      11          11       14            6      22
+3a's reader         30       15       8     8       6    22    16       6           6       16           10      24
+Gaia alone          30                0     0       0    30    13     NaN         NaN      NaN          NaN      13
+
+2 and more
+                     n asas_two witness w_two w_right joint j_two j_agree j_agree_two j_differ j_differ_two any_two
+flux+conv (design)  60       49      46    46      45    14    10       3           3       11            7      56
+flux, no conv       60       49      46    46      45    14    10       3           3       11            7      56
+3a's reader         60       43      41    41      40    19    17       2           2       17           15      58
+Gaia alone          60                0     0       0    60    45     NaN         NaN      NaN          NaN      45
+
+F and N differ in route or answer: 2 of 90
+ k noise     P    D1    D2   own F_route N_route F_arel N_arel F_rel N_rel
+ 8  perm 0.602 0.198 0.043 1.000 witness witness    2/1    1/1   1/1   1/1
+45 gauss 1.781 0.387 0.115 0.938 witness witness    1/1    2/1   1/1   1/1
+
+witness answers not right up to two, any path:
+
+ASAS-SN's own answer wrong (not up to two) and Gaia's word, by path:
+flux+conv (design) 23 {"can't say": 13, 'no': 10}
+flux, no conv 23 {"can't say": 13, 'no': 10}
+3a's reader 32 {'no': 20, "can't say": 12}
+
+ASAS-SN's own answer right up to two and Gaia's word:
+flux+conv (design) 67 {'yes': 51, "can't say": 9, 'no': 7}
+flux, no conv 67 {'yes': 51, "can't say": 9, 'no': 7}
+3a's reader 58 {'yes': 49, 'no': 5, "can't say": 4}
+
+depths given (F path) over depth put in, own share 0.9 and over, answer right:
+  witness, Gaia in primary 2+: n 30, median 0.99, range 0.87-1.03
+  witness, Gaia in primary 0-1: n 1, median 0.97, range 0.97-0.97
+  joint: n 12, median 0.99, range 0.80-1.05
+  blends (own under 0.6), right: n 17, median 0.80, range 0.33-0.95

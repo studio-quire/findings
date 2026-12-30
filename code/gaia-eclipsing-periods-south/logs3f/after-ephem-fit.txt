@@ -1,0 +1,9 @@
+12-30 11:33 solve3f 1419 answered, 0 done, 1419 to do; 0 without Gaia readings
+  J[at[k]] = 1 / F; v = float(J @ V @ J); return T, np.sqrt(v), -float(J @ V[:, f]) / np.sqrt(v * V[f, f])     # corr(T, P) = -corr(T, F)
+  ge = np.sqrt(V[at[1], at[1]] + V[at[2], at[2]] - 2 * V[at[1], at[2]]) if (1 in at and 2 in at) else np.nan
+500 0.014 s each
+  J[at[k]] = 1 / F; v = float(J @ V @ J); return T, np.sqrt(v), -float(J @ V[:, f]) / np.sqrt(v * V[f, f])     # corr(T, P) = -corr(T, F)
+  ge = np.sqrt(V[at[1], at[1]] + V[at[2], at[2]] - 2 * V[at[1], at[2]]) if (1 in at and 2 in at) else np.nan
+1000 0.014 s each
+  J[at[k]] = 1 / F; v = float(J @ V @ J); return T, np.sqrt(v), -float(J @ V[:, f]) / np.sqrt(v * V[f, f])     # corr(T, P) = -corr(T, F)
+12-30 11:34 solve3f done: {'ok': 1377, 'one dip unseen': 34, 'no dip seen': 5, 'poor': 3}

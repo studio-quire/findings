@@ -1,0 +1,3 @@
+12-30 11:34 846 answers; Gaia curves for 846
+500
+12-30 11:35 done. longest gap in the cycle, quantiles .5 .9 .99: ASAS-SN alone [0.005, 0.007, 0.014] | with Gaia [0.005, 0.007, 0.013]

@@ -1,0 +1,31 @@
+3a tests, corr<.5
+    set           source_id  period  known  two  corr  ratio  a_excess
+ test3 5409884907056853120   1.359  1.359 True 0.496  1.267    -0.040
+bulge3 5974568648569114752  10.080 10.079 True 0.422  1.144    -0.009
+3a's own published witness 2206 corr<.5: 6 corr<.5 and a_excess>1.5: 0
+3a-flux witness 703 corr<.5: 1
+
+ASAS-SN's own period within 1% of 0.5, 1, 2, 3 d, by heavy blend and Gaia's word (right up to two)
+                  size  sum
+heavy word                
+False can't say    29    0
+      no           91    0
+      yes          13   12
+True  can't say    47    0
+      no           24    0
+      yes           4    3
+criterion 2 top value 92/106: off 0.0514, limit 0.0529
+criterion 2 top value 91/106: off 0.0609, limit 0.0529
+   top value fails 0.030 of the time if P(right) is true and OGLE's list errs 0
+   top value fails 0.155 of the time if P(right) is true and OGLE's list errs 0.028
+   top value fails 0.332 of the time if P(right) is true and OGLE's list errs 0.047
+
+yield disk: dev 0.727 test 0.546 dev reweighted to test's own S/N 0.69 fisher p 0.00028171824163570214
+dev no-answer rows, ASAS-SN right: 42 ; Gaia's word on wrong ones {'no': 21, "can't say": 21} ; median P listed 3.88  answered 3.85 not 4.18
+test no-answer rows, ASAS-SN right: 124 ; Gaia's word on wrong ones {"can't say": 63, 'no': 61} ; median P listed 5.1  answered 4.41 not 5.49
+test3f 361 no curve 88 in V3's unmatched list 87 route {'none': 87, 'joint': 1} G 16.79 rest 16.51
+bulge3f 287 no curve 79 in V3's unmatched list 75 route {'none': 71, 'joint': 8} G 16.81 rest 16.53
+agree3f 83 no curve 23 in V3's unmatched list 22 route {'none': 22, 'joint': 1} G 16.73 rest 16.51
+north3f 151 no curve 15 in V3's unmatched list 15 route {'joint': 15} G 16.78 rest 16.54
+dev_disk_f 201 no curve 47 in V3's unmatched list 47 route {'joint': 29, 'none': 18} G 16.79 rest 16.45
+dev_bulge_f 347 no curve 105 in V3's unmatched list 105 route {'joint': 54, 'none': 51} G 16.8 rest 16.48

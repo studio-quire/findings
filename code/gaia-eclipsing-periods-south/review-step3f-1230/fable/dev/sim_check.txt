@@ -1,0 +1,26 @@
+freeze list: 33 files; missing now: ['runs/sky/step3f/rules.json', 'runs/sky/step3f/sim.json']
+{
+ "sizes": {
+  "test3f_witness": 190,
+  "north3f_witness": 91
+ },
+ "c1 p=0.98 north_err=0.0": 0.545,
+ "c1 p=0.98 north_err=0.005": 0.607,
+ "c1 p=0.98 north_err=0.02": 0.753,
+ "c1 p=0.96 north_err=0.0": 0.044,
+ "c1 p=0.96 north_err=0.005": 0.034,
+ "c1 p=0.96 north_err=0.02": 0.018,
+ "c1": "pooled 190+91 answers (sizes from development); a true 0.98 fails 61% (55%-75% as north3f's truth errs 0-2%), a true 0.96 passes 3%",
+ "c2": "with the stated P(right) exactly true it fails 8% of the time (190 answers)",
+ "c3a": "with 0.97 exactly true it fails 3% of the time (22 answers)",
+ "c3b": "with the stated P(right) exactly true it fails 1% of the time (11 answers)"
+}
+c2, 190 answers, stated odds true: fails 8%
+c2, 190 answers, half development's shortfall (found = 0.968 said): fails 30%
+c2, 190 answers, development's shortfall real (found = 0.936 said): fails 70%
+c1, true accuracy 1.0, OGLE's mistakes 0.018, ZTF's 0.005: raw under 0.97 2%
+c1, true accuracy 1.0, OGLE's mistakes 0.028, ZTF's 0.005: raw under 0.97 13%
+c1, true accuracy 0.99, OGLE's mistakes 0.018, ZTF's 0.005: raw under 0.97 22%
+c1, true accuracy 0.99, OGLE's mistakes 0.028, ZTF's 0.005: raw under 0.97 49%
+c1, true accuracy 0.98, OGLE's mistakes 0.018, ZTF's 0.005: raw under 0.97 60%
+c1, true accuracy 0.98, OGLE's mistakes 0.028, ZTF's 0.005: raw under 0.97 80%

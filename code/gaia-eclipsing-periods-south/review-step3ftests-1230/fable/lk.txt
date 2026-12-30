@@ -1,0 +1,57 @@
+string statistic on OGLE's I band (lower = repeats better); faint = readings over 4 sigma and 0.05 mag below the median
+test3f   5239760565285194752 witness         found  11.9714 OGLE   4.7951 ratio 2.4966 n 159 span 2728 d faint 8 | LK found 0.377 ogle 0.324 half 0.235 double 0.628 | rule: own 89 asas-sn 126 said ynnn own readings
+      faint phases at found: 0.00 0.00 0.48 0.48 0.48 1.00 1.00 1.00
+      faint phases at ogle : 0.00 0.00 0.49 0.49 0.49 0.51 0.98 0.99
+test3f   5258568703783596288 witness         found   9.9864 OGLE   3.3288 ratio 3.0000 n 221 span 4132 d faint 21 | LK found 0.110 ogle 0.205 half 0.648 double 0.295 | rule: own 1352 asas-sn 283 said yyyn own readings
+      faint phases at found: 0.00 0.00 0.00 0.00 0.01 0.01 0.01 0.02 0.02 0.55 0.55 0.55 0.55 0.55 0.56 0.56 0.56 0.56 0.56 0.56 1.00
+      faint phases at ogle : 0.00 0.00 0.00 0.03 0.03 0.04 0.05 0.05 0.64 0.64 0.64 0.66 0.66 0.67 0.68 0.68 0.68 0.68 0.69 0.99 1.00
+test3f   5334212290607746560 witness         found   1.9950 OGLE   8.1557 ratio 0.2446 n 344 span 4080 d faint 9 | LK found 0.921 ogle 0.385 half 0.585 double 0.606 | rule: own -1110 asas-sn 63 said ynnn OURS
+      faint phases at found: 0.00 0.03 0.05 0.06 0.36 0.50 0.60 0.82 0.96
+      faint phases at ogle : 0.00 0.61 0.63 0.63 0.64 0.64 0.99 1.00 1.00
+test3f   5592974174561166848 witness         found  12.4640 OGLE   8.3101 ratio 1.4999 n 149 span 2050 d faint 13 | LK found 0.148 ogle 0.147 half 0.225 double 0.347 | rule: own 62 asas-sn 106 said yyyn own readings
+      faint phases at found: 0.00 0.00 0.00 0.00 0.01 0.32 0.32 0.33 0.33 0.33 0.33 0.35 0.99
+      faint phases at ogle : 0.00 0.00 0.01 0.01 0.01 0.03 0.48 0.48 0.49 0.49 0.49 0.49 0.99
+test3f   5825335753603277440 witness         found   9.4725 OGLE   3.4448 ratio 2.7498 n 134 span 2727 d faint 4 | LK found 0.358 ogle 0.366 half 0.363 double 0.566 | rule: own 3 asas-sn 164 said ynnn both telescopes
+      faint phases at found: 0.00 0.28 0.28 0.28
+      faint phases at ogle : 0.00 0.00 0.01 1.00
+test3f   5835276365196367104 witness         found   8.1087 OGLE   7.8706 ratio 1.0303 n 97 span 2782 d faint 5 | LK found 0.471 ogle 0.699 half 0.634 double 0.733 | rule: own 104 asas-sn 39 said ynnn own readings
+      faint phases at found: 0.00 0.46 0.47 0.99 0.99
+      faint phases at ogle : 0.00 0.00 0.02 0.52 0.53
+test3f   5941828185887697664 witness         found  14.0791 OGLE  21.1186 ratio 0.6667 n 158 span 4144 d faint 6 | LK found 0.445 ogle 0.426 half 0.657 double 0.896 | rule: own 398 asas-sn 77 said ynnn own readings
+      faint phases at found: 0.00 0.00 0.48 0.48 0.99 0.99
+      faint phases at ogle : 0.00 0.00 0.65 0.66 0.99 0.99
+test3f   6016842297997365120 joint agreeing  found   2.7947 OGLE   6.9672 ratio 0.4011 n 84 span 2012 d faint 7 | LK found 0.451 ogle 0.414 half 0.353 double 0.444 | rule: own 42 asas-sn 25 said nnnn OURS
+      faint phases at found: 0.00 0.00 0.49 0.52 0.52 0.98 0.99
+      faint phases at ogle : 0.00 0.01 0.50 0.51 0.52 0.98 1.00
+bulge3f  4038253905263399296 witness         found   9.8724 OGLE   9.8511 ratio 1.0022 n 160 span 2353 d faint 12 | LK found 0.250 ogle 0.311 half 0.438 double 0.421 | rule: own 184 asas-sn 11 said ynnn own readings
+      faint phases at found: 0.00 0.00 0.01 0.01 0.03 0.03 0.03 0.03 0.60 0.61 0.61 1.00
+      faint phases at ogle : 0.00 0.00 0.02 0.02 0.02 0.02 0.03 0.04 0.04 0.04 0.43 0.44
+bulge3f  5958699298463553024 witness         found  27.9979 OGLE   6.9985 ratio 4.0005 n 220 span 3057 d faint 32 | LK found 0.398 ogle 0.148 half 0.231 double 0.251 | rule: own -496 asas-sn -14 said nyny OURS
+      faint phases at found: 0.00 0.00 0.11 0.11 0.21 0.24 0.24 0.25 0.25 0.25 0.25 0.25 0.36 0.36 0.36 0.46 0.50 0.50 0.50 0.50 0.53 0.61 0.61 0.61 0.61 0.61 0.74 0.75 0.75 0.78 1.00 1.00
+      faint phases at ogle : 0.00 0.00 0.01 0.01 0.01 0.01 0.02 0.02 0.02 0.02 0.02 0.03 0.14 0.18 0.49 0.49 0.49 0.49 0.49 0.50 0.50 0.50 0.50 0.51 0.83 0.85 0.98 0.99 0.99 0.99 1.00 1.00
+bulge3f  6727998790984305280 witness         found   3.2888 OGLE   6.5728 ratio 0.5004 n 109 span 1967 d faint 7 | LK found 0.328 ogle 0.597 half 0.354 double 0.942 | rule: own -1 asas-sn 1 said yyny OURS
+      faint phases at found: 0.00 0.00 0.27 0.41 0.51 0.99 0.99
+      faint phases at ogle : 0.00 0.50 0.51 0.76 0.85 0.92 1.00
+
+heavy blends: every star run, by a_excess and route (tests and development)
+Traceback (most recent call last):
+    print(pd.crosstab(pd.cut(R.a_excess, [-9, .75, 1.5, 2.5, 3, 4, 9]), R.route).to_string())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    df = DataFrame(data, index=common_idx)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    mgr = dict_to_mgr(data, index, columns, dtype=dtype, copy=copy)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    return arrays_to_mgr(arrays, columns, index, dtype=dtype, consolidate=copy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    arrays, refs = _homogenize(arrays, index, dtype)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    val = val.reindex(index)
+          ^^^^^^^^^^^^^^^^^^
+    return super().reindex(
+           ^^^^^^^^^^^^^^^^
+    return self._reindex_axes(
+           ^^^^^^^^^^^^^^^^^^^
+    new_index, indexer = ax.reindex(
+                         ^^^^^^^^^^^
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels

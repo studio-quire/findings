@@ -1,0 +1,137 @@
+(4260, 41)
+['source_id', 'part', 'ra', 'dec', 'g_mag', 'gaia_period', 'p_binary', 'p_other', 'answer', 'apart', 'period', 'p_two', 'p_right', 'asassn_period', 'asassn_agrees', 'gaia_says', 'gaia_ratio', 'gaia_corr', 'gaia_rival', 'gaia_inside', 'n_asassn', 'n_gaia', 'blend_excess', 'period_error', 'epoch_bjd_tdb', 'epoch_error', 'epoch_period_corr', 'epoch_other_bjd_tdb', 'epoch_other_error', 'other_phase', 'other_phase_error', 'depth', 'depth_other', 'depths_alike', 'ephemeris', 'crowding', 'gap_asassn', 'gap_both', 'one_dip_a_cycle', 'near_day', 'test_set']
+part
+3a         2816
+3a-flux    1444
+Name: count, dtype: int64
+answer
+witness      756
+set apart    598
+joint         90
+Name: count, dtype: int64
+apart
+NaN                     846
+not ASAS-SN's period    462
+no ASAS-SN answer       109
+no answer                25
+heavy blend, no yes       2
+Name: count, dtype: int64
+gmag 16.001 16.999 652 792 dec max -28.041947
+n ans 846 exp two 803.7309610044956 exp right 710.5812854543561
+answer             joint       witness
+p_two   count  90.000000  7.560000e+02
+        mean    0.970000  9.800000e-01
+        std     0.000000  3.332874e-16
+        min     0.970000  9.800000e-01
+        25%     0.970000  9.800000e-01
+        50%     0.970000  9.800000e-01
+        75%     0.970000  9.800000e-01
+        max     0.970000  9.800000e-01
+p_right count  90.000000  7.560000e+02
+        mean    0.831194  8.696656e-01
+        std     0.120526  1.082352e-01
+        min     0.467366  4.386509e-01
+        25%     0.836911  8.907377e-01
+        50%     0.899571  9.193460e-01
+        75%     0.899571  9.193460e-01
+        max     0.899571  9.193460e-01
+asassn_agrees among joint asassn_agrees
+True    90
+Name: count, dtype: Int64
+n_asassn of set apart                       count         mean         std     min      25%     50%      75%     max
+apart                                                                                         
+heavy blend, no yes     2.0  2592.500000  516.895057  2227.0  2409.75  2592.5  2775.25  2958.0
+no ASAS-SN answer     109.0     1.036697    6.356575     0.0     0.00     0.0     0.00    49.0
+no answer              25.0     0.000000    0.000000     0.0     0.00     0.0     0.00     0.0
+not ASAS-SN's period  462.0  1758.761905  776.118212    94.0  1293.25  1500.0  2249.25  4625.0
+of 134, n_asassn<60 or nan 134 0
+n_asassn min among answers 143.0 all rows with n>=60 1310
+with curve 1310 answered 846
+-1 20 452 0.816
+  all rows 453 0.815
+20 50 383 0.734
+  all rows 383 0.734
+50 80 309 0.528
+  all rows 310 0.526
+80 101 166 0.199
+  all rows 169 0.195
+crowding nan 129
+Traceback (most recent call last):
+    from astropy.coordinates import SkyCoord; import astropy.units as u
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'astropy'
+True    90
+Name: count, dtype: Int64
+n_asassn of set apart                       count         mean         std     min      25%     50%      75%     max
+apart                                                                                         
+heavy blend, no yes     2.0  2592.500000  516.895057  2227.0  2409.75  2592.5  2775.25  2958.0
+no ASAS-SN answer     109.0     1.036697    6.356575     0.0     0.00     0.0     0.00    49.0
+no answer              25.0     0.000000    0.000000     0.0     0.00     0.0     0.00     0.0
+not ASAS-SN's period  462.0  1758.761905  776.118212    94.0  1293.25  1500.0  2249.25  4625.0
+of 134, n_asassn<60 or nan 134 0
+n_asassn min among answers 143.0 all rows with n>=60 1310
+with curve 1310 answered 846
+-1 20 452 0.816
+  all rows 453 0.815
+20 50 383 0.734
+  all rows 383 0.734
+50 80 309 0.528
+  all rows 310 0.526
+80 101 166 0.199
+  all rows 169 0.195
+crowding nan 129
+n_asassn quantiles, rows with curve {0.0: 94.0, 0.01: 429.62, 0.05: 943.9, 0.1: 1123.0, 0.5: 1540.0} 84
+|b|<5 227 58  beyond 1217 788
+crowding>50 among answers 190 gaia_inside<=1 3
+ephemeris
+ok      845
+poor      1
+Name: count, dtype: int64
+period err ppm med 5.881265339149454 epoch err min count    846.000000
+mean       4.108018
+std        4.986219
+min        0.348804
+25%        1.720350
+50%        2.644734
+75%        4.684532
+max       82.026254
+Name: epoch_error, dtype: float64
+carried 30.226827770439584 71.97248986050525
+one_dip 18 heavy blend weak yes 0
+total answers 3546 3a 2700
+3a p_two>.9 2538  v2 all p_two>.9 3384 timed all 3375
+G<12.5 answers 892
+one_dip all 113   3a 95
+eccentric all 1505 3432
+epoch_other_error empty w/ epoch_other 177 142
+crowd>50 all 412 median crowding 8.0 5.0
+not binaries: 3a 79.66500014066696 flux 24.983296930789948
+test_set part     test_set
+3a       NaN         2620
+         tess3        142
+         agree3        30
+         css3          24
+3a-flux  NaN         1438
+         css3f          6
+Name: count, dtype: int64
+joint<.97 all 213 flux joint p_two [0.97]
+periods flux count    846.000000
+mean      10.003103
+std        9.395769
+min        0.438943
+25%        4.885269
+50%        7.461567
+75%       12.204489
+max       97.309736
+Name: period, dtype: float64 75 16 13 4
+near_day flux 3
+        gaia_corr  gaia_ratio  blend_excess
+count  846.000000  846.000000    846.000000
+mean     0.900216    1.419091      0.193220
+std      0.083488    0.294756      0.457096
+min      0.002212    0.003519     -0.807000
+25%      0.874094    1.211186     -0.090000
+50%      0.919967    1.384206      0.022000
+75%      0.955125    1.572108      0.364500
+max      0.991687    2.651227      2.182000
+columns empty for set apart flux: {'source_id': 598, 'part': 598, 'ra': 598, 'dec': 598, 'g_mag': 598, 'gaia_period': 598, 'p_binary': 598, 'p_other': 598, 'answer': 598, 'apart': 598, 'period': 0, 'p_two': 0, 'p_right': 0, 'asassn_period': 0, 'asassn_agrees': 0, 'gaia_says': 0, 'gaia_ratio': 0, 'gaia_corr': 0, 'gaia_rival': 0, 'gaia_inside': 0, 'n_asassn': 598, 'n_gaia': 598, 'blend_excess': 469, 'period_error': 0, 'epoch_bjd_tdb': 0, 'epoch_error': 0, 'epoch_period_corr': 0, 'epoch_other_bjd_tdb': 0, 'epoch_other_error': 0, 'other_phase': 0, 'other_phase_error': 0, 'depth': 0, 'depth_other': 0, 'depths_alike': 0, 'ephemeris': 0, 'crowding': 469, 'gap_asassn': 0, 'gap_both': 0, 'one_dip_a_cycle': 0, 'near_day': 0, 'test_set': 0}

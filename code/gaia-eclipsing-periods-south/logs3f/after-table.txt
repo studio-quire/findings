@@ -1,0 +1,3 @@
+step3f/table.parquet: 1444 stars; 846 3a-flux answers {'witness': 756, 'joint agreeing': 90} ; apart: {"not ASAS-SN's period": 462, 'no ASAS-SN answer': 109, 'no answer': 25, 'heavy blend, no yes': 2}
+of those with a curve (a_kept over 0): 846 of 1313 (0.64); of all: 0.59
+p_right over 0.9: 562 ; mean p_right by kind: {'joint agreeing': 0.831, 'witness': 0.87} ; one dip a cycle: 17
