@@ -1,0 +1,67 @@
+rerun rows: 731 in place of the column's; period changed for 85, route for 21
+rows by run: {'restg': 10677, 'rerun': 731, 'css3': 1}
+step3g/table.parquet: 11409 stars; answers 9567, said 0.9 or more 1525; apart {"DR4's own period up to two": 1808, 'no period from the search': 34}
+
+by part:
+                 stars  answers  said_09  mean_p_two  dr4same
+by                                                           
+bright north        43       38        4       0.186        5
+faint north       2891     2372      558       0.489      508
+no position         92       80       12       0.321       11
+north, in reach      6        4        1       0.492        2
+south             8377     7073      950       0.343     1282
+
+by latitude:
+                stars  answers  said_09  mean_p_two  dr4same
+by                                                          
+1 |b| under 10   5880     4985      857       0.391      869
+2 10-30          4496     3732      523       0.358      758
+3 30 and over     941      770      133       0.396      170
+4 no position      92       80       12       0.321       11
+
+by brightness:
+                    stars  answers  said_09  mean_p_two  dr4same
+by                                                              
+1 under 17            731      630       41       0.237      101
+2 17-18              2289     1942      176       0.270      346
+3 18-19              2986     2556      317       0.330      430
+4 19-19.5            1387     1155      215       0.427      225
+5 19.5 and fainter   4016     3284      776       0.490      706
+
+by OGLE's sky (step 1's `sky`):
+      stars  answers  said_09  mean_p_two  dr4same
+by                                                
+else  11409     9567     1525       0.378     1808
+
+by at the ratio:
+       stars  answers  said_09  mean_p_two  dr4same
+by                                                 
+False  10649     8807      857       0.331     1808
+True     760      760      668       0.927        0
+
+by period over 8 d:
+       stars  answers  said_09  mean_p_two  dr4same
+by                                                 
+False   9457     7994     1476       0.410     1429
+True    1952     1573       49       0.219      379
+
+by readings under 60:
+       stars  answers  said_09  mean_p_two  dr4same
+by                                                 
+False   8402     6937     1260       0.390     1465
+True    3007     2630      265       0.346      343
+
+by readings:
+                stars  answers  said_09  mean_p_two  dr4same
+by                                                          
+1 under 50       1327     1165      100       0.334      128
+2 50-70          4028     3486      432       0.360      542
+3 70-100         4715     3894      753       0.396      821
+4 100-150        1210      937      221       0.424      273
+5 150 and over    129       85       19       0.429       44
+
+by support (half + double over 1e-3):
+       stars  answers  said_09  mean_p_two  dr4same
+by                                                 
+False   6924     5951      854       0.343      939
+True    4485     3616      671       0.437      869

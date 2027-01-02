@@ -1,0 +1,104 @@
+6618 {('fresh', 'fresh_bulge'): 1064, ('fresh', 'fresh_clouds'): 732, ('fresh', 'fresh_disk'): 1369, ('the test', 'pool_clouds'): 1387, ('the test', 'pool_disk'): 1646, ('the test', 'pool_edge'): 420}
+{'test': <StringDtype(na_value=nan)>, 'source_id': dtype('int64'), 'set': <StringDtype(na_value=nan)>, 'ogle_id': <StringDtype(na_value=nan)>, 'g_mag': dtype('float64'), 'ng': dtype('int64'), 'dr4': dtype('float64'), 'p_other': dtype('float64'), 'route': <StringDtype(na_value=nan)>, 'dr4same': dtype('bool'), 'answer': dtype('bool'), 'period': dtype('float64'), 'known': dtype('float64'), 'two': dtype('bool'), 'right': dtype('bool'), 'theirs': dtype('bool'), 'p_two': dtype('float64'), 'p_right': dtype('float64'), 'p_two_frozen': dtype('float64'), 'p_right_frozen': dtype('float64'), 'q': dtype('float64'), 'half': dtype('float64'), 'double': dtype('float64'), 'sigma1': dtype('float64'), 'gap': dtype('float64'), 'depth1': dtype('float64'), 'depth2': dtype('float64'), 'agreeing': dtype('bool'), 'lead': dtype('float64'), 'own_n': dtype('int64'), 'p_gaia_period_right': dtype('float64')}
+dups 0
+two: mine against the file (quarter cycle over 1900 d): differ 0  right differ 0
+Empty DataFrame
+Columns: [set, period, known, two, right, r]
+Index: []
+agreeing differ (all stars) 1
+dr4same differ 21
+
+== the test 3453 answers 2924 agreeing among answers 215 set apart as own 526 none 3 excused 1 [['pool_disk', 0.734189]]
+pool_clouds 1204 | top 220 233 0.9504 lower95 0.913 | exactly 191 0.8197 0.7872 | faint 125 221 0.6047 0.5656 faint top 61 62 | right less said -92.9 | fifths [(241, np.float64(0.056), np.float64(0.058)), (241, np.float64(0.233), np.float64(0.183)), (240, np.float64(0.485), np.float64(0.258)), (241, np.float64(0.773), np.float64(0.664)), (241, np.float64(0.949), np.float64(0.946))]
+    at ratio 111 121 off 109 112 | >8d 17 23 at/off 12 18 5 5
+pool_disk 1358 | top 555 566 0.9613 lower95 0.968 | exactly 481 0.8498 0.7917 | faint 83 99 0.7317 0.8384 faint top 50 51 | right less said 47.6 | fifths [(272, np.float64(0.082), np.float64(0.096)), (271, np.float64(0.381), np.float64(0.424)), (272, np.float64(0.764), np.float64(0.842)), (271, np.float64(0.958), np.float64(0.97)), (272, np.float64(0.969), np.float64(0.996))]
+    at ratio 479 485 off 76 81 | >8d 14 17 at/off 9 12 5 5
+pool_edge 361 | top 53 60 0.9543 lower95 0.792 | exactly 45 0.75 0.811 | faint 26 50 0.5793 0.52 faint top 9 10 | right less said -23.8 | fifths [(73, np.float64(0.046), np.float64(0.027)), (72, np.float64(0.184), np.float64(0.167)), (72, np.float64(0.432), np.float64(0.222)), (72, np.float64(0.74), np.float64(0.708)), (72, np.float64(0.941), np.float64(0.889))]
+    at ratio 26 32 off 27 28 | >8d 7 7 at/off 5 5 2 2
+all 2923 | top 828 859 0.9578 lower95 0.952 | exactly 717 0.8347 0.7918 | faint 234 370 0.6353 0.6324 faint top 120 123 | right less said -69.1 | fifths [(585, np.float64(0.064), np.float64(0.062)), (584, np.float64(0.275), np.float64(0.252)), (585, np.float64(0.595), np.float64(0.487)), (584, np.float64(0.881), np.float64(0.878)), (585, np.float64(0.967), np.float64(0.985))]
+    at ratio 616 638 off 212 221 | >8d 38 47 at/off 26 35 12 12
+set apart own: P Gaia right said (1-q?) [('pool_clouds', 183, nan, np.float64(0.77)), ('pool_disk', 286, nan, np.float64(0.738)), ('pool_edge', 57, nan, np.float64(0.667)), ('all', 526, nan, np.float64(0.741))]
+
+== fresh 3165 answers 2806 agreeing among answers 171 set apart as own 339 none 20 excused 1 [['fresh_disk', 0.244759]]
+fresh_bulge 954 | top 120 122 0.951 lower95 0.949 | exactly 100 0.8197 0.7569 | faint 36 94 0.4164 0.383 faint top 19 19 | right less said -3.6 | fifths [(191, np.float64(0.006), np.float64(0.0)), (191, np.float64(0.046), np.float64(0.058)), (190, np.float64(0.178), np.float64(0.189)), (191, np.float64(0.541), np.float64(0.497)), (191, np.float64(0.914), np.float64(0.921))]
+    at ratio 22 22 off 98 100 | >8d 3 4 at/off 2 2 1 2
+    logloss diff 0.0866 +- 0.0132 | agreeing 46 expected 41.0 | wrong-star answers 908 0.348
+    .15-.5 201 0.294 0.209 short by se 2.7
+fresh_clouds 660 | top 105 111 0.9518 lower95 0.896 | exactly 86 0.7748 0.7941 | faint 96 182 0.5388 0.5275 faint top 49 51 | right less said -36.9 | fifths [(132, np.float64(0.015), np.float64(0.023)), (132, np.float64(0.088), np.float64(0.053)), (132, np.float64(0.303), np.float64(0.182)), (132, np.float64(0.691), np.float64(0.553)), (132, np.float64(0.941), np.float64(0.947))]
+    at ratio 16 16 off 89 95 | >8d 14 16 at/off 3 3 11 13
+    logloss diff 0.0832 +- 0.0155 | agreeing 41 expected 34.3 | wrong-star answers 619 0.3716
+    .15-.5 142 0.3 0.19 short by se 2.9
+fresh_disk 1191 | top 315 319 0.9529 lower95 0.972 | exactly 262 0.8213 0.7875 | faint 58 83 0.6723 0.6988 faint top 39 39 | right less said -0.3 | fifths [(239, np.float64(0.017), np.float64(0.013)), (238, np.float64(0.123), np.float64(0.092)), (238, np.float64(0.454), np.float64(0.416)), (238, np.float64(0.852), np.float64(0.895)), (238, np.float64(0.963), np.float64(0.992))]
+    at ratio 96 97 off 219 222 | >8d 22 23 at/off 11 11 11 12
+    logloss diff 0.1127 +- 0.0113 | agreeing 84 expected 65.9 | wrong-star answers 1107 0.514
+    .15-.5 225 0.292 0.209 short by se 2.8
+all 2805 | top 540 552 0.9523 lower95 0.965 | exactly 448 0.8116 0.7821 | faint 190 359 0.5376 0.5292 faint top 107 109 | right less said -40.8 | fifths [(561, np.float64(0.011), np.float64(0.009)), (561, np.float64(0.08), np.float64(0.08)), (561, np.float64(0.302), np.float64(0.209)), (561, np.float64(0.73), np.float64(0.725)), (561, np.float64(0.951), np.float64(0.979))]
+    at ratio 134 135 off 406 417 | >8d 39 43 at/off 16 16 23 27
+    logloss diff 0.0969 +- 0.0075 | agreeing 171 expected 141.2 | wrong-star answers 2634 0.4233
+    .15-.5 568 0.295 0.204 short by se 4.9
+set apart own: P Gaia right said (1-q?) [('fresh_bulge', 90, nan, np.float64(0.756)), ('fresh_clouds', 72, nan, np.float64(0.611)), ('fresh_disk', 177, nan, np.float64(0.751)), ('all', 339, nan, np.float64(0.723))]
+fresh_bulge [(310, np.float64(0.016), np.float64(0.023)), (146, np.float64(0.094), np.float64(0.103)), (115, np.float64(0.215), np.float64(0.217)), (86, np.float64(0.401), np.float64(0.198)), (68, np.float64(0.603), np.float64(0.706)), (107, np.float64(0.81), np.float64(0.804)), (122, np.float64(0.951), np.float64(0.984))]
+fresh_clouds [(147, np.float64(0.018), np.float64(0.02)), (110, np.float64(0.089), np.float64(0.055)), (74, np.float64(0.225), np.float64(0.122)), (68, np.float64(0.382), np.float64(0.265)), (61, np.float64(0.597), np.float64(0.426)), (89, np.float64(0.808), np.float64(0.73)), (111, np.float64(0.952), np.float64(0.946))]
+fresh_disk [(254, np.float64(0.018), np.float64(0.016)), (139, np.float64(0.093), np.float64(0.101)), (124, np.float64(0.213), np.float64(0.121)), (101, np.float64(0.389), np.float64(0.317)), (94, np.float64(0.595), np.float64(0.606)), (160, np.float64(0.813), np.float64(0.85)), (319, np.float64(0.953), np.float64(0.987))]
+all fresh [(711, np.float64(0.017), np.float64(0.02)), (395, np.float64(0.092), np.float64(0.089)), (313, np.float64(0.216), np.float64(0.157)), (255, np.float64(0.391), np.float64(0.263)), (223, np.float64(0.598), np.float64(0.587)), (356, np.float64(0.811), np.float64(0.806)), (552, np.float64(0.952), np.float64(0.978))]
+fresh support no|yes [(489, np.float64(0.016), 222, np.float64(0.027)), (256, np.float64(0.055), 139, np.float64(0.151)), (186, np.float64(0.059), 127, np.float64(0.299)), (159, np.float64(0.176), 96, np.float64(0.406)), (126, np.float64(0.476), 97, np.float64(0.732)), (187, np.float64(0.717), 169, np.float64(0.905)), (310, np.float64(0.971), 242, np.float64(0.988))]
+pools support no|yes [(398, np.float64(0.013), 137, np.float64(0.036)), (240, np.float64(0.062), 99, np.float64(0.172)), (170, np.float64(0.171), 86, np.float64(0.43)), (145, np.float64(0.248), 96, np.float64(0.521)), (135, np.float64(0.43), 83, np.float64(0.759)), (181, np.float64(0.74), 150, np.float64(0.88)), (554, np.float64(0.968), 449, np.float64(0.98))]
+pools under table odds: top 976 1003 >8d 50 58 at 25 30 off 25 28
+AUC below .9 fresh_bulge 0.893
+AUC below .9 fresh_clouds 0.879
+AUC below .9 fresh_disk 0.907
+AUC below .9 pool_clouds 0.85
+AUC below .9 pool_disk 0.914
+AUC below .9 pool_edge 0.874
+AUC nosupport .05-.3 0.539
+misses by set {'pool_clouds': {'n': 696, 'own_lt40': 0, 'lead_nan': 0, 'amb': 0}, 'pool_disk': {'n': 455, 'own_lt40': 0, 'lead_nan': 0, 'amb': 3}, 'pool_edge': {'n': 216, 'own_lt40': 13, 'lead_nan': 13, 'amb': 15}}
+middle offset .15-.9 fresh_bulge (-0.15, np.float64(0.12), 376)
+middle offset .15-.9 fresh_clouds (-0.59, np.float64(0.14), 292)
+middle offset .15-.9 fresh_disk (-0.13, np.float64(0.11), 479)
+middle offset .15-.9 pool_clouds (-0.45, np.float64(0.1), 506)
+middle offset .15-.9 pool_disk (0.62, np.float64(0.12), 386)
+middle offset .15-.9 pool_edge (-0.42, np.float64(0.19), 154)
+
+== stability
+3165 0 True
+run0=scored 2805 2805
+[0.0, 0.05) 3: 3/87 0.034 (said 0.018) | 1-2: 7/250 0.028 (said 0.018) | 0: 4/374 0.011 (said 0.016)
+[0.05, 0.15) 3: 10/72 0.139 (said 0.097) | 1-2: 18/162 0.111 (said 0.094) | 0: 7/161 0.043 (said 0.089)
+[0.15, 0.3) 3: 19/80 0.237 (said 0.219) | 1-2: 21/123 0.171 (said 0.215) | 0: 9/110 0.082 (said 0.216)
+[0.3, 0.5) 3: 29/89 0.326 (said 0.392) | 1-2: 29/110 0.264 (said 0.394) | 0: 9/56 0.161 (said 0.384)
+[0.5, 0.7) 3: 82/122 0.672 (said 0.602) | 1-2: 35/63 0.556 (said 0.592) | 0: 14/38 0.368 (said 0.594)
+[0.7, 0.9) 3: 191/219 0.872 (said 0.819) | 1-2: 69/98 0.704 (said 0.794) | 0: 27/39 0.692 (said 0.807)
+[0.9, 1.01) 3: 460/468 0.983 (said 0.953) | 1-2: 69/70 0.986 (said 0.946) | 0: 11/14 0.786 (said 0.949)
+top kept 460/468 0.983 (said 0.953) 396/468 0.846 (said 0.793) moved 80/84 0.952 (said 0.947) 52/84 0.619 (said 0.719) none 11/14 0.786 (said 0.949)
+reruns own periods right up to two on the top [540, 522, 521, 527]
+.15-.5 kept 48/169 0.284 (said 0.310) moved 68/399 0.170 (said 0.288) share moved 0.7024647887323944
+.05-.5 none kept 25/327 0.076 (said 0.182)
+fits better 380
+0 0.15 fb 3/263 0.011 (said 0.040) | moved 33/684 0.048 (said 0.044) | kept 13/159 0.082 (said 0.054)
+0.15 0.5 fb 5/72 0.069 (said 0.283) | moved 63/327 0.193 (said 0.290) | kept 48/169 0.284 (said 0.310)
+0.5 0.9 fb 9/40 0.225 (said 0.668) | moved 136/198 0.687 (said 0.720) | kept 273/341 0.801 (said 0.741)
+0.9 1.01 fb 3/5 0.600 (said 0.948) | moved 77/79 0.975 (said 0.946) | kept 460/468 0.983 (said 0.953)
+fb over .15 117 17 better fit right 25 kept-by-all with fb 0
+logit fit [-0.469  1.045  0.737] [0.086 0.042 0.13 ]
+of offered: moved 84 kept 468
+
+ stability3a.csv 300 0 True {'witness': 250, 'joint': 50}
+all four 292 two 297 | witness 250 245 250 | joint 50 47 47 | run0 differs 3
+                     route_0   period_0  route_1   period_1  route_2   period_2  route_3   period_3      ans        pub     p_two
+source_id                                                                                                                        
+5638615314550157824    joint  68.992702    joint  30.997508    joint  68.992674    joint   8.975676    joint  30.997511  0.269755
+5383380973099760000  witness   9.849533  witness   9.849532  witness   9.849533  witness   9.849533  witness   4.924767  0.980000
+5714116987015726464    joint   1.568135    joint   1.568135    joint   6.495548    joint   6.495548    joint   1.568136  0.096800
+5993682047632872192    joint  13.678499    joint  13.678499    joint  63.975133    joint  63.975144    joint  63.975145  0.040289
+3560122447768490496  witness   6.000565  witness  12.001131  witness  12.001129  witness   6.000565  witness   6.000565  0.980000
+3464053512644461184  witness   1.187119  witness   0.593560  witness   1.187119  witness   1.187119  witness   1.187119  0.980000
+3394393781667738496  witness  14.694159  witness   7.347064  witness   7.347107  witness  14.694160  witness  14.694160  0.980000
+5247816613937214336  witness   2.850779  witness   2.850779  witness   2.850779  witness   1.425390  witness   2.850779  0.980000
+polish: max rel diff, run0 vs published 6.003186493019896e-06 route changes 0
+
+ stability3f.csv 300 0 True {'witness': 271, 'joint': 29}
+all four 299 two 300 | witness 271 270 271 | joint 29 29 29 | run0 differs 0
+                     route_0  period_0  route_1  period_1  route_2  period_2  route_3  period_3      ans       pub  p_two
+source_id                                                                                                                
+5826067822176817024  witness  4.855592  witness  9.711198  witness  4.855592  witness  4.855592  witness  4.855592   0.98
+polish: max rel diff, run0 vs published 1.324828127446942e-05 route changes 1

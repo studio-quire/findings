@@ -1,0 +1,85 @@
+  P('ng>=40 rule: none stars ng',g[g.answer=='set apart'][g.apart=='no period from the search'].n_gaia.describe().to_dict())
+== lists
+11222 5670 not in target 0 {('atlas', 'atlas: dubious'): 3, ('gaiadr3', 'gaiadr3'): 5546, ('vsx', 'vsx: Gaia DR3'): 5525, ('vsx', 'vsx: another survey'): 139, ('ztf', 'ztf'): 9}
+offered non-test 1452
+                     stars   same     up
+source                                  
+atlas: dubious           1    NaN    NaN
+gaiadr3                730  122.0  214.0
+vsx: Gaia DR3          725  121.0  211.0
+vsx: another survey      7    4.0    4.0
+ztf                      6    4.0    4.0
+any 734 up 217 new 1235 0.8505509641873278 DR4 own 0 exp 1140.4781235400374 933.7665380500109
+new by place {'south': 731, 'faintN': 492, 'nopos': 12}
+GDR3 EB rows equal VSX DR3 copies?
+
+== G 19.50 northerners
+26 {19.504: 8, 19.502: 6, 19.5: 6, 19.501: 3, 19.503: 3}
+['source_id', 'nz', 'ng', 'route', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'run', 'ra', 'dec', 'g_mag', 'p_other', 'dr4', 'sky', 'b', 'dr4same', 'answer', 'p_two', 'p_right', 'f', 'q', 'use', 'p_dr4_right', 'apart', 'part']
+                       ng  g_mag     p_two
+source_id                                 
+446607711805724800   57.0   19.5       NaN
+2078505893412821760  79.0   19.5  0.670133
+2162289160490572032  85.0   19.5  0.152819
+2219740872120139904  84.0   19.5  0.967707
+4355608042331905280  54.0   19.5  0.177161
+6888949868577007360  70.0   19.5       NaN
+north dec exactly -28? 0
+
+== rerun
+731 0 {'lc/rest': 714, 'lc/tess': 16, 'lc/ogle': 1}
+same stars True
+G<17 stars 731 rows changed anywhere outside rerun 0
+moved period >0.1% 85
+stale ng0 21 stale all G<17 True ng now 40.0 128.0 answers 16 offered 3 own 5
+moved among non-stale 64 up to two 4
+answer status changed non-stale {False: {False: 1834, True: 2}, True: {False: 3, True: 9549}}
+run {'restg': 11392, 'tess3': 14, 'agree3': 2, 'css3': 1} {'restg': 10677, 'rerun': 731, 'css3': 1}
+offered within G<17 nonstale before/after 38 38 left 1 came in nonstale 1 kept same period 37 kept moved 0 stale in 3 all before/after 1522 1525 9552 9567
+
+== edge pool, table against the test
+edge stars in target 365
+same period 365 answer same 365 p_two same 314
+Empty DataFrame
+Columns: [period, period_t, answer, answer_t]
+Index: []
+before: differed 4 of them stale 3
+
+== edge pool in the plane
+answers 361 in target 314
+|b|<10 152 middle 59 -0.34 0.31 | .15-.5 5 27 0.28
+|b|<10.5..15 152 middle 59 -0.34 0.31 | .15-.5 5 27 0.28
+b any target 314 middle 138 -0.31 0.2 | .15-.5 18 71 0.293
+
+== edge misses, OGLE readings
+pool_clouds 696 own_n quantiles [77.0, 536.25, 660.5] {5: 0, 10: 0, 20: 0, 25: 0, 30: 0, 50: 0}
+pool_disk 454 own_n quantiles [74.0, 96.30000000000001, 111.0] {5: 2, 10: 3, 20: 7, 25: 8, 30: 9, 50: 15}
+pool_edge 216 own_n quantiles [0.0, 36.0, 52.0] {5: 20, 10: 28, 20: 30, 25: 31, 30: 32, 50: 40}
+
+== p gaia right
+['source_id', 'nz', 'ng', 'route', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'ra', 'dec', 'g_mag', 'p_other', 'dr4', 'ogle_id', 'known', 'ogle_relation', 'kind', 'agreeing', 'b', 'set', 'dr4same', 'answer', 'p_two', 'p_right', 'f', 'q', 'p_dr4_right', 'word_', 'detail', 'two', 'right', 'theirs', 'own_n', 'own_phase', 'lead', 'ratio', 'simple', 'p_two_frozen', 'p_right_frozen', 'f_frozen', 'q_frozen', 'p_two_recipe', 'p_right_recipe']
+339 ['p_dr4_right']
+              p_dr4_right     ag
+st                              
+fresh_bulge         0.656  0.756
+fresh_clouds        0.697  0.611
+fresh_disk          0.727  0.751 {'p_dr4_right': 0.702, 'ag': 0.723}
+
+== stability files
+bright 731 dup in file 0
+stale 21 dup in file 0
+faint 1000 dup in file 0
+table 8108 dup in file 0
+fresh 3165 dup in file 0
+across sets repeated 21 {'bright+stale': 21}
+stale vs bright runs equal [21, 21, 21, 21] 21
+answers covered 9567 9567 stability extra (not answers) 272
+(0, 34)
+run0 = table 9567 9567
+floor 0 runs_same differ 0 runs_two differ 0 fits differ 1 mine 1354 offered 8
+                           dc      diff       chi      n     p_two
+source_id                                                         
+5147248584605530880  3.685845  0.008629  0.378538  168.0  0.020043
+floor 0.01 runs_same differ 0 runs_two differ 0 fits differ 0 mine 1353 offered 8
+ng>=40 rule: none stars ng {'count': 34.0, 'mean': 33.35294117647059, 'std': 4.916776185371976, 'min': 26.0, '25%': 29.5, '50%': 32.0, '75%': 36.0, 'max': 49.0}
+offered answers moved?

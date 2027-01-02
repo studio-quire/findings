@@ -1,0 +1,16 @@
+['source_id', 'nz', 'ng', 'route', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'theirs', 'truth', 'setname', 'ra', 'dec', 'g_mag', 'p_other', 'ogle_relation', 'dr4', 'b', 'sky', 'exact_truth', 'rel', 'two', 'right', 'dr4same', 'dr4wrong', 'fit', 'ecc', 'imp', 'lsig', 'h_0', 'h_1', 'h_2', 'h_3', 'h_4', 'hfull']
+dev rows south of -28: 2 of 2856 | fit 2 of 2856
+          n       dmin       dmax       g  g17          b  two
+sky fit                                                       
+off True  2 -34.872046 -34.616423  11.214    0  17.277692  0.0
+       count       mean        std        min        25%        50%        75%        max
+sky                                                                                      
+off    627.0  23.243774  27.241944 -34.872046   0.944781  24.998803  45.200225  84.334135
+ogle  2229.0 -14.291422  11.794625 -27.987584 -23.556729 -17.782442  -7.615446  22.042316
+            dec          b   g_mag  sky   fit    two
+2854 -34.872046   2.963701  11.305  off  True  False
+2852 -34.616423  31.591684  11.123  off  True  False
+S.development(): [(2856, -34.872046, 2), (122, -27.97356, 0), (299, -27.999351, 0), (3018, -34.872046, 2)]
+fresh bulge ra/dec [249.384213, 266.7748675, 289.169125] [-45.652272, -33.3045065, -28.011435] G 17.006
+edge answers with a bulge id 119 in the fresh bulge box 118 DR4 wrong with bulge id 106
+edge answers in the bulge lists at -28 or south: 109 DR4 wrong 96

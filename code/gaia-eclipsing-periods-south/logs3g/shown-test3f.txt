@@ -1,0 +1,93 @@
+test3f: 361 stars, {'joint': 274, 'none': 87}; DR4 right by the truth: 0
+misses' OGLE readings by phase: {'ogle4': 96, 'ogle3': 1}
+
+shown: test3f: 361 stars with a truth; answers 250 (0 on stars DR4 had right); set apart as DR4's own period 24; none 87; misses 97, excused by OGLE's own readings 0
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+  none
+
+== criteria, test3f:
+  (1) P(up to two), said 0.9 or more: n 93, said 0.9624, found 0.9892 +- 0.0197   raw 0.9892 of 93   holds
+  (3) P(right), same answers (OGLE's): n 93, said 0.7930, found 0.8495 +- 0.0407   raw 0.8495 of 93   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n    50  said 0.054 (0.002-0.120)  found 0.140 +- 0.032   over
+      fifth 2: n    50  said 0.227 (0.122-0.363)  found 0.240 +- 0.058   
+      fifth 3: n    50  said 0.602 (0.379-0.820)  found 0.700 +- 0.067   
+      fifth 4: n    50  said 0.943 (0.833-0.967)  found 0.980 +- 0.032   
+      fifth 5: n    50  said 0.969 (0.967-0.970)  found 1.000 +- 0.025   
+  (4): no answer at G 19.5 and fainter
+  -> all together: HOLDS
+
+== for the page (design: written before the test): said and found where the target lives
+  Gaia readings 60-100: n 174, said 0.5258, found 0.5862 +- 0.0246   not short
+  said 0.9 or more, not at the ratio: n 12, said 0.9461, found 1.0000 +- 0.0649   not short
+  said 0.9 or more, at the ratio: n 81, said 0.9648, found 0.9877 +- 0.0205   not short
+
+== by kind (shown; the odds can't see a star's kind, only p_other, so the DR4-right answers alone are said far more than they're found and the DR4-wrong ones a little less: what is judged is the mix the target holds)
+  DR4 wrong: n 250, said 0.559, found 0.612; said 0.9 or more 93, found 0.989; P(right) said 0.452, found 0.488
+
+shown, by at_ratio:
+            n   said    two  said_right  right
+at_ratio                                      
+False     165  0.354  0.418       0.286  0.321
+True       85  0.956  0.988       0.776  0.812
+
+shown, by period_band:
+                  n   said    two  said_right  right
+period_band                                         
+(0.0, 0.5]       16  0.037  0.062       0.030  0.000
+(0.5, 1.0]       15  0.237  0.200       0.140  0.000
+(1.0, 2.0]       29  0.687  0.655       0.537  0.414
+(2.0, 4.0]       74  0.719  0.770       0.580  0.662
+(4.0, 8.0]       69  0.640  0.710       0.530  0.652
+(8.0, 16.0]      31  0.421  0.548       0.358  0.387
+(16.0, 10000.0]  16  0.331  0.438       0.270  0.250
+
+shown, by relation:
+            n   said    two  said_right  right
+relation                                      
+3/2        78  0.886  0.923       0.716  0.808
+other     154  0.365  0.429       0.293  0.325
+the rest   18  0.803  0.833       0.672  0.500
+
+shown, by gband:
+                n   said    two  said_right  right
+gband                                             
+(16.0, 17.0]  250  0.559  0.612       0.452  0.488
+
+shown, by ngband:
+               n   said    two  said_right  right
+ngband                                           
+(40, 60]      23  0.429  0.391       0.323  0.304
+(60, 80]      58  0.433  0.552       0.322  0.328
+(80, 100]    111  0.580  0.622       0.486  0.532
+(100, 150]    56  0.704  0.750       0.573  0.643
+(150, 2000]    2  0.510  0.500       0.451  0.500
+
+shown, by pband:
+              n   said    two  said_right  right
+pband                                           
+(0.5, 0.7]   37  0.520  0.757       0.415  0.541
+(0.7, 0.9]   76  0.537  0.566       0.436  0.461
+(0.9, 0.97]  72  0.689  0.694       0.562  0.569
+(0.97, 1.0]  65  0.463  0.492       0.371  0.400
+
+shown, by plane:
+         n   said    two  said_right  right
+plane                                      
+True   250  0.559  0.612       0.452  0.488
+
+shown, by set:
+          n   said    two  said_right  right
+set                                         
+test3f  250  0.559  0.612       0.452  0.488
+
+shown: set apart as DR4's own period, 24: P(DR4's period right) said 0.657, found 0.000
+             n   said  found
+p_dr4_right                 
+0            5  0.351    0.0
+1            5  0.564    0.0
+2            4  0.738    0.0
+3            5  0.804    0.0
+4            5  0.845    0.0
+shown, test3f: a (DR4's own period back when DR4 is right) nan of 0; w 0.088 of 274; r (agreeing answers up to two) nan of 0

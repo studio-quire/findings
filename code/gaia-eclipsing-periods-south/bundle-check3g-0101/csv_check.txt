@@ -1,0 +1,3 @@
+north at g_mag>=19.5: 2897 over 19.5: 2891
+'no answer' before: 25 n_gaia 0 now: 0 answers now: 20
+apart values in the whole CSV: {'', 'no period from the search', "Gaia's own period up to two"}

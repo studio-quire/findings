@@ -1,0 +1,11 @@
+shape form                       ten-fold log-loss 0.2857  gain +0.0000 +- 0.0000  added []
++ log half, log double           ten-fold log-loss 0.2684  gain +0.0174 +- 0.0035  added [0.127, 0.083]
++ support flag                   ten-fold log-loss 0.2685  gain +0.0173 +- 0.0034  added [1.33]
++ log half, log double, flag     ten-fold log-loss 0.2662  gain +0.0196 +- 0.0038  added [0.082, 0.038, 0.774]
+
+support (half + double over 1e-3) against found, development: {'size': {False: 1824, True: 1032}, 'mean': {False: 0.354, True: 0.581}}
+
+pools' DR4-wrong answers (seen), fitted on development alone:
+  shape form       log-loss 0.2940; pool_clouds -0.39; pool_disk +0.56; pool_edge -0.31; top 1068 found 0.977
+  + support flag   log-loss 0.2806; pool_clouds -0.34; pool_disk +0.49; pool_edge -0.28; top 1093 found 0.974
+  support share by pool: {'pool_clouds': 0.341, 'pool_disk': 0.431, 'pool_edge': 0.36}  development 0.361

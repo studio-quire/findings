@@ -1,0 +1,71 @@
+dev-rows: 2856 columns ['source_id', 'nz', 'ng', 'route', 'period', 'share', 'half', 'double', 'margin', 'chi', 'n', 'drop', 'depth1', 'depth2', 'depth1_error', 'depth2_error', 'sigma1', 'sigma2', 'gap', 't0', 'theirs', 'truth', 'setname', 'ra', 'dec', 'g_mag', 'p_other', 'ogle_relation', 'dr4', 'b', 'sky', 'exact_truth', 'rel', 'two', 'right', 'dr4same', 'dr4wrong', 'fit', 'said', 'saidB', 'f2', 'f', 'at_ratio', 'mid', 'plane', 'f_held']
+fitting rows 2856 by sky {'ogle': 2229, 'off': 627}
+
+development, not at the ratio, held-out f against found by sigma1:
+                  n   said  found    gap
+sigma1                                  
+(0.0, 0.003]    359  0.160  0.031  0.129
+(0.003, 0.005]  347  0.211  0.072  0.139
+(0.005, 0.008]  486  0.280  0.255  0.025
+(0.008, 0.012]  460  0.377  0.387 -0.010
+(0.012, 0.02]   467  0.469  0.561 -0.092
+(0.02, 0.2]     292  0.527  0.726 -0.199
+
+ by sky column:
+                  n        said         found           gap       
+sky             off ogle    off   ogle    off   ogle    off   ogle
+sigma1                                                            
+(0.0, 0.003]    108  251  0.168  0.156  0.056  0.020  0.112  0.136
+(0.003, 0.005]  106  241  0.192  0.220  0.085  0.066  0.107  0.154
+(0.005, 0.008]  124  362  0.208  0.304  0.194  0.276  0.014  0.028
+(0.008, 0.012]   93  367  0.305  0.395  0.419  0.379 -0.114  0.016
+(0.012, 0.02]    66  401  0.360  0.487  0.561  0.561 -0.201 -0.074
+(0.02, 0.2]      24  268  0.461  0.533  0.750  0.724 -0.289 -0.191
+
+development (n 2411): log-loss of held-out f 0.4251
+  level                0.4251  -0.00+-0.05
+  level + log sigma1   0.3713  -0.07+-0.06  +1.35+-0.09
+
+pools (n 2067), the same fit on the pools' own rows: frozen f 0.4465
+  level                0.4438  -0.19+-0.06
+  level + log sigma1   0.3941  -0.19+-0.07  +1.33+-0.10
+
+development's term (-0.07, +1.35 log(sigma1/0.009)) on the pools' DR4-wrong, not-at-ratio answers: log-loss 0.3949 (frozen f 0.4465)
+  pool_clouds, frozen f                n   987 said 0.474 found 0.393 gap +0.081 (+6.6 se)
+  pool_clouds, with development's width term n   987 said 0.452 found 0.393 gap +0.059 (+5.5 se)
+      fw (0.0, 0.1]                    n   267 said 0.037 found 0.049 gap -0.012 (-1.0 se)
+      fw (0.1, 0.25]                   n   125 said 0.161 found 0.160 gap +0.001 (+0.0 se)
+      fw (0.25, 0.42]                  n   116 said 0.327 found 0.224 gap +0.102 (+2.4 se)
+      fw (0.42, 0.6]                   n   112 said 0.514 found 0.295 gap +0.219 (+4.7 se)
+      fw (0.6, 0.76]                   n    60 said 0.680 found 0.517 gap +0.163 (+2.7 se)
+      fw (0.76, 0.9]                   n   112 said 0.838 found 0.688 gap +0.151 (+4.3 se)
+      fw (0.9, 1.0]                    n   195 said 0.956 found 0.964 gap -0.008 (-0.6 se)
+  pool_disk, frozen f                  n   786 said 0.484 found 0.532 gap -0.047 (-3.5 se)
+  pool_disk, with development's width term n   786 said 0.476 found 0.532 gap -0.056 (-4.5 se)
+      fw (0.0, 0.1]                    n   199 said 0.034 found 0.050 gap -0.017 (-1.3 se)
+      fw (0.1, 0.25]                   n   100 said 0.159 found 0.230 gap -0.071 (-1.9 se)
+      fw (0.25, 0.42]                  n    73 said 0.327 found 0.411 gap -0.084 (-1.5 se)
+      fw (0.42, 0.6]                   n    73 said 0.529 found 0.658 gap -0.128 (-2.2 se)
+      fw (0.6, 0.76]                   n    85 said 0.692 found 0.812 gap -0.120 (-2.4 se)
+      fw (0.76, 0.9]                   n   122 said 0.842 found 0.926 gap -0.085 (-2.6 se)
+      fw (0.9, 1.0]                    n   134 said 0.950 found 0.933 gap +0.018 (+0.9 se)
+  pool_edge, frozen f                  n   294 said 0.456 found 0.405 gap +0.052 (+2.3 se)
+  pool_edge, with development's width term n   294 said 0.453 found 0.405 gap +0.048 (+2.4 se)
+      fw (0.0, 0.1]                    n    77 said 0.029 found 0.039 gap -0.010 (-0.6 se)
+      fw (0.1, 0.25]                   n    44 said 0.173 found 0.205 gap -0.031 (-0.6 se)
+      fw (0.25, 0.42]                  n    25 said 0.322 found 0.320 gap +0.002 (+0.0 se)
+      fw (0.42, 0.6]                   n    32 said 0.513 found 0.219 gap +0.294 (+3.3 se)
+      fw (0.6, 0.76]                   n    29 said 0.676 found 0.517 gap +0.158 (+1.8 se)
+      fw (0.76, 0.9]                   n    28 said 0.820 found 0.714 gap +0.106 (+1.5 se)
+      fw (0.9, 1.0]                    n    59 said 0.954 found 0.966 gap -0.012 (-0.4 se)
+
+pools, by sigma1 with development's width term:
+                         n                            said                           found                             gap                    
+set            pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+sigma1                                                                                                                                        
+(0.0, 0.003]           103        87        33       0.062     0.041     0.069       0.039     0.046     0.061       0.023    -0.005     0.008
+(0.003, 0.005]         147       122        38       0.158     0.186     0.137       0.109     0.197     0.105       0.049    -0.011     0.032
+(0.005, 0.008]         215       142        53       0.284     0.355     0.281       0.270     0.458     0.245       0.014    -0.103     0.036
+(0.008, 0.012]         185       170        72       0.512     0.561     0.479       0.405     0.629     0.431       0.107    -0.068     0.048
+(0.012, 0.02]          213       170        54       0.711     0.726     0.726       0.601     0.765     0.630       0.110    -0.039     0.096
+(0.02, 0.2]            124        95        44       0.884     0.827     0.842       0.863     0.926     0.795       0.021    -0.099     0.047

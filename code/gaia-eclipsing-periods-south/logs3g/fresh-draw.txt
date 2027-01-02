@@ -1,0 +1,7 @@
+fresh_disk: 1369 drawn, 0 in an earlier set, dropped
+fresh_disk     1369  G 17.01-20.17  p_binary 0.812-0.897  DR4 within two of OGLE's: 217
+fresh_clouds: 732 drawn, 0 in an earlier set, dropped
+fresh_clouds    732  G 13.93-20.19  p_binary 0.812-0.897  DR4 within two of OGLE's: 85
+fresh_bulge: 1064 drawn, 0 in an earlier set, dropped
+fresh_bulge    1064  G 17.01-20.18  p_binary 0.808-0.897  DR4 within two of OGLE's: 114
+fresh_order 3165

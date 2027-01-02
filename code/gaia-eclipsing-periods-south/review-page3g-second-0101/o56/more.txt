@@ -1,0 +1,42 @@
+my tolerance against the scorer's `two`: 1.0
+0-0.15: 262 with a better rerun: table's period right 3, rerun's 47; said 0.039
+     moved, a better one: 3/262 = 0.011 said 0.039
+     moved, none better: 33/685 = 0.048 said 0.044
+     kept: 13/159 = 0.082 said 0.054
+0.15-0.5: 72 with a better rerun: table's period right 5, rerun's 14; said 0.283
+     moved, a better one: 5/72 = 0.069 said 0.283
+     moved, none better: 63/327 = 0.193 said 0.290
+     kept: 48/169 = 0.284 said 0.310
+0.5-0.9: 39 with a better rerun: table's period right 9, rerun's 10; said 0.670
+     moved, a better one: 9/39 = 0.231 said 0.670
+     moved, none better: 136/199 = 0.683 said 0.719
+     kept: 273/341 = 0.801 said 0.741
+0.9-1.01: 5 with a better rerun: table's period right 3, rerun's 1; said 0.948
+     moved, a better one: 3/5 = 0.600 said 0.948
+     moved, none better: 77/79 = 0.975 said 0.946
+     kept: 460/468 = 0.983 said 0.953
+all fresh answers: right as scored 1123 ; run with the lowest chi2 of four 1173 ; of 2805
+ run 1 right 1130
+ run 2 right 1132
+ run 3 right 1135
+run 0 odds rebuilt, max diff 1.1102230246251565e-16
+fresh offered 552 kept by all 468 | offered, period kept in all three but odds under 0.9 in one+ 28 | offered whose odds fall under .9 or period moves in one+ 112 | not offered, a rerun at the same period says >=.9 27 | kept periods with odds moving >0.1 175 of 1137
+ those crossing: right 31 33
+target bright offered 41 kept by all 34 | offered, period kept in all three but odds under 0.9 in one+ 2 | offered whose odds fall under .9 or period moves in one+ 9 | not offered, a rerun at the same period says >=.9 0 | kept periods with odds moving >0.1 27 of 145
+target faint (200 drawn) offered 60 kept by all 51 | offered, period kept in all three but odds under 0.9 in one+ 1 | offered whose odds fall under .9 or period moves in one+ 10 | not offered, a rerun at the same period says >=.9 2 | kept periods with odds moving >0.1 19 of 129
+bright, same period on both copies, odds moved by >.1: 9 of 556
+               source_id   g_mag     period     p_two  rs  rt      pbest     chi_0     cbest       dchi      margin
+14   5887583573627145216  16.394  11.170985  0.910693   1   1  81.291806  1.332651  1.281808  13.406987    9.933646
+73   6105329241432923392  16.259   4.216143  0.927252   2   2  25.263368  0.941449  0.897848  10.489276    9.441884
+445  4063384480489783424  16.909   6.311004  0.907739   0   1   8.666883  1.603862  1.520963  12.154532  115.139793
+
+public 11409 9567 1525 {"Gaia's own period up to two": 1808, 'no period from the search': 34}
+cols ['source_id', 'ra', 'dec', 'g_mag', 'gaia_period', 'p_other', 'p_binary', 'answer', 'apart', 'period', 'p_two', 'p_right', 'n_gaia', 'near_day', 'share_half', 'share_double', 'at_ratio', 'runs_same', 'runs_two', 'p_gaia_period_right', 'set_apart_before', 'n_asassn', 'blend_excess', 'crowding', 'test_set', 'part']
+runs filled 0
+v3 14955 {'gaia alone': 11409, '3a': 2700, '3a-flux': 846} over .9 4909
+p_two sum w/ p_binary two 1414.9410402898757 1163.3054829404318 non binaries 326.6594865322113 38.657994747161865 79.66500014066696
+at_ratio 668 over 8 d 49 >=19.5 776 pool_edge 365 ans 314 offered 70 test stars offered 73
+0.15-.5 listed 2015 ng>150 83 p_gaia mean 0.728305257191114 n_gaia median 71.0 set_apart_before 714
+Clouds-ruled 1026 plane 494 {'south': 950, 'faint north': 558, 'no position': 12, 'bright north': 4, 'north, in reach': 1}
+nearly .9 [0.9002786436816246, 0.9002079772155815, 0.8996654670333754, 0.9002447459475001, 0.8997118502512125, 0.8999645386648428, 0.9004072524531538, 0.8999803004110032, 0.8999967894505881]
+lists3g (11222, 7) ['source_id', 'list', 'source', 'name', 'type', 'period', 'sep']

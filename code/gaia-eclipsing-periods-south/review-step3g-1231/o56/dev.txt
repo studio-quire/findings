@@ -1,0 +1,49 @@
+answers 3425 fitting rows 2856 agree 299 R 122
+A less B log-loss 0.0149, star-by-star SE 0.0033 loss B 0.4520853826477163
+   OGLE 0.0151 0.0034
+   off 0.014 0.0091
+B fit coefficients [-7.435  1.041 -1.306 -1.248 -3.172  1.251  0.245  0.131]
+   fit OGLE judge off A loss 0.4825 said 0.450 found 0.372 top n 64 said 0.953 found 0.859
+   fit OGLE judge off B loss 0.4600 said 0.371 found 0.372 top n 46 said 0.950 found 0.913
+   fit off judge OGLE A loss 0.4839 said 0.377 found 0.454 top n 75 said 0.937 found 0.960
+   fit off judge OGLE B loss 0.4672 said 0.400 found 0.454 top n 104 said 0.940 found 0.952
+   fit G<18.1, judge >18.8, G cap 18.1 n 410 said 0.481 found 0.541 top 20 0.942 1.000
+   fit G<18.1, judge >18.8, G cap 19.5 n 410 said 0.513 found 0.541 top 30 0.936 1.000
+g    (0.0, 14.0]  (14.0, 16.0]  (16.0, 17.0]  (17.0, 18.0]  (18.0, 18.5]  (18.5, 19.0]  (19.0, 19.25]  (19.25, 19.5]
+n        385.000       733.000       270.000       507.000       330.000       355.000        148.000        128.000
+f          0.350         0.376         0.397         0.446         0.492         0.546          0.515          0.536
+two        0.379         0.359         0.385         0.440         0.497         0.558          0.561          0.508
+ngb  (0, 50]  (50, 60]  (60, 70]  (70, 80]  (80, 100]  (100, 2000]
+n    564.000   653.000   555.000   267.000    135.000       55.000
+f      0.382     0.403     0.489     0.535      0.619        0.677
+two    0.379     0.398     0.495     0.539      0.637        0.618
+a 0.5920 w 0.0431 of 3018 r 0.0328 right 0.0000 agree set: DR4 right by 0.2%: 299 of 299
+a by G
+ k     (0.0, 16.0]  (16.0, 17.0]  (17.0, 18.0]  (18.0, 19.0]  (19.0, 19.5]
+size       51.000        43.000        66.000        91.000        48.000
+mean        0.529         0.558         0.561         0.604         0.708 
+a by ng
+ k     (0, 50]  (50, 60]  (60, 70]  (70, 80]  (80, 2000]
+size   77.000    95.000    61.000    47.000      19.000
+mean    0.532     0.558     0.639     0.617       0.789 
+a by p
+ k     (0.5, 0.6]  (0.6, 0.7]  (0.7, 0.8]  (0.8, 0.9]  (0.9, 1.0]
+size     116.000      54.000      47.000      41.000       41.00
+mean       0.569       0.593       0.638       0.585        0.61 
+w by p
+ k     (0.5, 0.7]  (0.7, 0.9]  (0.9, 0.97]  (0.97, 1.0]
+size     447.000      802.00      852.000      917.000
+mean       0.065        0.07        0.033        0.019
+DR4 right in other sets (by 0.2%): {'dev_bright': {'size': 96, 'mean': 0.927}, 'dev_bulge': {'size': 1, 'mean': 0.0}, 'dev_disk': {'size': 1, 'mean': 0.0}, 'known': {'size': 2, 'mean': 0.5}, 'outside': {'size': 2, 'mean': 0.0}, 'test': {'size': 6, 'mean': 0.667}} G median 11.1425
+R: f vs p_other rank corr -0.019 (n 122); f mean 0.315 W: 0.010
+h: level -0.303 slope 0.790
+  h shape flat 0 loss 0.20448, better than flat by 0.00000 +- 0.00000
+  h shape line 0 loss 0.20089, better than flat by 0.00360 +- 0.00157
+  h shape hinge -1 loss 0.19845, better than flat by 0.00604 +- 0.00215
+  h shape hinge 0 loss 0.19875, better than flat by 0.00573 +- 0.00226
+  h shape hinge 0.7 loss 0.20014, better than flat by 0.00434 +- 0.00236
+  h shape hinge 1.4 loss 0.20216, better than flat by 0.00233 +- 0.00248
+bootstrap 5-50-95%: h0,h1,a,P(.55,.7),P(.55,.95),P(.86,.7),P(.86,.95),P(.86,.4)
+ [[-0.379  0.514  0.545  0.551  0.869  0.664  0.933  0.364]
+ [-0.304  0.794  0.592  0.57   0.91   0.669  0.942  0.368]
+ [-0.225  1.155  0.635  0.595  0.935  0.676  0.947  0.372]]

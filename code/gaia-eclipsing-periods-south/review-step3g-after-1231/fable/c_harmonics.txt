@@ -1,0 +1,58 @@
+1. the flag's coefficient over the shape refit's f, by sky (level free in each):
+  development, off     n   627 with support 0.309  term +1.31 +- 0.29
+  development, ogle    n  2229 with support 0.376  term +1.26 +- 0.15
+  pool_clouds          n  1110 with support 0.341  term +1.00 +- 0.20
+  pool_disk            n  1273 with support 0.431  term +1.15 +- 0.22
+  pool_edge            n   325 with support 0.360  term +0.86 +- 0.36
+  all                  n  5564 term +1.20 +- 0.09
+
+2. by the size of half + double: said (shape f) against found; is 1e-3 a fair cut, and is it a step?
+                    n   said  found    gap
+hd                                        
+(-1.0, 1e-06]    2441  0.400  0.349  0.051
+(1e-06, 0.0001]   554  0.550  0.545  0.005
+(0.0001, 0.001]   493  0.607  0.611 -0.004
+(0.001, 0.01]     713  0.607  0.649 -0.042
+(0.01, 0.1]       720  0.547  0.624 -0.077
+(0.1, 0.5]        643  0.569  0.667 -0.098
+   half alone and double alone (over 1e-3):
+   neither                n  3488 said 0.453 found 0.417  right among the found 0.868
+   half only              n  1125 said 0.641 found 0.716  right among the found 0.810
+   double only            n   793 said 0.506 found 0.557  right among the found 0.505
+   both                   n   155 said 0.437 found 0.594  right among the found 0.728
+   sum over, each under   n     3 said 0.783 found 0.667  right among the found 0.500
+   half (0.001, 0.01]: n 506 said 0.646 found 0.721 right among found 0.836
+   half (0.01, 0.1]: n 445 said 0.594 found 0.674 right among found 0.810
+   half (0.1, 0.5]: n 329 said 0.601 found 0.705 right among found 0.737
+   double (0.001, 0.01]: n 313 said 0.479 found 0.502 right among found 0.694
+   double (0.01, 0.1]: n 318 said 0.462 found 0.550 right among found 0.543
+   double (0.1, 0.5]: n 317 said 0.543 found 0.637 right among found 0.426
+
+3. where the flag acts: at the ratio and in the top group (shape f 0.9 or more)
+   at the ratio         support=False n   571 said 0.953 found 0.975
+   at the ratio         support=True  n   515 said 0.958 found 0.977
+   not at the ratio     support=False n  2917 said 0.355 found 0.308
+   not at the ratio     support=True  n  1561 said 0.448 found 0.537
+   shape f 0.9 or more  support=False n   980 said 0.960 found 0.977
+   shape f 0.9 or more  support=True  n   743 said 0.960 found 0.983
+   shape f 0.6-0.9      support=False n   431 said 0.774 found 0.691
+   shape f 0.6-0.9      support=True  n   401 said 0.770 found 0.878
+   shape f under 0.6    support=False n  2077 said 0.147 found 0.097
+   shape f under 0.6    support=True  n   932 said 0.182 found 0.278
+   answers that a +1.33 would lift over 0.9 (shape f 0.70-0.90 with support):
+   n 297 said now 0.812 found 0.896; by sky:
+                     n  found
+set                          
+development, off    19  0.947
+development, ogle  128  0.906
+pool_clouds         58  0.776
+pool_disk           69  0.971
+pool_edge           23  0.870
+
+4. the agreeing kind (DR4 right, answered anyway): does support mark them too? (pools)
+                   n  found
+agreeing sup               
+False    False  1664  0.487
+         True   1044  0.710
+True     False   159  0.019
+         True     56  0.054

@@ -1,0 +1,32 @@
+== A. the rerun
+run {'restg': 10677, 'rerun': 731, 'css3': 1} before {'restg': 11392, 'tess3': 14, 'agree3': 2, 'css3': 1}
+rerun readings {'lc/rest': 714, 'lc/tess': 16, 'lc/ogle': 1}
+all G<17 or before-ng0 replaced: True 731
+table rerun rows equal rerun file period: True
+stale 21 G range 16.024 16.969 n now 111.0 362.0 ng now 40.0 128.0
+ stale now: answers 16 over .9 3 apart {'': 16, "DR4's own period up to two": 5}
+ bright non-stale 710 ; period both 710 changed 64 of those up to two 4 ; route changed 0 ; nan mismatch 0
+ n (readings) changed among bright: 0  ng changed 0
+ offered among bright: before 38 after 38 left 1 entered 1 ; offered both & period changed 0
+ answers among bright: before 615 after 614
+ mean p_two of answers before/after 0.2305085362681363 0.2314579227325317
+ rows not rerun unchanged: True True
+== counts
+answers 9567 over .9 1525 >= .9 1525 round4==.9 3 {'': 9567, "DR4's own period up to two": 1808, 'no period from the search': 34}
+0.15-0.5: 2015  others 8042
+ng>150 answers 83 >=150 85 hi 19
+G<17 answers 630 hi 41 median ng 71.0 71.0
+hi over 8d 49 hi G>=19.5 776
+public third part 11409 {'gaia alone': 9567, 'set apart': 1842} {"Gaia's own period up to two": 1808, 'no period from the search': 34}
+hi 1525 at_ratio 668 expected two 1414.9410402898757 right 1163.3054829404318 not binaries all 326.6594865322113 hi 38.657994747161865
+hi south 950 north faint >=19.5 559 north other 4 nopos 12
+test_set {'pool_edge': 365, 'tess3': 14, 'agree3': 2, 'css3': 1} edge hi 70
+runs_same {<NA>: 9567}
+runs_same hi {<NA>: 1525}
+runs_two hi {<NA>: 1525}
+runs_same on non-answers: 0
+n_gaia of no-period rows [26.0, 27.0, 27.0, 27.0, 28.0, 29.0, 29.0, 29.0, 29.0, 31.0, 31.0, 31.0, 31.0, 32.0, 32.0, 32.0, 32.0, 32.0, 33.0, 34.0, 34.0, 34.0, 35.0, 36.0, 36.0, 36.0, 37.0, 39.0, 39.0, 39.0, 39.0, 39.0, 40.0, 49.0]
+set_apart_before 714
+public period equals table True
+edge 365: both nan-equal & same 365 before 360
+['test', 'source_id', 'set', 'ogle_id', 'g_mag', 'ng', 'dr4', 'p_other', 'route', 'dr4same', 'answer', 'period', 'known', 'two', 'right', 'theirs', 'p_two', 'p_right', 'p_two_frozen', 'p_right_frozen', 'q', 'half', 'double', 'sigma1', 'gap', 'depth1', 'depth2', 'agreeing', 'lead', 'own_n']

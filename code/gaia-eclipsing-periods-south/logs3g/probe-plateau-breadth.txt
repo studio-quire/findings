@@ -1,0 +1,46 @@
+{'source_id': 5312066988226184576, 'stable': False, 'right': True, 'n': 251, 'at_top': np.float64(3.0937658555500096e-05), 'at_p99': np.float64(0.0038507072348745786), 'visits_p99': np.float64(2.0), 'answer_rank': 1}
+{'source_id': 5526664273252082816, 'stable': False, 'right': True, 'n': 252, 'at_top': np.float64(0.00045787734662140143), 'at_p99': np.float64(0.010401240806359133), 'visits_p99': np.float64(2.0), 'answer_rank': 3}
+{'source_id': 5240559768477985792, 'stable': False, 'right': False, 'n': 231, 'at_top': np.float64(2.371887155921674e-05), 'at_p99': np.float64(0.016634147750007218), 'visits_p99': np.float64(2.0), 'answer_rank': 8909}
+{'source_id': 4655152328754487168, 'stable': False, 'right': False, 'n': 199, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.020323979160393198), 'visits_p99': np.float64(2.0), 'answer_rank': 104459}
+{'source_id': 4658219485148919296, 'stable': False, 'right': True, 'n': 158, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(1.856259513330006e-05), 'visits_p99': np.float64(4.0), 'answer_rank': 0}
+{'source_id': 5835872747155232384, 'stable': False, 'right': True, 'n': 263, 'at_top': np.float64(4.6406487833250144e-05), 'at_p99': np.float64(0.010491991271455265), 'visits_p99': np.float64(2.0), 'answer_rank': 113}
+{'source_id': 5321875044261972480, 'stable': False, 'right': True, 'n': 225, 'at_top': np.float64(7.425038053320024e-05), 'at_p99': np.float64(0.014485011735685146), 'visits_p99': np.float64(2.0), 'answer_rank': 1875}
+{'source_id': 5967330288648453888, 'stable': False, 'right': True, 'n': 170, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.020892200822529215), 'visits_p99': np.float64(2.0), 'answer_rank': 28788}
+{'source_id': 5408980627466883328, 'stable': False, 'right': True, 'n': 299, 'at_top': np.float64(1.0312552851833366e-05), 'at_p99': np.float64(0.008491356018199593), 'visits_p99': np.float64(2.0), 'answer_rank': 1289}
+{'source_id': 5930628491774728576, 'stable': False, 'right': True, 'n': 206, 'at_top': np.float64(6.806284882210021e-05), 'at_p99': np.float64(8.250042281466692e-06), 'visits_p99': np.float64(3.0), 'answer_rank': 41664}
+{'source_id': 5926503360322211200, 'stable': False, 'right': True, 'n': 222, 'at_top': np.float64(0.0006383470215284853), 'at_p99': np.float64(0.015817393564142017), 'visits_p99': np.float64(2.0), 'answer_rank': 353444}
+{'source_id': 5621212961753812864, 'stable': False, 'right': True, 'n': 298, 'at_top': np.float64(4.9500253688800155e-05), 'at_p99': np.float64(0.009560767748934714), 'visits_p99': np.float64(2.0), 'answer_rank': 1}
+{'source_id': 5880426848089077376, 'stable': False, 'right': True, 'n': 250, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.011330401818309318), 'visits_p99': np.float64(2.0), 'answer_rank': 312}
+{'source_id': 6030818018484731264, 'stable': False, 'right': False, 'n': 139, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.02660226133658935), 'visits_p99': np.float64(2.0), 'answer_rank': 55867}
+{'source_id': 5825377328895998848, 'stable': False, 'right': True, 'n': 428, 'at_top': np.float64(1.4437573992566713e-05), 'at_p99': np.float64(0.006448439298251404), 'visits_p99': np.float64(2.0), 'answer_rank': 8219}
+{'source_id': 5521273436460552192, 'stable': False, 'right': True, 'n': 253, 'at_top': np.float64(1.856259513330006e-05), 'at_p99': np.float64(0.011017931466898768), 'visits_p99': np.float64(2.0), 'answer_rank': 4}
+{'source_id': 5526085311660961024, 'stable': False, 'right': True, 'n': 243, 'at_top': np.float64(2.4750126844400077e-05), 'at_p99': np.float64(0.00025162628958473414), 'visits_p99': np.float64(3.0), 'answer_rank': 5829}
+{'source_id': 4756937659147637888, 'stable': False, 'right': True, 'n': 176, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.01782112258325324), 'visits_p99': np.float64(2.0), 'answer_rank': 4572}
+{'source_id': 5313033119658794112, 'stable': False, 'right': True, 'n': 299, 'at_top': np.float64(3.0937658555500097e-06), 'at_p99': np.float64(0.00931842275691663), 'visits_p99': np.float64(2.0), 'answer_rank': 16}
+{'source_id': 5873366093653504896, 'stable': False, 'right': True, 'n': 407, 'at_top': np.float64(0.00013200067650346708), 'at_p99': np.float64(0.005752341980752651), 'visits_p99': np.float64(2.0), 'answer_rank': 1492}
+{'source_id': 5317302587726023808, 'stable': True, 'right': False, 'n': 286, 'at_top': np.float64(2.062510570366673e-06), 'at_p99': np.float64(2.062510570366673e-06), 'visits_p99': np.float64(3.0), 'answer_rank': 154372}
+{'source_id': 4655217680982874368, 'stable': True, 'right': True, 'n': 236, 'at_top': np.float64(2.0625105703666733e-05), 'at_p99': np.float64(3.0937658555500097e-06), 'visits_p99': np.float64(3.0), 'answer_rank': 3}
+{'source_id': 5933795738140613632, 'stable': True, 'right': True, 'n': 203, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.00017325088791080053), 'visits_p99': np.float64(3.0), 'answer_rank': 2868}
+{'source_id': 4690512584027038464, 'stable': True, 'right': True, 'n': 213, 'at_top': np.float64(3.0937658555500097e-06), 'at_p99': np.float64(1.0312552851833366e-05), 'visits_p99': np.float64(5.0), 'answer_rank': 2733}
+{'source_id': 4053827357899498752, 'stable': True, 'right': True, 'n': 172, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.01619792676437467), 'visits_p99': np.float64(2.0), 'answer_rank': 99}
+{'source_id': 5521458811567939200, 'stable': True, 'right': True, 'n': 230, 'at_top': np.float64(1.2375063422200039e-05), 'at_p99': np.float64(2.7843892699950088e-05), 'visits_p99': np.float64(4.0), 'answer_rank': 174}
+{'source_id': 5863853398232659712, 'stable': True, 'right': True, 'n': 273, 'at_top': np.float64(1.0312552851833366e-06), 'at_p99': np.float64(0.008797638837899044), 'visits_p99': np.float64(2.0), 'answer_rank': 1991}
+{'source_id': 4659838992729985536, 'stable': True, 'right': True, 'n': 577, 'at_top': np.float64(3.0937658555500097e-06), 'at_p99': np.float64(4.537523254806681e-05), 'visits_p99': np.float64(3.0), 'answer_rank': 34}
+{'source_id': 5858653429792053632, 'stable': True, 'right': True, 'n': 256, 'at_top': np.float64(7.218786996283356e-06), 'at_p99': np.float64(0.012657627370340273), 'visits_p99': np.float64(2.0), 'answer_rank': 1290}
+{'source_id': 5516603883608257920, 'stable': True, 'right': True, 'n': 56, 'at_top': np.float64(3.0937658555500097e-06), 'at_p99': np.float64(2.062510570366673e-06), 'visits_p99': np.float64(7.0), 'answer_rank': 9617}
+{'source_id': 5890733360855496704, 'stable': True, 'right': True, 'n': 328, 'at_top': np.float64(3.0937658555500097e-06), 'at_p99': np.float64(0.00016293833505896718), 'visits_p99': np.float64(3.0), 'answer_rank': 53}
+{'source_id': 5888626838371116416, 'stable': True, 'right': True, 'n': 208, 'at_top': np.float64(0.0004506585596251181), 'at_p99': np.float64(0.018076873893978707), 'visits_p99': np.float64(2.0), 'answer_rank': 192}
+{'source_id': 5410659749213637376, 'stable': True, 'right': True, 'n': 278, 'at_top': np.float64(0.0001185943577960837), 'at_p99': np.float64(0.011426308559831368), 'visits_p99': np.float64(2.0), 'answer_rank': 27427}
+{'source_id': 5404998363836555392, 'stable': True, 'right': True, 'n': 280, 'at_top': np.float64(7.734414638875024e-05), 'at_p99': np.float64(0.0004516898149103014), 'visits_p99': np.float64(3.0), 'answer_rank': 1494}
+{'source_id': 5534489330003164672, 'stable': True, 'right': True, 'n': 243, 'at_top': np.float64(2.7843892699950088e-05), 'at_p99': np.float64(0.011477871324090536), 'visits_p99': np.float64(2.0), 'answer_rank': 1}
+{'source_id': 5978267096452444416, 'stable': True, 'right': True, 'n': 195, 'at_top': np.float64(0.00010931306022943368), 'at_p99': np.float64(0.015479141830601882), 'visits_p99': np.float64(2.0), 'answer_rank': 1}
+{'source_id': 5862710902609338496, 'stable': True, 'right': True, 'n': 300, 'at_top': np.float64(2.1656360988850066e-05), 'at_p99': np.float64(0.011957405031700787), 'visits_p99': np.float64(2.0), 'answer_rank': 1}
+{'source_id': 5598756330110936064, 'stable': True, 'right': True, 'n': 314, 'at_top': np.float64(2.062510570366673e-06), 'at_p99': np.float64(0.007176505529590839), 'visits_p99': np.float64(2.0), 'answer_rank': 0}
+{'source_id': 4062476318438490624, 'stable': True, 'right': True, 'n': 43, 'at_top': np.float64(1.856259513330006e-05), 'at_p99': np.float64(0.001571633054619405), 'visits_p99': np.float64(3.0), 'answer_rank': 40490}
+{'source_id': 5857275776085788032, 'stable': True, 'right': True, 'n': 230, 'at_top': np.float64(4.125021140733346e-06), 'at_p99': np.float64(0.011612965766449553), 'visits_p99': np.float64(2.0), 'answer_rank': 103}
+
+by stable (medians; share with the 99th-percentile level reached at over 0.5% of frequencies; its best box from one visit):
+        stars  readings  at_top  at_p99  flat  one_visit  two_visits  answer_rank
+stable                                                                           
+False      20     246.5     0.0  0.0104   0.8        0.0        0.85       1683.5
+True       20     239.5     0.0  0.0044   0.5        0.0        0.50        183.0

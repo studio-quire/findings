@@ -1,0 +1,40 @@
+OGLE frozen f by found period:
+                  n      f      z    two
+period                                 
+(0.0, 0.3]      82  0.039  0.026  0.012
+(0.3, 0.5]     117  0.042  0.051  0.051
+(0.5, 0.6]      54  0.450  0.424  0.222
+(0.6, 0.8]     100  0.456  0.431  0.260
+(0.8, 1.0]     102  0.511  0.511  0.422
+(1.0, 1.5]     206  0.580  0.565  0.558
+(1.5, 2.0]     190  0.598  0.615  0.611
+(2.0, 4.0]     572  0.595  0.607  0.671
+(4.0, 8.0]     463  0.518  0.505  0.510
+(8.0, 16.0]    240  0.214  0.214  0.258
+(16.0, 200.0]  103  0.186  0.173  0.117
+off frozen f by found period:
+                  n      f      z    two
+period                                 
+(0.0, 0.3]      10  0.091  0.041  0.000
+(0.3, 0.5]      32  0.054  0.071  0.094
+(0.5, 0.6]       9  0.468  0.391  0.111
+(0.6, 0.8]      22  0.358  0.285  0.227
+(0.8, 1.0]      18  0.440  0.356  0.167
+(1.0, 1.5]      37  0.505  0.484  0.351
+(1.5, 2.0]      39  0.558  0.542  0.667
+(2.0, 4.0]     157  0.494  0.528  0.573
+(4.0, 8.0]     138  0.416  0.393  0.457
+(8.0, 16.0]    110  0.205  0.213  0.236
+(16.0, 200.0]   55  0.188  0.190  0.055
+frozen f: loss 0.4522, better than frozen by 0.0000 +- 0.0000; development 0.9+: 245 said 0.944 found 0.947 (off OGLE's sky 43: 0.950/0.907); R mean 0.315
+    replay {'top': 256.505, 'top_said': 0.941, 'top_found': 0.962, 'top_right_said': 0.81, 'top_right_found': 0.871, 'said': 0.469, 'found': 0.488, 'c1': 0.0, 'c2': 0.115, 'c3': 0.0, 'disk': 0.046, 'clouds': -0.002, 'edge': -0.014}
+flag: loss 0.3852, better than frozen by 0.0670 +- 0.0060; development 0.9+: 488 said 0.963 found 0.982 (off OGLE's sky 100: 0.965/0.960); R mean 0.272
+    replay {'top': 594.92, 'top_said': 0.96, 'top_found': 0.986, 'top_right_said': 0.78, 'top_right_found': 0.799, 'said': 0.482, 'found': 0.488, 'c1': 0.0, 'c2': 0.49, 'c3': 0.0, 'disk': 0.004, 'clouds': 0.01, 'edge': 0.004}
+no flag + 0.5-1 d: loss 0.4414, better than frozen by 0.0108 +- 0.0026; development 0.9+: 272 said 0.944 found 0.945 (off OGLE's sky 45: 0.950/0.889); R mean 0.309
+    replay {'top': 267.86, 'top_said': 0.941, 'top_found': 0.97, 'top_right_said': 0.808, 'top_right_found': 0.889, 'said': 0.468, 'found': 0.488, 'c1': 0.0, 'c2': 0.06, 'c3': 0.0, 'disk': 0.047, 'clouds': -0.0, 'edge': -0.014}
+flag + 0.5-1 d: loss 0.3755, better than frozen by 0.0767 +- 0.0063; development 0.9+: 504 said 0.962 found 0.978 (off OGLE's sky 102: 0.964/0.961); R mean 0.265
+    replay {'top': 612.325, 'top_said': 0.959, 'top_found': 0.984, 'top_right_said': 0.781, 'top_right_found': 0.799, 'said': 0.481, 'found': 0.488, 'c1': 0.0, 'c2': 0.125, 'c3': 0.0, 'disk': 0.005, 'clouds': 0.01, 'edge': 0.004}
+flag + log period and square: loss 0.3692, better than frozen by 0.0830 +- 0.0065; development 0.9+: 516 said 0.962 found 0.979 (off OGLE's sky 107: 0.962/0.953); R mean 0.269
+    replay {'top': 624.485, 'top_said': 0.959, 'top_found': 0.985, 'top_right_said': 0.782, 'top_right_found': 0.802, 'said': 0.482, 'found': 0.488, 'c1': 0.0, 'c2': 0.285, 'c3': 0.0, 'disk': 0.004, 'clouds': 0.01, 'edge': 0.003}
+flag + 0.5-1 d and 1-2 d: loss 0.3752, better than frozen by 0.0771 +- 0.0064; development 0.9+: 508 said 0.962 found 0.978 (off OGLE's sky 106: 0.962/0.953); R mean 0.267
+    replay {'top': 615.745, 'top_said': 0.959, 'top_found': 0.984, 'top_right_said': 0.782, 'top_right_found': 0.8, 'said': 0.481, 'found': 0.488, 'c1': 0.0, 'c2': 0.165, 'c3': 0.0, 'disk': 0.005, 'clouds': 0.011, 'edge': 0.004}

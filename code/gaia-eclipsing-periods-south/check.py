@@ -6,7 +6,12 @@ readings), lists.csv (the five lists' periods, from VizieR). Numbers the page ta
 stars to solve) and in design-step3.md. Rowen (Claude Opus 5.5), 2026-12-29.
 From the table's second version (2026-12-30) the table also holds 3a-flux's rows (`part`; G 16 to 17 in the south, design-step3f.md), and the
 script checks them after 3a's from tests3f.csv, errors-test3f.csv and lists3f.csv (logs3f/ for the rest); on the first version it prints 3a's
-part alone, as before."""
+part alone, as before. From the third version (2027-01-02) the table also holds the third part's rows (`part` is `gaia alone`: Gaia's readings
+alone for the 11,409 stars neither gave a period, design-step3g.md), among them the 714 the first two parts set apart, whose earlier rows the
+script rebuilds from `set_apart_before` and the columns carried with it, so the first two parts' numbers come out as before (every column as in the second version but `n_gaia` of its 25 `no answer`
+stars, which now counts their Gaia readings; no number printed uses it); then it checks
+the third part's rows, both its tests (tests3g.csv: THE TEST, which failed, and THE FRESH TEST of the refitted odds) and who had its periods
+before (lists3g.csv). logs3g/ has the tests as scored."""
 import csv, gzip, io, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); DAY, TOL, YR = 1.0027379, .002, 1 / 365.25; ok = True
 GB, BB = [0, 12.5, 14, 15, 16], [0, 10, 30, 91]; END2027 = 2461771.5; CAP = .97 - 1e-9
@@ -66,8 +71,16 @@ def at_most(ps, k):
 # 1. The table
 with gzip.open(sys.argv[1], 'rt', encoding='utf8', newline='') as f: TT = list(csv.DictReader(f))
 ids = [int(r['source_id']) for r in TT]; say(f'{len(TT)} rows, one a star, sorted by source_id', all(a < b for a, b in zip(ids, ids[1:])))
-T = [r for r in TT if r.get('part', '3a') == '3a']; F = [r for r in TT if r.get('part') == '3a-flux']       # 3a's rows; 3a-flux's (the second version on)
-say(f"3a's part: {len(T)} rows" + (f"; 3a-flux's: {len(F)}" if F else ''), len(T) == 2816 and len(T) + len(F) == len(TT))
+def earlier(r):
+    """A star the first two parts set apart, as their rows had it (the third version on): no period, the reason, ASAS-SN's columns as carried."""
+    q = dict(r); part, why = r['set_apart_before'].split(': ', 1)
+    q.update(part=part, answer='set apart', apart=why, period='', p_two='', p_right='', near_day='', runs_same='', runs_two='', test_set='' if r['test_set'] == 'pool_edge' else r['test_set'])
+    return q
+G = [r for r in TT if r.get('part') == 'gaia alone']; BEFORE = [earlier(r) for r in G if r.get('set_apart_before')]       # the third part's rows (the third version on)
+T = [r for r in TT if r.get('part', '3a') == '3a'] + [r for r in BEFORE if r['part'] == '3a']; F = [r for r in TT if r.get('part') == '3a-flux'] + [r for r in BEFORE if r['part'] == '3a-flux']
+T.sort(key=lambda r: int(r['source_id'])); F.sort(key=lambda r: int(r['source_id']))       # 3a's rows; 3a-flux's (the second version on)
+say(f"3a's part: {len(T)} rows" + (f"; 3a-flux's: {len(F)}" if F else '') + (f"; the third part's: {len(G)}, {len(BEFORE)} of them set apart before" if G else ''),
+    len(T) == 2816 and len(T) + len(F) + len(G) - len(BEFORE) == len(TT))
 A = [r for r in T if r['answer'] in ('witness', 'joint')]
 print(f"\nanswers: {cnt([r['answer'] for r in T])}; set apart, why: {cnt([r['apart'] for r in T if r['answer'] == 'set apart'])}")
 na = [r for r in T if r['apart'] == 'no ASAS-SN answer']; print(f"  no ASAS-SN answer: {len(na)}, brighter than G 9: {sum(num(r['g_mag']) < 9 for r in na)}")
@@ -395,5 +408,199 @@ if os.path.exists(os.path.join(HERE, 'data', 'times-look3f.csv')):
         if r['ephemeris'] != 'ok': continue
         n_ = round((END2027 - num(r['epoch_bjd_tdb'])) / num(r['period'])); v.append(math.sqrt(num(r['epoch_error']) ** 2 + (FL * num(r['period'])) ** 2 + (n_ * num(r['period_error'])) ** 2) * 1440)
     print(f"  ok ephemerides carried to the end of 2027 with the floor: a median {median(v):.1f} minutes, 90% under {quantile(v, .9):.1f}")
+
+
+# 9. The third part's rows (the third version on): Gaia's readings alone
+def where(r):
+    if r['dec'] == '': return 'no position'
+    d, g = num(r['dec']), num(r['g_mag'])
+    return 'south' if d < -28 else 'bright north' if g < 12.5 else 'faint north' if g > 19.5 else 'north, in reach'
+def verdict(r):
+    """The sky whose fresh verdict a star's offered period stands on, by the rules fixed before the fresh test."""
+    w = where(r)
+    if w in ('faint north', 'no position'): return 'the Clouds'
+    if w == 'south': return 'the Clouds' if abs(latitude(num(r['ra']), num(r['dec']))) >= 10 else 'the disk'
+    return 'every sky'
+def at_ratio(period, listed): f, f4 = 1 / period, 1 / listed; return any(abs(f - k * f4) * 1900 < .25 for k in (1.5, 3., .75))
+def lower(k, n, a=.05):
+    """The one-sided lower bound on a rate with k of n (exact, by bisection)."""
+    if k == 0: return 0.
+    lo, hi = 0., 1.
+    for _ in range(60):
+        m = (lo + hi) / 2
+        if 1 - binom_cdf(k - 1, n, m) < a: lo = m
+        else: hi = m
+    return lo
+if G:
+    say(f"the third part: {len(G)} rows", len(G) == 11409)
+    AG = [r for r in G if r['answer'] == 'gaia alone']; SG = [r for r in AG if num(r['p_two']) > .9]       # offered: over 0.9 (to four decimals three stand at 0.9000, just under)
+    print(f"\nthe third part: answers {cnt([r['answer'] for r in G])}; set apart, why: {cnt([r['apart'] for r in G if r['answer'] == 'set apart'])}")
+    for w in ('south', 'faint north', 'no position', 'bright north', 'north, in reach'):
+        print(f"  {w}: {sum(where(r) == w for r in G)} stars, {sum(where(r) == w for r in AG)} answers, {sum(where(r) == w for r in SG)} over 0.9")
+    print(f"  south brighter than G 17: {sum(where(r) == 'south' and num(r['g_mag']) < 17 for r in G)}; median G readings {median(num(r['n_gaia']) for r in G):.0f}")
+    print(f"  said over 0.9: {len(SG)}; at 0.9000 {sum(num(r['p_two']) == .9 for r in AG)}; summed p_binary x p_two {sum(num(r['p_binary']) * num(r['p_two']) for r in SG):.0f}, x p_right"
+          f" {sum(num(r['p_binary']) * num(r['p_right']) for r in SG):.0f}; not binaries by p_binary: answers {sum(1 - num(r['p_binary']) for r in AG):.0f}, the 0.9s {sum(1 - num(r['p_binary']) for r in SG):.0f}")
+    print(f"  the 0.9s: at_ratio {sum(r['at_ratio'] == '1' for r in SG)}; over 8 days {sum(num(r['period']) > 8 for r in SG)}; G 19.5 and fainter {sum(num(r['g_mag']) >= 19.5 for r in SG)};"
+          f" by the verdict they stand on {cnt([verdict(r) for r in SG])}")
+    say("at_ratio as the column says (2/3, 1/3 or 4/3 of Gaia's period)", all((r['at_ratio'] == '1') == at_ratio(num(r['period']), num(r['gaia_period'])) for r in AG))
+    print(f"  answers listed at 0.15 to 0.5: {sum(.15 <= num(r['p_two']) < .5 for r in AG)}; over 150 G readings {sum(num(r['n_gaia']) > 150 for r in AG)};"
+          f" with support (share_half + share_double over 0.001) {sum(num(r['share_half']) + num(r['share_double']) > 1e-3 for r in AG)}")
+    ga = [num(r['p_gaia_period_right']) for r in G if r['apart'] == "Gaia's own period up to two"]
+    print(f"  set apart as Gaia's own period: {len(ga)}, p_gaia_period_right mean {mean(ga):.3f}, summed {sum(ga):.0f}")
+    say("a star set apart as Gaia's own period has Gaia's period up to two as the search's and no answer", all(r['period'] == '' and r['p_two'] == '' for r in G if r['answer'] == 'set apart'))
+    print(f"  test_set: {cnt([r['test_set'] for r in G if r['test_set']])}; of them over 0.9 {cnt([r['test_set'] for r in SG if r['test_set']])};"
+          f" set apart before {cnt([r['set_apart_before'].split(':')[0] for r in G if r['set_apart_before']])}, answered now {sum(1 for r in AG if r['set_apart_before'])}")
+    rel = lambda r: relation(num(r['period']), num(r['gaia_period']))
+    print("  the found period against Gaia's listed one, all answers / the 0.9s: " + ', '.join(f"{k} {sum(rel(r) == k for r in AG)}/{sum(rel(r) == k for r in SG)}"
+          for k in ('own', 'twice', 'half', '2/3', '3/2', 'another n/m', 'a day off', 'none')))
+    if 'runs_same' in G[0]:
+        say("runs_same and runs_two: 0 to 3 for every answer of the third part, runs_two at least runs_same, empty where set apart",
+            all(r['runs_same'] != '' and 0 <= int(r['runs_same']) <= int(r['runs_two']) <= 3 for r in AG)
+            and all(r['runs_same'] == '' and r['runs_two'] == '' for r in G if r['answer'] == 'set apart'))
+        for name, V in (('answers', AG), ('the 0.9s', SG)):
+            print(f"  {name}: all three reruns at the period {sum(r['runs_same'] == '3' for r in V)} of {len(V)} ({pc(mean(r['runs_same'] == '3' for r in V))}), "
+                  f"up to two {sum(r['runs_two'] == '3' for r in V)} ({pc(mean(r['runs_two'] == '3' for r in V))}); none at the period {sum(r['runs_same'] == '0' for r in V)}, "
+                  f"none up to two {sum(r['runs_two'] == '0' for r in V)}")
+        for lo, hi in ((0, 17), (17, 19.5), (19.5, 30)):
+            V = [r for r in AG if lo <= num(r['g_mag']) < hi]; W = [r for r in V if num(r['p_two']) > .9]
+            print(f"    G {lo} to {hi}: answers {len(V)}, all three at the period {pc(mean(r['runs_same'] == '3' for r in V))}; the 0.9s {len(W)}, {pc(mean(r['runs_same'] == '3' for r in W))}")
+    if 'rerun_fits_better' in G[0]:
+        say("rerun_fits_better: 1 or 0 for every answer of the third part, empty where set apart",
+            all(r['rerun_fits_better'] in ('0', '1') for r in AG) and all(r['rerun_fits_better'] == '' for r in G if r['answer'] == 'set apart'))
+        print(f"  rerun_fits_better: answers {sum(r['rerun_fits_better'] == '1' for r in AG)} of {len(AG)}; the 0.9s {sum(r['rerun_fits_better'] == '1' for r in SG)} of {len(SG)}")
+
+# 10. The third part's tests: tests3g.csv (THE TEST, scored with the odds fixed then; THE FRESH TEST, scored with the refitted odds the table carries)
+if os.path.exists(os.path.join(HERE, 'data', 'tests3g.csv')):
+    X = rows('tests3g.csv'); yes = lambda r, c: r[c] == 'True'
+    def se_of(ps): return math.sqrt(sum(p * (1 - p) for p in ps)) / max(len(ps), 1)
+    def fifths(C, pk):
+        """THE TEST's dealing: answers ranked by the odds (ties at their lowest rank), cut at the ranks' quantiles into five (pandas' qcut)."""
+        ps = sorted(pk(r) for r in C); first = {}
+        for i, p_ in enumerate(ps): first.setdefault(p_, i + 1)
+        rk = [first[pk(r)] for r in C]; e = sorted(set(quantile(rk, q) for q in (0, .2, .4, .6, .8, 1))); out = {}
+        for r, k in zip(C, rk): out.setdefault(next(i for i in range(len(e) - 1) if k <= e[i + 1]), []).append(r)
+        return [out[b] for b in sorted(out)]
+    def ll(p_, y): p_ = min(max(p_, 1e-6), 1 - 1e-6); return -(y * math.log(p_) + (1 - y) * math.log(1 - p_))
+    two = lambda r: 1. if yes(r, 'two') else 0.
+    S1 = [r for r in X if r['test'] == 'the test']; A1 = [r for r in S1 if yes(r, 'answer')]; C1 = [r for r in A1 if not yes(r, 'theirs')]; pf = lambda r: num(r['p_two_frozen'])
+    print(f"\nthe third part's first test (the odds fixed then): {len(S1)} stars, {len(A1)} answers, set apart as Gaia's own {sum(yes(r, 'dr4same') for r in S1)},"
+          f" none {sum(r['route'] != 'joint' for r in S1)}, excused {sum(yes(r, 'theirs') for r in A1)}")
+    for nm_, C in (('pooled', C1), ('pool_disk', [r for r in C1 if r['set'] == 'pool_disk']), ('pool_clouds', [r for r in C1 if r['set'] == 'pool_clouds']), ('pool_edge', [r for r in C1 if r['set'] == 'pool_edge'])):
+        t = [r for r in C if pf(r) >= .9]; fa = [r for r in C if num(r['g_mag']) >= 19.5]
+        print(f"  {nm_}: answers {len(C)}; right less said, all {sum(two(r) - pf(r) for r in C):+.0f}; top {sum(two(r) for r in t):.0f} of {len(t)} said {mean(pf(r) for r in t):.4f};"
+              f" G 19.5+ {sum(two(r) for r in fa):.0f} of {len(fa)} said {mean(pf(r) for r in fa):.4f} found {mean(two(r) for r in fa):.4f}")
+        print('     fifths said/found: ' + ', '.join(f"{mean(pf(r) for r in v):.3f}/{mean(two(r) for r in v):.3f} ({len(v)})" for v in fifths(C, pf)))
+    S2 = [r for r in X if r['test'] == 'fresh']; A2 = [r for r in S2 if yes(r, 'answer')]; C2 = [r for r in A2 if not yes(r, 'theirs')]; ps = lambda r: num(r['p_two'])
+    print(f"\nthe third part's fresh test (the refitted odds): {len(S2)} stars, {len(A2)} answers, set apart as Gaia's own {sum(yes(r, 'dr4same') for r in S2)},"
+          f" none {sum(r['route'] != 'joint' for r in S2)}, excused {sum(yes(r, 'theirs') for r in A2)} (in a top group: {sum(yes(r, 'theirs') and ps(r) >= .9 for r in A2)})")
+    G2 = [r for r in S2 if yes(r, 'dr4same')]
+    if G2 and 'p_gaia_period_right' in G2[0]:   # shown at the test, never judged
+        print("  set apart as Gaia's own period, p_gaia_period_right said/found (Gaia's period OGLE's up to two): " + '; '.join(
+            f"{k} {mean(num(r['p_gaia_period_right']) for r in v):.3f}/{mean(yes(r, 'agreeing') for r in v):.3f} ({len(v)})"
+            for k, v in [(k, [r for r in G2 if r['set'] == k]) for k in ('fresh_disk', 'fresh_clouds', 'fresh_bulge')] + [('all three', G2)]))
+    for nm_, C in [(k, [r for r in C2 if r['set'] == k]) for k in ('fresh_disk', 'fresh_clouds', 'fresh_bulge')] + [('all three', C2)]:
+        t = [r for r in C if ps(r) >= .9]; k2 = int(sum(two(r) for r in t)); kr = sum(yes(r, 'right') for r in t)
+        d = [ll(num(r['p_two_frozen']), two(r)) - ll(ps(r), two(r)) for r in C]; sd = math.sqrt(sum((x - mean(d)) ** 2 for x in d) / (len(d) - 1))
+        at = [r for r in t if at_ratio(num(r['period']), num(r['dr4']))]; lg = [r for r in t if num(r['period']) > 8]; lgo = [r for r in lg if r not in at]
+        print(f"  {nm_}: answers {len(C)}; top {k2} of {len(t)} ({k2 / len(t):.4f}) said {mean(ps(r) for r in t):.4f}, at least {lower(k2, len(t)):.3f};"
+              f" exactly {kr} ({kr / len(t):.4f}) said {mean(num(r['p_right']) for r in t):.4f}, at least {lower(kr, len(t)):.3f}; log-loss, the old odds' less the new, {mean(d):+.4f} +- {sd / math.sqrt(len(d)):.4f}")
+        print(f"     top at the ratio {sum(two(r) for r in at):.0f} of {len(at)}, off it {sum(two(r) for r in t if r not in at):.0f} of {len(t) - len(at)}; over 8 days {sum(two(r) for r in lg):.0f} of {len(lg)}"
+              f" (off the ratio {sum(two(r) for r in lgo):.0f} of {len(lgo)}); G 19.5+ top {sum(two(r) for r in t if num(r['g_mag']) >= 19.5):.0f} of {sum(num(r['g_mag']) >= 19.5 for r in t)},"
+              f" every answer there {sum(two(r) for r in C if num(r['g_mag']) >= 19.5):.0f} of {sum(num(r['g_mag']) >= 19.5 for r in C)}")
+        w = [r for r in C if not yes(r, 'agreeing')]
+        print(f"     Gaia's period wrong: {len(w)} answers, right up to two {mean(two(r) for r in w):.3f}; right: {sum(yes(r, 'agreeing') for r in C)} answers, the odds expected {sum(1 - num(r['q']) for r in C):.0f}")
+        if nm_ != 'all three':
+            print('     fifths said/found (shown): ' + ', '.join(f"{mean(ps(r) for r in v):.3f}/{mean(two(r) for r in v):.3f}" for v in fifths(C, ps)))
+    print('  right up to two, said/found, in fixed bands (all three): ' + ' | '.join(
+        f"{lo:g} to {hi:g}: {len(v)} {mean(ps(r) for r in v):.3f}/{mean(two(r) for r in v):.3f}" for lo, hi in ((0, .05), (.05, .15), (.15, .3), (.3, .5), (.5, .7), (.7, .9), (.9, 1.01))
+        for v in [[r for r in C2 if lo <= ps(r) < hi]]))
+    mid = [r for r in C2 if .15 <= ps(r) < .5]
+    print(f"  said 0.15 to 0.5: {len(mid)}, said {mean(ps(r) for r in mid):.3f}, found {mean(two(r) for r in mid):.3f}; " + '; '.join(
+        f"{k} {len(v)} said {mean(ps(r) for r in v):.3f} found {mean(two(r) for r in v):.3f}" for k in ('fresh_disk', 'fresh_clouds', 'fresh_bulge') for v in [[r for r in mid if r['set'] == k]]))
+    fc = [r for r in C2 if r['set'] == 'fresh_clouds']
+    print('  the fresh Clouds at 0.5 to 0.7 and 0.7 to 0.9: ' + ', '.join(f"{mean(two(r) for r in v):.3f} of {len(v)}" for lo, hi in ((.5, .7), (.7, .9)) for v in [[r for r in fc if lo <= ps(r) < hi]]))
+    C1s = [r for r in C1 if r['p_two'] != '']
+    t1 = [r for r in C1s if ps(r) >= .9]; lg1 = [r for r in t1 if num(r['period']) > 8]; at1 = [r for r in lg1 if at_ratio(num(r['period']), num(r['dr4']))]
+    print(f"  the first test's pools under the table's odds (in sample): top {sum(two(r) for r in t1):.0f} of {len(t1)}; over 8 days {sum(two(r) for r in lg1):.0f} of {len(lg1)}"
+          f" (at the ratio {sum(two(r) for r in at1):.0f} of {len(at1)}); as scored with the odds fixed then, over 8 days {sum(two(r) for r in C1 if pf(r) >= .9 and num(r['period']) > 8):.0f}"
+          f" of {sum(1 for r in C1 if pf(r) >= .9 and num(r['period']) > 8)}")
+    sup = lambda r: num(r['half']) + num(r['double']) > 1e-3
+    for lab, C in (('fresh', C2), ('the pools, in sample', C1s)):
+        print(f"  the search's support, {lab}: right up to two without | with, by said band: " + ' | '.join(
+            f"{lo:g} to {hi:g}: {mean(two(r) for r in v0):.3f} of {len(v0)}, {mean(two(r) for r in v1):.3f} of {len(v1)}"
+            for lo, hi in ((.05, .15), (.15, .3), (.3, .5), (.5, .7), (.7, .9), (.9, 1.01)) for v in [[r for r in C if lo <= ps(r) < hi]]
+            for v0, v1 in [([r for r in v if not sup(r)], [r for r in v if sup(r)])]))
+
+# 11. Who had the third part's periods before: lists3g.csv (answers over 0.9)
+if G and os.path.exists(os.path.join(HERE, 'data', 'lists3g.csv')):
+    L = rows('lists3g.csv'); byg = {}
+    for x in L: byg.setdefault(x['source_id'], []).append(x)
+    print('\nwho had the third part\'s periods before (answers over 0.9):')
+    for head, D in (('the stars to solve alone', [r for r in SG if not r['test_set']]), ('the test stars among them', [r for r in SG if r['test_set']])):
+        srcs = {}          # list: {star: [(the found one, up to two) for each of its periods there]}
+        for r in D:
+            for x in byg.get(r['source_id'], []):
+                if num(x['period']) > 0:
+                    srcs.setdefault(x['source'], {}).setdefault(r['source_id'], []).append((abs(num(x['period']) / num(r['period']) - 1) < TOL, up_to_two(num(x['period']), num(r['period']))))
+        print(f"  {head}: {len(D)}; " + '; '.join(f"{k} {len(v)}, the found one {sum(any(a for a, _ in w) for w in v.values())}, up to two {sum(any(b for _, b in w) for w in v.values())}"
+                                          for k, v in sorted(srcs.items())))
+        had2 = {r['source_id'] for r in D if any(num(x['period']) > 0 and up_to_two(num(x['period']), num(r['period'])) for x in byg.get(r['source_id'], []))}
+        gs = {'any list, a period': len({sid for v in srcs.values() for sid in v}), 'the found one': len({sid for v in srcs.values() for sid, w in v.items() if any(a for a, _ in w)})}
+        own = {r['source_id'] for r in D if up_to_two(num(r['period']), num(r['gaia_period']))}
+        new = [r for r in D if r['source_id'] not in had2 and r['source_id'] not in own]
+        print(f"    {gs}, up to two {len(had2)}; nobody had it up to two: {len(D) - len(had2)} of {len(D)} ({pc((len(D) - len(had2)) / len(D))}); Gaia DR4's own among them {len(own - had2)};"
+              f" new {len(new)}, by where {cnt([where(r) for r in new])}; expected right up to two {sum(num(r['p_binary']) * num(r['p_two']) for r in new):.0f}, exactly {sum(num(r['p_binary']) * num(r['p_right']) for r in new):.0f}")
+
+# 12. The search's stability, looks after the tests: each star's four runs (the readings as they are, and three times with
+# 1e-7 mag of noise on every reading) in stability3g-fresh.csv (the fresh test's stars), stability3a.csv and
+# stability3f.csv (samples of 300 of the first two parts' published answers, both telescopes' readings noised)
+def runs_at(s, period, tol=1e-3):
+    """Of a star's four runs, how many give this period (to 0.1%), and how many give it up to two, with a route that answers."""
+    at = [s[f'route_{k}'] in ('joint', 'witness') and s[f'period_{k}'] != '' and abs(num(s[f'period_{k}']) / period - 1) < tol for k in range(4)]
+    two_ = [s[f'route_{k}'] in ('joint', 'witness') and s[f'period_{k}'] != '' and up_to_two(num(s[f'period_{k}']), period) for k in range(4)]
+    return sum(at), sum(two_)
+if os.path.exists(os.path.join(HERE, 'data', 'stability3g-fresh.csv')) and os.path.exists(os.path.join(HERE, 'data', 'tests3g.csv')):
+    R4 = {s['source_id']: s for s in rows('stability3g-fresh.csv')}
+    FR = [r for r in rows('tests3g.csv') if r['test'] == 'fresh' and r['answer'] == 'True' and r['theirs'] != 'True']
+    say(f"every fresh answer has its four runs ({len(FR)})", all(r['source_id'] in R4 for r in FR))
+    FR = [dict(r, n_at=runs_at(R4[r['source_id']], num(r['period']))) for r in FR if r['source_id'] in R4]
+    say("run 0 of the stability job is the fresh test's answer for every fresh star (to tests3g.csv's six figures)", all(R4[r['source_id']]['route_0'] == 'joint' and abs(num(R4[r['source_id']]['period_0']) / num(r['period']) - 1) < 1e-5 for r in FR))
+    st = lambda r: r['n_at'][0] == 4
+    print(f"\nthe fresh answers' stability (a look after the test): {len(FR)} answers, all four runs at the period {sum(st(r) for r in FR)}, up to two {sum(r['n_at'][1] == 4 for r in FR)}")
+    rt = lambda V, c='two': f"{sum(r[c] == 'True' for r in V)} of {len(V)} ({mean(r[c] == 'True' for r in V):.3f}, said {mean(num(r['p_right' if c == 'right' else 'p_two']) for r in V):.3f})" if V else '-'
+    for lo, hi in ((0, .05), (.05, .15), (.15, .3), (.3, .5), (.5, .7), (.7, .9), (.9, 1.01)):
+        V = [r for r in FR if lo <= num(r['p_two']) < hi]
+        print(f"  said {lo:g} to {hi:g}: right up to two, stable {rt([r for r in V if st(r)])}; not {rt([r for r in V if not st(r)])}")
+    V = [r for r in FR if num(r['p_two']) >= .9]
+    print(f"  said 0.9 or more, exactly right: stable {rt([r for r in V if st(r)], 'right')}; not {rt([r for r in V if not st(r)], 'right')}")
+    def noisy_at(s, period): return sum(s[f'route_{k}'] == 'joint' and s[f'period_{k}'] != '' and abs(num(s[f'period_{k}']) / period - 1) < 1e-3 for k in (1, 2, 3))
+    print("  as the table's runs_same says it (of the three reruns, at the period), right up to two by said band: 3 | 1 or 2 | 0")
+    for lo, hi in ((0, .05), (.05, .15), (.15, .3), (.3, .5), (.5, .7), (.7, .9), (.9, 1.01)):
+        V = [r for r in FR if lo <= num(r['p_two']) < hi]; g = lambda m: [r for r in V if m(noisy_at(R4[r['source_id']], num(r['period'])))]
+        print(f"    {lo:g} to {hi:g}: said {mean(num(r['p_two']) for r in V):.3f}; " + ' | '.join(rt(g(m)) for m in (lambda n: n == 3, lambda n: 1 <= n <= 2, lambda n: n == 0)))
+    def fits_better(s, period):
+        """rerun_fits_better as the table defines it: the run of the four with the lowest best misfit a reading isn't run 0, gave
+        another answer (not this period up to two) and beat run 0's by over 3 in chi-squared, in units of its own best fit a reading."""
+        runs = [(num(s[f'chi_{k}']), k) for k in range(4) if s[f'route_{k}'] == 'joint' and s[f'chi_{k}'] != '']
+        cb, b = min(runs); c0 = num(s['chi_0'])
+        return b > 0 and cb < c0 - .01 and not up_to_two(num(s[f'period_{b}']), period) and (c0 - cb) * (num(s['n_0']) - 10) / cb > 3
+    if 'chi_0' in next(iter(R4.values())):
+        fb = {r['source_id']: fits_better(R4[r['source_id']], num(r['period'])) for r in FR}
+        print(f"  a rerun fits better (rerun_fits_better's rule): {sum(fb.values())} of {len(FR)}; right up to two, with it | the others the reruns moved | kept by all three:")
+        for lo, hi in ((0, .15), (.15, .5), (.5, .9), (.9, 1.01)):
+            V = [r for r in FR if lo <= num(r['p_two']) < hi]; n3 = lambda r: noisy_at(R4[r['source_id']], num(r['period']))
+            print(f"    {lo:g} to {hi:g}: {rt([r for r in V if fb[r['source_id']]])} | {rt([r for r in V if not fb[r['source_id']] and n3(r) < 3])} | {rt([r for r in V if n3(r) == 3])}")
+for f, part, label in (('stability3a.csv', '3a', 'the first part'), ('stability3f.csv', '3a-flux', 'the second part')):
+    if not os.path.exists(os.path.join(HERE, 'data', f)): continue
+    R4 = {s['source_id']: s for s in rows(f)}; P = {r['source_id']: r for r in (T if part == '3a' else F) if r['answer'] in ('witness', 'joint')}
+    say(f"{label}'s {len(R4)} sampled stars are published answers", all(k in P for k in R4))
+    V = [(P[k], runs_at(s, num(P[k]['period']))) for k, s in R4.items() if k in P]
+    same_route = lambda k, s: all(s[f'route_{j}'] == P[k]['answer'] for j in range(4))
+    print(f"\n{label}'s published answers, a sample of {len(V)} (a look after publication): all four runs give the published period {sum(n == 4 for _, (n, _t) in V)},"
+          f" at least one {sum(n >= 1 for _, (n, _t) in V)}; up to two in all four {sum(t == 4 for _, (_n, t) in V)}; by answer: "
+          + ', '.join(f"{a} {sum(1 for r, _ in V if r['answer'] == a)}: all four {sum(1 for r, (n, _t) in V if r['answer'] == a and n == 4)}, up to two {sum(1 for r, (_n, t) in V if r['answer'] == a and t == 4)}"
+                      for a in ('witness', 'joint')))
+    print(f"  the route the same in all four runs: {sum(same_route(k, s) for k, s in R4.items() if k in P)} of {len(V)}")
+
 
 print('\nALL OK' if ok else '\nSOMETHING IS WRONG'); sys.exit(not ok)

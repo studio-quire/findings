@@ -1,0 +1,106 @@
+
+held out, at the ratio or not, by sky:
+                n      f    two
+ogle  atr                      
+False False   521  0.245  0.255
+      True    106  0.950  0.943
+True  False  1890  0.363  0.359
+      True    339  0.957  0.985
+at the ratio, which ratio (answer's frequency over DR4's): {1.5: (345, 0.983), 3.0: (71, 0.93), 0.75: (29, 1.0)}
+at the ratio by set:
+             n      f    two
+setname                     
+css          3  0.966  1.000
+dev_bulge   22  0.937  0.955
+dev_disk    16  0.951  1.000
+known      105  0.956  0.990
+outside     82  0.952  1.000
+tess        21  0.940  0.714
+test       196  0.961  0.985
+at the ratio by margin:
+                        n      f    two
+margin                                 
+(0.0, 3.0]             18  0.774  0.778
+(3.0, 10.0]            86  0.947  0.953
+(10.0, 30.0]          168  0.965  0.982
+(30.0, 1000000000.0]  173  0.970  1.000
+at the ratio by found period:
+                  n      f    two
+period                           
+(0.0, 0.5]        7  0.763  1.000
+(0.5, 1.0]       36  0.945  1.000
+(1.0, 8.0]      380  0.962  0.982
+(8.0, 10000.0]   22  0.924  0.818
+at the ratio by G:
+            n      f    two
+g_mag                      
+(0, 16]   194  0.951  0.959
+(16, 18]  116  0.963  0.991
+(18, 19]  104  0.961  0.981
+(19, 20]   31  0.941  1.000
+at the ratio, chi over 3 / f under 0.9: {False: {'size': 441, 'mean': 0.975}, True: {'size': 4, 'mean': 1.0}} {'size': 29.0, 'mean': 0.828}
+
+not at the ratio, top (f>=.9): {False: {'n': 9, 'f': 0.941, 'two': 0.889}, True: {'n': 84, 'f': 0.937, 'two': 0.94}}
+0.5-1 d by set (held out; and what draft 2's f said):
+             n     f2      f    two
+setname                            
+css          7  0.557  0.374  0.571
+dev_bulge   10  0.246  0.219  0.200
+dev_disk    10  0.422  0.239  0.100
+known       71  0.512  0.347  0.394
+outside     25  0.408  0.205  0.200
+tess        17  0.348  0.098  0.000
+test       165  0.479  0.311  0.303
+found period bands, all fitting rows:
+                   n     f2      f    two
+period                                   
+(0.0, 0.3]        92  0.045  0.028  0.011
+(0.3, 0.5]       149  0.045  0.055  0.060
+(0.5, 0.75]      158  0.431  0.254  0.222
+(0.75, 1.0]      147  0.504  0.339  0.374
+(1.0, 1.5]       243  0.568  0.579  0.527
+(1.5, 2.0]       229  0.591  0.629  0.620
+(2.0, 4.0]       729  0.573  0.612  0.650
+(4.0, 8.0]       601  0.495  0.504  0.498
+(8.0, 16.0]      350  0.212  0.215  0.251
+(16.0, 10000.0]  158  0.186  0.178  0.095
+leave one sky out with the flags:
+  judge off: n 627 said 0.337 found 0.372; top 103 said 0.965 found 0.951; at ratio said 0.953 found 0.943
+  judge ogle: n 2229 said 0.383 found 0.454; top 311 said 0.956 found 0.997; at ratio said 0.928 found 0.985
+
+agreeing answers at the ratio: 1 of 122 ; f mean 0.265 ; f>=.9: 2 ; f>=.7: 8
+ g_mag  p_other  period   dr4  truth  word  margin     f   atr
+19.415    0.549   3.313 2.191  2.191 other  21.797 0.813 False
+15.317    0.761   1.117 4.364  8.730 other 361.101 0.962 False
+17.974    0.972   3.193 5.839  5.839 other  21.573 0.737 False
+19.152    0.659   1.857 2.736  2.736 other  16.439 0.736 False
+18.674    0.525   1.128 3.383  6.767 other   3.406 0.969  True
+18.381    0.733   5.329 8.229  8.229 other  15.909 0.708 False
+19.207    0.699   3.500 4.926  4.926 other  18.409 0.777 False
+17.794    0.931   0.517 9.827  4.915 other  62.747 0.721 False
+at the ratio and wrong:   setname  g_mag  period    dr4  truth  word  margin     f
+     test 18.795   1.803  5.408  7.210   1/4   4.339 0.970
+     test 18.605   4.802  7.206  8.930 other   1.776 0.949
+     test 14.773   4.526  6.790  8.410 other   1.420 0.793
+    known 16.407   1.524  4.573  6.097   1/4  20.090 0.970
+     tess 14.069   9.071 13.606  2.268     4   6.921 0.862
+     tess 14.959  18.529 27.728  4.450 other   9.581 0.917
+     tess 14.283   1.487  2.231  1.488 other  20.942 0.970
+     tess 14.579  19.234 57.768  7.572 other   6.713 0.890
+     tess 14.830   7.330 21.989  7.854 other   1.232 0.835
+     tess 14.205   3.490  5.234  7.478 other  13.544 0.970
+dev_bulge 15.493  10.472 31.446  6.947 other   0.087 0.547
+
+development's DR4-wrong OGLE rows: relation 3/2 share 0.167 ; pools: {'disk': 0.351, 'clouds': 0.097, 'edge': 0.084}
+of relation-3/2 stars, answers at the ratio: 0.773 ; of the others: 0.021
+smallest cell: 39
+
+THE TEST simulated my way (pool stars matched on relation 3/2 or not, and G band):
+  odds exactly right, e 0: (1) 0.000 (2) 0.002 (3) 0.006 (4) 0.008 any 0.016   top 585, faint 387
+  odds exactly right, e 0.01: (1) 0.000 (2) 0.008 (3) 0.006 (4) 0.018 any 0.032   top 585, faint 387
+  odds exactly right, e 0.02: (1) 0.000 (2) 0.032 (3) 0.026 (4) 0.028 any 0.084   top 585, faint 387
+  by kind, e 0: (1) 0.000 (2) 0.000 (3) 0.002 (4) 0.006 any 0.008   top 585, faint 387
+  by kind, e 0.01: (1) 0.000 (2) 0.004 (3) 0.006 (4) 0.018 any 0.028   top 585, faint 387
+  by kind, e 0.02: (1) 0.002 (2) 0.012 (3) 0.020 (4) 0.022 any 0.054   top 585, faint 387
+  by kind, e 0.01, pools off N(0, 0.15): (1) 0.000 (2) 0.100 (3) 0.008 (4) 0.028 any 0.124   top 584, faint 387
+  by kind, e 0.01, pools off N(0, 0.3): (1) 0.008 (2) 0.228 (3) 0.012 (4) 0.072 any 0.248   top 584, faint 387

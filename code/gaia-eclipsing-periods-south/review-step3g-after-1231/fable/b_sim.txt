@@ -1,0 +1,46 @@
+1. the pools under the shape refit: answers said 0.9 or more a star, by OGLE's relation and p_binary
+                           stars                                    top                           
+pb                   (0.9, 0.95] (0.95, 0.98] (0.98, 1.001] (0.9, 0.95] (0.95, 0.98] (0.98, 1.001]
+set         cls                                                                                   
+pool_clouds 3/2               39           30            43       0.769        0.667         0.860
+            agreeing          83           79            73       0.036        0.013         0.014
+            other            385          336           254       0.174        0.155         0.205
+            rest              22           20            23       0.318        0.350         0.478
+pool_disk   3/2              102          123           249       0.863        0.894         0.944
+            agreeing         167           95            34       0.000        0.011         0.029
+            other            482          245            61       0.189        0.200         0.230
+            rest              36           28            24       0.444        0.464         0.875
+
+fresh_disk: 1369 stars, by relation {'other': 1000, 'agreeing': 217, '3/2': 95, 'rest': 57}; pool_disk: {'other': 788, '3/2': 474, 'agreeing': 296, 'rest': 88}
+  matched on relation: expected said 0.9 or more 316 (at the ratio 118; the design's sim: 531); median drawn 316
+     truth error 0.00: (1') 0.0003  (3') 0.0137  either 0.0137
+     truth error 0.01: (1') 0.0010  (3') 0.0330  either 0.0333
+     truth error 0.02: (1') 0.0137  (3') 0.0637  either 0.0717
+     (1') fails below found 0.903 at n 316 (said about 0.953)
+  matched on relation, stand-ins at p_binary 0.90-0.95 only: expected said 0.9 or more 296 (at the ratio 106; the design's sim: 531); median drawn 296
+     truth error 0.00: (1') 0.0000  (3') 0.0127  either 0.0127
+     truth error 0.01: (1') 0.0013  (3') 0.0433  either 0.0437
+     truth error 0.02: (1') 0.0183  (3') 0.0743  either 0.0833
+     (1') fails below found 0.903 at n 296 (said about 0.953)
+
+fresh_clouds: 732 stars, by relation {'other': 612, 'agreeing': 85, '3/2': 21, 'rest': 14}; pool_clouds: {'other': 975, 'agreeing': 235, '3/2': 112, 'rest': 65}
+  matched on relation: expected said 0.9 or more 131 (at the ratio 24; the design's sim: 152); median drawn 131
+     truth error 0.00: (1') 0.0083  (3') 0.0293  either 0.0353
+     truth error 0.01: (1') 0.0293  (3') 0.0457  either 0.0667
+     truth error 0.02: (1') 0.0883  (3') 0.0653  either 0.1333
+     (1') fails below found 0.903 at n 131 (said about 0.953)
+  matched on relation, stand-ins at p_binary 0.90-0.95 only: expected said 0.9 or more 130 (at the ratio 23; the design's sim: 152); median drawn 130
+     truth error 0.00: (1') 0.0100  (3') 0.0270  either 0.0353
+     truth error 0.01: (1') 0.0347  (3') 0.0460  either 0.0707
+     truth error 0.02: (1') 0.0940  (3') 0.0730  either 0.1467
+     (1') fails below found 0.903 at n 130 (said about 0.953)
+
+2. at the ratio over 8 d: one more term? (DR4-wrong rows, the shape refit's f as offset)
+  development  n  22 said 0.871 found 0.818; term -0.77 +- 0.70
+  pools        n  35 said 0.905 found 0.800; term -1.26 +- 0.50
+  both         n  57 said 0.892 found 0.807; term -1.09 +- 0.04
+
+3. a sky no fit has seen: OGLE's bulge lists at dec -28 and south, p_binary 0.8-0.9 (catalogue columns)
+  1342 stars; G 17 and fainter 1064; G median 18.38; p_other mean 0.906; DR4 within two 0.108; 3/2 among the others 0.042; dec -45.7 to -28.0
+  development's fitting rows in OGLE's sky: dec -28.0 to 22.0 ; south of -28: 0 of 2229
+  the pools' BLG answers (edge pool): 119 ; of them dec -28 and south: 109

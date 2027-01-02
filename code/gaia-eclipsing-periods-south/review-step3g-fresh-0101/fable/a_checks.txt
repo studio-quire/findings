@@ -1,0 +1,239 @@
+== 1. the scorer's rows against my own recomputation
+search rows: 3165 {'joint': 3145, 'none': 20} ; scored answers 2806 apart 359
+max |p_two - recomputed from odds-shape.json|: 0.0 ; p_right: 0.0
+max |p_two_frozen - recomputed from odds.json|: 0.0
+answers' period equals the search's row: True ; duplicated source_id in answers: 0
+`two` against a plain ratio test at 0.2% (1, 2, 1/2): disagree on 4 of 2806 ; of those in the top: 0
+        set  period    known   p_two   two word_ detail
+ fresh_disk 5.55901  5.56478 0.24944 False other  other
+fresh_bulge 4.57717  4.58274 0.22223 False other  other
+fresh_bulge 8.50073 17.03269 0.11631 False other  other
+fresh_bulge 1.94219  1.94280 0.80683 False other  other
+`right` against ratio 1 at 0.2%: disagree on 3
+known equals the catalogue's ogle_period: True ; p_other equal: True ; p_binary range 0.8084 0.8967
+
+the nine lines, my arithmetic (excused out; failing = short by over 5 points and 2 se):
+  fresh_disk (1'): n 319, said 0.9529, found 0.9875 +- 0.0118, holds; fails below 0.903; one-sided 95% lower bound on found 0.972
+  fresh_disk (3'): n 319, said 0.7875, found 0.8213 +- 0.0221, holds; fails below 0.738; one-sided 95% lower bound on found 0.782
+  fresh_disk (5'): frozen less shape +0.1127 +- 0.0113; recipe less shape +0.1095
+  fresh_clouds (1'): n 111, said 0.9518, found 0.9459 +- 0.0202, holds; fails below 0.902; one-sided 95% lower bound on found 0.896
+  fresh_clouds (3'): n 111, said 0.7941, found 0.7748 +- 0.0373, holds; fails below 0.720; one-sided 95% lower bound on found 0.700
+  fresh_clouds (5'): frozen less shape +0.0832 +- 0.0155; recipe less shape +0.0465
+  fresh_bulge (1'): n 122, said 0.9510, found 0.9836 +- 0.0195, holds; fails below 0.901; one-sided 95% lower bound on found 0.949
+  fresh_bulge (3'): n 122, said 0.7569, found 0.8197 +- 0.0374, holds; fails below 0.682; one-sided 95% lower bound on found 0.753
+  fresh_bulge (5'): frozen less shape +0.0866 +- 0.0132; recipe less shape +0.0896
+  all: top 552, found 0.9783, lower bound 0.965
+
+== 2. the middle's shape: bands, and offset + slope of found on said (all answers), by sky
+fresh_disk    offset alone -0.01 +- 0.09; with slope: offset -0.01 +- 0.10, slope 1.23 +- 0.07
+      said 0.15-0.5: n 225, said 0.292, found 0.209, logit offset -0.47 +- 0.17
+      said 0.5-0.9: n 254, said 0.733, found 0.760, logit offset +0.16 +- 0.15
+      said 0.15-0.9: n 479, said 0.526, found 0.501, logit offset -0.13 +- 0.11
+fresh_clouds  offset alone -0.52 +- 0.12; with slope: offset -0.53 +- 0.12, slope 1.07 +- 0.08
+      said 0.15-0.5: n 142, said 0.300, found 0.190, logit offset -0.63 +- 0.22
+      said 0.5-0.9: n 150, said 0.722, found 0.607, logit offset -0.56 +- 0.17
+      said 0.15-0.9: n 292, said 0.517, found 0.404, logit offset -0.59 +- 0.14
+fresh_bulge   offset alone -0.05 +- 0.10; with slope: offset -0.03 +- 0.11, slope 1.06 +- 0.07
+      said 0.15-0.5: n 201, said 0.294, found 0.209, logit offset -0.48 +- 0.18
+      said 0.5-0.9: n 175, said 0.730, found 0.766, logit offset +0.21 +- 0.18
+      said 0.15-0.9: n 376, said 0.497, found 0.468, logit offset -0.15 +- 0.12
+all           offset alone -0.15 +- 0.06; with slope: offset -0.14 +- 0.06, slope 1.12 +- 0.04
+      said 0.15-0.5: n 568, said 0.295, found 0.204, logit offset -0.51 +- 0.11
+      said 0.5-0.9: n 579, said 0.729, found 0.722, logit offset -0.04 +- 0.10
+      said 0.15-0.9: n 1147, said 0.514, found 0.466, logit offset -0.25 +- 0.07
+DR4-wrong answers only, found against f itself (what f is a model of):
+fresh_disk    offset -0.02 +- 0.10; slope fit -0.05, 1.21 +- 0.07
+      0.00-0.05:  217 0.016/0.018 | 0.05-0.15:  126 0.094/0.103 | 0.15-0.30:  100 0.220/0.120 | 0.30-0.50:   86 0.396/0.349 | 0.50-0.70:   89 0.604/0.539 | 0.70-0.90:  158 0.813/0.854 | 0.90-1.00:  331 0.956/0.988
+fresh_clouds  offset -0.54 +- 0.12; slope fit -0.56, 1.07 +- 0.08
+      0.00-0.05:  132 0.016/0.015 | 0.05-0.15:   98 0.091/0.051 | 0.15-0.30:   67 0.219/0.134 | 0.30-0.50:   62 0.394/0.258 | 0.50-0.70:   59 0.604/0.458 | 0.70-0.90:   82 0.811/0.707 | 0.90-1.00:  119 0.952/0.950
+fresh_bulge   offset -0.07 +- 0.10; slope fit -0.06, 1.06 +- 0.07
+      0.00-0.05:  284 0.015/0.021 | 0.05-0.15:  133 0.096/0.098 | 0.15-0.30:  105 0.218/0.219 | 0.30-0.50:   86 0.397/0.233 | 0.50-0.70:   66 0.605/0.636 | 0.70-0.90:  107 0.812/0.822 | 0.90-1.00:  127 0.952/0.976
+all           offset -0.16 +- 0.06; slope fit -0.17, 1.12 +- 0.04
+      0.00-0.05:  633 0.015/0.019 | 0.05-0.15:  357 0.094/0.087 | 0.15-0.30:  272 0.219/0.162 | 0.30-0.50:  234 0.396/0.282 | 0.50-0.70:  214 0.604/0.547 | 0.70-0.90:  347 0.812/0.810 | 0.90-1.00:  577 0.954/0.977
+
+== 3. the lower middle (said 0.15-0.5): which kind, and the search's support (flag: half + double over 1e-3, the design's (i))
+  all lower middle                                     n   568  said 0.295  found 0.204 +- 0.019  z -4.9
+    stars DR4 had right                                n    50  said 0.271  found 0.080 +- 0.062  z -3.1
+    DR4 wrong                                          n   518  said 0.297  found 0.216 +- 0.020  z -4.1
+  fresh_disk, support                                  n    83  said 0.287  found 0.373 +- 0.048  z +1.8
+  fresh_disk, no support                               n   142  said 0.295  found 0.113 +- 0.037  z -4.9
+  fresh_clouds, support                                n    44  said 0.316  found 0.318 +- 0.069  z +0.0
+  fresh_clouds, no support                             n    98  said 0.293  found 0.133 +- 0.045  z -3.6
+  fresh_bulge, support                                 n    96  said 0.282  found 0.333 +- 0.045  z +1.1
+  fresh_bulge, no support                              n   105  said 0.306  found 0.095 +- 0.044  z -4.8
+every band, all skies, by the flag:
+  said 0.00-0.05 support                               n   222  said 0.018  found 0.027 +- 0.009  z +1.0
+  said 0.00-0.05 no support                            n   489  said 0.017  found 0.016 +- 0.006  z -0.1
+  said 0.05-0.15 support                               n   139  said 0.093  found 0.151 +- 0.025  z +2.3
+  said 0.05-0.15 no support                            n   256  said 0.092  found 0.055 +- 0.018  z -2.1
+  said 0.15-0.30 support                               n   127  said 0.217  found 0.299 +- 0.036  z +2.3
+  said 0.15-0.30 no support                            n   186  said 0.216  found 0.059 +- 0.030  z -5.2
+  said 0.30-0.50 support                               n    96  said 0.387  found 0.406 +- 0.049  z +0.4
+  said 0.30-0.50 no support                            n   159  said 0.394  found 0.176 +- 0.038  z -5.7
+  said 0.50-0.70 support                               n    97  said 0.604  found 0.732 +- 0.049  z +2.6
+  said 0.50-0.70 no support                            n   126  said 0.593  found 0.476 +- 0.043  z -2.7
+  said 0.70-0.90 support                               n   169  said 0.813  found 0.905 +- 0.030  z +3.1
+  said 0.70-0.90 no support                            n   187  said 0.809  found 0.717 +- 0.028  z -3.2
+  said 0.90-1.00 support                               n   242  said 0.952  found 0.988 +- 0.014  z +2.6
+  said 0.90-1.00 no support                            n   310  said 0.952  found 0.971 +- 0.012  z +1.5
+the top group by the flag, each sky:
+  fresh_disk top, support                              n   129  said 0.953  found 0.992 +- 0.018  z +2.1
+  fresh_disk top, no support                           n   190  said 0.953  found 0.984 +- 0.015  z +2.1
+  fresh_clouds top, support                            n    42  said 0.953  found 0.976 +- 0.032  z +0.7
+  fresh_clouds top, no support                         n    69  said 0.951  found 0.928 +- 0.026  z -0.9
+  fresh_bulge top, support                             n    71  said 0.949  found 0.986 +- 0.026  z +1.4
+  fresh_bulge top, no support                          n    51  said 0.954  found 0.980 +- 0.029  z +0.9
+said 0.7-0.9 by the flag, each sky (what the flag would lift toward the top):
+  fresh_disk 0.7-0.9, support                          n    74  said 0.814  found 0.946 +- 0.045  z +3.0
+  fresh_disk 0.7-0.9, no support                       n    86  said 0.813  found 0.767 +- 0.042  z -1.1
+  fresh_clouds 0.7-0.9, support                        n    41  said 0.822  found 0.878 +- 0.059  z +0.9
+  fresh_clouds 0.7-0.9, no support                     n    48  said 0.795  found 0.604 +- 0.058  z -3.3
+  fresh_bulge 0.7-0.9, support                         n    54  said 0.805  found 0.870 +- 0.053  z +1.2
+  fresh_bulge 0.7-0.9, no support                      n    53  said 0.814  found 0.736 +- 0.053  z -1.5
+the flag's term over logit f, DR4-wrong answers, each sky's level free:
+  fresh_disk: level -0.50 +- 0.12, flag +1.25 +- 0.20  (share with support 0.391)
+  fresh_clouds: level -0.82 +- 0.16, flag +0.75 +- 0.26  (share with support 0.346)
+  fresh_bulge: level -0.65 +- 0.15, flag +1.16 +- 0.21  (share with support 0.427)
+
+== 4. the same flag split on what the odds were fitted on: the seen pools under the shape refit (in sample)
+pool_disk: 0.00-0.05:  205 0.019/0.024 | 0.05-0.15:  128 0.092/0.086 | 0.15-0.30:   89 0.218/0.371 | 0.30-0.50:   75 0.400/0.507 | 0.50-0.70:   77 0.605/0.740 | 0.70-0.90:  145 0.818/0.897 | 0.90-1.00:  639 0.960/0.986
+  pool_disk lower middle, support                      n    81  said 0.318  found 0.580 +- 0.050  z +5.2
+  pool_disk lower middle, no support                   n    83  said 0.285  found 0.289 +- 0.048  z +0.1
+pool_clouds: 0.00-0.05:  250 0.019/0.020 | 0.05-0.15:  160 0.094/0.094 | 0.15-0.30:  127 0.221/0.189 | 0.30-0.50:  126 0.388/0.302 | 0.50-0.70:  115 0.605/0.478 | 0.70-0.90:  138 0.809/0.703 | 0.90-1.00:  288 0.953/0.951
+  pool_clouds lower middle, support                    n    75  said 0.300  found 0.400 +- 0.052  z +1.9
+  pool_clouds lower middle, no support                 n   178  said 0.306  found 0.180 +- 0.034  z -3.7
+pool_edge: 0.00-0.05:   80 0.017/0.000 | 0.05-0.15:   51 0.099/0.118 | 0.15-0.30:   40 0.213/0.225 | 0.30-0.50:   40 0.391/0.250 | 0.50-0.70:   26 0.590/0.346 | 0.70-0.90:   48 0.826/0.812 | 0.90-1.00:   76 0.951/0.947
+  pool_edge lower middle, support                      n    26  said 0.303  found 0.385 +- 0.088  z +0.9
+  pool_edge lower middle, no support                   n    54  said 0.302  found 0.167 +- 0.061  z -2.2
+development's fitting rows (DR4 wrong), f held out (`hfull`), 0.15-0.5:
+  dev lower middle, support                            n   171  said 0.302  found 0.421 +- 0.034  z +3.5
+  dev lower middle, no support                         n   325  said 0.294  found 0.151 +- 0.025  z -5.8
+
+== 5. the middle's offset beside the pools', like with like
+fresh_disk n 479 -0.13 +- 0.11 | pool_disk n 386 +0.62 +- 0.12
+    DR4 wrong, not at the ratio    fresh n 434 -0.01 +- 0.11      pool n 350 +0.86 +- 0.13
+    DR4 wrong, at the ratio        fresh n 9                      pool n 9
+    DR4 right                      fresh n 36 -2.03 +- 0.63       pool n 27 -2.11 +- 0.65
+    OGLE relation other            fresh n 425 -0.01 +- 0.11      pool n 333 +0.85 +- 0.14
+    OGLE relation 3/2              fresh n 6                      pool n 8
+    said 0.15-0.5                  fresh n 225 -0.47 +- 0.17      pool n 164 +0.60 +- 0.16
+    said 0.5-0.9                   fresh n 254 +0.16 +- 0.15      pool n 222 +0.65 +- 0.19
+    middle's make-up: fresh at the ratio 0.021 pool 0.026 ; DR4 right fresh 0.075 pool 0.07
+fresh_clouds n 292 -0.59 +- 0.14 | pool_clouds n 506 -0.45 +- 0.10
+    DR4 wrong, not at the ratio    fresh n 266 -0.46 +- 0.14      pool n 453 -0.33 +- 0.11
+    DR4 wrong, at the ratio        fresh n 6                      pool n 12
+    DR4 right                      fresh n 20 -3.12 +- 1.05       pool n 41 -2.86 +- 0.74
+    OGLE relation other            fresh n 262 -0.46 +- 0.14      pool n 432 -0.36 +- 0.11
+    OGLE relation 3/2              fresh n 6                      pool n 10
+    said 0.15-0.5                  fresh n 142 -0.63 +- 0.22      pool n 253 -0.31 +- 0.15
+    said 0.5-0.9                   fresh n 150 -0.56 +- 0.17      pool n 253 -0.56 +- 0.13
+    middle's make-up: fresh at the ratio 0.024 pool 0.03 ; DR4 right fresh 0.068 pool 0.081
+fresh_bulge n 376 -0.15 +- 0.12 | pool_edge n 154 -0.42 +- 0.19
+    DR4 wrong, not at the ratio    fresh n 354 -0.12 +- 0.12      pool n 137 -0.26 +- 0.20
+    DR4 wrong, at the ratio        fresh n 9                      pool n 5
+    DR4 right                      fresh n 13                     pool n 12
+    OGLE relation other            fresh n 346 -0.11 +- 0.12      pool n 133 -0.27 +- 0.20
+    OGLE relation 3/2              fresh n 10                     pool n 3
+    said 0.15-0.5                  fresh n 201 -0.48 +- 0.18      pool n 80 -0.35 +- 0.27
+    said 0.5-0.9                   fresh n 175 +0.21 +- 0.18      pool n 74 -0.49 +- 0.26
+    middle's make-up: fresh at the ratio 0.024 pool 0.045 ; DR4 right fresh 0.035 pool 0.078
+inside the fresh skies by p_binary half (toward the target's band):
+  fresh_disk: p_binary under 0.85: n 266 -0.10 +- 0.14, top n   165  said 0.954  found 0.994 +- 0.016  z +2.4
+  fresh_disk: p_binary 0.85 up:    n 213 -0.16 +- 0.16, top n   154  said 0.951  found 0.981 +- 0.017  z +1.7
+  fresh_clouds: p_binary under 0.85: n 138 -0.51 +- 0.20, top n    44  said 0.946  found 0.955 +- 0.034  z +0.2
+  fresh_clouds: p_binary 0.85 up:    n 154 -0.66 +- 0.19, top n    67  said 0.955  found 0.940 +- 0.025  z -0.6
+  fresh_bulge: p_binary under 0.85: n 146 -0.17 +- 0.19, top n    51  said 0.951  found 0.980 +- 0.030  z +1.0
+  fresh_bulge: p_binary 0.85 up:    n 230 -0.14 +- 0.15, top n    71  said 0.951  found 0.986 +- 0.025  z +1.4
+
+== 6. the top over 8 d
+  fresh top off the ratio, over 8 d                    n    27  said 0.941  found 0.852 +- 0.045  z -2.0   P(this few or fewer | said) 0.0703
+  fresh top off the ratio, under 8 d                   n   390  said 0.949  found 0.982 +- 0.011  z +3.0   P(this few or fewer | said) 0.9998
+  fresh top at the ratio, over 8 d                     n    16  said 0.958  found 1.000 +- 0.050  z +0.8   P(this few or fewer | said) 1.0000
+  fresh top off the ratio, 4-8 d                       n    80  said 0.947  found 0.975 +- 0.025  z +1.1   P(this few or fewer | said) 0.9317
+  fresh top off the ratio, over 5 d                    n    71  said 0.947  found 0.930 +- 0.027  z -0.6   P(this few or fewer | said) 0.3279
+  pools' top (in sample) off the ratio, over 8 d       n    28  said 0.940  found 0.893 +- 0.045  z -1.1
+     pool_clouds                                       n    16  said 0.940  found 0.875 +- 0.059  z -1.1
+     pool_disk                                         n     7  said 0.949  found 0.857 +- 0.082  z -1.1
+     pool_edge                                         n     5  said 0.928  found 1.000 +- 0.115  z +0.6
+  pools' top (in sample) at the ratio, over 8 d        n    30  said 0.959  found 0.833 +- 0.036  z -3.5
+     pool_clouds                                       n    17  said 0.958  found 0.765 +- 0.049  z -4.0
+     pool_disk                                         n    10  said 0.958  found 0.900 +- 0.063  z -0.9
+     pool_edge                                         n     3  said 0.968  found 1.000 +- 0.102  z +0.3
+         set             ogle_id  g_mag    ng  period   known     dr4  p_two   two  right  flag detail       lead
+  fresh_disk  OGLE-GD-ECL-127121 17.131 104.0  9.9015  9.9011 65.1249 0.9266  True   True False    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-206116 17.948  87.0  9.4460  9.4460  4.7866 0.9623  True   True False    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-152990 17.771 105.0  8.8286  8.8285  9.3560 0.9211  True   True False    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-132923 17.864 104.0  8.2263  8.2264 67.4559 0.9145  True   True  True    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-094855 18.157  95.0  8.7137  5.4200  3.0297 0.9276 False  False False  other  -275.8990
+  fresh_disk  OGLE-GD-ECL-374476 17.813 105.0  9.9022  4.9509 47.6473 0.9689  True  False False    2/1        NaN
+  fresh_disk  OGLE-GD-ECL-317517 17.274 163.0 13.0573 13.0573 17.4220 0.9503  True   True  True    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-254134 17.272  97.0  9.5460  9.5462 16.5048 0.9196  True   True False    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-263665 17.130 101.0 10.4969 10.4968 26.2464 0.9611  True   True False    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-256079 19.292 100.0  8.4569  8.4570  2.1140 0.9688  True   True False    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-362533 18.663  98.0  8.7649  8.7650  0.2442 0.9611  True   True  True    1/1        NaN
+  fresh_disk  OGLE-GD-ECL-234054 18.163 119.0 14.9946 14.9948 30.5449 0.9608  True   True False    1/1        NaN
+fresh_clouds  OGLE-LMC-ECL-04138 19.651  78.0  9.6669  4.8334  1.3727 0.9683  True  False False    2/1        NaN
+fresh_clouds  OGLE-LMC-ECL-24083 18.579  79.0  8.2114 16.4222 12.4861 0.9170  True  False  True    1/2        NaN
+fresh_clouds  OGLE-LMC-ECL-54007 18.174 198.0 23.4770 23.4773 82.1687 0.9206  True   True False    1/1        NaN
+fresh_clouds  OGLE-LMC-ECL-38095 19.233 271.0 10.5424 10.4793 10.4088 0.9322 False  False False  other -1069.8329
+fresh_clouds  OGLE-LMC-ECL-34713 19.729 118.0 10.2749 10.2751 61.1593 0.9106  True   True False    1/1        NaN
+fresh_clouds  OGLE-LMC-ECL-50388 19.616 173.0 11.9857 11.9855  0.4803 0.9028  True   True False    1/1        NaN
+fresh_clouds  OGLE-LMC-ECL-33642 19.781  76.0  8.1934  4.0967  0.5121 0.9561  True  False False    2/1        NaN
+fresh_clouds  OGLE-LMC-ECL-33586 17.569  75.0 47.7927 95.5882  0.4197 0.9392  True  False  True    1/2        NaN
+fresh_clouds  OGLE-LMC-ECL-06281 19.260  84.0  8.5732  8.5734 11.3014 0.9606  True   True False    1/1        NaN
+fresh_clouds  OGLE-LMC-ECL-30830 19.303 138.0 11.5877 12.7609  9.2798 0.9362 False  False False  other  -423.5781
+fresh_clouds  OGLE-LMC-ECL-30331 19.763  97.0 13.4379 13.4403 26.5645 0.9292  True   True False    1/1        NaN
+fresh_clouds  OGLE-SMC-ECL-01329 19.294  83.0 11.1300 11.1294 10.5228 0.9647  True   True False    1/1        NaN
+fresh_clouds  OGLE-SMC-ECL-03448 17.225  78.0 37.6631 37.6978 27.3573 0.9692  True   True False    1/1        NaN
+ fresh_bulge OGLE-BLG-ECL-474219 19.883  48.0  8.9572  8.9574  4.3394 0.9579  True   True False    1/1        NaN
+ fresh_bulge OGLE-BLG-ECL-425951 18.465  51.0  8.2970  7.0250 28.6762 0.9121 False  False False  other  -107.7505
+
+== 7. the bulge: why the top is half the expected size; does the top hold at few readings
+fresh_disk: ng quartiles [60.0, 71.0, 88.0, 98.0, 108.0]; share of answers said 0.9 or more by ng: 0-50: 14 0.143, 50-70: 267 0.150, 70-100: 649 0.282, 100-1000: 261 0.360
+     fresh_disk ng 0-50 all answers                    n    14  said 0.429  found 0.286 +- 0.089  z -1.6 | top                                                  n     2  said 0.953  found 0.500 +- 0.149  z -3.0
+     fresh_disk ng 50-70 all answers                   n   267  said 0.397  found 0.371 +- 0.020  z -1.3 | top                                                  n    40  said 0.955  found 1.000 +- 0.033  z +1.4
+     fresh_disk ng 70-100 all answers                  n   649  said 0.494  found 0.516 +- 0.012  z +1.8 | top                                                  n   183  said 0.952  found 0.984 +- 0.016  z +2.0
+     fresh_disk ng 100-1000 all answers                n   261  said 0.540  found 0.517 +- 0.019  z -1.2 | top                                                  n    94  said 0.954  found 1.000 +- 0.022  z +2.1
+fresh_clouds: ng quartiles [64.0, 70.0, 75.0, 82.0, 106.0]; share of answers said 0.9 or more by ng: 0-50: 4 0.000, 50-70: 151 0.232, 70-100: 434 0.138, 100-1000: 71 0.225
+     fresh_clouds ng 0-50 all answers                  n     4  said 0.301  found 0.250 +- 0.182  z -0.3 | top                                                  none
+     fresh_clouds ng 50-70 all answers                 n   151  said 0.481  found 0.450 +- 0.026  z -1.2 | top                                                  n    35  said 0.956  found 0.971 +- 0.035  z +0.4
+     fresh_clouds ng 70-100 all answers                n   434  said 0.372  found 0.309 +- 0.016  z -4.0 | top                                                  n    60  said 0.952  found 0.967 +- 0.027  z +0.5
+     fresh_clouds ng 100-1000 all answers              n    71  said 0.472  found 0.408 +- 0.042  z -1.5 | top                                                  n    16  said 0.942  found 0.812 +- 0.058  z -2.2
+fresh_bulge: ng quartiles [43.0, 48.0, 58.0, 68.0, 75.0]; share of answers said 0.9 or more by ng: 0-50: 286 0.091, 50-70: 476 0.139, 70-100: 191 0.157, 100-1000: 1 0.000
+     fresh_bulge ng 0-50 all answers                   n   286  said 0.295  found 0.266 +- 0.018  z -1.6 | top                                                  n    26  said 0.949  found 1.000 +- 0.043  z +1.2
+     fresh_bulge ng 50-70 all answers                  n   476  said 0.350  found 0.338 +- 0.014  z -0.8 | top                                                  n    66  said 0.951  found 0.970 +- 0.026  z +0.7
+     fresh_bulge ng 70-100 all answers                 n   191  said 0.368  found 0.419 +- 0.023  z +2.2 | top                                                  n    30  said 0.952  found 1.000 +- 0.039  z +1.2
+     fresh_bulge ng 100-1000 all answers               n     1  said 0.102  found 1.000 +- 0.303  z +3.0 | top                                                  none
+pool_disk ng quartiles [56.0, 63.0, 79.0, 95.0, 105.0] ; top share 0.471
+target's catalogue columns only: its G: [17.2, 18.9, 19.92]
+
+== 8. q: does step 1's p say how many answers belong to stars DR4 had right?
+  fresh_disk: answers 1191, stars DR4 had right among them 84, the odds' sum of (1 - q) 65.9; in the lower middle: 28 against 20.7; set apart 177: said 0.727 found 0.751 +- 0.032
+  fresh_clouds: answers 660, stars DR4 had right among them 41, the odds' sum of (1 - q) 34.3; in the lower middle: 13 against 9.7; set apart 72: said 0.697 found 0.611 +- 0.051
+  fresh_bulge: answers 954, stars DR4 had right among them 46, the odds' sum of (1 - q) 41.0; in the lower middle: 9 against 11.2; set apart 90: said 0.656 found 0.756 +- 0.047
+
+== 9. (3') and P(right) below the top
+fresh_disk: 0.00-0.05:  298 0.015/0.010 | 0.05-0.15:  168 0.095/0.036 | 0.15-0.30:  124 0.220/0.153 | 0.30-0.50:  111 0.398/0.351 | 0.50-0.70:  160 0.598/0.550 | 0.70-0.90:  330 0.814/0.861 | 0.90-1.00:    0 nan/nan
+fresh_clouds: 0.00-0.05:  196 0.017/0.000 | 0.05-0.15:   98 0.091/0.051 | 0.15-0.30:   86 0.221/0.105 | 0.30-0.50:   71 0.393/0.296 | 0.50-0.70:   88 0.600/0.477 | 0.70-0.90:  121 0.808/0.793 | 0.90-1.00:    0 nan/nan
+fresh_bulge: 0.00-0.05:  372 0.014/0.008 | 0.05-0.15:  153 0.092/0.078 | 0.15-0.30:  101 0.214/0.089 | 0.30-0.50:  107 0.392/0.290 | 0.50-0.70:  101 0.602/0.594 | 0.70-0.90:  120 0.800/0.825 | 0.90-1.00:    0 nan/nan
+all: 0.00-0.05:  866 0.015/0.007 | 0.05-0.15:  419 0.093/0.055 | 0.15-0.30:  311 0.219/0.119 | 0.30-0.50:  289 0.395/0.315 | 0.50-0.70:  349 0.600/0.544 | 0.70-0.90:  571 0.810/0.839 | 0.90-1.00:    0 nan/nan
+
+== 10. the top's misses and near-excuses
+         set             ogle_id  g_mag    ng  period   known detail  p_two  flag       lead  own_n
+  fresh_disk  OGLE-GD-ECL-094855 18.157  95.0  8.7137  5.4200  other 0.9276 False  -275.8990    219
+  fresh_disk  OGLE-GD-ECL-323548 17.791  83.0  2.3745  7.1233    1/3 0.9546  True  -336.2134    201
+  fresh_disk  OGLE-GD-ECL-419504 19.431  48.0  2.5395  2.8853  other 0.9359 False  -144.7551    154
+  fresh_disk  OGLE-GD-ECL-472597 18.425  79.0  1.8944  3.4450  other 0.9638 False    31.2322    123
+fresh_clouds  OGLE-LMC-ECL-21260 19.711  71.0  1.1689  7.3474  other 0.9042 False  -298.3774    387
+fresh_clouds  OGLE-LMC-ECL-16847 20.150  60.0  1.1578  2.9249  other 0.9487 False -1434.4790    916
+fresh_clouds  OGLE-LMC-ECL-38095 19.233 271.0 10.5424 10.4793  other 0.9322 False -1069.8329    912
+fresh_clouds  OGLE-LMC-ECL-30830 19.303 138.0 11.5877 12.7609  other 0.9362 False  -423.5781    664
+fresh_clouds  OGLE-LMC-ECL-30732 18.797 141.0  4.8575  4.8805  other 0.9056 False  -758.2486    576
+fresh_clouds  OGLE-LMC-ECL-51694 19.236  78.0  3.7828  5.2188  other 0.9221  True  -451.5701    461
+ fresh_bulge OGLE-BLG-ECL-314743 18.571  51.0  7.3505  8.0313  other 0.9699  True -2759.4366   2254
+ fresh_bulge OGLE-BLG-ECL-425951 18.465  51.0  8.2970  7.0250  other 0.9121 False  -107.7505    126
+misses with OGLE's readings preferring the found period (lead over 0): 6 ; over 20: 3 ; over 50 (excused): 1 ; with under 40 OGLE readings: 0
+       set            ogle_id  period  known detail  p_two   lead  own_n
+fresh_disk OGLE-GD-ECL-143218   9.485  6.323    3/2  0.245 82.595    220
+fresh_disk OGLE-GD-ECL-478279   0.688  1.051  other  0.320 35.883    108
+fresh_disk OGLE-GD-ECL-472597   1.894  3.445  other  0.964 31.232    123

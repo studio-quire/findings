@@ -1,0 +1,216 @@
+== 1. Form B held out, the same tables as A's (said = A, saidB = B; both ten-fold, the same folds)
+
+by setname:
+               n      A      B    two  right
+setname                                     
+css           36  0.474  0.461  0.472  0.361
+dev_bright     4  0.215  0.133  0.000  0.000
+dev_bulge    155  0.371  0.310  0.361  0.297
+dev_disk      91  0.449  0.405  0.308  0.275
+known        560  0.478  0.505  0.521  0.396
+outside      394  0.475  0.393  0.434  0.320
+tess         193  0.340  0.310  0.233  0.155
+test        1423  0.428  0.454  0.448  0.354
+
+by sky:
+         n      A      B    two  right
+sky                                   
+off    627  0.432  0.369  0.372  0.270
+ogle  2229  0.437  0.455  0.454  0.358
+
+by gband:
+            n      A      B    two  right
+gband                                    
+(0, 14]   385  0.448  0.350  0.379  0.281
+(14, 16]  733  0.415  0.376  0.359  0.277
+(16, 17]  270  0.400  0.397  0.385  0.289
+(17, 18]  507  0.422  0.446  0.440  0.345
+(18, 19]  685  0.466  0.520  0.528  0.418
+(19, 22]  276  0.464  0.525  0.536  0.420
+
+by ngband:
+                n      A      B    two  right
+ngband                                       
+(0, 40]        41  0.338  0.327  0.341  0.268
+(40, 60]     1310  0.397  0.385  0.380  0.288
+(60, 80]     1087  0.457  0.464  0.471  0.379
+(80, 100]     283  0.502  0.510  0.516  0.389
+(100, 150]    122  0.533  0.578  0.549  0.418
+(150, 2000]    13  0.598  0.681  0.692  0.385
+
+by mband:
+                n      A      B    two  right
+mband                                        
+(-1.0, 1.0]  1507  0.216  0.215  0.206  0.141
+(1.0, 1.5]    844  0.579  0.582  0.601  0.456
+(1.5, 2.0]    343  0.817  0.818  0.825  0.700
+(2.0, 2.5]    122  0.924  0.911  0.877  0.762
+(2.5, 3.0]     28  0.962  0.960  1.000  0.929
+(3.0, 7.0]     12  0.970  0.970  0.917  0.750
+
+by plane:
+          n      A      B    two  right
+plane                                  
+False   463  0.432  0.366  0.365  0.261
+True   2393  0.437  0.450  0.450  0.353
+
+== 2. G within each sky (does fainter mean more often right inside one sky?)
+                 n      A      B    two
+sky  gband                             
+off  (0, 14]   283  0.452  0.354  0.399
+     (14, 16]  308  0.411  0.373  0.338
+     (16, 17]   20  0.451  0.448  0.400
+     (17, 18]   11  0.470  0.488  0.636
+     (18, 19]    5  0.409  0.438  0.200
+ogle (0, 14]   102  0.435  0.341  0.324
+     (14, 16]  425  0.419  0.378  0.374
+     (16, 17]  250  0.396  0.393  0.384
+     (17, 18]  496  0.421  0.445  0.435
+     (18, 19]  680  0.466  0.521  0.531
+     (19, 22]  276  0.464  0.525  0.536
+
+G within OGLE's sky by set (bulge, disk, test, known):
+                      n      A      B    two
+setname   gband                             
+dev_bulge (0, 14]    29  0.473  0.362  0.345
+          (14, 16]  126  0.348  0.299  0.365
+dev_disk  (0, 14]    26  0.381  0.294  0.308
+          (14, 16]   65  0.476  0.450  0.308
+known     (0, 14]    19  0.483  0.409  0.421
+          (14, 16]   85  0.485  0.458  0.412
+          (16, 17]   81  0.424  0.423  0.420
+          (17, 18]  136  0.435  0.465  0.493
+          (18, 19]  170  0.514  0.574  0.600
+          (19, 22]   69  0.530  0.592  0.667
+test      (0, 14]    28  0.414  0.316  0.250
+          (14, 16]  149  0.415  0.369  0.389
+          (16, 17]  169  0.383  0.379  0.367
+          (17, 18]  360  0.415  0.438  0.414
+          (18, 19]  510  0.450  0.503  0.508
+          (19, 22]  207  0.442  0.502  0.493
+
+margin band within sky (what the odds rest on):
+                     n      A      B    two
+sky  mband                                 
+off  (-1.0, 1.0]   330  0.212  0.154  0.170
+     (1.0, 1.5]    173  0.553  0.471  0.462
+     (1.5, 2.0]     66  0.779  0.714  0.682
+     (2.0, 2.5]     42  0.912  0.876  0.881
+     (2.5, 3.0]      8  0.944  0.936  1.000
+     (3.0, 7.0]      8  0.970  0.970  0.875
+ogle (-1.0, 1.0]  1177  0.217  0.232  0.216
+     (1.0, 1.5]    671  0.586  0.611  0.636
+     (1.5, 2.0]    277  0.826  0.843  0.859
+     (2.0, 2.5]     80  0.931  0.930  0.875
+     (2.5, 3.0]     20  0.969  0.969  1.000
+     (3.0, 7.0]      4  0.970  0.970  1.000
+
+== 3. Top group (said 0.9 or more), each form, held out
+form A: 203 of 2856 (7.1%); said 0.946, up to two 0.926 (misses 15); OGLE judges 147: up to two 0.939, right 0.857; at the cap 55, found 0.982
+   by sky: {'off': {'n': 56, 'said': 0.953, 'two': 0.893}, 'ogle': {'n': 147, 'said': 0.944, 'two': 0.939}}
+   by G band: {Interval(0, 14, closed='right'): {'n': 42, 'two': 0.833}, Interval(14, 16, closed='right'): {'n': 63, 'two': 0.905}, Interval(16, 17, closed='right'): {'n': 15, 'two': 1.0}, Interval(17, 18, closed='right'): {'n': 27, 'two': 0.926}, Interval(18, 19, closed='right'): {'n': 42, 'two': 1.0}, Interval(19, 22, closed='right'): {'n': 14, 'two': 1.0}}
+form B: 246 of 2856 (8.6%); said 0.944, up to two 0.947 (misses 13); OGLE judges 202: up to two 0.955, right 0.876; at the cap 72, found 0.986
+   by sky: {'off': {'n': 44, 'said': 0.949, 'two': 0.909}, 'ogle': {'n': 202, 'said': 0.942, 'two': 0.955}}
+   by G band: {Interval(0, 14, closed='right'): {'n': 31, 'two': 0.903}, Interval(14, 16, closed='right'): {'n': 55, 'two': 0.891}, Interval(16, 17, closed='right'): {'n': 15, 'two': 1.0}, Interval(17, 18, closed='right'): {'n': 41, 'two': 0.927}, Interval(18, 19, closed='right'): {'n': 77, 'two': 0.987}, Interval(19, 22, closed='right'): {'n': 27, 'two': 1.0}}
+
+form B's top-group misses (OGLE judges where exact_truth):
+          source_id  setname  g_mag    ng  period   truth     dr4   rel    margin  saidB   said
+3112698765196846208     test 17.224  73.0  3.3140  2.4855  0.5659   4/3   81.9034 0.9427 0.9223
+3107265494129877120     test 13.399  76.0  1.7425  3.7736  0.6671 other  145.4660 0.9213 0.9542
+4108986725233202304     test 17.789  70.0  1.4776  8.6348  0.2693 other   97.2934 0.9490 0.9262
+4269405849680566528     test 17.603  84.0  1.8823  5.0553  0.4174 other   63.8312 0.9413 0.8973
+4121726392858208384     test 18.072  74.0  1.1960  2.5803  0.6353 other   55.0596 0.9277 0.8751
+3126164896419164032    known 14.646  86.0  1.4617  7.3084  5.1117 other  152.2718 0.9496 0.9552
+5699138172617061248    known 14.909  99.0  2.1510  2.9422  0.2174 other   79.8349 0.9225 0.9123
+2248646830952630272  outside 13.404 109.0  1.9727  4.9070  2.8494 other   98.7522 0.9076 0.9286
+2534476457821420928  outside 15.874  61.0  3.4279  3.4330  2.3880 other   99.9044 0.9152 0.9365
+1939511130987900544  outside 14.778 115.0  9.5881 13.1960 28.2267 other 1084.4393 0.9700 0.9700
+ 368547334034677888  outside 12.858  75.0  2.3943  3.7413  0.2392 other  169.3738 0.9043 0.9565
+3035092932409667328 dev_disk 15.814 104.0  3.0024  4.4593  3.3444 other  133.6210 0.9684 0.9530
+5712800807183248000 dev_disk 14.169  97.0 12.5988 15.8457 13.7232 other  276.3291 0.9125 0.9080
+
+== 4. P(right) for the top group: share model (features1 less route) fitted ten-fold on rows right up to two in OGLE's sky
+held-out share on 1013 rows: said 0.787, found 0.787
+form A, OGLE judges, said up to two 0.9 or more: 147; P(right) said 0.816, found 0.857
+form B, OGLE judges, said up to two 0.9 or more: 202; P(right) said 0.812, found 0.876
+
+== 5. The agreeing stars (DR4 right by OGLE; `agree`, not fitted): their answers under both forms (odds fitted on all fitting rows)
+299 answers; DR4's own up to two 177 (0.592); the other 122: right up to two 4
+  form A on those 122: mean said 0.294; said 0.9 or more 1; 0.5 or more 28; quartiles [0.096, 0.229, 0.476]
+  form B on those 122: mean said 0.313; said 0.9 or more 2; 0.5 or more 32; quartiles [0.102, 0.234, 0.508]
+  their margins: [0.9, 2.2, 4.8, 10.1, 18.3, 361.1] ; the fitting rows': [1.0, 3.3, 9.1, 22.0, 57.5, 2724.1]
+  form B said by band, agreeing answers against fitting rows:
+            agree  fit
+(0.0, 0.1]     31  602
+(0.1, 0.3]     36  581
+(0.3, 0.5]     23  431
+(0.5, 0.7]     19  479
+(0.7, 0.9]     11  517
+(0.9, 1.0]      2  246
+  agreeing answers with B 0.5 or more:
+          source_id  g_mag   ng  period   truth     dr4   rel   margin      A      B  p_other
+4066560767723287040 19.415 56.0  3.3132  2.1906  2.1908 other  21.7969 0.7149 0.8221   0.5493
+4093527630484089600 16.092 60.0  2.1406  3.3551  6.7091 other  15.9091 0.6448 0.6091   0.9216
+4062146258575079936 15.092 71.0  0.5148 11.4839  5.7420 other  29.3746 0.7730 0.7371   0.8214
+4267550050168139776 17.416 71.0  6.8167  4.0327  4.0326 other  16.9851 0.6600 0.7444   0.5572
+4089345564970365184 19.219 39.0  3.2758  6.3974 12.8074 other  10.7570 0.5485 0.5721   0.9854
+4104773843356631936 17.640 71.0  5.4563 13.6407 13.6409 other  16.1851 0.6488 0.7460   0.5739
+4076772722530140544 16.910 57.0  7.0420  3.5209  1.7605   2/1  15.1273 0.6328 0.6309   0.5326
+4068988455054379264 18.917 68.0  5.4734  3.2489  3.2481 other   8.2476 0.4806 0.6596   0.6935
+4252621259258139008 16.142 72.0  3.0577  4.6248  2.3124 other  22.0748 0.7175 0.7364   0.5698
+4117346041592217216 18.581 64.0  3.2708  6.8503  6.8504 other   8.6180 0.4919 0.6321   0.5097
+4143759742532683648 18.149 48.0  0.6080  1.9088  0.9544 other  10.1536 0.5338 0.5560   0.8512
+3350207845322997376 14.331 47.0  0.5220  3.6531  1.8266 other  34.3242 0.7998 0.6130   0.5093
+4065772654086439936 18.021 64.0  0.9084  2.0035  2.0037 other   9.8916 0.5272 0.6313   0.9035
+4075597374598912256 17.039 56.0  0.9065  1.7038  1.7039 other  42.0466 0.8310 0.8053   0.5710
+4153656962087047936 15.317 76.0  1.1169  8.7304  4.3645 other 361.1015 0.9700 0.9700   0.7611
+4107041453025516032 16.678 46.0  1.9331  1.3671  0.6835 other  14.6391 0.6250 0.5412   0.8428
+4120786168631130624 17.366 51.0  1.8060  4.9198  2.4599 other   9.2124 0.5090 0.5007   0.9715
+4089857220166781312 18.401 46.0  0.5721  0.5739  1.1478 other   8.4929 0.4881 0.5131   0.5101
+4079584272479040896 17.974 57.0  3.1934  5.8391  5.8391 other  21.5728 0.7127 0.7635   0.9718
+4118188370579736192 18.862 63.0  1.0107  1.3386  0.6693 other   5.2807 0.3694 0.5232   0.9100
+2931821298467973632 18.178 88.0  1.8337  1.9052  1.9052 other   6.1640 0.4070 0.6243   0.6589
+4069265394516057472 19.359 53.0  2.9394  1.0653  2.1304 other   9.0896 0.5055 0.6345   0.5022
+4067772219061291136 19.152 45.0  1.8566  2.7363  2.7363 other  16.4392 0.6524 0.7092   0.6590
+4260445177824856704 15.602 66.0  4.2460  3.5464  1.7732 other  10.7774 0.5490 0.5108   0.9597
+4066057260089689728 18.381 66.0  5.3295  8.2293  8.2289 other  15.9093 0.6448 0.7606   0.7329
+4154109552880956416 19.207 59.0  3.4998  4.9256  4.9256 other  18.4089 0.6783 0.7977   0.6994
+4253598896903124096 19.105 53.0  2.3244  2.1217  1.0608 other   7.1476 0.4441 0.5599   0.5678
+4150032598127072512 19.420 49.0  0.8764  0.4382  0.2191   2/1  32.7511 0.7919 0.8550   0.9417
+4097662206455294336 18.242 60.0  1.8015  2.0250  2.0250 other  12.1555 0.5794 0.6730   0.5512
+4068850878679727616 19.023 59.0  7.3368  4.9376  2.4688 other  10.2285 0.5357 0.6736   0.5472
+4151820193561716864 19.269 46.0  6.4005  7.4324  7.4295 other   6.8658 0.4340 0.5146   0.7454
+4156762532681426944 17.794 93.0  0.5173  4.9154  9.8267 other  62.7473 0.8812 0.9453   0.9314
+
+== 6. How often the answer is DR4's own period (set apart), by DR4 right or wrong
+  DR4 wrong (all sets but agree): 3018 answers, DR4's own up to two 0.043
+  DR4 right (agree): 299 answers, DR4's own up to two 0.592
+  DR4 right (other sets): 108 answers, DR4's own up to two 0.870
+  DR4 wrong, by set: {'css': 0.053, 'dev_bright': 0.0, 'dev_bulge': 0.019, 'dev_disk': 0.032, 'known': 0.039, 'outside': 0.073, 'tess': 0.04, 'test': 0.04}
+  DR4 wrong, by G band: {Interval(0, 14, closed='right'): {'size': 419, 'mean': 0.057}, Interval(14, 16, closed='right'): {'size': 780, 'mean': 0.05}, Interval(16, 17, closed='right'): {'size': 289, 'mean': 0.059}, Interval(17, 18, closed='right'): {'size': 536, 'mean': 0.047}, Interval(18, 19, closed='right'): {'size': 712, 'mean': 0.028}, Interval(19, 22, closed='right'): {'size': 282, 'mean': 0.018}}
+  rows step 2's scoring called the list's mistake (left out of the fit): 34 {'outside': 14, 'known': 10, 'test': 9, 'css': 1}
+
+== 7. The mix: development, the pools, the target (catalogue columns only)
+public-v2 rows 4260, with a period 3546; target (rest less those) 11409
+                  set     n  G_med  G_under17  G_17_19  G_19up  plane  south  p_other  nopos
+  dev fit, OGLE's sky  2229  17.74      0.349    0.527   0.125  0.976  0.000    0.878      0
+         dev fit, off   627  14.16      0.974    0.026   0.000  0.348  0.003    0.857      0
+            dev agree   299  17.84      0.314    0.525   0.161  0.973  0.000    0.694      0
+    pool disk, judged  1350  18.23      0.000    0.779   0.221  1.000  1.000    0.864      0
+  pool disk, agreeing   296  18.20      0.000    0.774   0.226  1.000  1.000    0.673      0
+  pool clouds, judged  1152  18.72      0.076    0.531   0.393  0.000  1.000    0.870      0
+pool clouds, agreeing   235  18.60      0.089    0.583   0.328  0.000  1.000    0.694      0
+    pool edge, judged   346  18.47      0.182    0.500   0.318  0.509  0.971    0.894      0
+  pool edge, agreeing    74  18.27      0.216    0.473   0.311  0.568  0.973    0.719      0
+               target 11409  18.90      0.064    0.462   0.474  0.515  0.734    0.858     92
+
+step 1's p_other against the pools' own agreeing share (is it calibrated there?):
+  disk: agreeing 0.180 of 1646; mean 1 - p_other 0.171; by p_other band: {Interval(0.5, 0.7, closed='right'): (0.474, 0.408, 392), Interval(0.7, 0.9, closed='right'): (0.194, 0.189, 463), Interval(0.9, 0.97, closed='right'): (0.043, 0.063, 441), Interval(0.97, 1.0, closed='right'): (0.003, 0.015, 350)}
+  clouds: agreeing 0.169 of 1387; mean 1 - p_other 0.160; by p_other band: {Interval(0.5, 0.7, closed='right'): (0.412, 0.411, 301), Interval(0.7, 0.9, closed='right'): (0.226, 0.187, 390), Interval(0.9, 0.97, closed='right'): (0.068, 0.061, 322), Interval(0.97, 1.0, closed='right'): (0.003, 0.013, 374)}
+  edge: agreeing 0.176 of 420; mean 1 - p_other 0.137; by p_other band: {Interval(0.5, 0.7, closed='right'): (0.5, 0.397, 74), Interval(0.7, 0.9, closed='right'): (0.252, 0.181, 107), Interval(0.9, 0.97, closed='right'): (0.079, 0.062, 114), Interval(0.97, 1.0, closed='right'): (0.008, 0.013, 125)}
+
+Gaia readings (ng) of the target's rows in the column (only ng is read): [48.0, 59.0, 71.0, 86.0, 102.0] of 9609
+development fitting rows' ng: OGLE's sky [46.0, 50.0, 59.0, 68.0, 79.0] ; off [53.0, 62.0, 73.0, 88.0, 104.0]
+
+== 8. Development misses in OGLE's sky and OGLE's own readings (cached in ogle_lc/)
+misses 1216; with an OGLE id 1216; cached 1191; top group (B 0.9+) misses 9, cached 9

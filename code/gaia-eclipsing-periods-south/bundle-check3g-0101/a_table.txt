@@ -1,0 +1,100 @@
+rows 14955 dups 0 sorted True
+{'gaia alone': 11409, '3a': 2700, '3a-flux': 846} {'3a': {'gaia alone': 0, 'joint': 494, 'set apart': 0, 'witness': 2206}, '3a-flux': {'gaia alone': 0, 'joint': 90, 'set apart': 0, 'witness': 756}, 'gaia alone': {'gaia alone': 9567, 'joint': 0, 'set apart': 1842, 'witness': 0}}
+.parquet 165edb073c33f0b64bfafa700d0aa6021e4fdd6c4ddba05a989638c042bc62c6
+.csv.gz 86e1de98f595e5e00c3390f044daa85ec2de884dbc1a8eedd1cc92b44ee9324f
+165edb073c33f0b64bfafa700d0aa6021e4fdd6c4ddba05a989638c042bc62c6 *gaia-dr4-eclipsing-periods-south.parquet
+86e1de98f595e5e00c3390f044daa85ec2de884dbc1a8eedd1cc92b44ee9324f *gaia-dr4-eclipsing-periods-south.csv.gz
+
+deposit vs public-v3 equal (sorted):
+  yes
+first two parts rows 3546 3546
+  v2 answered rows identical
+new columns ['share_half', 'share_double', 'at_ratio', 'runs_same', 'runs_two', 'rerun_fits_better', 'p_gaia_period_right', 'set_apart_before'] non-null in first two parts {'share_half': 0, 'share_double': 0, 'at_ratio': 0, 'runs_same': 0, 'runs_two': 0, 'rerun_fits_better': 0, 'p_gaia_period_right': 0, 'set_apart_before': 0}
+v2 set apart 714 same ids True
+reason agrees True {'n_asassn': True, 'crowding': True, 'blend_excess': True, 'test_set': False, 'ra': True, 'dec': True, 'g_mag': True, 'gaia_period': True, 'p_binary': True, 'p_other': True, 'n_gaia': False}
+  n_gaia differs for 25 v2 zero: 25 v2 nan 0
+test_set changed {'-': {'-': 674, 'agree3': 0, 'pool_edge': 24, 'tess3': 0}, 'agree3': {'-': 0, 'agree3': 2, 'pool_edge': 0, 'tess3': 0}, 'tess3': {'-': 0, 'agree3': 0, 'pool_edge': 0, 'tess3': 14}}
+v2 set-apart rows: non-null columns beyond the carried: {'part': 714, 'ra': 714, 'dec': 714, 'g_mag': 714, 'gaia_period': 714, 'p_binary': 714, 'p_other': 714, 'answer': 714, 'apart': 714, 'n_asassn': 714, 'n_gaia': 714, 'blend_excess': 572, 'crowding': 581, 'test_set': 16}
+n_asassn/crowding in gaia alone outside 714: 0
+
+== third part
+answer  gaia alone  set apart
+w                            
+faintN        2376        521
+nopos           80         12
+otherN          38          5
+south         7073       1304
+offered 1525 {'south': 950, 'faintN': 559, 'nopos': 12, 'otherN': 4} >=.9 1525 >=.89995 1528
+south under G17 671
+other N: <12.5 43 rest []
+faintN min g 19.5 position NaN but g? 92
+median n_gaia all 71.0 answers 70.0
+{"Gaia's own period up to two": 1808, 'no period from the search': 34}
+p_gaia mean 0.7283052571911143 nonnull 1808
+expected two/right offered 1414.9410402898754 1163.3054829404318 candidates 8042
+not binaries 326.6594865322113 38.657994747161865
+0.15-.5 2015 ng>150 83 >=150 85
+at_ratio mine 760 agree 9567 9567 offered 668
+offered >8d 49 G>=19.5 776
+test_set {nan: 11027, 'pool_edge': 365, 'tess3': 14, 'agree3': 2, 'css3': 1} offered {nan: 1452, 'pool_edge': 70, 'tess3': 2, 'css3': 1} set apart before answered 615
+verdict groups (south |b|<10; the rest south, faintN, nopos; otherN): {'faintN': {False: 197, True: 362}, 'nopos': {False: 12, True: 0}, 'otherN': {False: 3, True: 1}, 'south': {False: 456, True: 494}}
+runs: all3 3579 0.3740984634681718 two3 4244 | offered all3 1317 0.8636065573770492 two3 1455 none 39 | under3 5988 208 0.13639344262295083 | fits 1353 8
+runs_two>=runs_same True null where set apart {'runs_same': 0, 'runs_two': 0, 'rerun_fits_better': 0, 'period': 0, 'p_two': 0, 'share_half': 0, 'at_ratio': 0}
+no ephemeris cols in third part 0
+Gaia-same among answers 0
+snippet: sure 4909 kept 4701 timed {'3a': 2530, '3a-flux': 845}
+epoch_other error empty {'3a': 142, '3a-flux': 35}
+periods third part range 0.16671152141115714 96.93850943269804 near_day offered 8
+
+== CSV vs Parquet
+14955 True
+source_id differ 0
+part                   empties differ 0 text differ 0
+ra                     empties differ 0 max abs 0 max rel 0 e.g. 45.494911
+dec                    empties differ 0 max abs 0 max rel 0 e.g. 3.800400
+g_mag                  empties differ 0 max abs 0 max rel 0 e.g. 10.406
+gaia_period            empties differ 0 max abs 4.98e-06 max rel 4.99e-08 e.g. 13.741909
+p_binary               empties differ 0 max abs 2.98e-08 max rel 3.22e-08 e.g. 0.9449
+p_other                empties differ 0 max abs 2.98e-08 max rel 5.88e-08 e.g. 0.5703
+answer                 empties differ 0 text differ 0
+apart                  empties differ 0 text differ 0
+period                 empties differ 0 max abs 4.99e-09 max rel 4.87e-10 e.g. 13.74190811
+p_two                  empties differ 0 max abs 5e-05 max rel 0.248 e.g. 0.9800
+p_right                empties differ 0 max abs 5e-05 max rel 1 e.g. 0.9193
+asassn_period          empties differ 0 max abs 5e-09 max rel 4.93e-10 e.g. 13.74190601
+asassn_agrees          empties differ 0 max abs 0 max rel 0 e.g. 0
+gaia_says              empties differ 0 text differ 0
+gaia_ratio             empties differ 0 max abs 0.0005 max rel 0.000486 e.g. 1.546
+gaia_corr              empties differ 0 max abs 5e-05 max rel 0.000444 e.g. 0.9942
+gaia_rival             empties differ 0 max abs 0.0495 max rel 0.000499 e.g. 0.5165
+gaia_inside            empties differ 0 max abs 0 max rel 0 e.g. 18
+n_asassn               empties differ 0 max abs 0 max rel 0 e.g. 3971
+n_gaia                 empties differ 0 max abs 0 max rel 0 e.g. 99
+blend_excess           empties differ 0 max abs 0 max rel 0 e.g. 0.008
+period_error           empties differ 0 max abs 4.79e-05 max rel 0.00478 e.g. 5.52e-05
+epoch_bjd_tdb          empties differ 0 max abs 5e-07 max rel 2.03e-13 e.g. 2459357.051539
+epoch_error            empties differ 0 max abs 0.000394 max rel 0.00484 e.g. 0.000999
+epoch_period_corr      empties differ 0 max abs 0.0005 max rel 1 e.g. -0.003
+epoch_other_bjd_tdb    empties differ 0 max abs 5e-07 max rel 2.03e-13 e.g. 2459367.609189
+epoch_other_error      empties differ 0 max abs 0.000495 max rel 0.0049 e.g. 0.00325
+other_phase            empties differ 0 max abs 5e-06 max rel 7.33e-05 e.g. 0.76828
+other_phase_error      empties differ 0 max abs 4.69e-05 max rel 0.00488 e.g. 0.000117
+depth                  empties differ 0 max abs 5e-05 max rel 0.00204 e.g. 0.3884
+depth_other            empties differ 0 max abs 5e-05 max rel 0.0723 e.g. 0.1379
+depths_alike           empties differ 0 max abs 0 max rel 0 e.g. 0
+ephemeris              empties differ 0 text differ 0
+crowding               empties differ 0 max abs 0 max rel 0 e.g. 1
+gap_asassn             empties differ 0 max abs 5e-05 max rel 0.028 e.g. 0.0036
+gap_both               empties differ 0 max abs 5e-05 max rel 0.028 e.g. 0.0036
+one_dip_a_cycle        empties differ 0 max abs 0 max rel 0 e.g. 0
+near_day               empties differ 0 max abs 0 max rel 0 e.g. 0
+test_set               empties differ 0 text differ 0
+share_half             empties differ 0 max abs 4.99e-05 max rel 0.000493 e.g. 0
+share_double           empties differ 0 max abs 5e-05 max rel 0.000484 e.g. 0.00393
+at_ratio               empties differ 0 max abs 0 max rel 0 e.g. 0
+runs_same              empties differ 0 max abs 0 max rel 0 e.g. 3
+runs_two               empties differ 0 max abs 0 max rel 0 e.g. 3
+rerun_fits_better      empties differ 0 max abs 0 max rel 0 e.g. 0
+p_gaia_period_right    empties differ 0 max abs 5e-05 max rel 0.000408 e.g. 0.8380
+set_apart_before       empties differ 0 text differ 0
+at 0.9000 in CSV but under .9: 3 CSV >.9 1525

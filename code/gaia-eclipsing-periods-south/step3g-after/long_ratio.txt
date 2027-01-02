@@ -1,0 +1,4 @@
+development, DR4-wrong   at the ratio over 8 d: n  22 said 0.871 found 0.818 | said 0.9+: n  17 said 0.963 found 0.941
+pools, DR4-wrong         at the ratio over 8 d: n  35 said 0.905 found 0.800 | said 0.9+: n  28 said 0.965 found 0.929
+pools, all answers       at the ratio over 8 d: n  40 said 0.882 found 0.700 | said 0.9+: n  30 said 0.959 found 0.833
+pools' answers at the ratio over 8 d, by kind: {False: {'n': 35, 'said': 0.896, 'q': 0.988, 'found': 0.8}, True: {'n': 5, 'said': 0.784, 'q': 0.915, 'found': 0.0}}

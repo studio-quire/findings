@@ -1,0 +1,78 @@
+1. ANSWERS: 11409 stars; {'gaia alone': 9567, 'set apart': 1842} | set apart: {"Gaia's own period up to two": 1808, 'no period from the search': 34}
+                stars  answers  said_09  gaia_own  none
+where                                                  
+brighter north     49       42        5         7     0
+faint north      2891     2372      558       508    11
+no position        92       80       12        11     1
+south            8377     7073      950      1282    22
+   test stars: {'pool_edge': 365, 'tess3': 14, 'agree3': 2, 'css3': 1} | answered: {'pool_edge': 314, 'tess3': 14, 'css3': 1, 'agree3': 1} | said 0.9 or more: {'pool_edge': 70, 'tess3': 2, 'css3': 1}
+   set apart before by 3a / 3a-flux: 714 | of them answered: 615 | said 0.9 or more: 41
+   the stars set apart as Gaia's own period: p_gaia_period_right mean 0.728 | quantiles .1 .5 .9 [0.54, 0.777, 0.849] | summed (expected right up to two): 1317
+
+2. ODDS: answers 9567 | said 0.9 or more 1525 (15.9%) | mean p_two 0.378 | mean p_right 0.291
+   summed p_binary x p_two, all answers: 3508 | over 0.9: 1415 | summed p_binary x p_right over 0.9: 1163 | p_binary of the target: mean 0.966
+   by G (rows) and |galactic latitude|:
+                          n  mean_p_two  said_09
+G            lat                                
+[0.0, 17.0)  [0, 10)    366       0.261       29
+             [10, 30)   209       0.222       11
+             [30, 91)    40       0.122        1
+[17.0, 18.0) [0, 10)    909       0.277       93
+             [10, 30)   879       0.261       70
+             [30, 91)   138       0.267        8
+[18.0, 19.0) [0, 10)   1229       0.336      166
+             [10, 30)  1066       0.313      111
+             [30, 91)   221       0.376       34
+[19.0, 19.5) [0, 10)    569       0.427      101
+             [10, 30)   462       0.426       88
+             [30, 91)   116       0.425       25
+[19.5, 30.0) [0, 10)   1912       0.495      468
+             [10, 30)  1116       0.476      243
+             [30, 91)   255       0.513       65
+   by where: {'brighter north': {'answers': 42, 'said_09': 5, 'mean_p_two': 0.215}, 'faint north': {'answers': 2372, 'said_09': 558, 'mean_p_two': 0.489}, 'no position': {'answers': 80, 'said_09': 12, 'mean_p_two': 0.321}, 'south': {'answers': 7073, 'said_09': 950, 'mean_p_two': 0.343}}
+   by at the ratio: {False: {'answers': 8807, 'said_09': 857, 'mean_p_two': 0.331}, True: {'answers': 760, 'said_09': 668, 'mean_p_two': 0.927}}
+   by period over 8 d: {False: {'answers': 7994, 'said_09': 1476, 'mean_p_two': 0.41}, True: {'answers': 1573, 'said_09': 49, 'mean_p_two': 0.219}}
+   by readings under 60: {False: {'answers': 6937, 'said_09': 1260, 'mean_p_two': 0.39}, True: {'answers': 2630, 'said_09': 265, 'mean_p_two': 0.346}}
+   by support (share_half + share_double over 1e-3): {False: {'answers': 5951, 'said_09': 854, 'mean_p_two': 0.343}, True: {'answers': 3616, 'said_09': 671, 'mean_p_two': 0.437}}
+   the top by ratio and over 8 d: {(False, False): 834, (False, True): 23, (True, False): 642, (True, True): 26}
+   period, days, all answers: quantiles .1 .5 .9 [0.48, 2.21, 11.22] | over 0.9: [0.67, 1.7, 5.24] | under 0.5 d among over 0.9: 31 | near a day among over 0.9: 8
+
+3. THE FOUND PERIOD AGAINST GAIA'S LISTED ONE (to 0.2%; a day off: a whole number of sidereal days apart at f or 2f)
+              all  said_09
+rel                       
+own             0        0
+twice           0        0
+half            0        0
+2/3           615      558
+3/2            40        1
+another n/m   530      158
+a day off       2        0
+none         8380      808
+   a day off by chance: 6
+
+4. WHO HAD THEM BEFORE (answers said 0.9 or more; a list period agreeing to 0.2%: "the found one"; or its half or double: "up to two")
+  the stars to solve alone: 1452
+                     stars_with_a_period  the_found_one  up_to_two  share_up_to_two
+source                                                                             
+atlas: dubious                         1              0          0            0.000
+gaiadr3                              730            122        214            0.293
+vsx: Gaia DR3                        725            121        211            0.291
+vsx: another survey                    7              4          4            0.571
+ztf                                    6              4          4            0.667
+    any list: a period for 734, the found one for 125, up to two for 217; nobody had it up to two: 1235 of 1452 (85.1%); no list had any period: 718
+    of those nobody had, Gaia DR4's own period up to two: 0; new against the lists and DR4: 1235 of 1452 (85.1%); expected right up to two 1140, exactly 934
+    new, by where: {'brighter north': 1, 'faint north': 491, 'no position': 12, 'south': 731}
+  the test stars among them: 73
+                     stars_with_a_period  the_found_one  up_to_two  share_up_to_two
+source                                                                             
+gaiadr3                               41              8         13            0.317
+vsx: Gaia DR3                         34              7         11            0.324
+vsx: another survey                   18             15         18            1.000
+    any list: a period for 52, the found one for 22, up to two for 29; nobody had it up to two: 44 of 73 (60.3%); no list had any period: 21
+    of those nobody had, Gaia DR4's own period up to two: 0; new against the lists and DR4: 44 of 73 (60.3%); expected right up to two 41, exactly 35
+
+5. A RELATIVE LOOK (not a test): answers said 0.9 or more, stars to solve alone, where a list naming another survey's own period has one
+   VSX's entries from other surveys, ASAS-SN's left out: 7 stars, the found one up to two 57.1% | where the list says Gaia's listing is wrong (7): 57.1% | by where: faint north 57% of 7
+   ATLAS's classed entries: none
+   ASAS-SN's own (its catalogue and VSX's ASASSN-V entries): none
+   ZTF's periodic variables: 6 stars, the found one up to two 66.7% | where the list says Gaia's listing is wrong (6): 66.7% | by where: faint north 67% of 6

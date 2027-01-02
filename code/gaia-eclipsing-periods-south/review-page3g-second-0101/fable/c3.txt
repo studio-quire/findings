@@ -1,0 +1,80 @@
+== table sets: run 0 against the table, and the reruns
+bright 731 answers 630 run0==table 630 ; all three 145 0.23 none 306 up to two all 173
+   offered 41 ns {0: 1, 1: 2, 2: 4, 3: 34} nt {1: 2, 2: 1, 3: 38}
+   said 0-0.05: 242 all three 0.095 none 0.645
+   said 0.05-0.15: 138 all three 0.116 none 0.587
+   said 0.15-0.3: 75 all three 0.200 none 0.467
+   said 0.3-0.5: 55 all three 0.273 none 0.382
+   said 0.5-0.7: 40 all three 0.425 none 0.200
+   said 0.7-0.9: 39 all three 0.641 none 0.103
+   said 0.9-1.01: 41 all three 0.829 none 0.024
+faint 300 answers 265 run0==table 265 ; all three 103 0.389 none 67 up to two all 136
+   offered 47 ns {0: 2, 1: 2, 2: 3, 3: 40} nt {1: 1, 3: 46}
+   said 0-0.05: 66 all three 0.106 none 0.455
+   said 0.05-0.15: 34 all three 0.206 none 0.353
+   said 0.15-0.3: 32 all three 0.188 none 0.312
+   said 0.3-0.5: 29 all three 0.276 none 0.241
+   said 0.5-0.7: 20 all three 0.600 none 0.150
+   said 0.7-0.9: 37 all three 0.622 none 0.081
+   said 0.9-1.01: 47 all three 0.851 none 0.043
+stale 21 answers 16 run0==table 16 ; all three 5 0.312 none 7 up to two all 5
+   offered 3 ns {3: 3} nt {3: 3}
+   said 0-0.05: 4 all three 0.000 none 0.500
+   said 0.05-0.15: 1 all three 0.000 none 1.000
+   said 0.15-0.3: 3 all three 0.333 none 0.667
+   said 0.3-0.5: 1 all three 0.000 none 0.000
+   said 0.5-0.7: 2 all three 0.000 none 0.500
+   said 0.7-0.9: 2 all three 0.500 none 0.500
+   said 0.9-1.01: 3 all three 1.000 none 0.000
+== fresh
+scored 2806 {'other': 1683, 'right': 826, 'half': 165, 'double': 132}
+columns two/right/theirs {False: 1683, True: 1123} {False: 2805, True: 1}
+after excusing 2805
+run0==scored 2805
+                n            found                 said                right              
+grp             0  1-2    3      0    1-2      3      0    1-2      3      0    1-2      3
+band                                                                                      
+[0.0, 0.05)   374  250   87  0.011  0.028  0.034  0.016  0.018  0.018  0.003  0.012  0.011
+[0.05, 0.15)  161  162   72  0.043  0.111  0.139  0.089  0.094  0.097  0.012  0.025  0.056
+[0.15, 0.3)   110  123   80  0.082  0.171  0.238  0.216  0.215  0.219  0.018  0.073  0.162
+[0.3, 0.5)     56  110   89  0.161  0.264  0.326  0.384  0.394  0.392  0.054  0.127  0.247
+[0.5, 0.7)     38   63  122  0.368  0.556  0.672  0.594  0.592  0.602  0.237  0.317  0.484
+[0.7, 0.9)     39   98  219  0.692  0.704  0.872  0.807  0.794  0.819  0.410  0.439  0.699
+[0.9, 1.01)    14   70  468  0.786  0.986  0.983  0.949  0.946  0.953  0.500  0.643  0.846
+                n  found   said
+band                           
+[0.0, 0.05)   711  0.020  0.017
+[0.05, 0.15)  395  0.089  0.092
+[0.15, 0.3)   313  0.157  0.216
+[0.3, 0.5)    255  0.263  0.391
+[0.5, 0.7)    223  0.587  0.598
+[0.7, 0.9)    356  0.806  0.811
+[0.9, 1.01)   552  0.978  0.952
+kept 169 0.284 0.31
+moved 399 0.17 0.288
+hi 552 two 540 ; ns3 468 460 exact 0.846 0.793 ; ns0 14 11 0.949 ; nt3 516
+                    n   ok
+set          grp          
+fresh_bulge  0      3    3
+             1-2   11   10
+             3    108  107
+fresh_clouds 0      3    2
+             1-2    6    6
+             3    102   97
+fresh_disk   0      8    6
+             1-2   53   53
+             3    258  256
+logit: const, logit said, stable [-0.469  1.045  0.737] [0.086 0.042 0.13 ]
+ with log margin too [-0.673  1.007  0.706  0.098] [0.161 0.048 0.131 0.065]
+ ns==0 mark instead [ 0.046  1.07  -0.957] [0.069 0.041 0.167]
+run 1 of the 552 offered stars, rerun period right up to two of OGLE: 525
+run 2 of the 552 offered stars, rerun period right up to two of OGLE: 523
+run 3 of the 552 offered stars, rerun period right up to two of OGLE: 529
+P(<=11 of 14 | 0.949)= 0.031628531279216034  P(<=80 of 84|.947) 0.6563274767726862 P(<=69+11 ...)
+hi by ns       n   ok   said  margin
+ns                         
+0    14   11  0.949  29.984
+1    30   30  0.950  25.426
+2    40   39  0.944  28.972
+3   468  460  0.953  45.095
+margin median by ns all {0: 3.5, 1: 5.22, 2: 6.04, 3: 18.75}

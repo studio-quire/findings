@@ -1,0 +1,94 @@
+test3: 433 stars, {'joint': 433}; DR4 right by the truth: 0
+misses' OGLE readings by phase: {'ogle4': 176}
+
+shown: test3: 433 stars with a truth; answers 390 (0 on stars DR4 had right); set apart as DR4's own period 43; none 0; misses 176, excused by OGLE's own readings 1
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+          source_id   set            ogle_id  g_mag  period  known  ratio simple      lead  own_n  p_two
+5931035444170387200 test3 OGLE-GD-ECL-437581 15.219  3.4908 2.7926   1.25        1152.2189    124 0.9645
+
+== criteria, test3:
+  (1) P(up to two), said 0.9 or more: n 136, said 0.9564, found 0.9926 +- 0.0175   raw 0.9854 of 137   holds
+  (3) P(right), same answers (OGLE's): n 136, said 0.7848, found 0.8088 +- 0.0338   raw 0.8029 of 137   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n    78  said 0.036 (0.002-0.083)  found 0.103 +- 0.021   over
+      fifth 2: n    78  said 0.176 (0.083-0.328)  found 0.244 +- 0.042   
+      fifth 3: n    77  said 0.549 (0.334-0.791)  found 0.468 +- 0.055   
+      fifth 4: n    78  said 0.918 (0.794-0.961)  found 0.936 +- 0.031   
+      fifth 5: n    78  said 0.967 (0.961-0.970)  found 1.000 +- 0.020   
+  (4): no answer at G 19.5 and fainter
+  -> all together: HOLDS
+
+== for the page (design: written before the test): said and found where the target lives
+  Gaia readings 60-100: n 263, said 0.4987, found 0.5247 +- 0.0200   not short
+  said 0.9 or more, not at the ratio: n 26, said 0.9423, found 0.9615 +- 0.0455   not short
+  said 0.9 or more, at the ratio: n 110, said 0.9598, found 1.0000 +- 0.0187   not short
+
+== by kind (shown; the odds can't see a star's kind, only p_other, so the DR4-right answers alone are said far more than they're found and the DR4-wrong ones a little less: what is judged is the mix the target holds)
+  DR4 wrong: n 389, said 0.529, found 0.550; said 0.9 or more 136, found 0.993; P(right) said 0.432, found 0.440
+
+shown, by at_ratio:
+            n   said    two  said_right  right
+at_ratio                                      
+False     267  0.339  0.345       0.287  0.281
+True      122  0.945  1.000       0.751  0.787
+
+shown, by period_band:
+                   n   said    two  said_right  right
+period_band                                          
+(0.0, 0.5]        14  0.028  0.000       0.022  0.000
+(0.5, 1.0]        22  0.261  0.091       0.226  0.045
+(1.0, 2.0]        35  0.540  0.343       0.425  0.143
+(2.0, 4.0]       103  0.729  0.786       0.588  0.612
+(4.0, 8.0]        97  0.695  0.784       0.575  0.711
+(8.0, 16.0]       70  0.380  0.429       0.323  0.357
+(16.0, 10000.0]   48  0.243  0.271       0.187  0.167
+
+shown, by relation:
+            n   said    two  said_right  right
+relation                                      
+3/2       119  0.872  0.891       0.698  0.706
+other     238  0.345  0.353       0.292  0.290
+the rest   32  0.623  0.750       0.487  0.562
+
+shown, by gband:
+               n   said   two  said_right  right
+gband                                           
+(0.0, 16.0]  389  0.529  0.55       0.432   0.44
+
+shown, by ngband:
+               n   said    two  said_right  right
+ngband                                           
+(40, 60]      22  0.233  0.227       0.185  0.136
+(60, 80]     113  0.442  0.478       0.365  0.398
+(80, 100]    143  0.550  0.566       0.447  0.455
+(100, 150]   107  0.651  0.664       0.533  0.523
+(150, 2000]    4  0.617  0.750       0.503  0.500
+
+shown, by pband:
+               n   said    two  said_right  right
+pband                                            
+(0.5, 0.7]   101  0.449  0.554       0.352  0.465
+(0.7, 0.9]   117  0.559  0.538       0.452  0.410
+(0.9, 0.97]   97  0.643  0.691       0.534  0.557
+(0.97, 1.0]   74  0.443  0.378       0.378  0.297
+
+shown, by plane:
+         n   said   two  said_right  right
+plane                                     
+True   389  0.529  0.55       0.432   0.44
+
+shown, by set:
+         n   said   two  said_right  right
+set                                       
+test3  389  0.529  0.55       0.432   0.44
+
+shown: set apart as DR4's own period, 43: P(DR4's period right) said 0.663, found 0.000
+             n   said  found
+p_dr4_right                 
+0            9  0.400    0.0
+1            8  0.590    0.0
+2            9  0.704    0.0
+3            8  0.781    0.0
+4            9  0.843    0.0
+shown, test3: a (DR4's own period back when DR4 is right) nan of 0; w 0.099 of 433; r (agreeing answers up to two) nan of 0

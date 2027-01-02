@@ -1,5 +1,5 @@
-ok    4260 rows, one a star, sorted by source_id
-ok    3a's part: 2816 rows; 3a-flux's: 1444
+ok    14955 rows, one a star, sorted by source_id
+ok    3a's part: 2816 rows; 3a-flux's: 1444; the third part's: 11409, 714 of them set apart before
 
 answers: {'joint': 494, 'set apart': 116, 'witness': 2206}; set apart, why: {'heavy blend, no yes': 47, 'joint on under 200 visits': 14, 'no ASAS-SN answer': 55}
   no ASAS-SN answer: 55, brighter than G 9: 41
@@ -238,5 +238,103 @@ ok    the after-test rule (blend_excess over 1.5 and gaia_corr under 0.5) moves 
   as uncrowded as the fainter part's median answer (23%): 54 of 528
   the floor on the fainter part's answers: a median 11.8 minutes, against epoch_error's 2.6; the two in quadrature 12.6; crowding 50% or under 656, over 190
   ok ephemerides carried to the end of 2027 with the floor: a median 32.7 minutes, 90% under 76.8
+ok    the third part: 11409 rows
+
+the third part: answers {'gaia alone': 9567, 'set apart': 1842}; set apart, why: {"Gaia's own period up to two": 1808, 'no period from the search': 34}
+  south: 8377 stars, 7073 answers, 950 over 0.9
+  faint north: 2891 stars, 2372 answers, 558 over 0.9
+  no position: 92 stars, 80 answers, 12 over 0.9
+  bright north: 43 stars, 38 answers, 4 over 0.9
+  north, in reach: 6 stars, 4 answers, 1 over 0.9
+  south brighter than G 17: 671; median G readings 71
+  said over 0.9: 1525; at 0.9000 3; summed p_binary x p_two 1415, x p_right 1163; not binaries by p_binary: answers 327, the 0.9s 39
+  the 0.9s: at_ratio 668; over 8 days 49; G 19.5 and fainter 776; by the verdict they stand on {'every sky': 5, 'the Clouds': 1026, 'the disk': 494}
+ok    at_ratio as the column says (2/3, 1/3 or 4/3 of Gaia's period)
+  answers listed at 0.15 to 0.5: 2017; over 150 G readings 83; with support (share_half + share_double over 0.001) 3616
+  set apart as Gaia's own period: 1808, p_gaia_period_right mean 0.728, summed 1317
+ok    a star set apart as Gaia's own period has Gaia's period up to two as the search's and no answer
+  test_set: {'agree3': 2, 'css3': 1, 'pool_edge': 365, 'tess3': 14}; of them over 0.9 {'css3': 1, 'pool_edge': 70, 'tess3': 2}; set apart before {'3a': 116, '3a-flux': 598}, answered now 615
+  the found period against Gaia's listed one, all answers / the 0.9s: own 0/0, twice 0/0, half 0/0, 2/3 615/558, 3/2 40/1, another n/m 530/158, a day off 2/0, none 8380/808
+ok    runs_same and runs_two: 0 to 3 for every answer of the third part, runs_two at least runs_same, empty where set apart
+  answers: all three reruns at the period 3579 of 9567 (37.4%), up to two 4244 (44.4%); none at the period 2970, none up to two 2627
+  the 0.9s: all three reruns at the period 1317 of 1525 (86.4%), up to two 1455 (95.4%); none at the period 39, none up to two 12
+    G 0 to 17: answers 630, all three at the period 23.0%; the 0.9s 41, 82.9%
+    G 17 to 19.5: answers 5653, all three at the period 31.8%; the 0.9s 708, 84.2%
+    G 19.5 to 30: answers 3284, all three at the period 49.8%; the 0.9s 776, 88.5%
+ok    rerun_fits_better: 1 or 0 for every answer of the third part, empty where set apart
+  rerun_fits_better: answers 1353 of 9567; the 0.9s 8 of 1525
+
+the third part's first test (the odds fixed then): 3453 stars, 2924 answers, set apart as Gaia's own 526, none 3, excused 1
+  pooled: answers 2923; right less said, all -69; top 828 of 859 said 0.9578; G 19.5+ 234 of 370 said 0.6353 found 0.6324
+     fifths said/found: 0.064/0.062 (585), 0.275/0.252 (584), 0.595/0.487 (585), 0.881/0.878 (584), 0.967/0.985 (585)
+  pool_disk: answers 1358; right less said, all +48; top 555 of 566 said 0.9613; G 19.5+ 83 of 99 said 0.7317 found 0.8384
+     fifths said/found: 0.082/0.096 (272), 0.381/0.424 (271), 0.764/0.842 (272), 0.958/0.970 (271), 0.969/0.996 (272)
+  pool_clouds: answers 1204; right less said, all -93; top 220 of 233 said 0.9504; G 19.5+ 125 of 221 said 0.6047 found 0.5656
+     fifths said/found: 0.056/0.058 (241), 0.233/0.183 (241), 0.485/0.258 (240), 0.773/0.664 (241), 0.949/0.946 (241)
+  pool_edge: answers 361; right less said, all -24; top 53 of 60 said 0.9543; G 19.5+ 26 of 50 said 0.5793 found 0.5200
+     fifths said/found: 0.046/0.027 (73), 0.184/0.167 (72), 0.432/0.222 (72), 0.740/0.708 (72), 0.941/0.889 (72)
+
+the third part's fresh test (the refitted odds): 3165 stars, 2806 answers, set apart as Gaia's own 339, none 20, excused 1 (in a top group: 0)
+  set apart as Gaia's own period, p_gaia_period_right said/found (Gaia's period OGLE's up to two): fresh_disk 0.727/0.751 (177); fresh_clouds 0.697/0.611 (72); fresh_bulge 0.656/0.756 (90); all three 0.702/0.723 (339)
+  fresh_disk: answers 1191; top 315 of 319 (0.9875) said 0.9529, at least 0.972; exactly 262 (0.8213) said 0.7875, at least 0.782; log-loss, the old odds' less the new, +0.1127 +- 0.0113
+     top at the ratio 96 of 97, off it 219 of 222; over 8 days 22 of 23 (off the ratio 11 of 12); G 19.5+ top 39 of 39, every answer there 58 of 83
+     Gaia's period wrong: 1107 answers, right up to two 0.514; right: 84 answers, the odds expected 66
+     fifths said/found (shown): 0.017/0.013, 0.123/0.092, 0.454/0.416, 0.852/0.895, 0.963/0.992
+  fresh_clouds: answers 660; top 105 of 111 (0.9459) said 0.9518, at least 0.896; exactly 86 (0.7748) said 0.7941, at least 0.700; log-loss, the old odds' less the new, +0.0832 +- 0.0155
+     top at the ratio 16 of 16, off it 89 of 95; over 8 days 14 of 16 (off the ratio 11 of 13); G 19.5+ top 49 of 51, every answer there 96 of 182
+     Gaia's period wrong: 619 answers, right up to two 0.372; right: 41 answers, the odds expected 34
+     fifths said/found (shown): 0.015/0.023, 0.088/0.053, 0.303/0.182, 0.691/0.553, 0.941/0.947
+  fresh_bulge: answers 954; top 120 of 122 (0.9836) said 0.9510, at least 0.949; exactly 100 (0.8197) said 0.7569, at least 0.753; log-loss, the old odds' less the new, +0.0866 +- 0.0132
+     top at the ratio 22 of 22, off it 98 of 100; over 8 days 3 of 4 (off the ratio 1 of 2); G 19.5+ top 19 of 19, every answer there 36 of 94
+     Gaia's period wrong: 908 answers, right up to two 0.348; right: 46 answers, the odds expected 41
+     fifths said/found (shown): 0.006/0.000, 0.046/0.058, 0.178/0.189, 0.541/0.497, 0.914/0.921
+  all three: answers 2805; top 540 of 552 (0.9783) said 0.9523, at least 0.965; exactly 448 (0.8116) said 0.7821, at least 0.782; log-loss, the old odds' less the new, +0.0969 +- 0.0075
+     top at the ratio 134 of 135, off it 406 of 417; over 8 days 39 of 43 (off the ratio 23 of 27); G 19.5+ top 107 of 109, every answer there 190 of 359
+     Gaia's period wrong: 2634 answers, right up to two 0.423; right: 171 answers, the odds expected 141
+  right up to two, said/found, in fixed bands (all three): 0 to 0.05: 711 0.017/0.020 | 0.05 to 0.15: 395 0.092/0.089 | 0.15 to 0.3: 313 0.216/0.157 | 0.3 to 0.5: 255 0.391/0.263 | 0.5 to 0.7: 223 0.598/0.587 | 0.7 to 0.9: 356 0.811/0.806 | 0.9 to 1.01: 552 0.952/0.978
+  said 0.15 to 0.5: 568, said 0.295, found 0.204; fresh_disk 225 said 0.292 found 0.209; fresh_clouds 142 said 0.300 found 0.190; fresh_bulge 201 said 0.294 found 0.209
+  the fresh Clouds at 0.5 to 0.7 and 0.7 to 0.9: 0.426 of 61, 0.730 of 89
+  the first test's pools under the table's odds (in sample): top 976 of 1003; over 8 days 50 of 58 (at the ratio 25 of 30); as scored with the odds fixed then, over 8 days 38 of 47
+  the search's support, fresh: right up to two without | with, by said band: 0.05 to 0.15: 0.055 of 256, 0.151 of 139 | 0.15 to 0.3: 0.059 of 186, 0.299 of 127 | 0.3 to 0.5: 0.176 of 159, 0.406 of 96 | 0.5 to 0.7: 0.476 of 126, 0.732 of 97 | 0.7 to 0.9: 0.717 of 187, 0.905 of 169 | 0.9 to 1.01: 0.971 of 310, 0.988 of 242
+  the search's support, the pools, in sample: right up to two without | with, by said band: 0.05 to 0.15: 0.062 of 240, 0.172 of 99 | 0.15 to 0.3: 0.171 of 170, 0.430 of 86 | 0.3 to 0.5: 0.248 of 145, 0.521 of 96 | 0.5 to 0.7: 0.430 of 135, 0.759 of 83 | 0.7 to 0.9: 0.740 of 181, 0.880 of 150 | 0.9 to 1.01: 0.968 of 554, 0.980 of 449
+
+who had the third part's periods before (answers over 0.9):
+  the stars to solve alone: 1452; atlas: dubious 1, the found one 0, up to two 0; gaiadr3 730, the found one 122, up to two 214; vsx: Gaia DR3 725, the found one 121, up to two 211; vsx: another survey 7, the found one 4, up to two 4; ztf 6, the found one 4, up to two 4
+    {'any list, a period': 734, 'the found one': 125}, up to two 217; nobody had it up to two: 1235 of 1452 (85.1%); Gaia DR4's own among them 0; new 1235, by where {'faint north': 491, 'no position': 12, 'north, in reach': 1, 'south': 731}; expected right up to two 1140, exactly 934
+  the test stars among them: 73; gaiadr3 41, the found one 8, up to two 13; vsx: Gaia DR3 34, the found one 7, up to two 11; vsx: another survey 18, the found one 15, up to two 18
+    {'any list, a period': 52, 'the found one': 22}, up to two 29; nobody had it up to two: 44 of 73 (60.3%); Gaia DR4's own among them 0; new 44, by where {'faint north': 1, 'south': 43}; expected right up to two 41, exactly 35
+ok    every fresh answer has its four runs (2805)
+ok    run 0 of the stability job is the fresh test's answer for every fresh star (to tests3g.csv's six figures)
+
+the fresh answers' stability (a look after the test): 2805 answers, all four runs at the period 1137, up to two 1330
+  said 0 to 0.05: right up to two, stable 3 of 87 (0.034, said 0.018); not 11 of 624 (0.018, said 0.017)
+  said 0.05 to 0.15: right up to two, stable 10 of 72 (0.139, said 0.097); not 25 of 323 (0.077, said 0.091)
+  said 0.15 to 0.3: right up to two, stable 19 of 80 (0.237, said 0.219); not 30 of 233 (0.129, said 0.215)
+  said 0.3 to 0.5: right up to two, stable 29 of 89 (0.326, said 0.392); not 38 of 166 (0.229, said 0.391)
+  said 0.5 to 0.7: right up to two, stable 82 of 122 (0.672, said 0.602); not 49 of 101 (0.485, said 0.593)
+  said 0.7 to 0.9: right up to two, stable 191 of 219 (0.872, said 0.819); not 96 of 137 (0.701, said 0.798)
+  said 0.9 to 1.01: right up to two, stable 460 of 468 (0.983, said 0.953); not 80 of 84 (0.952, said 0.947)
+  said 0.9 or more, exactly right: stable 396 of 468 (0.846, said 0.793); not 52 of 84 (0.619, said 0.719)
+  as the table's runs_same says it (of the three reruns, at the period), right up to two by said band: 3 | 1 or 2 | 0
+    0 to 0.05: said 0.017; 3 of 87 (0.034, said 0.018) | 7 of 250 (0.028, said 0.018) | 4 of 374 (0.011, said 0.016)
+    0.05 to 0.15: said 0.092; 10 of 72 (0.139, said 0.097) | 18 of 162 (0.111, said 0.094) | 7 of 161 (0.043, said 0.089)
+    0.15 to 0.3: said 0.216; 19 of 80 (0.237, said 0.219) | 21 of 123 (0.171, said 0.215) | 9 of 110 (0.082, said 0.216)
+    0.3 to 0.5: said 0.391; 29 of 89 (0.326, said 0.392) | 29 of 110 (0.264, said 0.394) | 9 of 56 (0.161, said 0.384)
+    0.5 to 0.7: said 0.598; 82 of 122 (0.672, said 0.602) | 35 of 63 (0.556, said 0.592) | 14 of 38 (0.368, said 0.594)
+    0.7 to 0.9: said 0.811; 191 of 219 (0.872, said 0.819) | 69 of 98 (0.704, said 0.794) | 27 of 39 (0.692, said 0.807)
+    0.9 to 1.01: said 0.952; 460 of 468 (0.983, said 0.953) | 69 of 70 (0.986, said 0.946) | 11 of 14 (0.786, said 0.949)
+  a rerun fits better (rerun_fits_better's rule): 378 of 2805; right up to two, with it | the others the reruns moved | kept by all three:
+    0 to 0.15: 3 of 262 (0.011, said 0.039) | 33 of 685 (0.048, said 0.044) | 13 of 159 (0.082, said 0.054)
+    0.15 to 0.5: 5 of 72 (0.069, said 0.283) | 63 of 327 (0.193, said 0.290) | 48 of 169 (0.284, said 0.310)
+    0.5 to 0.9: 9 of 39 (0.231, said 0.670) | 136 of 199 (0.683, said 0.719) | 273 of 341 (0.801, said 0.741)
+    0.9 to 1.01: 3 of 5 (0.600, said 0.948) | 77 of 79 (0.975, said 0.946) | 460 of 468 (0.983, said 0.953)
+ok    the first part's 300 sampled stars are published answers
+
+the first part's published answers, a sample of 300 (a look after publication): all four runs give the published period 292, at least one 299; up to two in all four 297; by answer: witness 250: all four 245, up to two 250, joint 50: all four 47, up to two 47
+  the route the same in all four runs: 300 of 300
+ok    the second part's 300 sampled stars are published answers
+
+the second part's published answers, a sample of 300 (a look after publication): all four runs give the published period 299, at least one 300; up to two in all four 300; by answer: witness 271: all four 270, up to two 271, joint 29: all four 29, up to two 29
+  the route the same in all four runs: 299 of 300
 
 ALL OK

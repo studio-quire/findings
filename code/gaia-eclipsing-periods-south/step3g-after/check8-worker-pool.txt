@@ -1,0 +1,73 @@
+check8: 8 stars, {'joint': 8}; DR4 right by the truth: 0
+misses' OGLE readings by phase: {'ogle4': 5}
+
+THE FRESH TEST: check8: 8 stars with a truth; answers 8 (0 on stars DR4 had right); set apart as DR4's own period 0; none 0; misses 5, excused by OGLE's own readings 0
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+  none
+
+== JUDGED, each sky apart (the shape refit's odds; (5') against the frozen odds)
+  check8 (1') P(up to two), said 0.9 or more: n 1, said 0.9486, found 1.0000 +- 0.2208   raw 1.0000 of 1   holds
+  check8 (3') P(right), same answers: n 1, said 0.8493, found 1.0000 +- 0.3578   raw 1.0000 of 1   holds
+  check8 (5') mean log-loss over 8 answers: shape 0.2929, frozen 0.5541; frozen less shape +0.2612 +- 0.2652   holds
+
+THE FRESH TEST: HOLDS
+consequences (fixed in the design before the result):
+  -> not read: these aren't the three fresh skies (a check run)
+
+== shown: each sky's four criteria under the shape refit
+-- check8
+  (1) P(up to two), said 0.9 or more: n 1, said 0.9486, found 1.0000 +- 0.2208   raw 1.0000 of 1   holds
+  (3) P(right), same answers (OGLE's): n 1, said 0.8493, found 1.0000 +- 0.3578   raw 1.0000 of 1   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n     2  said 0.021 (0.015-0.027)  found 0.000 +- 0.101   
+      fifth 2: n     1  said 0.110 (0.110-0.110)  found 0.000 +- 0.312   
+      fifth 3: n     2  said 0.563 (0.526-0.600)  found 0.000 +- 0.350   
+      fifth 4: n     1  said 0.774 (0.774-0.774)  found 1.000 +- 0.418   
+      fifth 5: n     2  said 0.879 (0.809-0.949)  found 1.000 +- 0.226   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 1, said 0.6004, found 0.0000 +- 0.4898   raw 0.0000 of 1   holds
+  -> check8: no shortfall (shown, not judged)
+-- all three together
+  (1) P(up to two), said 0.9 or more: n 1, said 0.9486, found 1.0000 +- 0.2208   raw 1.0000 of 1   holds
+  (3) P(right), same answers (OGLE's): n 1, said 0.8493, found 1.0000 +- 0.3578   raw 1.0000 of 1   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n     2  said 0.021 (0.015-0.027)  found 0.000 +- 0.101   
+      fifth 2: n     1  said 0.110 (0.110-0.110)  found 0.000 +- 0.312   
+      fifth 3: n     2  said 0.563 (0.526-0.600)  found 0.000 +- 0.350   
+      fifth 4: n     1  said 0.774 (0.774-0.774)  found 1.000 +- 0.418   
+      fifth 5: n     2  said 0.879 (0.809-0.949)  found 1.000 +- 0.226   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 1, said 0.6004, found 0.0000 +- 0.4898   raw 0.0000 of 1   holds
+  -> all three: no shortfall (shown, not judged)
+
+== shown: lines by sky (shape refit)
+  check8 G 19.5 and fainter                    n     1  said 0.600  found 0.000 +- 0.490  
+  check8 ng 60-100                             n     5  said 0.447  found 0.400 +- 0.166  
+  check8 top, not at the ratio, under 8 d      n     1  said 0.949  found 1.000 +- 0.221  
+  check8 new to the top (frozen under 0.9)     n     1  said 0.949  found 1.000 +- 0.221  
+  check8 dropped from the top (shape refit)    none
+  check8 middle (said 0.15-0.9): n 4, logit offset +nan +- nan; no pool in this sky: the first reading where the odds weren't levelled
+  check8 DR4 wrong                             n     8  said 0.476  found 0.375 +- 0.125  
+
+== shown: the frozen odds and the recipe's refit on the same answers
+-- check8, frozen
+  (1), (3): no answer said 0.9 or more
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n     2  said 0.117 (0.116-0.117)  found 0.500 +- 0.227   
+      fifth 2: n     1  said 0.134 (0.134-0.134)  found 0.000 +- 0.340   
+      fifth 3: n     2  said 0.315 (0.222-0.408)  found 0.000 +- 0.322   
+      fifth 4: n     1  said 0.449 (0.449-0.449)  found 0.000 +- 0.497   
+      fifth 5: n     2  said 0.725 (0.681-0.770)  found 1.000 +- 0.314   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 1, said 0.2223, found 0.0000 +- 0.4158   raw 0.0000 of 1   holds
+  -> check8 frozen: no shortfall (shown, not judged)
+-- check8, recipe's refit
+  (1), (3): no answer said 0.9 or more
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n     2  said 0.124 (0.104-0.144)  found 0.500 +- 0.233   
+      fifth 2: n     1  said 0.156 (0.156-0.156)  found 0.000 +- 0.363   
+      fifth 3: n     2  said 0.373 (0.340-0.406)  found 0.000 +- 0.341   
+      fifth 4: n     1  said 0.531 (0.531-0.531)  found 0.000 +- 0.499   
+      fifth 5: n     2  said 0.729 (0.681-0.778)  found 1.000 +- 0.312   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 1, said 0.3395, found 0.0000 +- 0.4736   raw 0.0000 of 1   holds
+  -> check8 recipe's refit: no shortfall (shown, not judged)
+
+shown: set apart as DR4's own period, 0: P(DR4's period right) said nan, found nan

@@ -1,0 +1,111 @@
+1. Edge pool: misses OGLE's own readings can't decide (under 40 readings, or |lead| under 50)
+  edge misses 216, undecidable 40; in the top group: misses 7, undecidable 4
+  pool_disk: misses 454, undecidable 15; top: 11, 1
+  pool_clouds: misses 696, undecidable 0; top: 13, 0
+  edge, all answers                            n   361 said 0.468 found 0.402 gap +0.066 (+3.4 se)  logit offset -0.50 +- 0.15
+  edge, undecidable misses left out            n   321 said 0.482 found 0.452 gap +0.030 (+1.5 se)  logit offset -0.23 +- 0.15
+  edge top                                     n    60 said 0.954 found 0.883 gap +0.071 (+2.6 se)  logit offset -1.03 +- 0.41
+  edge top, undecidable left out               n    56 said 0.954 found 0.946 gap +0.007 (+0.3 se)  logit offset -0.15 +- 0.60
+  the undecidable themselves (all misses)      n    40 said 0.355 found 0.000 gap +0.355 (+5.9 se)  logit offset -4.00 +- 0.88
+  edge by OGLE readings of the star (own_n known for misses only; so by field instead) and G:
+  edge ('BLG', Interval(0, 17, closed='right')) n    24 said 0.275 found 0.208 gap +0.067 (+0.9 se)  logit offset -0.58 +- 0.63
+  edge ('BLG', Interval(17, 21, closed='right')) n    95 said 0.430 found 0.400 gap +0.030 (+0.8 se)  logit offset -0.21 +- 0.27
+  edge ('GD', Interval(0, 17, closed='right')) n    22 said 0.566 found 0.318 gap +0.248 (+3.5 se)  logit offset -2.27 +- 0.63
+  edge ('GD', Interval(17, 21, closed='right')) n    43 said 0.617 found 0.535 gap +0.082 (+1.5 se)  logit offset -0.65 +- 0.43
+  edge ('LMC', Interval(0, 17, closed='right')) n    12 said 0.128 found 0.000 gap +0.128 (+1.4 se)  logit offset -4.00 +- 5.06
+  edge ('LMC', Interval(17, 21, closed='right')) n   121 said 0.483 found 0.430 gap +0.053 (+1.6 se)  logit offset -0.38 +- 0.24
+  edge ('SMC', Interval(0, 17, closed='right')) n     6 said 0.279 found 0.500 gap -0.221 (-1.7 se)  logit offset +1.61 +- 1.00
+  edge ('SMC', Interval(17, 21, closed='right')) n    38 said 0.546 found 0.447 gap +0.098 (+1.6 se)  logit offset -0.69 +- 0.43
+
+2. Clouds pool, DR4-wrong not at the ratio, by distance from the LMC's centre (80.9, -69.75): crowding
+  LMC radius (0.0, 1.0] deg                    n   111 said 0.435 found 0.288 gap +0.147 (+3.9 se)  logit offset -0.99 +- 0.26
+  LMC radius (1.0, 2.0] deg                    n   244 said 0.471 found 0.414 gap +0.057 (+2.3 se)  logit offset -0.38 +- 0.17
+  LMC radius (2.0, 3.0] deg                    n   261 said 0.446 found 0.352 gap +0.093 (+4.0 se)  logit offset -0.67 +- 0.17
+  LMC radius (3.0, 4.5] deg                    n   145 said 0.530 found 0.455 gap +0.075 (+2.3 se)  logit offset -0.50 +- 0.21
+  LMC radius (4.5, 30.0] deg                   n    76 said 0.527 found 0.461 gap +0.067 (+1.5 se)  logit offset -0.46 +- 0.30
+  LMC sigma1 (0.0005, 0.005]                   n   210 said 0.272 found 0.062 gap +0.211 (+8.2 se)  logit offset -2.22 +- 0.31
+  LMC sigma1 (0.005, 0.00851]                  n   209 said 0.379 found 0.263 gap +0.115 (+4.2 se)  logit offset -0.78 +- 0.19
+  LMC sigma1 (0.00851, 0.0148]                 n   209 said 0.559 found 0.483 gap +0.076 (+2.8 se)  logit offset -0.49 +- 0.18
+  LMC sigma1 (0.0148, 0.151]                   n   209 said 0.686 found 0.751 gap -0.065 (-2.5 se)  logit offset +0.49 +- 0.20
+
+3. Ecliptic latitude (Gaia's scanning pattern), DR4-wrong not at the ratio
+              count  mean   std   min   25%   50%   75%   max
+set                                                          
+pool_clouds  1110.0 -82.1   7.5 -89.6 -86.2 -84.7 -83.2 -54.0
+pool_disk    1273.0 -39.1  15.0 -66.8 -54.7 -34.1 -25.9 -14.5
+pool_edge     325.0 -49.8  33.2 -88.4 -83.7 -63.6 -12.0   3.0
+  ('pool_clouds', Interval(50, 70, closed='right')) n   150 said 0.474 found 0.413 gap +0.061 (+1.9 se)  logit offset -0.42 +- 0.22
+  ('pool_clouds', Interval(70, 90, closed='right')) n   837 said 0.474 found 0.389 gap +0.084 (+6.4 se)  logit offset -0.58 +- 0.09
+  ('pool_disk', Interval(0, 15, closed='right')) n     2 said 0.356 found 0.500 gap -0.144 (-0.5 se)  logit offset +0.87 +- 1.74
+  ('pool_disk', Interval(15, 35, closed='right')) n   505 said 0.452 found 0.511 gap -0.058 (-3.3 se)  logit offset +0.37 +- 0.11
+  ('pool_disk', Interval(35, 50, closed='right')) n    88 said 0.572 found 0.557 gap +0.015 (+0.4 se)  logit offset -0.11 +- 0.28
+  ('pool_disk', Interval(50, 70, closed='right')) n   191 said 0.530 found 0.576 gap -0.046 (-1.8 se)  logit offset +0.36 +- 0.20
+  ('pool_edge', Interval(0, 15, closed='right')) n    88 said 0.426 found 0.398 gap +0.029 (+0.7 se)  logit offset -0.20 +- 0.28
+  ('pool_edge', Interval(15, 35, closed='right')) n    33 said 0.407 found 0.333 gap +0.074 (+1.1 se)  logit offset -0.51 +- 0.47
+  ('pool_edge', Interval(35, 50, closed='right')) n     2 said 0.762 found 0.500 gap +0.262 (+0.9 se)  logit offset -1.21 +- 1.45
+  ('pool_edge', Interval(50, 70, closed='right')) n    48 said 0.522 found 0.417 gap +0.105 (+1.9 se)  logit offset -0.73 +- 0.39
+  ('pool_edge', Interval(70, 90, closed='right')) n   123 said 0.460 found 0.423 gap +0.038 (+1.1 se)  logit offset -0.27 +- 0.24
+
+4. Misses that are OGLE's period (or half, double) to 0.2% but not to a quarter cycle over 1,900 d
+           n   said  period_med
+set                            
+pool_disk  5  0.560       2.199
+pool_edge  1  0.506       8.943
+  by fifth: {1: 1, 2: 1, 3: 2, 4: 1, 5: 1}  of misses by fifth {1: 549, 2: 437, 3: 300, 4: 71, 5: 9}
+  pool_clouds fifth 3 as scored                n   279 said 0.591 found 0.358 gap +0.233 (+8.1 se)  logit offset -0.99 +- 0.13
+  pool_clouds fifth 3, near-misses as right    n   279 said 0.591 found 0.358 gap +0.233 (+8.1 se)  logit offset -0.99 +- 0.13
+  pool_disk fifth 3 as scored                  n   228 said 0.600 found 0.680 gap -0.080 (-2.5 se)  logit offset +0.36 +- 0.14
+  pool_disk fifth 3, near-misses as right      n   228 said 0.600 found 0.684 gap -0.084 (-2.6 se)  logit offset +0.38 +- 0.14
+  pool_edge fifth 3 as scored                  n    78 said 0.595 found 0.385 gap +0.210 (+3.9 se)  logit offset -0.90 +- 0.24
+  pool_edge fifth 3, near-misses as right      n    78 said 0.595 found 0.397 gap +0.197 (+3.6 se)  logit offset -0.84 +- 0.24
+  pooled fifth 3, near-misses counted right    n   585 said 0.595 found 0.491 gap +0.104 (+5.2 se)  logit offset -0.44 +- 0.08
+      set            ogle_id  g_mag   period    known   ratio   p_two        lead  own_n
+pool_disk OGLE-GD-ECL-180859 17.445 10.98694 11.00527 0.99833 0.96881  -375.27136    340
+pool_disk OGLE-GD-ECL-452868 17.450  2.20386  2.20261 1.00057 0.88062    18.25746    142
+pool_disk OGLE-GD-ECL-376425 19.047  2.19948  1.09822 2.00277 0.56256  -239.04931    175
+pool_edge OGLE-GD-ECL-008030 17.472  8.94273 17.90973 0.49932 0.50556 -2423.27613    815
+pool_disk OGLE-GD-ECL-456286 18.267  2.09824  2.09751 1.00035 0.34707    -0.42740    150
+pool_disk OGLE-GD-ECL-409588 18.403  0.93224  1.86380 0.50018 0.04289  -941.95534    448
+
+5. Answers at the ratio on stars DR4 had right (always wrong by construction)
+  at the ratio 652: agreeing 11, said sum(1-q) 4.2; their said p_two 0.887, found 0.000
+  by p_other:
+    p (0.5, 0.7]: n 96, agreeing 9 said 2.3; p_two said 0.940 found 0.896
+    p (0.7, 0.9]: n 189, agreeing 2 said 1.3; p_two said 0.962 found 0.963
+    p (0.9, 0.97]: n 262, agreeing 0 said 0.6; p_two said 0.963 found 0.977
+    p (0.97, 1.01]: n 105, agreeing 0 said 0.1; p_two said 0.964 found 0.971
+  top group 859: agreeing 10, said 4.9; misses 31, of them agreeing 10
+  top, p_other (0.5, 0.7]                      n   111 said 0.948 found 0.928 gap +0.020 (+0.9 se)  logit offset -0.34 +- 0.37
+  top, p_other (0.7, 0.9]                      n   247 said 0.958 found 0.960 gap -0.002 (-0.1 se)  logit offset +0.04 +- 0.32
+  top, p_other (0.9, 0.97]                     n   313 said 0.962 found 0.974 gap -0.012 (-1.1 se)  logit offset +0.40 +- 0.36
+  top, p_other (0.97, 1.01]                    n   188 said 0.956 found 0.973 gap -0.017 (-1.1 se)  logit offset +0.52 +- 0.45
+  top at ratio, pool_clouds                    n   121 said 0.961 found 0.917 gap +0.044 (+2.5 se)  logit offset -0.80 +- 0.33
+  top not at ratio, pool_clouds                n   112 said 0.939 found 0.973 gap -0.034 (-1.5 se)  logit offset +0.86 +- 0.59
+  top at ratio, pool_disk                      n   485 said 0.965 found 0.988 gap -0.023 (-2.7 se)  logit offset +1.07 +- 0.41
+  top not at ratio, pool_disk                  n    81 said 0.940 found 0.938 gap +0.002 (+0.1 se)  logit offset -0.04 +- 0.46
+  top at ratio, pool_edge                      n    32 said 0.962 found 0.812 gap +0.149 (+4.4 se)  logit offset -1.78 +- 0.46
+  top not at ratio, pool_edge                  n    28 said 0.946 found 0.964 gap -0.019 (-0.4 se)  logit offset +0.44 +- 1.02
+  top, found period over 8 d                   n    47 said 0.955 found 0.809 gap +0.147 (+4.9 se)  logit offset -1.64 +- 0.38
+  top at ratio over 8 d                        n    35 said 0.958 found 0.743 gap +0.215 (+6.4 se)  logit offset -2.10 +- 0.39
+  all, found period over 16 d                  n   204 said 0.313 found 0.289 gap +0.024 (+0.9 se)  logit offset -0.17 +- 0.19
+
+6. The sky-to-sky scatter of f (DR4-wrong answers; logit offset, slope 1)
+  disk               n  1273 +0.38 +- 0.09
+  clouds             n  1110 -0.54 +- 0.08
+  edge, bulge/disk   n   164 -0.54 +- 0.22
+  edge, Clouds       n   161 -0.34 +- 0.22
+  chi-squared against 0: 71.2 on 4; against N(0, 0.3) added: 7.6; spread (rms) 0.46, less the errors 0.43
+  in the plane (disk + edge's) and off it (Clouds + edge's), the only sky term the frozen form holds:
+  pools, in the plane                          n  1434 said 0.652 found 0.679 gap -0.027 (-3.2 se)  logit offset +0.26 +- 0.08
+  pools, off the plane                         n  1274 said 0.524 found 0.453 gap +0.071 (+6.9 se)  logit offset -0.53 +- 0.08
+    edge in the plane                          n   161 said 0.517 found 0.453 gap +0.064 (+2.2 se)  logit offset -0.49 +- 0.22
+    edge off the plane                         n   164 said 0.493 found 0.439 gap +0.054 (+1.9 se)  logit offset -0.40 +- 0.21
+
+7. The page's ng 60-100 line by pool (all answers)
+  pool_clouds                                  n  1107 said 0.492 found 0.407 gap +0.085 (+7.6 se)  logit offset -0.63 +- 0.08
+  pool_disk                                    n   910 said 0.635 found 0.676 gap -0.040 (-3.8 se)  logit offset +0.39 +- 0.10
+  pool_edge                                    n   272 said 0.470 found 0.404 gap +0.065 (+3.0 se)  logit offset -0.50 +- 0.17
+   G 19.5 and fainter by pool
+  pool_clouds                                  n   221 said 0.605 found 0.566 gap +0.039 (+1.6 se)  logit offset -0.28 +- 0.18
+  pool_disk                                    n    99 said 0.732 found 0.838 gap -0.107 (-3.3 se)  logit offset +1.17 +- 0.36
+  pool_edge                                    n    50 said 0.579 found 0.520 gap +0.059 (+1.1 se)  logit offset -0.41 +- 0.37

@@ -1,0 +1,49 @@
+
+the target, stale: stars with a run-0 answer 21 of 21
+               n  stable  stable_up_to_two  margin_median
+G                                                        
+[16.0, 17.0)  21   0.333             0.381          9.533
+  all: stable 0.333, stable up to two 0.381; by run-0 margin: 0-5: 0.167 of 6, 5-20: 0.286 of 7, 20-100: 0.250 of 4, 100-1000000000.0: 0.750 of 4
+  run 0 is the table's period (to 0.1%): 1.000 of 21 (the table's rows came from the column, some from V3's copy of the readings)
+  the table's answers over 0.9 among them: 3, stable 1.000, stable up to two 1.000
+
+the target, bright: stars with a run-0 answer 731 of 731
+                n  stable  stable_up_to_two  margin_median
+G                                                         
+[0.0, 12.5)    64   0.250             0.312          9.675
+[12.5, 16.0)   61   0.361             0.393         11.595
+[16.0, 17.0)  606   0.256             0.309          6.302
+  all: stable 0.264, stable up to two 0.316; by run-0 margin: 0-5: 0.098 of 307, 5-20: 0.264 of 269, 20-100: 0.526 of 114, 100-1000000000.0: 0.780 of 41
+  run 0 is the table's period (to 0.1%): 1.000 of 731 (the table's rows came from the column, some from V3's copy of the readings)
+  the table's answers over 0.9 among them: 41, stable 0.829, stable up to two 0.927
+
+the target, faint: stars with a run-0 answer 998 of 1000
+                n  stable  stable_up_to_two  margin_median
+G                                                         
+[17.0, 18.0)  210   0.252             0.329          7.019
+[18.0, 19.0)  278   0.342             0.442          6.158
+[19.0, 19.5)  135   0.385             0.526          9.498
+[19.5, 30.0)  375   0.600             0.683         11.379
+  all: stable 0.426, stable up to two 0.520; by run-0 margin: 0-5: 0.151 of 351, 5-20: 0.419 of 382, 20-100: 0.775 of 227, 100-1000000000.0: 0.947 of 38
+  run 0 is the table's period (to 0.1%): 1.000 of 998 (the table's rows came from the column, some from V3's copy of the readings)
+  the table's answers over 0.9 among them: 135, stable 0.859, stable up to two 0.970
+
+the fresh test's answers: stars with a run-0 answer 2806 of 2806
+                 n  stable  stable_up_to_two  margin_median
+G                                                          
+[12.5, 16.0)    15   0.533             0.533          8.446
+[16.0, 17.0)    21   0.095             0.095          3.510
+[17.0, 18.0)   800   0.294             0.368          7.152
+[18.0, 19.0)  1085   0.395             0.465          7.333
+[19.0, 19.5)   526   0.510             0.572          8.214
+[19.5, 30.0)   359   0.546             0.616         10.184
+  all: stable 0.406, stable up to two 0.474; by run-0 margin: 0-5: 0.169 of 1075, 5-20: 0.396 of 1018, 20-100: 0.747 of 597, 100-1000000000.0: 0.922 of 116
+  run 0 is the scored period (to 0.1%): 1.000 of 2806
+  right up to two as scored, stable against not, by said band (n said/found):
+    0 to 0.15: not 947 0.042/0.038 | stable 159 0.054/0.082
+    0.15 to 0.5: not 399 0.288/0.170 | stable 169 0.310/0.284
+    0.5 to 0.9: not 238 0.711/0.609 | stable 341 0.741/0.801
+    0.9 to 1.01: not 84 0.947/0.952 | stable 468 0.953/0.983
+  fresh_disk: stable 0.442 of 1191; top 319: stable 258, right 315; unstable top right 59 of 61
+  fresh_clouds: stable 0.473 of 660; top 111: stable 102, right 105; unstable top right 8 of 9
+  fresh_bulge: stable 0.312 of 954; top 122: stable 108, right 120; unstable top right 13 of 14

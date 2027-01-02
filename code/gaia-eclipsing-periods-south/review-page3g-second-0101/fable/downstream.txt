@@ -1,0 +1,6 @@
+5962753713299839232: 139 readings, 157 trial frequencies from the same 25 peaks; boxes() differs (width or place) at 128; refine() ends over 0.05 cycle away in frequency at 8, over 0.5 in chi2 at 79; either at 79, of which boxes() differed at 79
+   the 12 best of run 0 and of the noisy run share 9; chi2 of the best: 207.09 against 208.69; the same candidate: False
+4651587162270045056: 195 readings, 139 trial frequencies from the same 25 peaks; boxes() differs (width or place) at 97; refine() ends over 0.05 cycle away in frequency at 1, over 0.5 in chi2 at 49; either at 49, of which boxes() differed at 49
+   the 12 best of run 0 and of the noisy run share 11; chi2 of the best: 267.47 against 267.47; the same candidate: True
+6735231069215643008: 114 readings, 157 trial frequencies from the same 25 peaks; boxes() differs (width or place) at 123; refine() ends over 0.05 cycle away in frequency at 5, over 0.5 in chi2 at 72; either at 73, of which boxes() differed at 73
+   the 12 best of run 0 and of the noisy run share 11; chi2 of the best: 151.93 against 153.66; the same candidate: False

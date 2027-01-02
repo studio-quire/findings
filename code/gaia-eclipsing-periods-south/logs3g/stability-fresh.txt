@@ -1,0 +1,50 @@
+fresh answers scored (less the excused): 2805; with the four runs done: 2805 (done in order of said odds, highest first: the lowest said among them 0.000)
+run 0 gives the scored period: 2805 of 2805
+stable (all four runs at the scored period): 1137; up to two: 1330
+
+right up to two, said band by band: stable | not stable (up to two or not) | of those, moving outside up to two
+  0 to 0.05 (711): stable 3/87 0.034 (said 0.018) | not 11/624 0.018 (said 0.017) | outside two 7/612 0.011 (said 0.017)
+  0.05 to 0.15 (395): stable 10/72 0.139 (said 0.097) | not 25/323 0.077 (said 0.091) | outside two 16/306 0.052 (said 0.091)
+  0.15 to 0.3 (313): stable 19/80 0.237 (said 0.219) | not 30/233 0.129 (said 0.215) | outside two 18/216 0.083 (said 0.214)
+  0.3 to 0.5 (255): stable 29/89 0.326 (said 0.392) | not 38/166 0.229 (said 0.391) | outside two 17/136 0.125 (said 0.388)
+  0.5 to 0.7 (223): stable 82/122 0.672 (said 0.602) | not 49/101 0.485 (said 0.593) | outside two 32/81 0.395 (said 0.592)
+  0.7 to 0.9 (356): stable 191/219 0.872 (said 0.819) | not 96/137 0.701 (said 0.798) | outside two 46/87 0.529 (said 0.788)
+  0.9 to 1.01 (552): stable 460/468 0.983 (said 0.953) | not 80/84 0.952 (said 0.947) | outside two 33/37 0.892 (said 0.951)
+
+said 0.9 or more (552): stable 468 (0.848), up to two 515
+  right up to two: stable 460/468 0.983 (said 0.953); not stable 80/84 0.952 (said 0.947); moving outside up to two 33/37 0.892 (said 0.951)
+  exactly right: stable 396/468 0.846 (said 0.793); not stable 52/84 0.619 (said 0.719)
+  fresh_disk: 319, stable 258; right: stable 256/258 0.992 (said 0.954); not 59/61 0.967 (said 0.948)
+  fresh_clouds: 111, stable 102; right: stable 97/102 0.951 (said 0.952); not 8/9 0.889 (said 0.947)
+  fresh_bulge: 122, stable 108; right: stable 107/108 0.991 (said 0.952); not 13/14 0.929 (said 0.940)
+
+by the number of runs at the scored period (all answers done):
+           n   said  found  exactly  margin
+n_same                                     
+1        792  0.168  0.102    0.051   3.503
+2        480  0.276  0.233    0.123   5.223
+3        396  0.350  0.343    0.199   6.036
+4       1137  0.668  0.698    0.570  18.754
+
+as the table's columns say it (runs_same: of the three reruns, at the period): right up to two, n found (said)
+  0 to 0.05 (711): 3: 3/87 0.034 (0.018) | 1-2: 7/250 0.028 (0.018) | 0: 4/374 0.011 (0.016) | two 0: 1/351 0.003 (0.016)
+  0.05 to 0.15 (395): 3: 10/72 0.139 (0.097) | 1-2: 18/162 0.111 (0.094) | 0: 7/161 0.043 (0.089) | two 0: 3/142 0.021 (0.089)
+  0.15 to 0.3 (313): 3: 19/80 0.237 (0.219) | 1-2: 21/123 0.171 (0.215) | 0: 9/110 0.082 (0.216) | two 0: 5/96 0.052 (0.214)
+  0.3 to 0.5 (255): 3: 29/89 0.326 (0.392) | 1-2: 29/110 0.264 (0.394) | 0: 9/56 0.161 (0.384) | two 0: 4/42 0.095 (0.370)
+  0.5 to 0.7 (223): 3: 82/122 0.672 (0.602) | 1-2: 35/63 0.556 (0.592) | 0: 14/38 0.368 (0.594) | two 0: 9/31 0.290 (0.590)
+  0.7 to 0.9 (356): 3: 191/219 0.872 (0.819) | 1-2: 69/98 0.704 (0.794) | 0: 27/39 0.692 (0.807) | two 0: 7/18 0.389 (0.801)
+  0.9 to 1.01 (552): 3: 460/468 0.983 (0.953) | 1-2: 69/70 0.986 (0.946) | 0: 11/14 0.786 (0.949) | two 0: 6/9 0.667 (0.950)
+  exactly right, said 0 to 0.9: runs_same 3 0.377 (said 0.367) of 669; under 3 0.080 (said 0.144) of 1584
+  exactly right, said 0.9 to 1.01: runs_same 3 0.846 (said 0.793) of 468; under 3 0.619 (said 0.719) of 84
+  by sky, said 0.9 or more: fresh_disk runs_same 3 256/258, under 3 59/61; fresh_clouds runs_same 3 97/102, under 3 8/9; fresh_bulge runs_same 3 107/108, under 3 13/14
+
+rerun_fits_better (the column: the best of the four runs' fits is a rerun's, at another answer, by over 3): 378 of 2805; with any of the three reruns instead 394
+  0 to 0.15: a rerun fits better 3/262 0.011 (said 0.039) | moved, none fits better 33/685 0.048 (said 0.044) | kept by all three 13/159 0.082 (said 0.054)
+  0.15 to 0.5: a rerun fits better 5/72 0.069 (said 0.283) | moved, none fits better 63/327 0.193 (said 0.290) | kept by all three 48/169 0.284 (said 0.310)
+  0.5 to 0.9: a rerun fits better 9/39 0.231 (said 0.670) | moved, none fits better 136/199 0.683 (said 0.719) | kept by all three 273/341 0.801 (said 0.741)
+  0.9 to 1.01: a rerun fits better 3/5 0.600 (said 0.948) | moved, none fits better 77/79 0.975 (said 0.946) | kept by all three 460/468 0.983 (said 0.953)
+  over 0.15 with a better-fitting rerun: 116; the table's period right up to two 17, the better fit's 25
+
+the odds drawn too (Opus 5.6's B2; approximate, the shape as run 0's): of 552 offered fresh answers, the period kept by all three but the odds under 0.9 in one or more 28; moved in one or more 84; either 112 (0.203)
+
+logit(found) = -0.469 + 1.045 logit(said) + 0.737 stable   (se 0.086, 0.042, 0.130; 2805 answers)

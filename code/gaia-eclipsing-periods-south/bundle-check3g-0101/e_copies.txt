@@ -1,0 +1,10 @@
+v3 32 holds of the 731: 184
+rest 750 holds of the 731: 731
+tess 8 holds of the 731: 16
+ogle 63 holds of the 731: 1
+v3-esa 3 holds of the 731: 4
+v3-check 1 holds of the 731: 0
+step3g 127 holds of the 731: 0
+in v3, not stale 184 in v3 stale 0 v3 and tess/ogle 0
+moved 64 of them in v3 64 in rest 64 in tess/ogle 0
+offered before 38 of them in v3 6

@@ -1,0 +1,21 @@
+5383380973099760000
+   gaia-restg.parquet {'route': 'joint', 'period': np.float64(14.774080875740715), 'margin': np.float64(28.865620619783442), 'ng': np.float64(125.0), 'nz': np.float64(0.0)}
+   public-v2.parquet {'answer': 'witness', 'period': np.float64(4.924766947599132), 'one_dip_a_cycle': np.True_, 'n_gaia': np.float64(125.0), 'n_asassn': np.float64(1754.0)}
+   public-v3.parquet {'answer': 'witness', 'period': np.float64(4.924766947599132), 'one_dip_a_cycle': np.True_, 'n_gaia': np.float64(125.0), 'n_asassn': np.float64(1754.0)}
+   public.parquet {'answer': 'witness', 'period': np.float64(4.924766947599132), 'one_dip_a_cycle': np.True_, 'n_gaia': np.float64(125.0), 'n_asassn': np.float64(1754.0)}
+   run-solve3a.parquet {'route': 'witness', 'period': np.float64(4.924765123562445), 'margin': np.float64(640.7085912629555), 'ng': np.float64(125.0), 'nz': np.float64(1754.0)}
+   table.parquet {'route': 'witness', 'period': np.float64(4.924765123562445), 'margin': np.float64(640.7085912629555), 'ng': np.float64(125.0), 'nz': np.float64(1754.0)}
+5638615314550157824
+   gaia-restg.parquet {'route': 'joint', 'period': np.float64(13.18680294746625), 'margin': np.float64(1.35918399159155), 'ng': np.float64(115.0), 'nz': np.float64(0.0)}
+   public-v2.parquet {'answer': 'joint', 'period': np.float64(30.997511107685487), 'one_dip_a_cycle': np.False_, 'n_gaia': np.float64(115.0), 'n_asassn': np.float64(2850.0)}
+   public-v3.parquet {'answer': 'joint', 'period': np.float64(30.997511107685487), 'one_dip_a_cycle': np.False_, 'n_gaia': np.float64(115.0), 'n_asassn': np.float64(2850.0)}
+   public.parquet {'answer': 'joint', 'period': np.float64(30.997511107685487), 'one_dip_a_cycle': np.False_, 'n_gaia': np.float64(115.0), 'n_asassn': np.float64(2850.0)}
+   run-solve3a.parquet {'route': 'joint', 'period': np.float64(30.997507971992356), 'margin': np.float64(6.814581380021991), 'ng': np.float64(115.0), 'nz': np.float64(2850.0)}
+   table.parquet {'route': 'joint', 'period': np.float64(30.997507971992356), 'margin': np.float64(6.814581380021991), 'ng': np.float64(115.0), 'nz': np.float64(2850.0)}
+5993682047632872192
+   gaia-restg.parquet {'route': 'joint', 'period': np.float64(37.14411922204842), 'margin': np.float64(0.11942576008598849), 'ng': np.float64(70.0), 'nz': np.float64(0.0)}
+   public-v2.parquet {'answer': 'joint', 'period': np.float64(63.97514477610247), 'one_dip_a_cycle': np.False_, 'n_gaia': np.float64(70.0), 'n_asassn': np.float64(2613.0)}
+   public-v3.parquet {'answer': 'joint', 'period': np.float64(63.97514477610247), 'one_dip_a_cycle': np.False_, 'n_gaia': np.float64(70.0), 'n_asassn': np.float64(2613.0)}
+   public.parquet {'answer': 'joint', 'period': np.float64(63.97514477610247), 'one_dip_a_cycle': np.False_, 'n_gaia': np.float64(70.0), 'n_asassn': np.float64(2613.0)}
+   run-solve3a.parquet {'route': 'joint', 'period': np.float64(63.975132629493906), 'margin': np.float64(1.6023357492915693), 'ng': np.float64(70.0), 'nz': np.float64(2613.0)}
+   table.parquet {'route': 'joint', 'period': np.float64(63.975132629493906), 'margin': np.float64(1.6023357492915693), 'ng': np.float64(70.0), 'nz': np.float64(2613.0)}

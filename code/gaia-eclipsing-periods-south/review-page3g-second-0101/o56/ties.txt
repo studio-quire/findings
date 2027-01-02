@@ -1,0 +1,15 @@
+5312066988226184576 moved: top 793.445, 25th kept 631.894; freqs above the 25th's level 249, at it 505; of the 25, 12 tied at that level; 25 in common clean/noisy 21
+4756937659147637888 moved: top 303.890, 25th kept 299.565; freqs above the 25th's level 22, at it 25; of the 25, 7 tied at that level; 25 in common clean/noisy 21
+5880426848089077376 moved: top 1009.402, 25th kept 959.918; freqs above the 25th's level 2, at it 472; of the 25, 23 tied at that level; 25 in common clean/noisy 5
+5926503360322211200 moved: top 1300.553, 25th kept 1300.550; freqs above the 25th's level 0, at it 619; of the 25, 25 tied at that level; 25 in common clean/noisy 7
+5321875044261972480 moved: top 4302.425, 25th kept 3996.354; freqs above the 25th's level 76, at it 440; of the 25, 19 tied at that level; 25 in common clean/noisy 16
+5835872747155232384 moved: top 1730.667, 25th kept 1432.143; freqs above the 25th's level 70, at it 326; of the 25, 16 tied at that level; 25 in common clean/noisy 20
+5313033119658794112 moved: top 1190.829, 25th kept 974.265; freqs above the 25th's level 85, at it 159; of the 25, 8 tied at that level; 25 in common clean/noisy 18
+5534489330003164672 kept: top 847.551, 25th kept 725.005; freqs above the 25th's level 59, at it 406; of the 25, 6 tied at that level; 25 in common clean/noisy 19
+5862710902609338496 kept: top 868.411, 25th kept 825.634; freqs above the 25th's level 49, at it 352; of the 25, 2 tied at that level; 25 in common clean/noisy 20
+5890733360855496704 kept: top 1647.431, 25th kept 1098.027; freqs above the 25th's level 82, at it 156; of the 25, 3 tied at that level; 25 in common clean/noisy 23
+5521458811567939200 kept: top 883.737, 25th kept 616.692; freqs above the 25th's level 174, at it 12; of the 25, 1 tied at that level; 25 in common clean/noisy 25
+5933795738140613632 kept: top 848.878, 25th kept 827.032; freqs above the 25th's level 1, at it 8228; of the 25, 24 tied at that level; 25 in common clean/noisy 15
+5857275776085788032 kept: top 961.794, 25th kept 794.854; freqs above the 25th's level 73, at it 25; of the 25, 13 tied at that level; 25 in common clean/noisy 21
+5858653429792053632 kept: top 936.006, 25th kept 587.594; freqs above the 25th's level 98, at it 3; of the 25, 2 tied at that level; 25 in common clean/noisy 24
+s 79

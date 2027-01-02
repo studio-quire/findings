@@ -1,0 +1,28 @@
+answers brighter than G 17, both tests, under the table's odds (the pools in sample):
+  fresh fresh_clouds: 36 answers, said 0.194 found 0.167; top 1 of 1 (said 0.918); under the frozen odds as scored: said 0.227, top 0 of 0
+  the test pool_clouds: 89 answers, said 0.317 found 0.281; top 11 of 13 (said 0.948); under the frozen odds as scored: said 0.320, top 7 of 7
+  the test pool_edge: 64 answers, said 0.319 found 0.234; top 6 of 8 (said 0.955); under the frozen odds as scored: said 0.348, top 8 of 11
+  together: top 18 of 22, said 0.949; chance of that few or fewer at what was said: 0.023
+          test          set   g_mag   ng  period    known     dr4  p_two  agreeing
+2307  the test  pool_clouds  16.727   69   2.323  329.271  21.919  0.939     False
+2417  the test  pool_clouds  16.867   81   2.293   14.808   0.755  0.929     False
+2855  the test    pool_edge  16.252  140   3.000    6.051   4.500  0.965     False
+2915  the test    pool_edge  16.932   74   3.907    8.248  11.720  0.939     False
+  G 0-16: fresh+pools answers 80; top 10 of 10 (1.000); middle said 0.463 found 0.361 (36)
+  G 16-17: fresh+pools answers 109; top 8 of 12 (0.667); middle said 0.399 found 0.314 (35)
+  G 17-18: fresh+pools answers 1607; top 355 of 361 (0.983); middle said 0.493 found 0.462 (598)
+  G 18-19: fresh+pools answers 2173; top 539 of 553 (0.975); middle said 0.521 found 0.489 (846)
+  G 19-19.5: fresh+pools answers 1030; top 337 of 347 (0.971); middle said 0.541 found 0.519 (405)
+  G 19.5-30: fresh+pools answers 729; top 267 of 272 (0.982); middle said 0.573 found 0.546 (273)
+
+development rows 2856 ; fit {True: 2856} ; setname {'test': 1423, 'known': 560, 'outside': 394, 'tess': 193, 'dev_bulge': 155, 'dev_disk': 91, 'css': 36, 'dev_bright': 4}
+         setname        dec   g_mag   fit  dr4wrong
+2852  dev_bright -34.616423  11.123  True      True
+2854  dev_bright -34.872046  11.305  True      True
+G of development rows: min 11.12 ; under 12.5: 23 ; under 9: 0 ; under 17: 1388
+
+edge pool stars 420 in the table 420 {'gaia alone': 365, '3a': 35, '3a-flux': 20} ; test_set among them {'pool_edge': 365, nan: 55}
+  third part: answers 313 top 70 ; tests3g answers for them 314
+  same period as scored: 0.8603 ; same odds: 0.9945
+
+the table's answers by G: under 9: 43 top 4 | 9-12.5: 15 | 12.5-16: 51 top 3 | 16-17: 506 top 31

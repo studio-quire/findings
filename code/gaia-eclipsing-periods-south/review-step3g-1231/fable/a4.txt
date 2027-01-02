@@ -1,0 +1,87 @@
+modules reachable from the test job, the scorer and the search: ['alias_check', 'asassn_read', 'flag_data', 'footprint', 'hpx', 'load', 'newp', 'ogle_fold', 'split', 'step2_draw', 'step2_found', 'step2_known', 'step2_others', 'step2_run', 'step2_tess', 'step2_test', 'step3_run', 'step3g_dev', 'step3g_freeze', 'step3g_odds', 'step3g_ogle', 'step3g_test', 'step3g_tests_job', 'train', 'truth', 'truth26', 'ztf', 'ztf_judge', 'ztf_test']
+reachable but not in the freeze list: ['alias_check', 'flag_data', 'footprint', 'hpx', 'split', 'step2_draw', 'step2_others', 'train', 'truth', 'truth26', 'ztf', 'ztf_judge', 'ztf_test']
+    alias_check imported by ['train']
+    flag_data imported by ['ogle_fold', 'step3g_ogle']
+    footprint imported by ['truth26', 'ztf_test']
+    hpx imported by ['truth', 'ztf']
+    split imported by ['train', 'truth26']
+    step2_draw imported by ['step2_known']
+    step2_others imported by ['step2_found']
+    train imported by ['ztf_test']
+    truth imported by ['truth26']
+    truth26 imported by ['step2_tess', 'ztf_test']
+    ztf imported by ['ztf_test']
+    ztf_judge imported by ['ogle_fold', 'ztf_test']
+    ztf_test imported by ['step2_found']
+in the list but not reachable: ['step3g_draw', 'step3g_fetch']
+
+pools: {'disk': 1646, 'clouds': 1387, 'edge': 420} dup ids 0 ; ogle_relation: {'other': 2066, '3/2': 615, '1/1': 320, '1/2': 193, '2/1': 92, '3/1': 63, '3/4': 33, '1/4': 24, '1/3': 21, '2/3': 14, '4/1': 9, '4/3': 3}
+agreeing by OGLE's relation against DR4 within 0.2% of OGLE's period up to two:
+agree_02   False  True 
+agree_rel              
+False       2840      8
+True           8    597
+        pool   g_mag     period  ogle_period ogle_relation    ratio
+981     disk  17.704    4.24388      2.12599         other  1.99619
+1195    disk  19.620    4.70100      4.69674         other  1.00091
+1221    disk  18.677    0.42950      0.85905         other  0.49997
+1722  clouds  18.532    5.94907     11.88210         other  0.50068
+1787  clouds  17.693  197.26082    196.59961           1/1  1.00336
+2147  clouds  18.877   34.34369     17.22240           2/1  1.99413
+2200  clouds  17.816    4.13409      4.13642         other  0.99944
+2303  clouds  17.166   38.19077     38.35272           1/1  0.99578
+2605  clouds  17.688   58.38903     58.57418           1/1  0.99684
+2839  clouds  17.219  136.95394    135.49493           1/1  1.01077
+2850  clouds  15.548  376.50322    371.73714           1/1  1.01282
+3021  clouds  19.741    3.64389      3.64749         other  0.99901
+3043    edge  20.066    0.25103      0.50275         other  0.49931
+3220    edge  18.329   95.74095     47.56852           2/1  2.01270
+3277    edge  19.021    3.08034      3.07646         other  1.00126
+3325    edge  19.056   39.15891     38.95900           1/1  1.00513
+missing: g_mag 0 ra 0 ogle_period 0 ogle_id 0 dup ogle_id 0
+step 1's p_other against the agreeing share:
+  clouds: n 1387 agreeing 235 (0.169); expected 221.3 (0.160) +- 12.4; z +1.11
+  disk: n 1646 agreeing 296 (0.180); expected 280.8 (0.171) +- 13.9; z +1.09
+  edge: n 420 agreeing 74 (0.176); expected 57.4 (0.137) +- 6.4; z +2.59
+  all: n 3453 agreeing 605 (0.175); expected 559.4 (0.162) +- 19.7; z +2.31
+                   n  agree   said
+p_other                           
+(0.5, 0.6]     443.0  0.499  0.454
+(0.6, 0.7]     324.0  0.389  0.344
+(0.7, 0.8]     376.0  0.274  0.249
+(0.8, 0.9]     584.0  0.175  0.148
+(0.9, 0.97]    877.0  0.057  0.062
+(0.97, 1.001]  849.0  0.004  0.014
+                   n  agree   said  plane
+g_mag                                    
+(0.0, 17.0]    187.0  0.198  0.175  0.289
+(17.0, 18.0]   961.0  0.184  0.172  0.723
+(18.0, 19.0]  1277.0  0.176  0.163  0.540
+(19.0, 19.5]   598.0  0.174  0.158  0.462
+(19.5, 21.0]   430.0  0.144  0.137  0.349
+pools G>=19.5: 431 {'clouds': 249, 'disk': 118, 'edge': 64}
+
+development (OGLE's sky): DR4 wrong by the 0.2% rule against OGLE's relation in the table:
+ogle_relation  False  True 
+dr4wrong                   
+False             10    299
+True            2336      0
+
+scorer's development answers 2126 ; two differs from mine 0 ; right differs 0 ; excused 1 ; step 2 called them the list's 18
+fifths (ties kept): {0: {'size': 426, 'min': 0.003, 'max': 0.105}, 1: {'size': 425, 'min': 0.106, 'max': 0.301}, 2: {'size': 425, 'min': 0.301, 'max': 0.546}, 3: {'size': 425, 'min': 0.546, 'max': 0.762}, 4: {'size': 425, 'min': 0.763, 'max': 0.97}}
+at the cap 0.97: 0 ; said 0.9+: 165
+pool clouds: 1387; in a done/missing list under lc/: 897; in the rest's column: 0
+pool disk: 1646; in a done/missing list under lc/: 1588; in the rest's column: 0
+pool edge: 420; in a done/missing list under lc/: 397; in the rest's column: 369
+edge pool's ng in the column (the one column read): [48.0, 73.0, 90.19999999999999, 140.0] ; ng 0: 3
+the column's ng, all: [50.0, 74.0, 107.0, 158.0, 241.0] ; over 150: 177 of 12969
+markers: {'pools-inputs.txt': False, 'ogle-pools.txt': False}
+
+held-out f against found, by set: offset in logit that would make it right (one-parameter fit), +- se
+  css        n    36 said 0.459 found 0.472  offset +0.08 +- 0.41
+  dev_bulge  n   155 said 0.311 found 0.361  offset +0.37 +- 0.21
+  dev_disk   n    91 said 0.406 found 0.308  offset -0.79 +- 0.30
+  known      n   560 said 0.505 found 0.521  offset +0.11 +- 0.11
+  outside    n   394 said 0.394 found 0.434  offset +0.28 +- 0.13
+  tess       n   193 said 0.309 found 0.233  offset -0.56 +- 0.20
+  test       n  1423 said 0.454 found 0.448  offset -0.04 +- 0.07

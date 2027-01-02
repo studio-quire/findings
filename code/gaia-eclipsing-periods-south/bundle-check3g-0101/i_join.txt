@@ -1,0 +1,5 @@
+the 34: after the cuts, max 39 of 34 under 40: 34
+300 answers with fewest: min after the cuts 40
+4062275352592538880 raw G,BP,RP [49, 0, 0] after [39, 0, 0] spikes cut 10 errors cut 0
+5990086610249662208 raw G,BP,RP [40, 0, 0] after [39, 0, 0] spikes cut 0 errors cut 1
+a band under 15 after the cut but used: 89 of 334

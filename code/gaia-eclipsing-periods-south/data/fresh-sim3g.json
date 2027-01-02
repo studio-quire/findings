@@ -1,0 +1,97 @@
+{
+ "fresh_disk": {
+  "stars": 1369,
+  "relations": {
+   "other": 1000,
+   "agreeing": 217,
+   "3/2": 95,
+   "rest": 57
+  },
+  "stand_ins": "pool_disk",
+  "expected_top": 316.1,
+  "expected_top_at_ratio": 118.3
+ },
+ "fresh_clouds": {
+  "stars": 732,
+  "relations": {
+   "other": 612,
+   "agreeing": 85,
+   "3/2": 21,
+   "rest": 14
+  },
+  "stand_ins": "pool_clouds",
+  "expected_top": 130.8,
+  "expected_top_at_ratio": 23.8
+ },
+ "fresh_bulge": {
+  "stars": 1064,
+  "relations": {
+   "other": 885,
+   "agreeing": 114,
+   "3/2": 47,
+   "rest": 18
+  },
+  "stand_ins": "pool_disk",
+  "expected_top": 226.9,
+  "expected_top_at_ratio": 53.1
+ },
+ "err 0.00": {
+  "any": 0.06825,
+  "each": {
+   "fresh_disk (1')": 0.0,
+   "fresh_disk (3')": 0.0155,
+   "fresh_disk (5')": 0.0,
+   "fresh_clouds (1')": 0.0058,
+   "fresh_clouds (3')": 0.023,
+   "fresh_clouds (5')": 0.0,
+   "fresh_bulge (1')": 0.0008,
+   "fresh_bulge (3')": 0.026,
+   "fresh_bulge (5')": 0.0
+  }
+ },
+ "err 0.01": {
+  "any": 0.14175,
+  "each": {
+   "fresh_disk (1')": 0.001,
+   "fresh_disk (3')": 0.031,
+   "fresh_disk (5')": 0.0,
+   "fresh_clouds (1')": 0.034,
+   "fresh_clouds (3')": 0.041,
+   "fresh_clouds (5')": 0.0,
+   "fresh_bulge (1')": 0.0088,
+   "fresh_bulge (3')": 0.0468,
+   "fresh_bulge (5')": 0.0
+  }
+ },
+ "err 0.02": {
+  "any": 0.28775,
+  "each": {
+   "fresh_disk (1')": 0.021,
+   "fresh_disk (3')": 0.0693,
+   "fresh_disk (5')": 0.0,
+   "fresh_clouds (1')": 0.0885,
+   "fresh_clouds (3')": 0.0648,
+   "fresh_clouds (5')": 0.0,
+   "fresh_bulge (1')": 0.0368,
+   "fresh_bulge (3')": 0.0858,
+   "fresh_bulge (5')": 0.0
+  }
+ },
+ "power": {
+  "fresh_disk d 0.00": 0.0,
+  "fresh_disk d 0.02": 0.025,
+  "fresh_disk d 0.04": 0.267,
+  "fresh_disk d 0.06": 0.717,
+  "fresh_disk d 0.08": 0.95,
+  "fresh_clouds d 0.00": 0.007,
+  "fresh_clouds d 0.02": 0.093,
+  "fresh_clouds d 0.04": 0.34,
+  "fresh_clouds d 0.06": 0.635,
+  "fresh_clouds d 0.08": 0.845,
+  "fresh_bulge d 0.00": 0.002,
+  "fresh_bulge d 0.02": 0.052,
+  "fresh_bulge d 0.04": 0.278,
+  "fresh_bulge d 0.06": 0.671,
+  "fresh_bulge d 0.08": 0.917
+ }
+}

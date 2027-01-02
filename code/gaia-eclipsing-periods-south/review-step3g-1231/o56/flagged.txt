@@ -1,0 +1,16 @@
+one flag: loss f 0.4521, with flag 0.3851; coefficients [-4.369, 1.026, -0.965, -0.977, -3.38, 0.445, 0.286, -0.027, 4.071]
+family by G:
+ off       False                                                           True                           
+g   (0.0, 14.0] (14.0, 16.0] (16.0, 18.0] (18.0, 19.0] (19.0, 19.5] (0.0, 14.0] (14.0, 16.0] (16.0, 18.0]
+n         19.00       72.000      113.000      104.000       31.000      46.000       57.000        3.000
+two        1.00        0.972        0.991        0.981        1.000       1.000        0.895        1.000
+z          0.95        0.954        0.964        0.962        0.943       0.942        0.953        0.965
+family share of answers by G: {Interval(0.0, 14.0, closed='right'): 0.169, Interval(14.0, 16.0, closed='right'): 0.176, Interval(16.0, 18.0, closed='right'): 0.149, Interval(18.0, 19.0, closed='right'): 0.152, Interval(19.0, 19.5, closed='right'): 0.112}
+h with f [-0.303  0.79 ] with z [-0.344  0.879]
+R: f mean 0.315 z mean 0.272; 0.9 or more 2, 2
+
+replay, frozen f (means of 300; c1-c3 are failure rates):
+ {'answers': 2973.233, 'top': 256.25, 'top_said': 0.941, 'top_found': 0.963, 'top_right_said': 0.811, 'top_right_found': 0.871, 'said': 0.469, 'found': 0.488, 'off_said': 0.416, 'off_found': 0.374, 'fam_n': 551.323, 'fam_said': 0.702, 'fam_found': 0.989, 'c1': 0.0, 'c2': 0.117, 'c3': 0.0, 'clouds': -0.002, 'disk': 0.046, 'edge': -0.015}
+
+replay, f with the flag (means of 300; c1-c3 are failure rates):
+ {'answers': 2973.233, 'top': 595.383, 'top_said': 0.96, 'top_found': 0.986, 'top_right_said': 0.78, 'top_right_found': 0.8, 'said': 0.482, 'found': 0.488, 'off_said': 0.375, 'off_found': 0.374, 'fam_n': 551.323, 'fam_said': 0.952, 'fam_found': 0.989, 'c1': 0.0, 'c2': 0.497, 'c3': 0.0, 'clouds': 0.01, 'disk': 0.004, 'edge': 0.003}

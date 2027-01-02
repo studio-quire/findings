@@ -1,0 +1,105 @@
+
+== 1. the table, third version
+rows 14955 unique ids 14955 {'gaia alone': 11409, '3a': 2700, '3a-flux': 846}
+third part 11409 {'gaia alone': 9552, 'set apart': 1857} {"Gaia's own period up to two": 1802, 'no period from the search': 55}
+south 8377 of them G under 17: 671 | north G>=19.5 2897 | north brighter 43 | no position 92
+  north brighter: set apart before 43 ; the others G: []
+set apart before 714 ; outside the third part 0 ; of them answered 600 , top 38
+n_gaia median: all 71.0 answers 70.0 | min among answers 29.0 | no-period stars n_gaia {'min': 0.0, 'max': 49.0}
+p_gaia_period_right mean 0.7283 ; period filled for them: 0 ; p_two filled: 0
+top 1522 {'south': 947, 'faint north': 559, 'no position': 12, 'brighter north': 4} | p_two > 0.9 strictly: 1522 | p_two max 0.969977387268554
+expected: top up to two 1412.2 exactly 1160.5 | not binaries: answers 326.1 top 38.5
+top at_ratio 667 | mine 667 | over 8 d 49 | G>=19.5 776 | test_set {'pool_edge': 70, 'tess3': 2, 'css3': 1} | pool_edge rows 365
+support among answers 3608 top 671 | share cols empty among answers 0 0
+bands of the table answers: {Interval(0.0, 0.05, closed='left'): 2599, Interval(0.05, 0.15, closed='left'): 1533, Interval(0.15, 0.3, closed='left'): 1078, Interval(0.3, 0.5, closed='left'): 931, Interval(0.5, 0.7, closed='left'): 775, Interval(0.7, 0.9, closed='left'): 1114, Interval(0.9, 1.01, closed='left'): 1522}
+snippet: sure = p_two > 0.9: 4906 {'3a': 2538, 'gaia alone': 1522, '3a-flux': 846} | timed: 3375
+columns filled in the third part rows (count non-null):
+{'source_id': 11409, 'part': 11409, 'ra': 11317, 'dec': 11317, 'g_mag': 11409, 'gaia_period': 11409, 'p_binary': 11409, 'p_other': 11409, 'answer': 11409, 'apart': 1857, 'period': 9552, 'p_two': 9552, 'p_right': 9552, 'n_asassn': 714, 'n_gaia': 11409, 'blend_excess': 572, 'crowding': 581, 'near_day': 9552, 'test_set': 382, 'share_half': 9552, 'share_double': 9552, 'at_ratio': 9552, 'p_gaia_period_right': 1802, 'set_apart_before': 714}
+first two parts: answers {'witness': 2962, 'joint': 584} ; apart non-null 0
+the 714: answer {'gaia alone': 600, 'set apart': 114} | by reason, answered / top:
+                               ans       top    
+                              size  sum size sum
+set_apart_before                                
+3a-flux: heavy blend, no yes     2    2    2   0
+3a-flux: no ASAS-SN answer     109   98  109  11
+3a-flux: no answer              25    4   25   0
+3a-flux: not ASAS-SN's period  462  394  462  20
+3a: heavy blend, no yes         47   40   47   3
+3a: joint on under 200 visits   14   14   14   0
+3a: no ASAS-SN answer           55   48   55   4
+brighter than G 9 among the 714: 48 ; answered 43 ; top 4
+
+== 2. THE TEST (frozen odds), from tests3g.csv
+stars 3453 {'pool_disk': 1646, 'pool_clouds': 1387, 'pool_edge': 420} answers 2924 excused 1
+  pooled: top 828 of 859 said 0.958 | middle fifth (plain cut) n 585 said 0.595 (0.42-0.76) found 0.487 | G19.5+ said 0.635 found 0.632 (370)
+  pool_disk: top 555 of 566 said 0.961 | middle fifth (plain cut) n 272 said 0.764 (0.59-0.92) found 0.842 | G19.5+ said 0.732 found 0.838 (99)
+  pool_clouds: top 220 of 233 said 0.950 | middle fifth (plain cut) n 240 said 0.485 (0.36-0.64) found 0.258 | G19.5+ said 0.605 found 0.566 (221)
+  pool_edge: top 53 of 60 said 0.954 | middle fifth (plain cut) n 73 said 0.430 (0.30-0.59) found 0.219 | G19.5+ said 0.579 found 0.520 (50)
+
+== 3. THE FRESH TEST (the table's odds), from tests3g.csv
+stars 3165 {'fresh_disk': 1369, 'fresh_bulge': 1064, 'fresh_clouds': 732} answers 2806 excused 1 its p_two [0.245]
+  fresh_disk: answers 1191; top 315 of 319 said 0.953 at least 0.972; exactly 0.821 said 0.788; log-loss +0.113 +- 0.011
+     at ratio 96/97, off 219/222; over 8 d 22/23; G19.5+ top 39/39; all G19.5+ 58/83 said 0.672; DR4 wrong 1107 found 0.514; DR4 right 84, expected by p_other 134 (a cruder count than 1-q)
+  fresh_clouds: answers 660; top 105 of 111 said 0.952 at least 0.896; exactly 0.775 said 0.794; log-loss +0.083 +- 0.016
+     at ratio 16/16, off 89/95; over 8 d 14/16; G19.5+ top 49/51; all G19.5+ 96/182 said 0.539; DR4 wrong 619 found 0.372; DR4 right 41, expected by p_other 64 (a cruder count than 1-q)
+  fresh_bulge: answers 954; top 120 of 122 said 0.951 at least 0.949; exactly 0.820 said 0.757; log-loss +0.087 +- 0.013
+     at ratio 22/22, off 98/100; over 8 d 3/4; G19.5+ top 19/19; all G19.5+ 36/94 said 0.416; DR4 wrong 908 found 0.348; DR4 right 46, expected by p_other 71 (a cruder count than 1-q)
+  all three: answers 2805; top 540 of 552 said 0.952 at least 0.965; exactly 0.812 said 0.782; log-loss +0.097 +- 0.008
+     at ratio 134/135, off 406/417; over 8 d 39/43; G19.5+ top 107/109; all G19.5+ 190/359 said 0.538; DR4 wrong 2634 found 0.423; DR4 right 171, expected by p_other 269 (a cruder count than 1-q)
+  bands, all three:
+p_two  [0.0, 0.05)  [0.05, 0.15)  [0.15, 0.3)  [0.3, 0.5)  [0.5, 0.7)  [0.7, 0.9)  [0.9, 1.01)
+n          711.000       395.000      313.000     255.000     223.000     356.000      552.000
+said         0.017         0.092        0.216       0.391       0.598       0.811        0.952
+found        0.020         0.089        0.157       0.263       0.587       0.806        0.978
+  said 0.15-0.5: 568 said 0.295 found 0.204; said/found 1.44; found/said 0.69
+     fresh_disk: 225 said 0.292 found 0.209; short by 2.8 s.e. (under the odds), 3.1 (binomial at found)
+     fresh_clouds: 142 said 0.300 found 0.190; short by 2.9 s.e. (under the odds), 3.3 (binomial at found)
+     fresh_bulge: 201 said 0.294 found 0.209; short by 2.7 s.e. (under the odds), 3.0 (binomial at found)
+  pooled middle fifth: n 561 said 0.302 found 0.209
+  support table (fresh no/yes, pools no/yes under the table's odds):
+    0.05-0.15: 0.055 of 256 | 0.151 of 139 | 0.062 of 240 | 0.172 of 99
+    0.15-0.30: 0.059 of 186 | 0.299 of 127 | 0.171 of 170 | 0.430 of 86
+    0.30-0.50: 0.176 of 159 | 0.406 of 96 | 0.248 of 145 | 0.521 of 96
+    0.50-0.70: 0.476 of 126 | 0.732 of 97 | 0.430 of 135 | 0.759 of 83
+    0.70-0.90: 0.717 of 187 | 0.905 of 169 | 0.740 of 181 | 0.880 of 150
+    0.90-1.00: 0.971 of 310 | 0.988 of 242 | 0.968 of 554 | 0.980 of 449
+  pools' top under the table's odds: 976 of 1003; over 8 d 50 of 58 = 0.8621; fresh 39/43 = 0.9070
+
+== 4. does "rank" hold below 0.9? (fresh, the table's odds)
+  fresh_disk: AUC below 0.9 0.907 (no support 0.916, support 0.918); found by band [0.016, 0.101, 0.121, 0.317, 0.606, 0.85]
+  fresh_clouds: AUC below 0.9 0.879 (no support 0.854, support 0.898); found by band [0.02, 0.055, 0.122, 0.265, 0.426, 0.73]
+  fresh_bulge: AUC below 0.9 0.893 (no support 0.910, support 0.876); found by band [0.023, 0.103, 0.217, 0.198, 0.706, 0.804]
+  all three: AUC below 0.9 0.895 (no support 0.901, support 0.896); found by band [0.02, 0.089, 0.157, 0.263, 0.587, 0.806]
+  within said 0.05-0.5 alone: AUC 0.669; no support 0.676 (n 601)
+  no support, said 0.05-0.3: n 442, found 0.057; said 0.05-0.15 0.055, 0.15-0.3 0.059
+
+== 5. logit offsets in the middle (said 0.15-0.9) under the table's odds; the edge pool by half
+  fresh_disk: 0.15-0.9: n 479 said 0.526 found 0.501 offset -0.13 +- 0.11 | 0.15-0.5: n 225 said 0.292 found 0.209 offset -0.47 +- 0.17 | 0.5-0.9: n 254 said 0.733 found 0.760 offset +0.16 +- 0.15 | top 315/319
+  fresh_clouds: 0.15-0.9: n 292 said 0.517 found 0.404 offset -0.59 +- 0.14 | 0.15-0.5: n 142 said 0.300 found 0.190 offset -0.63 +- 0.22 | 0.5-0.9: n 150 said 0.722 found 0.607 offset -0.56 +- 0.17 | top 105/111
+  fresh_bulge: 0.15-0.9: n 376 said 0.497 found 0.468 offset -0.15 +- 0.12 | 0.15-0.5: n 201 said 0.294 found 0.209 offset -0.48 +- 0.18 | 0.5-0.9: n 175 said 0.730 found 0.766 offset +0.21 +- 0.18 | top 120/122
+  pool_disk: 0.15-0.9: n 386 said 0.556 found 0.668 offset +0.62 +- 0.12 | 0.15-0.5: n 164 said 0.302 found 0.433 offset +0.60 +- 0.16 | 0.5-0.9: n 222 said 0.745 found 0.842 offset +0.65 +- 0.19 | top 630/639
+  pool_clouds: 0.15-0.9: n 506 said 0.510 found 0.423 offset -0.45 +- 0.10 | 0.15-0.5: n 253 said 0.304 found 0.245 offset -0.31 +- 0.15 | 0.5-0.9: n 253 said 0.716 found 0.601 offset -0.56 +- 0.13 | top 274/288
+  pool_edge: 0.15-0.9: n 154 said 0.514 found 0.435 offset -0.42 +- 0.19 | 0.15-0.5: n 80 said 0.302 found 0.237 offset -0.35 +- 0.27 | 0.5-0.9: n 74 said 0.743 found 0.649 offset -0.49 +- 0.26 | top 72/76
+  pool_edge |b|<10: 0.15-0.9: n 70 said 0.535 found 0.443 offset -0.50 +- 0.28 | 0.15-0.5: n 32 said 0.286 found 0.156 offset -0.80 +- 0.49 | 0.5-0.9: n 38 said 0.745 found 0.684 offset -0.33 +- 0.36 | top 39/42
+  pool_edge |b|>=10: 0.15-0.9: n 84 said 0.496 found 0.429 offset -0.36 +- 0.25 | 0.15-0.5: n 48 said 0.313 found 0.292 offset -0.10 +- 0.33 | 0.5-0.9: n 36 said 0.740 found 0.611 offset -0.66 +- 0.36 | top 33/34
+  pool_edge dec>-50 & |b|<20 (bulge/disk side): 0.15-0.9: n 72 said 0.533 found 0.431 offset -0.55 +- 0.28 | 0.15-0.5: n 34 said 0.295 found 0.147 offset -0.92 +- 0.49 | 0.5-0.9: n 38 said 0.745 found 0.684 offset -0.33 +- 0.36 | top 39/42
+  edge pool |b| quantiles [0.1, 2.9, 9.9, 34.9, 48.4] ; dec range -81.3 -20.4
+
+== 6. the shapes by pool: "the Clouds and the edges have more of them"?
+  pool_disk (DR4-wrong answers 1274): sigma1 median 0.0121, under 0.01: 0.398, under 0.005: 0.165; off-centre 0.298; depth1+depth2 over 1.05: 0.365; at ratio 0.382
+  pool_clouds (DR4-wrong answers 1110): sigma1 median 0.0092, under 0.01: 0.539, under 0.005: 0.230; off-centre 0.572; depth1+depth2 over 1.05: 0.349; at ratio 0.111
+  pool_edge (DR4-wrong answers 325): sigma1 median 0.0097, under 0.01: 0.517, under 0.005: 0.231; off-centre 0.554; depth1+depth2 over 1.05: 0.366; at ratio 0.095
+  fresh_disk (DR4-wrong answers 1108): sigma1 median 0.0085, under 0.01: 0.585, under 0.005: 0.268; off-centre 0.447; depth1+depth2 over 1.05: 0.350; at ratio 0.097
+  fresh_clouds (DR4-wrong answers 619): sigma1 median 0.0082, under 0.01: 0.601, under 0.005: 0.297; off-centre 0.567; depth1+depth2 over 1.05: 0.367; at ratio 0.036
+  fresh_bulge (DR4-wrong answers 908): sigma1 median 0.0090, under 0.01: 0.543, under 0.005: 0.300; off-centre 0.497; depth1+depth2 over 1.05: 0.379; at ratio 0.034
+
+== 7. set apart as Gaia's own: said and found on the fresh stars
+  all: n 339 said 0.702 found 0.723
+  fresh_disk: n 177 said 0.727 found 0.751
+  fresh_clouds: n 72 said 0.697 found 0.611
+  fresh_bulge: n 90 said 0.656 found 0.756
+
+== 8. where the odds were fitted: development rows by sky (dev-rows-shape.parquet), and the edge pool south of -28 near the bulge
+  dev rows 2856 columns with set/sky: ['sky']
+   sky {'ogle': 2229, 'off': 627}
+   dev rows south of -28: 2

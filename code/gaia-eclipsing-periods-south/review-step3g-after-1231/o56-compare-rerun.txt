@@ -1,0 +1,9 @@
+pool_disk: frozen log-loss less shape +0.0663 +- 0.0083 (z 8.0; on the fresh sky about 7.3) | frozen top 566 found 0.981 (1) fails False
+pool_disk: recipe log-loss less shape +0.0691 +- 0.0079 (z 8.7; on the fresh sky about 8.0) | recipe top 547 found 0.985 (1) fails False
+   shape top 614 found 0.987; new to the top 67 found 0.925; dropped 19 found 0.579
+pool_clouds: frozen log-loss less shape +0.0636 +- 0.0124 (z 5.1; on the fresh sky about 3.7) | frozen top 233 found 0.944 (1) fails False
+pool_clouds: recipe log-loss less shape +0.0560 +- 0.0123 (z 4.6; on the fresh sky about 3.3) | recipe top 225 found 0.947 (1) fails False
+   shape top 309 found 0.948; new to the top 102 found 0.902; dropped 26 found 0.731
+pool_edge: frozen log-loss less shape +0.0945 +- 0.0218 (z 4.3; on the fresh sky about 0.0) | frozen top 60 found 0.883 (1) fails True
+pool_edge: recipe log-loss less shape +0.0906 +- 0.0223 (z 4.1; on the fresh sky about 0.0) | recipe top 55 found 0.891 (1) fails True
+   shape top 76 found 0.947; new to the top 26 found 1.000; dropped 10 found 0.700

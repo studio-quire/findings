@@ -1,0 +1,17 @@
+p_binary in the pools' DR4-wrong answers: [0.9041, 0.9204, 0.9596, 0.9951, 0.998]
+  pool_clouds  p_binary (0.9, 0.95]      n  430  f 0.512 found 0.423  offset -0.64 +- 0.13
+  pool_clouds  p_binary (0.95, 0.98]     n  371  f 0.512 found 0.439  offset -0.52 +- 0.14
+  pool_clouds  p_binary (0.98, 0.995]    n  266  f 0.545 found 0.489  offset -0.44 +- 0.17
+  pool_clouds  p_binary (0.995, 1.0]     n   43  f 0.726 found 0.698  offset -0.30 +- 0.49
+  pool_disk    p_binary (0.9, 0.95]      n  591  f 0.564 found 0.601  offset +0.29 +- 0.12
+  pool_disk    p_binary (0.95, 0.98]     n  363  f 0.664 found 0.713  offset +0.46 +- 0.16
+  pool_disk    p_binary (0.98, 0.995]    n  221  f 0.834 found 0.860  offset +0.45 +- 0.29
+  pool_disk    p_binary (0.995, 1.0]     n   98  f 0.948 found 0.990  offset +3.30 +- 1.44
+  pool_edge    p_binary (0.9, 0.95]      n   33  f 0.370 found 0.364  offset -0.05 +- 0.47
+  pool_edge    p_binary (0.95, 0.98]     n   71  f 0.486 found 0.324  offset -1.09 +- 0.32
+  pool_edge    p_binary (0.98, 0.995]    n   79  f 0.461 found 0.481  offset +0.16 +- 0.32
+  pool_edge    p_binary (0.995, 1.0]     n  142  f 0.570 found 0.507  offset -0.49 +- 0.23
+  all          p_binary (0.9, 0.95]      n 1054  f 0.537 found 0.521  offset -0.12 +- 0.08
+  all          p_binary (0.95, 0.98]     n  805  f 0.578 found 0.553  offset -0.20 +- 0.10
+  all          p_binary (0.98, 0.995]    n  566  f 0.646 found 0.633  offset -0.13 +- 0.13
+  all          p_binary (0.995, 1.0]     n  283  f 0.725 found 0.703  offset -0.23 +- 0.19

@@ -1,0 +1,13 @@
+new cols ['p_gaia_period_right'] rest identical True
+filled 339 {'fresh': 339} all dr4same True dr4same fresh without 0
+                n   said  found
+set                            
+fresh_bulge    90  0.656  0.756
+fresh_clouds   72  0.697  0.611
+fresh_disk    177  0.727  0.751 0.702 0.723
+300 300 0 [np.True_, np.True_, np.True_, np.True_]
+{'3a-flux': 300} {'witness': 271, 'joint': 29}
+                     route_0  period_0  route_1  period_1  route_2  period_2  route_3  period_3       pub      ans  p_two
+source_id                                                                                                                
+5826067822176817024  witness  4.855592  witness  9.711198  witness  4.855592  witness  4.855592  4.855592  witness   0.98
+4107775445728184064    joint  5.984007  witness  5.984001    joint  5.984007    joint  5.984007  5.984005    joint   0.97

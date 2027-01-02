@@ -1,0 +1,30 @@
+3a-flux's published answers sampled: 300 (answer: {'witness': 271, 'joint': 29})
+run 0 is the published period (to 0.1%): 300 of 300; route 0 is the published answer: 300 of 300
+all four runs give the published period: 299; at least one does: 300
+stable (same route, all three noisy runs at run 0's period to 0.1%): 298 of 300; stable up to two: 299
+
+by published answer:
+           n  stable  stable_two  route_same  pub0  said_two
+answer                                                      
+joint     29      28          28          28    29      0.97
+witness  271     270         271         271   271      0.98
+
+by G:
+            n  stable  stable_two
+G                                
+[16, 17)  300     298         299
+
+by run-0 margin:
+                         n  stable  stable_two
+M                                             
+[5.0, 20.0)              6       6           6
+[20.0, 100.0)           78      77          77
+[100.0, 1000000000.0)  216     215         216
+
+not stable: 2
+          source_id  g_mag  answer  p_two  period route_0  period_0  margin_0 route_1  period_1  margin_1 route_2  period_2  margin_2 route_3  period_3  margin_3
+5826067822176817024 16.011 witness   0.98 4.85559 witness   4.85559 142.43122 witness    9.7112 325.09350 witness   4.85559 142.42973 witness   4.85559 142.43034
+4107775445728184064 16.963   joint   0.97 5.98400   joint   5.98401  27.27340 witness    5.9840  49.09402   joint   5.98401  27.27343   joint   5.98401  27.27337
+run 1: differs from the published row in 2; of those, up to two of it 2
+run 2: differs from the published row in 0; of those, up to two of it 0
+run 3: differs from the published row in 0; of those, up to two of it 0

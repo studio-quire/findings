@@ -1,0 +1,42 @@
+rebuilt 4260 4260 True
+differs n_gaia 25 {70.0: 0.0, 98.0: 0.0, 74.0: 0.0, 96.0: 0.0} {'no answer': 25}
+'no answer' before: n_gaia now {'count': 25.0, 'mean': 72.6, 'std': 24.963306404934958, 'min': 40.0, '25%': 57.0, '50%': 66.0, '75%': 82.0, 'max': 128.0}
+no period: n_gaia>=40: 2                  source_id   g_mag  n_gaia
+3075   4062275352592538880  19.257    49.0
+10841  5990086610249662208  20.126    40.0
+answers with n_gaia<40 136 29.0
+{'LMC': 133, 'BLG': 119, 'GD': 65, 'SMC': 44}
+BLG (119, 49, -0.34, np.float64(0.33), 5, 23, np.float64(0.284)) top 19 19
+GD (65, 23, -1.0, np.float64(0.5), 0, 11, np.float64(0.32)) top 20 23
+LMC (133, 59, -0.35, np.float64(0.3), 8, 29, np.float64(0.316)) top 23 24
+SMC (44, 23, -0.2, np.float64(0.5), 6, 17, np.float64(0.292)) top 10 10
+plane (184, 72, -0.55, np.float64(0.28), 5, 34, np.float64(0.295))
+|b|<10 of all 361 (181, 70, -0.5, np.float64(0.28), 5, 32, np.float64(0.286))
+edge answers in the third part 314 plane, in the part (152, 59, -0.34, np.float64(0.31), 5, 27, np.float64(0.28)) edge stars in the part 365
+agreeing/dr4same differing rows
+dr4same differ, quarter cycle 23
+  0.2% 0                set        dr4     period       known  dr4same  answer    two
+2201   pool_clouds  58.389000  58.586900   58.574200    False    True   True
+2422   pool_clouds  37.991800  37.871000   12.663200    False    True  False
+2424   pool_clouds  38.717600  38.609900  464.348000    False    True  False
+2524   pool_clouds  49.795700  49.994100  239.821000    False    True  False
+3099     pool_disk   2.661560   2.660610    3.005810     True   False  False
+3138     pool_disk   4.701000   4.696880    4.696740     True   False   True
+3217   pool_clouds   5.904760   5.896640    9.270000     True   False  False
+3222   pool_clouds   1.149500   0.575750    2.299130     True   False  False
+3375   pool_clouds   6.717310   6.728170    6.717650     True   False  False
+3391   pool_clouds   3.643890   3.647420    3.647490     True   False   True
+3405     pool_edge   0.593411   1.187740    0.593409     True   False  False
+3419     pool_edge   0.556100   0.277823    2.478610     True   False  False
+6297    fresh_disk   2.304910   1.151820    1.151820     True   False   True
+6378    fresh_disk   7.123290   7.134570    8.689850     True   False  False
+6412    fresh_disk   0.869974   0.870396    0.870379     True   False   True
+6415    fresh_disk   9.050890   4.518160    9.035040     True   False   True
+6466  fresh_clouds   4.980850   2.491250    2.491280     True   False   True
+6483  fresh_clouds   4.789870   4.781300   11.459300     True   False  False
+6491  fresh_clouds  20.653200  10.307400   10.363600     True   False  False
+6508   fresh_bulge   1.026550   1.026700    1.026700     True   False   True
+6516   fresh_bulge  10.523100   5.266570    5.266100     True   False   True
+6534   fresh_bulge   1.311670   1.313300    1.293790     True   False  False
+6543   fresh_bulge   1.354340   1.354710    7.965570     True   False  False
+answers with the period within 0.2% of Gaia or half/double in the table 0

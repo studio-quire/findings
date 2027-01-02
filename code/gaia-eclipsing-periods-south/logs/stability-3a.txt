@@ -1,0 +1,41 @@
+3a's published answers sampled: 300 (answer: {'witness': 250, 'joint': 50})
+run 0 is the published period (to 0.1%): 297 of 300; route 0 is the published answer: 300 of 300
+all four runs give the published period: 292; at least one does: 299
+stable (same route, all three noisy runs at run 0's period to 0.1%): 293 of 300; stable up to two: 297
+
+by published answer:
+           n  stable  stable_two  route_same  pub0  said_two
+answer                                                      
+joint     50      47          47          50    48  0.765561
+witness  250     246         250         250   249  0.980000
+
+by G:
+           n  stable  stable_two
+G                               
+[0, 11)   20      19          20
+[11, 12)  35      34          35
+[12, 13)  54      52          53
+[13, 14)  43      42          43
+[14, 15)  58      58          58
+[15, 16)  90      88          88
+
+by run-0 margin:
+                         n  stable  stable_two
+M                                             
+[0.0, 5.0)               4       1           1
+[5.0, 20.0)              6       6           6
+[20.0, 100.0)           22      22          22
+[100.0, 1000000000.0)  268     264         268
+
+not stable: 7
+          source_id  g_mag  answer   p_two   period route_0  period_0    margin_0 route_1  period_1    margin_1 route_2  period_2    margin_2 route_3  period_3    margin_3
+5638615314550157824 15.174   joint 0.26975 30.99751   joint  68.99270     1.10286   joint  30.99751     8.63714   joint  68.99267     3.28253   joint   8.97568    11.14491
+5714116987015726464 12.186   joint 0.09680  1.56814   joint   1.56814     1.59890   joint   1.56814     1.59891   joint   6.49555     9.12919   joint   6.49555     5.33259
+5993682047632872192 15.897   joint 0.04029 63.97514   joint  13.67850     0.17435   joint  13.67850     0.17373   joint  63.97513     1.60218   joint  63.97514     1.50942
+3560122447768490496 10.165 witness 0.98000  6.00057 witness   6.00056  3862.04797 witness  12.00113  6004.78725 witness  12.00113  5994.50492 witness   6.00056  3862.11971
+3464053512644461184 13.663 witness 0.98000  1.18712 witness   1.18712  8777.97917 witness   0.59356  8876.84868 witness   1.18712  8777.99115 witness   1.18712  8777.97866
+3394393781667738496 11.789 witness 0.98000 14.69416 witness  14.69416  5329.34317 witness   7.34706  7024.99572 witness   7.34711  6733.67497 witness  14.69416  5331.94640
+5247816613937214336 12.918 witness 0.98000  2.85078 witness   2.85078 45231.43634 witness   2.85078 45231.32217 witness   2.85078 45231.40862 witness   1.42539 50009.24546
+run 1: differs from the published row in 5; of those, up to two of it 4
+run 2: differs from the published row in 5; of those, up to two of it 3
+run 3: differs from the published row in 4; of those, up to two of it 2

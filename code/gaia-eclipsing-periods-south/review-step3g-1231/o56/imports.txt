@@ -1,0 +1,3 @@
+reachable (incl. imports inside functions) but not frozen: ['alias_check', 'flag_data', 'footprint', 'hpx', 'split', 'step2_draw', 'step2_others', 'train', 'truth', 'truth26', 'ztf', 'ztf_judge', 'ztf_test']
+loaded at import: ['asassn_read', 'flag_data', 'footprint', 'hpx', 'load', 'newp', 'ogle_fold', 'split', 'step2_found', 'step2_known', 'step2_others', 'step2_run', 'step2_tess', 'step2_test', 'step3_run', 'step3g_odds', 'step3g_test', 'truth', 'truth26', 'ztf', 'ztf_judge', 'ztf_test']
+loaded, not frozen: ['flag_data', 'footprint', 'hpx', 'split', 'step2_others', 'truth', 'truth26', 'ztf', 'ztf_judge', 'ztf_test']

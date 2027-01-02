@@ -1,0 +1,58 @@
+unpatched refit reproduces odds-shape.json's f: True ; h: True
+with the flag: level -0.19, log margin +0.97, period > 8 d -0.12, chi > 3 -1.07, period < 0.5 d -3.19, log ng +1.40, G - 17 capped +0.16, at_ratio +2.80, 0.5-1 d -1.36, G 19.5 step +0.07, log sigma1 +1.64, off-centre -1.54, impossible -0.86, support flag +1.23
+h -0.545 + 0.910 max(0, logit f)   (shape refit: -0.527 + 0.878)
+
+== the fresh rows under shape + flag (fitted without them): fixed bands said/found, beside the table's odds
+fresh_disk   table  0.00-0.05:  254 0.018/0.016 | 0.05-0.15:  139 0.093/0.101 | 0.15-0.30:  124 0.213/0.121 | 0.30-0.50:  101 0.389/0.317 | 0.50-0.70:   94 0.595/0.606 | 0.70-0.90:  160 0.813/0.850 | 0.90-1.00:  319 0.953/0.987
+fresh_disk   + flag 0.00-0.05:  256 0.018/0.012 | 0.05-0.15:  152 0.092/0.079 | 0.15-0.30:  111 0.220/0.090 | 0.30-0.50:  110 0.396/0.400 | 0.50-0.70:   77 0.603/0.545 | 0.70-0.90:  161 0.824/0.882 | 0.90-1.00:  324 0.955/0.988
+fresh_clouds table  0.00-0.05:  147 0.018/0.020 | 0.05-0.15:  110 0.089/0.055 | 0.15-0.30:   74 0.225/0.122 | 0.30-0.50:   68 0.382/0.265 | 0.50-0.70:   61 0.597/0.426 | 0.70-0.90:   89 0.808/0.730 | 0.90-1.00:  111 0.952/0.946
+fresh_clouds + flag 0.00-0.05:  169 0.018/0.030 | 0.05-0.15:   99 0.092/0.061 | 0.15-0.30:   81 0.218/0.099 | 0.30-0.50:   55 0.417/0.327 | 0.50-0.70:   57 0.610/0.474 | 0.70-0.90:   79 0.814/0.684 | 0.90-1.00:  120 0.951/0.950
+fresh_bulge  table  0.00-0.05:  310 0.016/0.023 | 0.05-0.15:  146 0.094/0.103 | 0.15-0.30:  115 0.215/0.217 | 0.30-0.50:   86 0.401/0.198 | 0.50-0.70:   68 0.603/0.706 | 0.70-0.90:  107 0.810/0.804 | 0.90-1.00:  122 0.951/0.984
+fresh_bulge  + flag 0.00-0.05:  326 0.015/0.021 | 0.05-0.15:  132 0.091/0.053 | 0.15-0.30:   87 0.219/0.184 | 0.30-0.50:  109 0.376/0.321 | 0.50-0.70:   65 0.610/0.569 | 0.70-0.90:   96 0.812/0.844 | 0.90-1.00:  139 0.953/0.971
+all          table  0.00-0.05:  711 0.017/0.020 | 0.05-0.15:  395 0.092/0.089 | 0.15-0.30:  313 0.216/0.157 | 0.30-0.50:  255 0.391/0.263 | 0.50-0.70:  223 0.598/0.587 | 0.70-0.90:  356 0.811/0.806 | 0.90-1.00:  552 0.952/0.978
+all          + flag 0.00-0.05:  751 0.016/0.020 | 0.05-0.15:  383 0.092/0.065 | 0.15-0.30:  279 0.219/0.122 | 0.30-0.50:  274 0.392/0.354 | 0.50-0.70:  199 0.607/0.533 | 0.70-0.90:  336 0.818/0.824 | 0.90-1.00:  583 0.954/0.976
+
+== the top group under shape + flag, each sky, as (1') and (3') would read it (NOT a test)
+  fresh_disk top P(up to two)                        n   324  said 0.955  found 0.988 +- 0.011  z +2.9
+  fresh_disk top P(right)                            n   324  said 0.771  found 0.809 +- 0.022  z +1.7
+  fresh_disk   new to the top (table's under 0.9)    n    43  said 0.927  found 0.953 +- 0.040  z +0.7
+  fresh_disk   dropped from the top                  n    38  said 0.885  found 0.947 +- 0.052  z +1.2
+  fresh_disk   top, support                          n   172  said 0.956  found 0.983 +- 0.016  z +1.7
+  fresh_disk   top, no support                       n   152  said 0.954  found 0.993 +- 0.017  z +2.3
+  fresh_disk mean log-loss: table 0.2781, + flag 0.2590; table less flag +0.0191 +- 0.0047
+  fresh_clouds top P(up to two)                      n   120  said 0.951  found 0.950 +- 0.020  z -0.1
+  fresh_clouds top P(right)                          n   120  said 0.769  found 0.750 +- 0.037  z -0.5
+  fresh_clouds   new to the top (table's under 0.9)  n    25  said 0.923  found 0.920 +- 0.053  z -0.1
+  fresh_clouds   dropped from the top                n    16  said 0.876  found 0.875 +- 0.082  z -0.0
+  fresh_clouds   top, support                        n    67  said 0.950  found 0.955 +- 0.027  z +0.2
+  fresh_clouds   top, no support                     n    53  said 0.953  found 0.943 +- 0.029  z -0.3
+  fresh_clouds mean log-loss: table 0.3395, + flag 0.3332; table less flag +0.0063 +- 0.0074
+  fresh_bulge top P(up to two)                       n   139  said 0.953  found 0.971 +- 0.018  z +1.0
+  fresh_bulge top P(right)                           n   139  said 0.748  found 0.799 +- 0.036  z +1.4
+  fresh_bulge   new to the top (table's under 0.9)   n    25  said 0.929  found 0.880 +- 0.051  z -1.0
+  fresh_bulge   dropped from the top                 n     8  said 0.875  found 0.875 +- 0.117  z +0.0
+  fresh_bulge   top, support                         n    96  said 0.956  found 0.958 +- 0.021  z +0.1
+  fresh_bulge   top, no support                      n    43  said 0.947  found 1.000 +- 0.034  z +1.6
+  fresh_bulge mean log-loss: table 0.3053, + flag 0.2849; table less flag +0.0204 +- 0.0057
+
+== the lower middle under shape + flag (said 0.15-0.5 by its own odds), and the pooled fifths
+  fresh_disk said 0.15-0.5                           n   221  said 0.307  found 0.244 +- 0.030  z -2.1
+  fresh_disk said 0.5-0.9                            n   238  said 0.752  found 0.773 +- 0.027  z +0.8
+  fresh_clouds said 0.15-0.5                         n   136  said 0.298  found 0.191 +- 0.038  z -2.8
+  fresh_clouds said 0.5-0.9                          n   136  said 0.728  found 0.596 +- 0.037  z -3.6
+  fresh_bulge said 0.15-0.5                          n   196  said 0.306  found 0.260 +- 0.032  z -1.4
+  fresh_bulge said 0.5-0.9                           n   161  said 0.731  found 0.733 +- 0.034  z +0.1
+  all, fifth 1                                       n   561  said 0.010  found 0.011 +- 0.004  z +0.3
+  all, fifth 2                                       n   561  said 0.072  found 0.061 +- 0.011  z -1.1
+  all, fifth 3                                       n   561  said 0.300  found 0.232 +- 0.019  z -3.6
+  all, fifth 4                                       n   561  said 0.744  found 0.722 +- 0.018  z -1.3
+  all, fifth 5                                       n   561  said 0.956  found 0.977 +- 0.009  z +2.4
+
+== what a reader could do without any new fit: the table's odds, read with the flag (fresh rows, found rates)
+  said 0.00-0.05: no support  489 found 0.016 | support  222 found 0.027 | all 0.020
+  said 0.05-0.15: no support  256 found 0.055 | support  139 found 0.151 | all 0.089
+  said 0.15-0.30: no support  186 found 0.059 | support  127 found 0.299 | all 0.157
+  said 0.30-0.50: no support  159 found 0.176 | support   96 found 0.406 | all 0.263
+  said 0.50-0.70: no support  126 found 0.476 | support   97 found 0.732 | all 0.587
+  said 0.70-0.90: no support  187 found 0.717 | support  169 found 0.905 | all 0.806
+  said 0.90-1.00: no support  310 found 0.971 | support  242 found 0.988 | all 0.978

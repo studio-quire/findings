@@ -1,0 +1,58 @@
+stars 3426 dups dropped 500 answers 3425 fit 2856
+ans        False True       
+dr4same    False False True 
+setname                     
+agree          0   122   177
+css            0    36     2
+dev_bright     0    11    89
+dev_bulge      1   156     3
+dev_disk       0    92     3
+known          0   571    24
+outside        0   410    32
+tess           0   193     8
+test           0  1433    63
+
+ten-fold log-loss over 20 splits (mean, sd across splits):
+  A                      0.4672  0.0005
+  B                      0.4524  0.0006
+  B G<=19.5              0.4524  0.0006
+  B G<=19.5 ng<=150      0.4524  0.0006
+  B no G                 0.4638  0.0005
+  B no ng                0.4579  0.0005
+  B no plane             0.4521  0.0006
+A less B: 0.0148; paired per-row standard error 0.0033
+
+leave one set out (fit on the others, judge on this one): n, found, said and log-loss A / B(G capped)
+   ['css', 36, np.float64(0.472), np.float64(0.473), np.float64(0.4256), 'top 2: said 0.941 found 1.000', np.float64(0.456), np.float64(0.4343), 'top 2: said 0.939 found 1.000']
+   ['dev_bulge', 155, np.float64(0.361), np.float64(0.37), np.float64(0.4743), 'top 14: said 0.955 found 0.857', np.float64(0.304), np.float64(0.4725), 'top 10: said 0.953 found 1.000']
+   ['dev_disk', 91, np.float64(0.308), np.float64(0.457), np.float64(0.5459), 'top 13: said 0.937 found 0.846', np.float64(0.417), np.float64(0.5651), 'top 11: said 0.935 found 0.818']
+   ['known', 560, np.float64(0.521), np.float64(0.467), np.float64(0.4924), 'top 43: said 0.941 found 0.953', np.float64(0.497), np.float64(0.463), 'top 64: said 0.942 found 0.969']
+   ['outside', 394, np.float64(0.434), np.float64(0.483), np.float64(0.4976), 'top 52: said 0.957 found 0.885', np.float64(0.356), np.float64(0.4999), 'top 34: said 0.950 found 0.971']
+   ['tess', 193, np.float64(0.233), np.float64(0.348), np.float64(0.4497), 'top 3: said 0.951 found 1.000', np.float64(0.327), np.float64(0.4249), 'top 3: said 0.941 found 0.667']
+   ['test', 1423, np.float64(0.448), np.float64(0.412), np.float64(0.4583), 'top 49: said 0.940 found 0.980', np.float64(0.473), np.float64(0.4453), 'top 99: said 0.939 found 0.960']
+
+leave one sky out: fit on OGLE's sky, judge off it, and the reverse
+  judge off A: n 627 said 0.450 found 0.372 loss 0.4825; top 64 said 0.953 found 0.859
+  judge off B G<=19.5: n 627 said 0.371 found 0.372 loss 0.4600; top 46 said 0.950 found 0.913
+  judge ogle A: n 2229 said 0.377 found 0.454 loss 0.4839; top 75 said 0.937 found 0.960
+  judge ogle B G<=19.5: n 2229 said 0.400 found 0.454 loss 0.4672; top 104 said 0.940 found 0.952
+
+f coefficients (mine): [-7.435, 1.041, -1.306, -1.248, -3.172, 1.251, 0.245, 0.131]
+
+ng quantiles of fitting rows: [62.0, 87.0, 99.0, 130.44999999999982, 199.0] ; over 100: 135 over 150: 13
+  G>=19: n 278 said f 0.526 A 0.465 found 0.540
+  G>=18 off plane: n 19 said f 0.466 A 0.423 found 0.474
+  off plane, G>=17: n 44 said f 0.470 A 0.445 found 0.500
+  ng>100: n 135 said f 0.589 A 0.540 found 0.563
+  ng>100 & f>=.9: n 29 said f 0.958 A 0.942 found 0.897
+  G>=18 & f>=.9: n 104 said f 0.941 A 0.904 found 0.990
+  G>=19 & f>=.9: n 27 said f 0.936 A 0.888 found 1.000
+off-plane fitting rows by G band:
+            n      f    two
+g_mag                      
+(0, 14]   188  0.348  0.388
+(14, 16]  205  0.353  0.312
+(16, 17]   26  0.411  0.385
+(17, 18]   25  0.474  0.520
+(18, 19]   15  0.454  0.400
+(19, 20]    4  0.507  0.750

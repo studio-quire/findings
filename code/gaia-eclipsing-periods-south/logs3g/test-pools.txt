@@ -1,0 +1,148 @@
+pool_disk: 1646 stars, {'joint': 1645, 'none': 1}; DR4 right by the truth: 296
+pool_clouds: 1387 stars, {'joint': 1387}; DR4 right by the truth: 235
+pool_edge: 420 stars, {'joint': 418, 'none': 2}; DR4 right by the truth: 74
+misses' OGLE readings by phase: {'ogle4': 1346, 'ogle3': 19, 'none': 2}
+
+THE TEST: pool_disk, pool_clouds, pool_edge: 3453 stars with a truth; answers 2924 (215 on stars DR4 had right); set apart as DR4's own period 526; none 3; misses 1367, excused by OGLE's own readings 1
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+          source_id       set            ogle_id  g_mag  period  known  ratio simple     lead  own_n  p_two
+5928588691502135808 pool_disk OGLE-GD-ECL-441330 18.725  6.0521 0.8562 7.0684        102.1735    130 0.7342
+
+== criteria, pooled:
+  (1) P(up to two), said 0.9 or more: n 859, said 0.9578, found 0.9639 +- 0.0068   raw 0.9639 of 859   holds
+  (3) P(right), same answers (OGLE's): n 859, said 0.7918, found 0.8347 +- 0.0134   raw 0.8347 of 859   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   585  said 0.064 (0.004-0.144)  found 0.062 +- 0.010   
+      fifth 2: n   584  said 0.275 (0.144-0.422)  found 0.252 +- 0.018   
+      fifth 3: n   585  said 0.595 (0.422-0.758)  found 0.487 +- 0.020   FAILS
+      fifth 4: n   584  said 0.881 (0.758-0.959)  found 0.878 +- 0.013   
+      fifth 5: n   585  said 0.967 (0.959-0.970)  found 0.985 +- 0.007   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 370, said 0.6353, found 0.6324 +- 0.0187   raw 0.6324 of 370   holds
+  -> all together: FAILS
+
+== pool_disk alone (shown):
+  (1) P(up to two), said 0.9 or more: n 566, said 0.9613, found 0.9806 +- 0.0081   raw 0.9806 of 566   holds
+  (3) P(right), same answers (OGLE's): n 566, said 0.7917, found 0.8498 +- 0.0166   raw 0.8498 of 566   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   272  said 0.082 (0.004-0.190)  found 0.096 +- 0.016   
+      fifth 2: n   271  said 0.381 (0.194-0.585)  found 0.424 +- 0.029   
+      fifth 3: n   272  said 0.764 (0.585-0.924)  found 0.842 +- 0.025   over
+      fifth 4: n   271  said 0.958 (0.924-0.967)  found 0.970 +- 0.012   
+      fifth 5: n   272  said 0.969 (0.967-0.970)  found 0.996 +- 0.011   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 99, said 0.7317, found 0.8384 +- 0.0324   raw 0.8384 of 99   holds
+  -> pool_disk: no shortfall (shown, not judged)
+
+== pool_clouds alone (shown):
+  (1) P(up to two), said 0.9 or more: n 233, said 0.9504, found 0.9442 +- 0.0142   raw 0.9442 of 233   holds
+  (3) P(right), same answers (OGLE's): n 233, said 0.7872, found 0.8197 +- 0.0259   raw 0.8197 of 233   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   241  said 0.056 (0.004-0.124)  found 0.058 +- 0.015   
+      fifth 2: n   241  said 0.233 (0.124-0.357)  found 0.183 +- 0.027   
+      fifth 3: n   240  said 0.485 (0.358-0.640)  found 0.258 +- 0.032   short
+      fifth 4: n   241  said 0.773 (0.642-0.891)  found 0.664 +- 0.027   short
+      fifth 5: n   241  said 0.949 (0.892-0.970)  found 0.946 +- 0.014   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 221, said 0.6047, found 0.5656 +- 0.0249   raw 0.5656 of 221   holds
+  -> pool_clouds: short somewhere (shown, not judged)
+
+== pool_edge alone (shown):
+  (1) P(up to two), said 0.9 or more: n 60, said 0.9543, found 0.8833 +- 0.0269   raw 0.8833 of 60   short
+  (3) P(right), same answers (OGLE's): n 60, said 0.8110, found 0.7500 +- 0.0496   raw 0.7500 of 60   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n    73  said 0.046 (0.004-0.104)  found 0.027 +- 0.024   
+      fifth 2: n    72  said 0.184 (0.105-0.298)  found 0.167 +- 0.045   
+      fifth 3: n    72  said 0.432 (0.302-0.588)  found 0.222 +- 0.058   short
+      fifth 4: n    72  said 0.740 (0.592-0.858)  found 0.708 +- 0.051   
+      fifth 5: n    72  said 0.941 (0.860-0.970)  found 0.889 +- 0.027   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 50, said 0.5793, found 0.5200 +- 0.0533   raw 0.5200 of 50   holds
+  -> pool_edge: short somewhere (shown, not judged)
+
+== for the page (design: written before the test): said and found where the target lives
+  G 19.5 and fainter: n 370, said 0.6353, found 0.6324 +- 0.0187   not short
+  Gaia readings 60-100: n 2289, said 0.5462, found 0.5133 +- 0.0074   not short
+  said 0.9 or more, not at the ratio: n 221, said 0.9403, found 0.9593 +- 0.0159   not short
+  said 0.9 or more, at the ratio: n 638, said 0.9639, found 0.9655 +- 0.0074   not short
+
+== by kind (shown; the odds can't see a star's kind, only p_other, so the DR4-right answers alone are said far more than they're found and the DR4-wrong ones a little less: what is judged is the mix the target holds)
+  DR4 wrong: n 2708, said 0.577, found 0.573; said 0.9 or more 849, found 0.975; P(right) said 0.462, found 0.458
+  DR4 right (agreeing): n 215, said 0.301, found 0.028; said 0.9 or more 10, found 0.000; P(right) said 0.230, found 0.005
+
+shown, by at_ratio:
+             n  said   two  said_right  right
+at_ratio                                     
+False     2271  0.44  0.41       0.349  0.314
+True       652  0.96  0.96       0.781  0.813
+
+shown, by period_band:
+                   n   said    two  said_right  right
+period_band                                          
+(0.0, 0.5]       217  0.078  0.065       0.061  0.037
+(0.5, 1.0]       258  0.332  0.310       0.261  0.225
+(1.0, 2.0]       480  0.720  0.669       0.573  0.540
+(2.0, 4.0]       737  0.756  0.753       0.612  0.620
+(4.0, 8.0]       673  0.641  0.591       0.512  0.470
+(8.0, 16.0]      354  0.354  0.367       0.280  0.282
+(16.0, 10000.0]  204  0.313  0.289       0.249  0.216
+
+shown, by relation:
+                     n   said    two  said_right  right
+relation                                               
+3/2                591  0.913  0.927       0.749  0.816
+DR4's (agreeing)   215  0.301  0.028       0.230  0.005
+other             1971  0.464  0.451       0.367  0.344
+the rest           146  0.739  0.781       0.587  0.548
+
+shown, by gband:
+                 n   said    two  said_right  right
+gband                                              
+(0.0, 16.0]     65  0.343  0.308       0.286  0.262
+(16.0, 17.0]    88  0.324  0.227       0.260  0.170
+(17.0, 18.0]   808  0.524  0.498       0.423  0.415
+(18.0, 19.0]  1089  0.555  0.530       0.445  0.415
+(19.0, 19.5]   504  0.620  0.603       0.493  0.486
+(19.5, 21.0]   369  0.637  0.634       0.500  0.482
+
+shown, by ngband:
+                n   said    two  said_right  right
+ngband                                            
+(0, 40]        10  0.265  0.200       0.187  0.200
+(40, 60]      376  0.504  0.551       0.396  0.434
+(60, 80]     1514  0.506  0.466       0.399  0.363
+(80, 100]     729  0.628  0.598       0.510  0.483
+(100, 150]    262  0.728  0.702       0.596  0.599
+(150, 2000]    32  0.632  0.719       0.533  0.594
+
+shown, by pband:
+               n   said    two  said_right  right
+pband                                            
+(0.5, 0.7]   477  0.485  0.480       0.390  0.382
+(0.7, 0.9]   795  0.556  0.530       0.442  0.436
+(0.9, 0.97]  828  0.614  0.585       0.491  0.461
+(0.97, 1.0]  823  0.540  0.514       0.434  0.402
+
+shown, by plane:
+          n   said    two  said_right  right
+plane                                       
+False  1384  0.495  0.419       0.392  0.323
+True   1539  0.612  0.635       0.493  0.517
+
+shown, by set:
+                n   said    two  said_right  right
+set                                               
+pool_clouds  1204  0.499  0.422       0.394  0.321
+pool_disk    1358  0.631  0.666       0.510  0.547
+pool_edge     361  0.468  0.402       0.373  0.310
+
+shown: set apart as DR4's own period, 526: P(DR4's period right) said 0.744, found 0.741
+               n   said  found
+p_dr4_right                   
+0            106  0.507  0.415
+1            105  0.725  0.771
+2            105  0.796  0.838
+3            105  0.837  0.800
+4            105  0.858  0.886
+shown, pool_disk: a (DR4's own period back when DR4 is right) 0.713 of 296; w 0.056 of 1349; r (agreeing answers up to two) 0.035 of 85
+shown, pool_clouds: a (DR4's own period back when DR4 is right) 0.600 of 235; w 0.036 of 1152; r (agreeing answers up to two) 0.032 of 94
+shown, pool_edge: a (DR4's own period back when DR4 is right) 0.514 of 74; w 0.055 of 344; r (agreeing answers up to two) 0.000 of 36
+
+THE TEST: FAILS

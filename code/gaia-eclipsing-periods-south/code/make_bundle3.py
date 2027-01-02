@@ -4,7 +4,9 @@ root after step3_public.py build, step3_found.py and step3_figure.py:
   python sky/make_bundle3.py          the bundle and the deposit (a minute)
 Rowen (Claude Opus 5.5), 2026-12-29. From 12-30 it builds the table's second version: 3a's rows as published and 3a-flux's
 (G 16-17 in the south, design-step3f.md), `step3/public-v2.parquet` from step3f_public.py combine, with 3a-flux's code,
-design, reviews, logs (logs3f/) and data (tests3f.csv, errors-test3f.csv, lists3f.csv) beside 3a's."""
+design, reviews, logs (logs3f/) and data (tests3f.csv, errors-test3f.csv, lists3f.csv) beside 3a's. From 2027-01-01 the
+third version: part 5's rows too (Gaia's readings alone, design-step3g.md), `step3/public-v3.parquet` from step3g_public.py
+combine, with part 5's code, design, reviews, logs (logs3g/) and data (tests3g.csv, lists3g.csv, its odds)."""
 import gzip, hashlib, json, os, re, shutil, sys
 import numpy as np, pandas as pd
 OUT, RUN, DEP = 'findings/code/gaia-eclipsing-periods-south', 'runs/sky', 'runs/sky/deposit3'
@@ -12,17 +14,29 @@ NAME = 'gaia-dr4-eclipsing-periods-south'
 CODE = ['newp', 'load', 'lightcurves', 'ogle_fold', 'ztf_test', 'ztf_judge', 'figures', 'asassn_read', 'asassn_v3', 'gaia_v3', 'rest_gaia', 'rest_pilot',
         'step2_run', 'step2_known', 'step2_draw', 'step2_tess', 'step2_test', 'step2_ephem', 'step2_ephem_check', 'step2_others', 'step2_found', 'step2_gaps', 'css2017_check', 'make_bundle3'] \
     + sorted(f[:-3] for f in os.listdir('sky') if f.startswith('step3_') and f.endswith('.py')) \
-    + ['asassn_flux'] + sorted(f[:-3] for f in os.listdir('sky') if f.startswith('step3f_') and f.endswith('.py'))
+    + ['asassn_flux'] + sorted(f[:-3] for f in os.listdir('sky') if f.startswith('step3f_') and f.endswith('.py')) \
+    + ['residuals'] + sorted(f[:-3] for f in os.listdir('sky') if f.startswith('step3g_') and f.endswith('.py')) \
+    + ['published_stability', 'after_marker']
+PAGE3G = ['review-page3g-brief-0101', 'review-page3g-fable-0101', 'review-page3g-o56-0101', 'review-page3g-0101', 'review-page3g-second-brief-0101', 'review-page3g-second-0101',
+          'review-page3g-fable-second-0101', 'review-page3g-o56-second-0101',
+          'review-bundle3g-brief-0101', 'bundle-check3g-0101']        # the v3 page's reviews (and its bundle check, when they exist)
+STEP3G = ['review-step3g-brief-1231', 'review-step3g-fable-1231', 'review-step3g-o56-1231', 'review-step3g-fable-second-1231', 'review-step3g-o56-second-1231',
+          'review-step3g-tests-brief-1231', 'review-step3gtests-fable-1231', 'review-step3gtests-o56-1231',
+          'review-step3g-after-brief-1231', 'review-step3g-after-fable-1231', 'review-step3g-after-o56-1231', 'review-step3g-after-fable-second-1231', 'review-step3g-after-o56-second-1231',
+          'review-step3g-fresh-brief-1231', 'review-step3g-fresh-fable-0101', 'review-step3g-fresh-o56-0101']
 PAGE3F = ['review-page3f-brief-1230', 'review-page3f-fable-1230', 'review-page3f-o56-1230', 'review-page3f-1230', 'review-page3f-second-brief-1230', 'review-page3f-second-1230', 'review-bundle3f-brief-1230', 'bundle-check3f-1230']        # the v2 page's reviews (and its bundle check, when it exists)
 REVIEWS = ['review-step3-brief-1228', 'review-step3-fable-1228', 'review-step3-o56-1228', 'review-step3-fable-second-1228', 'review-step3dev-brief-1228', 'review-step3dev-fable-1228',
            'review-step3tests-brief-1228', 'review-step3tests-fable-1228', 'review-step3tests-o56-1228', 'review-page3-1229', 'review-page3-o56-1229', 'review-page3-second-1229',
            'bundle-check3-1229',
            'review-step3f-brief-1230', 'review-step3f-fable-1230', 'review-step3f-o56-1230', 'review-step3f-fable-second-1230', 'review-step3f-dev-fable-1230',
-           'review-step3f-tests-brief-1230', 'review-step3ftests-fable-1230', 'review-step3ftests-o56-1230'] + PAGE3F
+           'review-step3f-tests-brief-1230', 'review-step3ftests-fable-1230', 'review-step3ftests-o56-1230'] + PAGE3F + STEP3G + PAGE3G
 WORKINGS = ['review-step3-1228', 'review-step3dev-1228', 'review-step3tests-1228', 'review-page3-1229', 'review-page3-o56-1229', 'review-page3-second-1229', 'bundle-check3-1229',
-            'review-step3f-1230', 'review-step3ftests-1230'] + PAGE3F
+            'review-step3f-1230', 'review-step3ftests-1230'] + PAGE3F \
+    + ['review-step3g-1231', 'review-step3gtests-1231', 'review-step3g-after-1231', 'step3g-after', 'review-step3g-fresh-0101'] + PAGE3G
+LOGS3G = ['dev-reading.txt', 'dev-reading-2.txt', 'dev-reading-1-dups.txt', 'scorer-check-dev.txt', 'test-pools.txt', 'refit.txt', 'shape.txt', 'fresh-draw.txt', 'fresh-test.txt',
+          'table.txt', 'shown-tess3.txt', 'shown-css3.txt', 'shown-agree3.txt', 'shown-test3.txt', 'shown-test3f.txt', 'fold-dev-548440.png']     # run outputs kept beside logs3g's own
 BRIEFS = ['review-step3-brief-1228', 'review-step3dev-brief-1228', 'review-step3tests-brief-1228', 'review-page3-brief-1229',
-          'review-step3f-brief-1230', 'review-step3f-tests-brief-1230'] + [r for r in PAGE3F if '-brief-' in r]   # the machine and its residents named generically in the copies
+          'review-step3f-brief-1230', 'review-step3f-tests-brief-1230'] + [r for r in PAGE3F + STEP3G + PAGE3G if '-brief-' in r]   # the machine and its residents named generically in the copies
 
 
 def clean_copy(src, dst):
@@ -42,6 +56,8 @@ def generic(text):
     text = text.replace(f"the gleaner resident on {box}", "a resident of the studio's shared machine")
     text = re.sub(r'`[A-Z]:/' + 'Users' + r'/[^`]*`', "the repository's root", text)
     text = text.replace(f'{box} is shared', 'the machine is shared')
+    tes = 'Tes' + 'sel'         # another resident, likewise in pieces
+    text = text.replace(f'a\n    {tes} booking', 'another\n    resident\'s booking').replace(f'{tes} booking', "another resident's booking")
     return text.replace(box, 'the shared machine')
 
 
@@ -104,6 +120,13 @@ def lists3f():
     return O[['source_id', 'list', 'source', 'name', 'type', 'period', 'sep']].drop_duplicates().sort_values(['source_id', 'list', 'sep']).reset_index(drop=True), W
 
 
+def lists3g():
+    here = os.getcwd(); os.chdir(RUN); sys.path.insert(0, os.path.join(here, 'sky'))
+    from step3_found import sources
+    O = sources('target', 'step3g'); os.chdir(here)
+    return O[['source_id', 'list', 'source', 'name', 'type', 'period', 'sep']].drop_duplicates().sort_values(['source_id', 'list', 'sep']).reset_index(drop=True)
+
+
 def lists():
     here = os.getcwd(); os.chdir(RUN); sys.path.insert(0, os.path.join(here, 'sky'))
     from step3_found import sources
@@ -117,19 +140,24 @@ def lists():
 def text(T):
     """The table as CSV: odds to four decimals, times to a millionth of a day, blanks where there is nothing."""
     C = T.copy()
-    for b in ('depths_alike', 'one_dip_a_cycle', 'near_day', 'asassn_agrees'): C[b] = C[b].map({True: '1', False: '0'}).fillna('')
+    for b in ('depths_alike', 'one_dip_a_cycle', 'near_day', 'asassn_agrees', 'at_ratio', 'rerun_fits_better'):
+        if b in C: C[b] = C[b].map({True: '1', False: '0'}).fillna('')
     fmt = dict(ra='.6f', dec='.6f', g_mag='.3f', gaia_period='.8g', p_binary='.4f', p_other='.4f', n_asassn='.0f', n_gaia='.0f', period='.10g', p_two='.4f', p_right='.4f', asassn_period='.10g',
                gaia_ratio='.4g', gaia_corr='.4g', gaia_rival='.4g', gaia_inside='.0f', crowding='.0f', blend_excess='.3f', period_error='.3g', epoch_bjd_tdb='.6f', epoch_error='.3g', epoch_period_corr='.3f', epoch_other_bjd_tdb='.6f',
-               epoch_other_error='.3g', other_phase='.5f', other_phase_error='.3g', depth='.4f', depth_other='.4f', gap_asassn='.4f', gap_both='.4f')
-    for k, f in fmt.items(): C[k] = ['' if v != v or v is None or v is pd.NA else format(v, f) for v in C[k].tolist()]
+               epoch_other_error='.3g', other_phase='.5f', other_phase_error='.3g', depth='.4f', depth_other='.4f', gap_asassn='.4f', gap_both='.4f',
+               share_half='.4g', share_double='.4g', p_gaia_period_right='.4f')
+    for k, f in fmt.items():
+        if k in C: C[k] = ['' if v != v or v is None or v is pd.NA else format(v, f) for v in C[k].tolist()]
     return C.to_csv(index=False, lineterminator='\n').encode()
 
 
 def bundle():
     shutil.rmtree(OUT, ignore_errors=True); [os.makedirs(f'{OUT}/{d}') for d in ('code', 'logs', 'data', 'figures')]; os.makedirs(DEP, exist_ok=True)
     for c in CODE: clean_copy(f'sky/{c}.py', f'{OUT}/code/{c}.py')
-    for d in ('design-step3.md', 'step3-frozen.sha256', 'step2-frozen.sha256', 'design-step3f.md', 'step3f-frozen.sha256'): clean_copy(f'sky/{d}', f'{OUT}/{d}')
+    for d in ('design-step3.md', 'step3-frozen.sha256', 'step2-frozen.sha256', 'design-step3f.md', 'step3f-frozen.sha256',
+              'design-step3g.md', 'step3g-frozen.sha256', 'step3g-fresh-frozen.sha256'): clean_copy(f'sky/{d}', f'{OUT}/{d}')
     for r in BRIEFS:
+        if not os.path.exists(f'sky/{r}.md'): continue          # a review still to come
         b = generic(open(f'sky/{r}.md', encoding='utf8').read())
         open(f'{OUT}/{r}.md', 'w', encoding='utf8', newline='\n').write(b.replace('\n', '\n\n*In this copy the studio\'s machine and its other residents are named generically; otherwise it is the brief as sent.*\n', 1))
     for r in REVIEWS:
@@ -144,6 +172,9 @@ def bundle():
     for l in os.listdir('sky/logs3'): clean_copy(f'sky/logs3/{l}', f'{OUT}/logs/{l}')
     os.makedirs(f'{OUT}/logs3f')
     for l in os.listdir('sky/logs3f'): clean_copy(f'sky/logs3f/{l}', f'{OUT}/logs3f/{l}')
+    os.makedirs(f'{OUT}/logs3g')
+    for l in os.listdir('sky/logs3g'): clean_copy(f'sky/logs3g/{l}', f'{OUT}/logs3g/{l}')
+    for l in LOGS3G: clean_copy(f'{RUN}/step3g/{l}', f'{OUT}/logs3g/{l}')
     shutil.copy(f'{RUN}/step3/fig/found.png', f'{OUT}/figures/found.png')
     D = tests(); D.to_csv(f'{OUT}/data/tests.csv', index=False, lineterminator='\n')
     E = pd.read_parquet(f'{RUN}/step3/ogle-check-test3.parquet')       # with each star's other-eclipse place and the one-eclipse flag, as the table marks them
@@ -161,7 +192,17 @@ def bundle():
     shutil.copy(f'{RUN}/step3f/others/solve3f-sources.txt', f'{OUT}/data/lists3f-sources.txt'); shutil.copy(f'{RUN}/step3f/others/solve3f-r10.0-sources.txt', f'{OUT}/data/lists3f-sources-r10.txt')
     for j, k in (('step3f/rules.json', 'rules3f.json'), ('step3f/sim.json', 'sim3f.json'), ('step3f/ephem-errors.json', 'ephem-errors3f.json'), ('step3f/ready-ephem-test3f.txt', 'ready-ephem-test3f.txt')):
         shutil.copy(f'{RUN}/{j}', f'{OUT}/data/{k}')
-    T = pd.read_parquet(f'{RUN}/step3/public-v2.parquet').sort_values('source_id').reset_index(drop=True); T.to_parquet(f'{DEP}/{NAME}.parquet', index=False)
+    shutil.copy(f'{RUN}/step3g/tests3g.csv', f'{OUT}/data/tests3g.csv')
+    L3g = lists3g(); L3g.to_csv(f'{OUT}/data/lists3g.csv', index=False, lineterminator='\n')
+    shutil.copy(f'{RUN}/step3g/others/target-sources.txt', f'{OUT}/data/lists3g-sources.txt')
+    for j, k in (('step3g/odds.json', 'odds3g.json'), ('step3g/odds-refit.json', 'odds3g-refit.json'), ('step3g/odds-shape.json', 'odds3g-shape.json'),
+                 ('step3g/sim.json', 'sim3g.json'), ('step3g/fresh-sim.json', 'fresh-sim3g.json')):
+        shutil.copy(f'{RUN}/{j}', f'{OUT}/data/{k}')
+    K = lambda cs: ['source_id'] + [f'{c}_{k}' for k in range(4) for c in cs]      # the search's stability: each star's four runs (looks after the tests)
+    pd.read_parquet(f'{RUN}/step3g/stability-fresh.parquet')[K(('route', 'period', 'chi', 'n'))].to_csv(f'{OUT}/data/stability3g-fresh.csv', index=False, lineterminator='\n')
+    for src, dst in (('step3/stability-3a.parquet', 'stability3a.csv'), ('stability/3a-flux.parquet', 'stability3f.csv')):
+        if os.path.exists(f'{RUN}/{src}'): pd.read_parquet(f'{RUN}/{src}')[K(('route', 'period'))].to_csv(f'{OUT}/data/{dst}', index=False, lineterminator='\n')
+    T = pd.read_parquet(f'{RUN}/step3/public-v3.parquet').sort_values('source_id').reset_index(drop=True); T.to_parquet(f'{DEP}/{NAME}.parquet', index=False)
     with gzip.GzipFile(f'{DEP}/{NAME}.csv.gz', 'wb', mtime=0) as g: g.write(text(T))
     h = {f: hashlib.sha256(open(f'{DEP}/{f}', 'rb').read()).hexdigest() for f in (f'{NAME}.parquet', f'{NAME}.csv.gz')}
     open(f'{OUT}/table.sha256', 'w', newline='\n').write(''.join(f'{v} *{k}\n' for k, v in h.items()))
@@ -171,7 +212,7 @@ def bundle():
     guard = re.compile(open('findings/export.py', encoding='utf8').read().split("re.search(r'", 1)[1].split("', text)", 1)[0])      # export.py's own check
     bad = [f'{d}/{f}' for d, _, fs in os.walk(OUT) for f in fs if not f.endswith(('.png', '.parquet', '.gz')) and guard.search(open(f'{d}/{f}', encoding='utf8', errors='replace').read())]
     if bad: sys.exit(f'would be refused by export.py: {bad}')
-    print(len(T), 'table rows', T.part.value_counts().to_dict(), ';', len(D), '+', len(D3), 'scored rows;', len(E), '+', len(E3), "in the errors' tests;", len(L), 'list periods;', 'fingerprints:', h)
+    print(len(T), 'table rows', T.part.value_counts().to_dict(), ';', len(D), '+', len(D3), '+', len(pd.read_csv(f'{OUT}/data/tests3g.csv')), 'scored rows;', len(E), '+', len(E3), "in the errors' tests;", len(L), 'list periods;', 'fingerprints:', h)
 
 
 if __name__ == '__main__': bundle()

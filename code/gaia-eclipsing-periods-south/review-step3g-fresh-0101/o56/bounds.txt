@@ -1,0 +1,14 @@
+fresh_bulge 122 two 120 0.9836 lower 0.949 | right 0.8197 lower 0.753
+fresh_clouds 111 two 105 0.9459 lower 0.896 | right 0.7748 lower 0.7
+fresh_disk 319 two 315 0.9875 lower 0.972 | right 0.8213 lower 0.782
+all 552 two 540 0.9783 lower 0.965 | right 0.8116 lower 0.782
+all ng<60 87 two 84 0.9655 lower 0.913 | right 0.7471 lower 0.659
+all at ratio 135 two 134 0.9926 lower 0.965 | right 0.7852 lower 0.719
+q: agreeing had 171 expected 141.16455597099312 z 2.779088097516123
+pool_disk alone p_binary logit at 0.9, per 0.1 [0.37 0.55] +- [0.3  0.61]
+pool_disk+fresh_disk p_binary logit at 0.9, per 0.1 [0.26 0.65] +- [0.08 0.15]
+pool_disk+fresh_disk p_binary + fresh logit at 0.9, per 0.1, fresh [ 0.54  0.17 -0.58] +- [0.2  0.34 0.38]
+pool_clouds alone p_binary logit at 0.9, per 0.1 [-0.55  0.18] +- [0.26 0.41]
+pool_clouds+fresh_clouds p_binary logit at 0.9, per 0.1 [-0.52  0.1 ] +- [0.09 0.14]
+pool_clouds+fresh_clouds p_binary + fresh logit at 0.9, per 0.1, fresh [-0.44 -0.02 -0.16] +- [0.21 0.32 0.38]
+target without position 92 11409

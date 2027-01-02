@@ -1,0 +1,42 @@
+DR4-wrong answers: logit offset of found from f (frozen f, then the shape form fitted on development alone)
+  all                    n  2708  frozen f 0.592 -> -0.16 +- 0.06   shape f 0.574 -> -0.02 +- 0.06   found 0.573
+  pool_clouds            n  1110  frozen f 0.528 -> -0.54 +- 0.08   shape f 0.495 -> -0.39 +- 0.09   found 0.455
+  pool_disk              n  1273  frozen f 0.669 -> +0.38 +- 0.09   shape f 0.667 -> +0.56 +- 0.11   found 0.708
+  pool_edge              n   325  frozen f 0.505 -> -0.44 +- 0.15   shape f 0.478 -> -0.31 +- 0.17   found 0.446
+  pool_edge Clouds       n   161  frozen f 0.493 -> -0.34 +- 0.22   shape f 0.460 -> -0.12 +- 0.24   found 0.447
+  pool_edge bulge/disk   n   164  frozen f 0.517 -> -0.54 +- 0.22   shape f 0.496 -> -0.52 +- 0.25   found 0.445
+
+DR4-wrong answers by band of f, shape form, by pool (n, said, found):
+                    f2                             two                    
+set        pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+fb                                                                        
+(0.0, 0.2]       0.059     0.056     0.061       0.070     0.078     0.076
+(0.2, 0.4]       0.292     0.287     0.289       0.194     0.423     0.237
+(0.4, 0.6]       0.492     0.498     0.488       0.380     0.589     0.294
+(0.6, 0.8]       0.707     0.696     0.702       0.541     0.824     0.550
+(0.8, 0.9]       0.853     0.852     0.855       0.733     0.897     0.875
+(0.9, 1.0]       0.958     0.964     0.955       0.965     0.987     0.940
+set         pool_clouds  pool_disk  pool_edge
+fb                                           
+(0.0, 0.2]          388        294        118
+(0.2, 0.4]          124         78         38
+(0.4, 0.6]          100         56         34
+(0.6, 0.8]          111         85         20
+(0.8, 0.9]           75         87         32
+(0.9, 1.0]          312        673         83
+
+f 0.9 or more (DR4-wrong answers), shape form, by pool and ratio:
+                     n   said  found
+set         at                      
+pool_clouds False  196  0.953  0.954
+            True   116  0.968  0.983
+pool_disk   False  192  0.951  0.958
+            True   481  0.969  0.998
+pool_edge   False   55  0.950  0.982
+            True    28  0.964  0.857
+
+share of DR4-wrong answers at f 0.9 or more: frozen 0.324, shape 0.394; found there 0.972, 0.977; up to two in all 1551
+
+DR4-wrong answers at f 0.9 or more by ratio and found period over 8 d (frozen f, then the shape form):
+  f: not at ratio, under 8 d: 231 said 0.943 found 0.952; not at ratio, over 8 d: 14 said 0.947 found 1.000; at ratio, under 8 d: 599 said 0.969 found 0.987; at ratio, over 8 d: 34 said 0.961 found 0.824
+  f2: not at ratio, under 8 d: 416 said 0.952 found 0.959; not at ratio, over 8 d: 27 said 0.947 found 0.963; at ratio, under 8 d: 597 said 0.969 found 0.992; at ratio, over 8 d: 28 said 0.966 found 0.929

@@ -1,0 +1,75 @@
+== stars without an answer: set apart and none
+set           route  dr4same
+fresh_bulge   joint  True        90
+              none   False       20
+fresh_clouds  joint  True        72
+fresh_disk    joint  True       177
+
+none rows: ng {'count': 20.0, 'mean': 32.3, 'std': 3.9, 'min': 26.0, '25%': 29.8, '50%': 32.5, '75%': 36.0, 'max': 39.0}
+none rows: g_mag {'count': 20.0, 'mean': 19.3, 'std': 0.59, 'min': 17.94, '25%': 19.0, '50%': 19.38, '75%': 19.66, 'max': 20.18}
+answers' ng by sky (median, 10%): {'fresh_disk': (88.0, 60.0), 'fresh_clouds': (75.0, 64.0), 'fresh_bulge': (58.5, 43.0)}
+
+== answers by sky: share said 0.9 or more, at the ratio, and the answers' make-up
+fresh_disk: answers 1191, top 319 (0.268); at the ratio among answers 0.092 (109), in the top 97; DR4 wrong 1107; G median 18.24, G>=19.5 0.070; ng median 88
+   sigma1 median 0.0081 ; off-centre share 0.463 ; f median 0.485 ; q median 0.985
+fresh_clouds: answers 660, top 111 (0.168); at the ratio among answers 0.035 (23), in the top 16; DR4 wrong 619; G median 18.99, G>=19.5 0.276; ng median 75
+   sigma1 median 0.008 ; off-centre share 0.579 ; f median 0.318 ; q median 0.983
+fresh_bulge: answers 954, top 122 (0.128); at the ratio among answers 0.032 (31), in the top 22; DR4 wrong 908; G median 18.65, G>=19.5 0.099; ng median 58
+   sigma1 median 0.0088 ; off-centre share 0.509 ; f median 0.187 ; q median 0.986
+
+== the pooled middle fifth (said 0.156-0.510 as the scorer dealt it) by sky
+all: n 558, said 0.302, found 0.210
+  fresh_disk: n 219, said 0.302, found 0.219 +- 0.028, short +0.083
+  fresh_clouds: n 142, said 0.308, found 0.197 +- 0.033, short +0.110
+  fresh_bulge: n 197, said 0.299, found 0.208 +- 0.029, short +0.091
+
+== calibration in fixed bands of said P(up to two), each sky and all (shape refit)
+fresh_disk    0.00-0.05:  254 0.018/0.016 | 0.05-0.15:  139 0.093/0.101 | 0.15-0.30:  124 0.213/0.121 | 0.30-0.50:  101 0.389/0.317 | 0.50-0.70:   94 0.595/0.606 | 0.70-0.90:  160 0.813/0.850 | 0.90-1.00:  319 0.953/0.987
+fresh_clouds  0.00-0.05:  147 0.018/0.020 | 0.05-0.15:  110 0.089/0.055 | 0.15-0.30:   74 0.225/0.122 | 0.30-0.50:   68 0.382/0.265 | 0.50-0.70:   61 0.597/0.426 | 0.70-0.90:   89 0.808/0.730 | 0.90-1.00:  111 0.952/0.946
+fresh_bulge   0.00-0.05:  310 0.016/0.023 | 0.05-0.15:  146 0.094/0.103 | 0.15-0.30:  115 0.215/0.217 | 0.30-0.50:   86 0.401/0.198 | 0.50-0.70:   68 0.603/0.706 | 0.70-0.90:  107 0.810/0.804 | 0.90-1.00:  122 0.951/0.984
+all           0.00-0.05:  711 0.017/0.020 | 0.05-0.15:  395 0.092/0.089 | 0.15-0.30:  313 0.216/0.157 | 0.30-0.50:  255 0.391/0.263 | 0.50-0.70:  223 0.598/0.587 | 0.70-0.90:  356 0.811/0.806 | 0.90-1.00:  552 0.952/0.978
+
+== the kinds (the odds can't see the kind): DR4 right, and the q the odds gave them
+fresh_disk DR4 wrong: n 1107, said 0.504, found 0.514, q mean 0.956, f mean 0.515
+fresh_disk DR4 right: n 84, said 0.185, found 0.048, q mean 0.796, f mean 0.214
+fresh_clouds DR4 wrong: n 619, said 0.418, found 0.372, q mean 0.954, f mean 0.429
+fresh_clouds DR4 right: n 41, said 0.242, found 0.049, q mean 0.855, f mean 0.265
+fresh_bulge DR4 wrong: n 908, said 0.348, found 0.348, q mean 0.963, f mean 0.354
+fresh_bulge DR4 right: n 46, said 0.130, found 0.043, q mean 0.837, f mean 0.142
+
+== top group, P(right) by ratio (3') (the share model)
+fresh_disk top not at the ratio: n 222, P(right) said 0.791, found 0.833; P(two) said 0.948 found 0.986
+fresh_disk top at the ratio: n 97, P(right) said 0.781, found 0.794; P(two) said 0.963 found 0.990
+fresh_clouds top not at the ratio: n 95, P(right) said 0.797, found 0.768; P(two) said 0.950 found 0.937
+fresh_clouds top at the ratio: n 16, P(right) said 0.776, found 0.812; P(two) said 0.963 found 1.000
+fresh_bulge top not at the ratio: n 100, P(right) said 0.756, found 0.840; P(two) said 0.948 found 0.980
+fresh_bulge top at the ratio: n 22, P(right) said 0.760, found 0.727; P(two) said 0.967 found 1.000
+
+== top group's misses (up to two wrong), every sky
+          source_id          set             ogle_id  g_mag    ng  period   known     dr4  at_r  p_two       lead  own_n
+5530221884863596672   fresh_disk  OGLE-GD-ECL-094855 18.157  95.0  8.7137  5.4200  3.0297 False 0.9276  -275.8990    219
+5891710899744215168   fresh_disk  OGLE-GD-ECL-323548 17.791  83.0  2.3745  7.1233  7.1224  True 0.9546  -336.2134    201
+5935215168923011968   fresh_disk  OGLE-GD-ECL-419504 19.431  48.0  2.5395  2.8853 12.1621 False 0.9359  -144.7551    154
+5966026027339991680   fresh_disk  OGLE-GD-ECL-472597 18.425  79.0  1.8944  3.4450  0.2169 False 0.9638    31.2322    123
+4657110279888590592 fresh_clouds  OGLE-LMC-ECL-21260 19.711  71.0  1.1689  7.3474  0.8164 False 0.9042  -298.3774    387
+4658632725407283968 fresh_clouds  OGLE-LMC-ECL-16847 20.150  60.0  1.1578  2.9249  2.1477 False 0.9487 -1434.4790    916
+4659866278696139776 fresh_clouds  OGLE-LMC-ECL-38095 19.233 271.0 10.5424 10.4793 10.4088 False 0.9322 -1069.8329    912
+4663479239546911360 fresh_clouds  OGLE-LMC-ECL-30830 19.303 138.0 11.5877 12.7609  9.2798 False 0.9362  -423.5781    664
+4663484874509620992 fresh_clouds  OGLE-LMC-ECL-30732 18.797 141.0  4.8575  4.8805 14.6417 False 0.9056  -758.2486    576
+4757153777613156864 fresh_clouds  OGLE-LMC-ECL-51694 19.236  78.0  3.7828  5.2188  0.3783 False 0.9221  -451.5701    461
+4050729862002249856  fresh_bulge OGLE-BLG-ECL-314743 18.571  51.0  7.3505  8.0313 32.7580 False 0.9699 -2759.4366   2254
+6030818018484731264  fresh_bulge OGLE-BLG-ECL-425951 18.465  51.0  8.2970  7.0250 28.6762 False 0.9121  -107.7505    126
+
+== set apart as DR4's own period, by sky: said P(DR4 right) and found
+fresh_disk: n 177, said 0.727, found 0.751
+fresh_clouds: n 72, said 0.697, found 0.611
+fresh_bulge: n 90, said 0.656, found 0.756
+all: n 339, said 0.702, found 0.723
+
+== (5') log-loss gain by kind and by sky (shape against frozen), shown
+fresh_disk DR4 wrong: n 1107, frozen less shape +0.1076 +- 0.0115
+fresh_disk DR4 right: n 84, frozen less shape +0.1788 +- 0.0484
+fresh_clouds DR4 wrong: n 619, frozen less shape +0.0780 +- 0.0159
+fresh_clouds DR4 right: n 41, frozen less shape +0.1614 +- 0.0657
+fresh_bulge DR4 wrong: n 908, frozen less shape +0.0874 +- 0.0135
+fresh_bulge DR4 right: n 46, frozen less shape +0.0696 +- 0.0591

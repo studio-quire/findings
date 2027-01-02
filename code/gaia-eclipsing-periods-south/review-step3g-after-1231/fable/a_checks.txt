@@ -1,0 +1,167 @@
+1. NaNs in what the shape terms read (answers): pools {'sigma1': 0, 'gap': 0, 'depth1': 0, 'depth2': 0, 'ng': 0, 'g_mag': 0, 'margin': 0, 'chi': 0} development {'sigma1': 0, 'gap': 0, 'depth1': 0, 'depth2': 0, 'ng': 0, 'g_mag': 0}
+   negative depths: pools 0 0  sigma1 outside the clip: 0 3  development 0 0
+
+2. The shape refit's f, in sample (it was fitted on these rows), DR4-wrong: where does it still part from found?
+ development:
+  all                                        n  2856 said 0.431 found 0.436 gap -0.005 (-0.9 se)  offset +0.05 +- 0.06
+  ng (0, 50]                                 n   599 said 0.382 found 0.372 gap +0.010 (+0.8 se)  offset -0.11 +- 0.13
+  ng (50, 60]                                n   752 said 0.381 found 0.384 gap -0.003 (-0.3 se)  offset +0.02 +- 0.12
+  ng (60, 70]                                n   702 said 0.454 found 0.463 gap -0.009 (-0.7 se)  offset +0.08 +- 0.12
+  ng (70, 80]                                n   385 said 0.467 found 0.486 gap -0.019 (-1.2 se)  offset +0.20 +- 0.17
+  ng (80, 100]                               n   283 said 0.507 found 0.516 gap -0.009 (-0.5 se)  offset +0.10 +- 0.20
+  ng (100, 150]                              n   122 said 0.534 found 0.549 gap -0.015 (-0.6 se)  offset +0.20 +- 0.33
+  ng (150, 2000]                             n    13 said 0.601 found 0.692 gap -0.092 (-1.1 se)  offset +0.92 +- 0.88
+  sigma1 (0.0, 0.003]                        n   360 said 0.028 found 0.031 gap -0.003 (-0.3 se)  offset -0.05 +- 0.33
+  sigma1 (0.003, 0.005]                      n   352 said 0.108 found 0.074 gap +0.034 (+2.4 se)  offset -0.56 +- 0.23
+  sigma1 (0.005, 0.008]                      n   510 said 0.256 found 0.286 gap -0.030 (-2.1 se)  offset +0.27 +- 0.13
+  sigma1 (0.008, 0.012]                      n   545 said 0.466 found 0.479 gap -0.013 (-0.8 se)  offset +0.10 +- 0.12
+  sigma1 (0.012, 0.02]                       n   638 said 0.674 found 0.677 gap -0.003 (-0.3 se)  offset +0.03 +- 0.12
+  sigma1 (0.02, 0.05]                        n   431 said 0.816 found 0.824 gap -0.007 (-0.5 se)  offset +0.08 +- 0.16
+  sigma1 (0.05, 0.2]                         n    20 said 0.801 found 0.750 gap +0.051 (+0.7 se)  offset -0.48 +- 0.66
+  g_mag (0.0, 16.0]                          n  1118 said 0.362 found 0.366 gap -0.004 (-0.5 se)  offset +0.04 +- 0.10
+  g_mag (16.0, 17.0]                         n   270 said 0.394 found 0.385 gap +0.009 (+0.5 se)  offset -0.10 +- 0.20
+  g_mag (17.0, 18.0]                         n   507 said 0.433 found 0.440 gap -0.007 (-0.5 se)  offset +0.06 +- 0.14
+  g_mag (18.0, 19.0]                         n   685 said 0.507 found 0.528 gap -0.021 (-1.8 se)  offset +0.21 +- 0.12
+  g_mag (19.0, 19.5]                         n   276 said 0.554 found 0.536 gap +0.018 (+0.9 se)  offset -0.18 +- 0.18
+  period (0.0, 0.5]                          n   241 said 0.046 found 0.041 gap +0.004 (+0.5 se)  offset -0.53 +- 0.49
+  period (0.5, 1.0]                          n   305 said 0.299 found 0.295 gap +0.004 (+0.3 se)  offset -0.08 +- 0.22
+  period (1.0, 2.0]                          n   472 said 0.592 found 0.572 gap +0.020 (+1.4 se)  offset -0.21 +- 0.15
+  period (2.0, 4.0]                          n   729 said 0.620 found 0.650 gap -0.030 (-2.6 se)  offset +0.30 +- 0.12
+  period (4.0, 8.0]                          n   601 said 0.474 found 0.498 gap -0.024 (-1.7 se)  offset +0.20 +- 0.12
+  period (8.0, 16.0]                         n   350 said 0.255 found 0.251 gap +0.003 (+0.2 se)  offset -0.04 +- 0.17
+  period (16.0, 10000.0]                     n   158 said 0.146 found 0.095 gap +0.051 (+2.2 se)  offset -0.75 +- 0.34
+  ecc=False                                  n  1533 said 0.616 found 0.628 gap -0.011 (-1.4 se)  offset +0.11 +- 0.08
+  ecc=True                                   n  1323 said 0.216 found 0.215 gap +0.001 (+0.2 se)  offset -0.03 +- 0.09
+  imp=False                                  n  2450 said 0.468 found 0.476 gap -0.008 (-1.2 se)  offset +0.07 +- 0.06
+  imp=True                                   n   406 said 0.207 found 0.200 gap +0.008 (+0.6 se)  offset -0.16 +- 0.20
+  at the ratio                               n   445 said 0.949 found 0.975 gap -0.026 (-2.7 se)  offset +0.87 +- 0.33
+  at the ratio, over 8 d                     n    22 said 0.871 found 0.818 gap +0.053 (+1.0 se)  offset -0.70 +- 0.72
+  at the ratio, off-centre                   n    84 said 0.898 found 0.917 gap -0.018 (-0.7 se)  offset +0.31 +- 0.47
+  at the ratio, sigma1 under 0.008           n    30 said 0.824 found 0.767 gap +0.057 (+1.1 se)  offset -0.60 +- 0.56
+ pools:
+  all                                        n  2708 said 0.569 found 0.573 gap -0.004 (-0.6 se)  offset +0.03 +- 0.06
+  ng (0, 50]                                 n    66 said 0.433 found 0.424 gap +0.009 (+0.2 se)  offset -0.10 +- 0.40
+  ng (50, 60]                                n   287 said 0.569 found 0.627 gap -0.058 (-3.1 se)  offset +0.59 +- 0.19
+  ng (60, 70]                                n   608 said 0.510 found 0.528 gap -0.018 (-1.4 se)  offset +0.18 +- 0.13
+  ng (70, 80]                                n   798 said 0.518 found 0.479 gap +0.039 (+3.5 se)  offset -0.39 +- 0.11
+  ng (80, 100]                               n   677 said 0.628 found 0.640 gap -0.012 (-1.1 se)  offset +0.15 +- 0.14
+  ng (100, 150]                              n   242 said 0.752 found 0.760 gap -0.008 (-0.5 se)  offset +0.12 +- 0.24
+  ng (150, 2000]                             n    30 said 0.630 found 0.767 gap -0.137 (-2.4 se)  offset +1.43 +- 0.59
+  sigma1 (0.0, 0.003]                        n   226 said 0.047 found 0.053 gap -0.007 (-0.5 se)  offset +0.08 +- 0.32
+  sigma1 (0.003, 0.005]                      n   314 said 0.168 found 0.153 gap +0.015 (+0.9 se)  offset -0.18 +- 0.19
+  sigma1 (0.005, 0.008]                      n   441 said 0.350 found 0.372 gap -0.022 (-1.3 se)  offset +0.17 +- 0.13
+  sigma1 (0.008, 0.012]                      n   526 said 0.600 found 0.591 gap +0.008 (+0.5 se)  offset -0.07 +- 0.12
+  sigma1 (0.012, 0.02]                       n   711 said 0.800 found 0.788 gap +0.012 (+1.1 se)  offset -0.13 +- 0.12
+  sigma1 (0.02, 0.05]                        n   477 said 0.898 found 0.931 gap -0.033 (-2.9 se)  offset +0.62 +- 0.22
+  sigma1 (0.05, 0.2]                         n    13 said 0.864 found 0.923 gap -0.059 (-0.8 se)  offset +1.02 +- 1.25
+  g_mag (0.0, 16.0]                          n    55 said 0.418 found 0.364 gap +0.054 (+1.2 se)  offset -0.48 +- 0.40
+  g_mag (16.0, 17.0]                         n    82 said 0.316 found 0.244 gap +0.072 (+2.1 se)  offset -0.81 +- 0.39
+  g_mag (17.0, 18.0]                         n   728 said 0.539 found 0.549 gap -0.011 (-1.0 se)  offset +0.11 +- 0.12
+  g_mag (18.0, 19.0]                         n  1014 said 0.559 found 0.567 gap -0.008 (-0.8 se)  offset +0.08 +- 0.10
+  g_mag (19.0, 19.5]                         n   476 said 0.634 found 0.634 gap -0.001 (-0.0 se)  offset +0.00 +- 0.15
+  g_mag (19.5, 21.0]                         n   353 said 0.656 found 0.663 gap -0.007 (-0.5 se)  offset +0.08 +- 0.18
+  period (0.0, 0.5]                          n   191 said 0.071 found 0.073 gap -0.002 (-0.2 se)  offset -0.09 +- 0.45
+  period (0.5, 1.0]                          n   235 said 0.331 found 0.340 gap -0.010 (-0.6 se)  offset +0.12 +- 0.24
+  period (1.0, 2.0]                          n   452 said 0.725 found 0.708 gap +0.017 (+1.3 se)  offset -0.21 +- 0.16
+  period (2.0, 4.0]                          n   709 said 0.774 found 0.781 gap -0.008 (-0.7 se)  offset +0.09 +- 0.13
+  period (4.0, 8.0]                          n   629 said 0.634 found 0.633 gap +0.001 (+0.1 se)  offset -0.01 +- 0.12
+  period (8.0, 16.0]                         n   314 said 0.384 found 0.408 gap -0.024 (-1.2 se)  offset +0.18 +- 0.15
+  period (16.0, 10000.0]                     n   178 said 0.305 found 0.320 gap -0.015 (-0.6 se)  offset +0.13 +- 0.22
+  ecc=False                                  n  1513 said 0.734 found 0.738 gap -0.004 (-0.5 se)  offset +0.05 +- 0.09
+  ecc=True                                   n  1195 said 0.360 found 0.363 gap -0.003 (-0.3 se)  offset +0.02 +- 0.09
+  imp=False                                  n  2350 said 0.616 found 0.619 gap -0.003 (-0.4 se)  offset +0.02 +- 0.07
+  imp=True                                   n   358 said 0.260 found 0.271 gap -0.010 (-0.7 se)  offset +0.11 +- 0.18
+  at the ratio                               n   641 said 0.959 found 0.977 gap -0.018 (-2.4 se)  offset +0.66 +- 0.28
+  at the ratio, over 8 d                     n    35 said 0.905 found 0.800 gap +0.105 (+2.5 se)  offset -1.21 +- 0.50
+  at the ratio, off-centre                   n   102 said 0.922 found 0.902 gap +0.020 (+0.9 se)  offset -0.34 +- 0.39
+  at the ratio, sigma1 under 0.008           n    41 said 0.858 found 0.829 gap +0.028 (+0.6 se)  offset -0.33 +- 0.52
+ pools by set:
+  pool_clouds                                n  1110 said 0.491 found 0.455 gap +0.036 (+3.7 se)  offset -0.34 +- 0.09
+  pool_disk                                  n  1273 said 0.662 found 0.708 gap -0.046 (-5.9 se)  offset +0.61 +- 0.10
+  pool_edge                                  n   325 said 0.474 found 0.446 gap +0.028 (+1.5 se)  offset -0.27 +- 0.17
+ pools by set and ng (is log ng's +1.31 the same in each sky?):
+  ('pool_clouds', Interval(0, 60, closed='right')) n    29 said 0.638 found 0.690 gap -0.051 (-0.9 se)  offset +0.56 +- 0.63
+  ('pool_clouds', Interval(60, 75, closed='right')) n   563 said 0.494 found 0.444 gap +0.050 (+3.7 se)  offset -0.49 +- 0.13
+  ('pool_clouds', Interval(75, 90, closed='right')) n   437 said 0.463 found 0.428 gap +0.035 (+2.2 se)  offset -0.32 +- 0.14
+  ('pool_clouds', Interval(90, 2000, closed='right')) n    81 said 0.561 found 0.593 gap -0.031 (-0.9 se)  offset +0.32 +- 0.36
+  ('pool_disk', Interval(0, 60, closed='right')) n   257 said 0.556 found 0.619 gap -0.063 (-3.2 se)  offset +0.64 +- 0.20
+  ('pool_disk', Interval(60, 75, closed='right')) n   331 said 0.555 found 0.616 gap -0.061 (-3.7 se)  offset +0.67 +- 0.18
+  ('pool_disk', Interval(75, 90, closed='right')) n   282 said 0.740 found 0.766 gap -0.026 (-1.7 se)  offset +0.43 +- 0.25
+  ('pool_disk', Interval(90, 2000, closed='right')) n   403 said 0.763 found 0.799 gap -0.036 (-2.9 se)  offset +0.64 +- 0.22
+  ('pool_edge', Interval(0, 60, closed='right')) n    67 said 0.456 found 0.433 gap +0.023 (+0.6 se)  offset -0.24 +- 0.39
+  ('pool_edge', Interval(60, 75, closed='right')) n   121 said 0.475 found 0.446 gap +0.029 (+1.0 se)  offset -0.27 +- 0.28
+  ('pool_edge', Interval(75, 90, closed='right')) n   104 said 0.441 found 0.413 gap +0.028 (+0.8 se)  offset -0.25 +- 0.29
+  ('pool_edge', Interval(90, 2000, closed='right')) n    33 said 0.611 found 0.576 gap +0.035 (+0.7 se)  offset -0.37 +- 0.56
+ development by sky and ng:
+  ('off', Interval(40, 60, closed='right'))  n   134 said 0.294 found 0.284 gap +0.010 (+0.4 se)  offset -0.13 +- 0.29
+  ('off', Interval(60, 75, closed='right'))  n   206 said 0.332 found 0.325 gap +0.006 (+0.3 se)  offset -0.08 +- 0.24
+  ('off', Interval(75, 90, closed='right'))  n   155 said 0.380 found 0.406 gap -0.026 (-1.1 se)  offset +0.29 +- 0.27
+  ('off', Interval(90, 2000, closed='right')) n   132 said 0.451 found 0.492 gap -0.041 (-1.7 se)  offset +0.50 +- 0.30
+  ('ogle', Interval(0, 40, closed='right'))  n    41 said 0.367 found 0.341 gap +0.025 (+0.5 se)  offset -0.22 +- 0.45
+  ('ogle', Interval(40, 60, closed='right')) n  1176 said 0.392 found 0.391 gap +0.001 (+0.1 se)  offset -0.02 +- 0.09
+  ('ogle', Interval(60, 75, closed='right')) n   713 said 0.482 found 0.496 gap -0.014 (-1.2 se)  offset +0.14 +- 0.12
+  ('ogle', Interval(75, 90, closed='right')) n   205 said 0.581 found 0.585 gap -0.005 (-0.2 se)  offset +0.05 +- 0.23
+  ('ogle', Interval(90, 2000, closed='right')) n    94 said 0.695 found 0.691 gap +0.004 (+0.1 se)  offset -0.05 +- 0.39
+
+3. log ng against log sigma1: one term, readings in eclipse? Fit on development + pools DR4-wrong with the refit's f as offset
+  the refit's f alone: 0.2863
+  + log sigma1 squared (is it a line?)           log-loss 0.2861  +0.03+-0.05  +0.04+-0.07
+  + log sigma1 x log ng                          log-loss 0.2860  +0.03+-0.05  -0.31+-0.25
+  + log width in days                            log-loss 0.2859  +0.33+-0.17  +0.09+-0.05
+  + ng over the clip (150)                       log-loss 0.2856  +0.04+-0.04  +1.23+-0.49
+
+4. Fresh skies that could be drawn and weren't (catalogue columns only; counts)
+  p_binary 0.8-0.9, p_other > 0.5, OGLE's: by sky column {'ogle': 5997, 'clouds': 732, 'else': 38}
+  left undrawn, by sky, field, dec -28 and south, G:
+sky   field  south  gband   
+else  BLG    False  (17, 21]       2
+             True   (0, 16]        1
+                    (16, 17]       1
+                    (17, 21]       4
+      GD     False  (0, 16]        2
+                    (17, 21]       3
+             True   (0, 16]        5
+                    (16, 17]       5
+                    (17, 21]       6
+      LMC    True   (16, 17]       1
+                    (17, 21]       8
+ogle  BLG    False  (0, 16]      151
+                    (16, 17]     134
+                    (17, 21]    1278
+             True   (0, 16]      143
+                    (16, 17]     135
+                    (17, 21]    1064
+      GD     False  (0, 16]      211
+                    (16, 17]     160
+                    (17, 21]     520
+             True   (0, 16]      433
+                    (16, 17]     399
+  outside the polygons step 1 called OGLE's sky or the Clouds (the edge pool's kind): 38, in an earlier set 0; by field {'GD': 21, 'LMC': 9, 'BLG': 8}; G median 17.79; DR4 within two 3
+  OGLE's sky, undrawn and unseen: 4627; by field {'BLG': 2905, 'GD': 1722}; at G 17 and fainter 2863
+  the pools' top group under the shape refit (in sample) by p_binary, joined from the table:
+  ('pool_clouds', Interval(0.9, 0.95, closed='right')) n   107 said 0.953 found 0.953 gap -0.001 (-0.0 se)  offset +0.02 +- 0.46
+  ('pool_clouds', Interval(0.95, 0.98, closed='right')) n    80 said 0.952 found 0.950 gap +0.002 (+0.1 se)  offset -0.05 +- 0.52
+  ('pool_clouds', Interval(0.98, 1.001, closed='right')) n   101 said 0.955 found 0.950 gap +0.004 (+0.2 se)  offset -0.10 +- 0.46
+  ('pool_disk', Interval(0.9, 0.95, closed='right')) n   195 said 0.956 found 0.990 gap -0.033 (-2.3 se)  offset +1.49 +- 0.71
+  ('pool_disk', Interval(0.95, 0.98, closed='right')) n   173 said 0.958 found 0.965 gap -0.007 (-0.5 se)  offset +0.20 +- 0.42
+  ('pool_disk', Interval(0.98, 1.001, closed='right')) n   271 said 0.963 found 0.996 gap -0.033 (-2.9 se)  offset +2.35 +- 1.00
+  ('pool_edge', Interval(0.95, 0.98, closed='right')) n    10 said 0.954 found 0.900 gap +0.054 (+0.8 se)  offset -0.84 +- 1.06
+  ('pool_edge', Interval(0.98, 1.001, closed='right')) n    62 said 0.950 found 0.952 gap -0.001 (-0.1 se)  offset +0.03 +- 0.59
+  share of answers said 0.9 or more by p_binary:
+                             n    top
+set         p_binary                 
+pool_clouds (0.9, 0.95]    469  0.228
+            (0.95, 0.98]   398  0.201
+            (0.98, 1.001]  337  0.300
+pool_disk   (0.9, 0.95]    644  0.303
+            (0.95, 0.98]   387  0.447
+            (0.98, 1.001]  327  0.829
+pool_edge   (0.9, 0.95]     35  0.114
+            (0.95, 0.98]    79  0.127
+            (0.98, 1.001]  247  0.251
+
+5. p_other in the fresh pools against the pools (q's input):
+  pool_disk     n 1646  p_other mean 0.829  DR4 within two: 0.180 against 1 - p_other 0.171; 3/2 among the others 0.351; G median 18.22
+  pool_clouds   n 1387  p_other mean 0.840  DR4 within two: 0.169 against 1 - p_other 0.160; 3/2 among the others 0.097; G median 18.69
+  fresh_disk    n 1369  p_other mean 0.867  DR4 within two: 0.159 against 1 - p_other 0.133; 3/2 among the others 0.082; G median 18.24
+  fresh_clouds  n 732  p_other mean 0.888  DR4 within two: 0.116 against 1 - p_other 0.112; 3/2 among the others 0.032; G median 18.99

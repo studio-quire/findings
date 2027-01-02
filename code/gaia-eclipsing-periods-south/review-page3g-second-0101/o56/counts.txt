@@ -1,0 +1,13 @@
+edge now 365 period same 365
+edge before 365 period same 361
+looked up 1452 in lists file 734 new 1235
+         stars  hit
+list               
+atlas        1    0
+gaiadr3    730  214
+vsx        732  215
+ztf          6    4
+expected two/right of new 1140.4781235400376 933.7665380500109
+{'south': 731, 'faint north': 491, 'no position': 12, 'north, in reach': 1}
+rerun readings {'lc/rest': 714, 'lc/tess': 16, 'lc/ogle': 1}
+stale: g 16.024 16.969

@@ -1,0 +1,22 @@
+hi 1525 south in plane 494 south off 456 north 563 nopos 12
+part
+bright north         43
+faint north        2891
+no position          92
+north, in reach       6
+south              8377
+dtype: int64
+part
+bright north         4
+faint north        558
+no position         12
+north, in reach      1
+south              950
+dtype: int64
+                   n  inplane
+part                         
+bright north       4        1
+faint north      558      361
+no position       12        0
+north, in reach    1        1
+south            950      494

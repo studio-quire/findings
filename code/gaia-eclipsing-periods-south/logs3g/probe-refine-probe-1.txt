@@ -1,0 +1,27 @@
+5545494719849804800: 305 readings
+  frozen    run 0: period   13.38840  margin   272.329  chi 1.41950  share 1.000    5.5 s
+  frozen    run 1: period    9.61962  margin   156.914  chi 0.88610  share 1.000    4.6 s
+  frozen    run 2: period   13.38840  margin   229.486  chi 1.41949  share 1.000    5.0 s
+  frozen    run 3: period    9.61962  margin   158.775  chi 0.88602  share 1.000    4.7 s
+  converged run 0: period   13.38840  margin   265.596  chi 1.41949  share 1.000   10.9 s
+  converged run 1: period    9.61962  margin   157.332  chi 0.88475  share 1.000   11.0 s
+  converged run 2: period   13.38840  margin   227.914  chi 1.41949  share 1.000   11.5 s
+  converged run 3: period    9.61962  margin   150.947  chi 0.88308  share 1.000   11.7 s
+5822938229803337216: 453 readings
+  frozen    run 0: period   14.27136  margin   140.815  chi 1.00848  share 1.000    5.4 s
+  frozen    run 1: period   28.54326  margin   225.646  chi 0.85151  share 1.000    5.5 s
+  frozen    run 2: period   28.54326  margin   232.889  chi 0.85170  share 1.000    5.5 s
+  frozen    run 3: period   28.54320  margin   213.965  chi 0.85763  share 1.000    5.5 s
+  converged run 0: period   28.54325  margin   224.482  chi 0.85147  share 1.000   11.5 s
+  converged run 1: period   14.27076  margin    96.197  chi 1.07617  share 1.000   11.4 s
+  converged run 2: period   14.27148  margin    74.367  chi 1.12974  share 1.000   11.7 s
+  converged run 3: period   28.54325  margin   224.482  chi 0.85147  share 1.000   11.9 s
+5907208378668836608: 268 readings
+  frozen    run 0: period   11.53546  margin   117.044  chi 0.79728  share 1.000    4.8 s
+  frozen    run 1: period    7.69154  margin     5.417  chi 1.27924  share 0.930    5.1 s
+  frozen    run 2: period   10.55937  margin    27.094  chi 0.85044  share 1.000    4.8 s
+  frozen    run 3: period   11.53671  margin    93.664  chi 0.93496  share 0.999    5.0 s
+  converged run 0: period   11.53546  margin   119.554  chi 0.79712  share 1.000   11.4 s
+  converged run 1: period    7.69154  margin     5.402  chi 1.27924  share 0.929   12.1 s
+  converged run 2: period   10.55941  margin    29.667  chi 0.83452  share 1.000   10.9 s
+  converged run 3: period   11.53671  margin    92.500  chi 0.93486  share 0.999   11.4 s

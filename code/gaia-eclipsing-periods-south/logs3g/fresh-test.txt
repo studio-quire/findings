@@ -1,0 +1,191 @@
+fresh_disk: 1369 stars, {'joint': 1369}; DR4 right by the truth: 217
+fresh_clouds: 732 stars, {'joint': 732}; DR4 right by the truth: 85
+fresh_bulge: 1064 stars, {'joint': 1044, 'none': 20}; DR4 right by the truth: 114
+misses' OGLE readings by phase: {'ogle4': 1682, 'ogle3': 1}
+
+THE FRESH TEST: fresh_disk, fresh_clouds, fresh_bulge: 3165 stars with a truth; answers 2806 (171 on stars DR4 had right); set apart as DR4's own period 339; none 20; misses 1683, excused by OGLE's own readings 1
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+          source_id        set            ogle_id  g_mag  period  known  ratio simple    lead  own_n  p_two
+5256742075678380160 fresh_disk OGLE-GD-ECL-143218 18.924  9.4845 6.3229    1.5    3/2 82.5953    220 0.2448
+
+== JUDGED, each sky apart (the shape refit's odds; (5') against the frozen odds)
+  fresh_disk (1') P(up to two), said 0.9 or more: n 319, said 0.9529, found 0.9875 +- 0.0118   raw 0.9875 of 319   holds
+  fresh_disk (3') P(right), same answers: n 319, said 0.7875, found 0.8213 +- 0.0221   raw 0.8213 of 319   holds
+  fresh_disk (5') mean log-loss over 1191 answers: shape 0.2781, frozen 0.3908; frozen less shape +0.1127 +- 0.0113   holds
+  fresh_clouds (1') P(up to two), said 0.9 or more: n 111, said 0.9518, found 0.9459 +- 0.0202   raw 0.9459 of 111   holds
+  fresh_clouds (3') P(right), same answers: n 111, said 0.7941, found 0.7748 +- 0.0373   raw 0.7748 of 111   holds
+  fresh_clouds (5') mean log-loss over 660 answers: shape 0.3395, frozen 0.4226; frozen less shape +0.0832 +- 0.0155   holds
+  fresh_bulge (1') P(up to two), said 0.9 or more: n 122, said 0.9510, found 0.9836 +- 0.0195   raw 0.9836 of 122   holds
+  fresh_bulge (3') P(right), same answers: n 122, said 0.7569, found 0.8197 +- 0.0374   raw 0.8197 of 122   holds
+  fresh_bulge (5') mean log-loss over 954 answers: shape 0.3053, frozen 0.3919; frozen less shape +0.0866 +- 0.0132   holds
+-- the frozen odds' own (1') and (3'), read only if (5') fails somewhere:
+  fresh_disk, frozen odds: (1') n 220 said 0.9523 found 0.9682 +- 0.0143 holds; (3') said 0.7928 found 0.8182 holds   (raw 0.9682 of 220)
+  fresh_clouds, frozen odds: (1') n 69 said 0.9440 found 0.9275 +- 0.0275 holds; (3') said 0.7962 found 0.7826 holds   (raw 0.9275 of 69)
+  fresh_bulge, frozen odds: (1') n 54 said 0.9461 found 0.9815 +- 0.0306 holds; (3') said 0.7410 found 0.7222 holds   (raw 0.9815 of 54)
+
+== the same with the excused stars at a simple ratio counted as misses (shown):
+  fresh_disk, simple-ratio excuses as misses (1') P(up to two), said 0.9 or more: n 319, said 0.9529, found 0.9875 +- 0.0118   raw 0.9875 of 319   holds
+  fresh_disk, simple-ratio excuses as misses (3') P(right), same answers: n 319, said 0.7875, found 0.8213 +- 0.0221   raw 0.8213 of 319   holds
+  fresh_disk, simple-ratio excuses as misses (5') mean log-loss over 1192 answers: shape 0.2781, frozen 0.3906; frozen less shape +0.1125 +- 0.0112   holds
+  fresh_clouds, simple-ratio excuses as misses (1') P(up to two), said 0.9 or more: n 111, said 0.9518, found 0.9459 +- 0.0202   raw 0.9459 of 111   holds
+  fresh_clouds, simple-ratio excuses as misses (3') P(right), same answers: n 111, said 0.7941, found 0.7748 +- 0.0373   raw 0.7748 of 111   holds
+  fresh_clouds, simple-ratio excuses as misses (5') mean log-loss over 660 answers: shape 0.3395, frozen 0.4226; frozen less shape +0.0832 +- 0.0155   holds
+  fresh_bulge, simple-ratio excuses as misses (1') P(up to two), said 0.9 or more: n 122, said 0.9510, found 0.9836 +- 0.0195   raw 0.9836 of 122   holds
+  fresh_bulge, simple-ratio excuses as misses (3') P(right), same answers: n 122, said 0.7569, found 0.8197 +- 0.0374   raw 0.8197 of 122   holds
+  fresh_bulge, simple-ratio excuses as misses (5') mean log-loss over 954 answers: shape 0.3053, frozen 0.3919; frozen less shape +0.0866 +- 0.0132   holds
+
+THE FRESH TEST: HOLDS
+consequences (fixed in the design before the result):
+  -> no (1') failed: the table carries the shape refit, and its answers said 0.9 or more are offered as periods to use
+
+== shown: each sky's four criteria under the shape refit
+-- fresh_disk
+  (1) P(up to two), said 0.9 or more: n 319, said 0.9529, found 0.9875 +- 0.0118   raw 0.9875 of 319   holds
+  (3) P(right), same answers (OGLE's): n 319, said 0.7875, found 0.8213 +- 0.0221   raw 0.8213 of 319   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   239  said 0.017 (0.001-0.043)  found 0.013 +- 0.008   
+      fifth 2: n   238  said 0.123 (0.043-0.234)  found 0.092 +- 0.021   
+      fifth 3: n   238  said 0.454 (0.238-0.709)  found 0.416 +- 0.031   
+      fifth 4: n   238  said 0.852 (0.709-0.942)  found 0.895 +- 0.023   
+      fifth 5: n   238  said 0.963 (0.943-0.970)  found 0.992 +- 0.012   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 83, said 0.6723, found 0.6988 +- 0.0332   raw 0.6988 of 83   holds
+  -> fresh_disk: no shortfall (shown, not judged)
+-- fresh_clouds
+  (1) P(up to two), said 0.9 or more: n 111, said 0.9518, found 0.9459 +- 0.0202   raw 0.9459 of 111   holds
+  (3) P(right), same answers (OGLE's): n 111, said 0.7941, found 0.7748 +- 0.0373   raw 0.7748 of 111   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   132  said 0.015 (0.000-0.043)  found 0.023 +- 0.010   
+      fifth 2: n   132  said 0.088 (0.043-0.161)  found 0.053 +- 0.024   
+      fifth 3: n   132  said 0.303 (0.165-0.487)  found 0.182 +- 0.039   short
+      fifth 4: n   132  said 0.691 (0.493-0.854)  found 0.553 +- 0.039   short
+      fifth 5: n   132  said 0.941 (0.859-0.970)  found 0.947 +- 0.020   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 182, said 0.5388, found 0.5275 +- 0.0242   raw 0.5275 of 182   holds
+  -> fresh_clouds: short somewhere (shown, not judged)
+-- fresh_bulge
+  (1) P(up to two), said 0.9 or more: n 122, said 0.9510, found 0.9836 +- 0.0195   raw 0.9836 of 122   holds
+  (3) P(right), same answers (OGLE's): n 122, said 0.7569, found 0.8197 +- 0.0374   raw 0.8197 of 122   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   191  said 0.006 (0.000-0.017)  found 0.000 +- 0.006   
+      fifth 2: n   191  said 0.046 (0.017-0.091)  found 0.058 +- 0.015   
+      fifth 3: n   190  said 0.178 (0.092-0.302)  found 0.189 +- 0.027   
+      fifth 4: n   191  said 0.541 (0.304-0.780)  found 0.497 +- 0.035   
+      fifth 5: n   191  said 0.914 (0.791-0.970)  found 0.921 +- 0.020   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 94, said 0.4164, found 0.3830 +- 0.0320   raw 0.3830 of 94   holds
+  -> fresh_bulge: no shortfall (shown, not judged)
+-- all three together
+  (1) P(up to two), said 0.9 or more: n 552, said 0.9523, found 0.9783 +- 0.0090   raw 0.9783 of 552   holds
+  (3) P(right), same answers (OGLE's): n 552, said 0.7821, found 0.8116 +- 0.0170   raw 0.8116 of 552   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   561  said 0.011 (0.000-0.030)  found 0.009 +- 0.004   
+      fifth 2: n   561  said 0.080 (0.030-0.156)  found 0.080 +- 0.011   
+      fifth 3: n   561  said 0.302 (0.156-0.510)  found 0.209 +- 0.019   short
+      fifth 4: n   561  said 0.730 (0.511-0.896)  found 0.725 +- 0.018   
+      fifth 5: n   561  said 0.951 (0.897-0.970)  found 0.979 +- 0.009   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 359, said 0.5376, found 0.5292 +- 0.0167   raw 0.5292 of 359   holds
+  -> all three: short somewhere (shown, not judged)
+
+== shown: lines by sky (shape refit)
+  fresh_disk G 19.5 and fainter                n    83  said 0.672  found 0.699 +- 0.033  
+  fresh_disk ng 60-100                         n   835  said 0.478  found 0.491 +- 0.011  
+  fresh_disk top, not at the ratio, under 8 d  n   210  said 0.949  found 0.990 +- 0.015  
+  fresh_disk top, not at the ratio, over 8 d   n    12  said 0.945  found 0.917 +- 0.065  
+  fresh_disk top, at the ratio, under 8 d      n    86  said 0.964  found 0.988 +- 0.020  
+  fresh_disk top, at the ratio, over 8 d       n    11  said 0.954  found 1.000 +- 0.063  
+  fresh_disk new to the top (frozen under 0.9) n   116  said 0.939  found 0.966 +- 0.022  
+  fresh_disk dropped from the top (shape refit) n    17  said 0.724  found 0.588 +- 0.099  
+  fresh_disk middle (said 0.15-0.9): n 479, logit offset -0.13 +- 0.11; pool_disk under the same odds (in sample): +0.62 +- 0.12
+  fresh_disk DR4 wrong                         n  1107  said 0.504  found 0.514 +- 0.010  
+  fresh_disk agreeing (DR4 right)              n    84  said 0.185  found 0.048 +- 0.036  SHORT
+  fresh_clouds G 19.5 and fainter              n   182  said 0.539  found 0.527 +- 0.024  
+  fresh_clouds ng 60-100                       n   559  said 0.394  found 0.336 +- 0.014  SHORT
+  fresh_clouds top, not at the ratio, under 8 d n    82  said 0.952  found 0.951 +- 0.024  
+  fresh_clouds top, not at the ratio, over 8 d n    13  said 0.939  found 0.846 +- 0.066  
+  fresh_clouds top, at the ratio, under 8 d    n    13  said 0.962  found 1.000 +- 0.053  
+  fresh_clouds top, at the ratio, over 8 d     n     3  said 0.965  found 1.000 +- 0.106  
+  fresh_clouds new to the top (frozen under 0.9) n    51  said 0.942  found 0.922 +- 0.033  
+  fresh_clouds dropped from the top (shape refit) n     9  said 0.717  found 0.667 +- 0.139  
+  fresh_clouds middle (said 0.15-0.9): n 292, logit offset -0.59 +- 0.14; pool_clouds under the same odds (in sample): -0.45 +- 0.10
+  fresh_clouds DR4 wrong                       n   619  said 0.418  found 0.372 +- 0.013  
+  fresh_clouds agreeing (DR4 right)            n    41  said 0.242  found 0.049 +- 0.055  SHORT
+  fresh_bulge G 19.5 and fainter               n    94  said 0.416  found 0.383 +- 0.032  
+  fresh_bulge ng 60-100                        n   452  said 0.342  found 0.358 +- 0.015  
+  fresh_bulge top, not at the ratio, under 8 d n    98  said 0.948  found 0.990 +- 0.022  
+  fresh_bulge top, not at the ratio, over 8 d  n     2  said 0.935  found 0.500 +- 0.174  
+  fresh_bulge top, at the ratio, under 8 d     n    20  said 0.966  found 1.000 +- 0.040  
+  fresh_bulge top, at the ratio, over 8 d      n     2  said 0.969  found 1.000 +- 0.122  
+  fresh_bulge new to the top (frozen under 0.9) n    76  said 0.944  found 0.974 +- 0.026  
+  fresh_bulge dropped from the top (shape refit) n     8  said 0.741  found 0.875 +- 0.147  
+  fresh_bulge middle (said 0.15-0.9): n 376, logit offset -0.15 +- 0.12; no pool in this sky: the first reading where the odds weren't levelled
+  fresh_bulge DR4 wrong                        n   908  said 0.348  found 0.348 +- 0.010  
+  fresh_bulge agreeing (DR4 right)             n    46  said 0.130  found 0.043 +- 0.042  SHORT
+
+== shown: the frozen odds and the recipe's refit on the same answers
+-- fresh_disk, frozen
+  (1) P(up to two), said 0.9 or more: n 220, said 0.9523, found 0.9682 +- 0.0143   raw 0.9682 of 220   holds
+  (3) P(right), same answers (OGLE's): n 220, said 0.7928, found 0.8182 +- 0.0264   raw 0.8182 of 220   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   239  said 0.067 (0.003-0.138)  found 0.046 +- 0.016   
+      fifth 2: n   238  said 0.240 (0.139-0.361)  found 0.189 +- 0.027   
+      fifth 3: n   238  said 0.513 (0.362-0.678)  found 0.382 +- 0.032   short
+      fifth 4: n   238  said 0.795 (0.678-0.885)  found 0.819 +- 0.026   
+      fifth 5: n   238  said 0.948 (0.885-0.970)  found 0.971 +- 0.014   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 83, said 0.6539, found 0.6988 +- 0.0396   raw 0.6988 of 83   holds
+  -> fresh_disk frozen: short somewhere (shown, not judged)
+-- fresh_clouds, frozen
+  (1) P(up to two), said 0.9 or more: n 69, said 0.9440, found 0.9275 +- 0.0275   raw 0.9275 of 69   holds
+  (3) P(right), same answers (OGLE's): n 69, said 0.7962, found 0.7826 +- 0.0475   raw 0.7826 of 69   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   132  said 0.047 (0.004-0.102)  found 0.030 +- 0.018   
+      fifth 2: n   132  said 0.186 (0.104-0.272)  found 0.098 +- 0.034   short
+      fifth 3: n   132  said 0.410 (0.281-0.535)  found 0.227 +- 0.042   short
+      fifth 4: n   132  said 0.670 (0.538-0.784)  found 0.492 +- 0.040   short
+      fifth 5: n   132  said 0.901 (0.792-0.970)  found 0.909 +- 0.026   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 182, said 0.5589, found 0.5275 +- 0.0292   raw 0.5275 of 182   holds
+  -> fresh_clouds frozen: short somewhere (shown, not judged)
+-- fresh_bulge, frozen
+  (1) P(up to two), said 0.9 or more: n 54, said 0.9461, found 0.9815 +- 0.0306   raw 0.9815 of 54   holds
+  (3) P(right), same answers (OGLE's): n 54, said 0.7410, found 0.7222 +- 0.0573   raw 0.7222 of 54   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   191  said 0.029 (0.003-0.065)  found 0.021 +- 0.012   
+      fifth 2: n   191  said 0.127 (0.066-0.181)  found 0.089 +- 0.024   
+      fifth 3: n   190  said 0.285 (0.181-0.396)  found 0.247 +- 0.032   
+      fifth 4: n   191  said 0.536 (0.397-0.674)  found 0.419 +- 0.036   short
+      fifth 5: n   191  said 0.825 (0.674-0.970)  found 0.890 +- 0.027   over
+  (4) P(up to two), every answer at G 19.5 and fainter: n 94, said 0.4055, found 0.3830 +- 0.0392   raw 0.3830 of 94   holds
+  -> fresh_bulge frozen: short somewhere (shown, not judged)
+-- fresh_disk, recipe's refit
+  (1) P(up to two), said 0.9 or more: n 229, said 0.9514, found 0.9738 +- 0.0141   raw 0.9738 of 229   holds
+  (3) P(right), same answers (OGLE's): n 229, said 0.7934, found 0.8253 +- 0.0259   raw 0.8253 of 229   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   239  said 0.065 (0.003-0.141)  found 0.050 +- 0.016   
+      fifth 2: n   238  said 0.245 (0.141-0.363)  found 0.172 +- 0.028   short
+      fifth 3: n   238  said 0.517 (0.364-0.680)  found 0.395 +- 0.032   short
+      fifth 4: n   238  said 0.799 (0.681-0.892)  found 0.819 +- 0.026   
+      fifth 5: n   238  said 0.949 (0.892-0.970)  found 0.971 +- 0.014   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 83, said 0.6934, found 0.6988 +- 0.0382   raw 0.6988 of 83   holds
+  -> fresh_disk recipe's refit: short somewhere (shown, not judged)
+-- fresh_clouds, recipe's refit
+  (1) P(up to two), said 0.9 or more: n 48, said 0.9463, found 1.0000 +- 0.0324   raw 1.0000 of 48   holds
+  (3) P(right), same answers (OGLE's): n 48, said 0.8005, found 0.8750 +- 0.0565   raw 0.8750 of 48   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   132  said 0.031 (0.002-0.066)  found 0.030 +- 0.015   
+      fifth 2: n   132  said 0.129 (0.067-0.203)  found 0.098 +- 0.029   
+      fifth 3: n   132  said 0.319 (0.204-0.442)  found 0.182 +- 0.040   short
+      fifth 4: n   132  said 0.584 (0.442-0.739)  found 0.545 +- 0.042   
+      fifth 5: n   132  said 0.870 (0.740-0.970)  found 0.902 +- 0.029   
+  (4) P(up to two), every answer at G 19.5 and fainter: n 182, said 0.5326, found 0.5275 +- 0.0293   raw 0.5275 of 182   holds
+  -> fresh_clouds recipe's refit: short somewhere (shown, not judged)
+-- fresh_bulge, recipe's refit
+  (1) P(up to two), said 0.9 or more: n 57, said 0.9443, found 0.9825 +- 0.0302   raw 0.9825 of 57   holds
+  (3) P(right), same answers (OGLE's): n 57, said 0.7451, found 0.7368 +- 0.0555   raw 0.7368 of 57   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   191  said 0.031 (0.002-0.074)  found 0.021 +- 0.012   
+      fifth 2: n   191  said 0.129 (0.074-0.193)  found 0.099 +- 0.024   
+      fifth 3: n   190  said 0.299 (0.196-0.413)  found 0.237 +- 0.033   
+      fifth 4: n   191  said 0.550 (0.413-0.689)  found 0.419 +- 0.035   short
+      fifth 5: n   191  said 0.834 (0.689-0.970)  found 0.890 +- 0.026   over
+  (4) P(up to two), every answer at G 19.5 and fainter: n 94, said 0.4574, found 0.3830 +- 0.0391   raw 0.3830 of 94   holds
+  -> fresh_bulge recipe's refit: short somewhere (shown, not judged)
+
+shown: set apart as DR4's own period, 339: P(DR4's period right) said 0.702, found 0.723

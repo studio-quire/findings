@@ -1,0 +1,10 @@
+first test, right less expected, in answers
+pool_clouds all: -92.9 of 1204 top: -1.4 of 233 said .422-.758: -64.5 of 278 G19.5+: -8.6 of 221
+pool_disk all: +47.6 of 1358 top: +10.9 of 566 said .422-.758: +18.2 of 228 G19.5+: +10.6 of 99
+pool_edge all: -23.8 of 361 top: -4.3 of 60 said .422-.758: -16.4 of 78 G19.5+: -3.0 of 50
+bounds [np.float64(0.972), np.float64(0.896), np.float64(0.949), np.float64(0.965)]
+top right 540? 540.0 552 in the two skies but the Clouds [435.0, 441.0]
+edge bulge answers 119 G>=17 95 DR4 wrong 106
+offered by the sky whose verdict they rest on: southern plane 493 ; Clouds 1024 ; brighter north 5
+table answers said .15-.5 2009 | <.15 4132 | .5-.9 1889 | .15-.5 in the southern plane 744
+0.8083999752998352 0.9980000257492065

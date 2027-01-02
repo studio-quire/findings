@@ -1,0 +1,29 @@
+one draw: answers 2962 agreeing 247
+
+(i) stated odds exactly right (outcome ~ stated), truth errs on e of the right answers: fail (1) (2) (3), top n, top gap
+  e 0.00: [0.002, 0.011, 0.021]  top 230  gap -0.0007
+  e 0.01: [0.009, 0.028, 0.048]  top 230  gap +0.0086
+  e 0.02: [0.042, 0.067, 0.089]  top 230  gap +0.0179
+  e 0.04: [0.275, 0.301, 0.239]  top 230  gap +0.0371
+
+(ii) outcomes by the pool star's own kind (DR4 wrong ~ f, agreeing ~ r): does the mixture add up on the pools' p_other?
+  e 0.00: [0.007, 0.015, 0.045]  top 230  gap +0.0078
+  e 0.01: [0.037, 0.031, 0.079]  top 230  gap +0.0169
+  e 0.02: [0.114, 0.061, 0.13]  top 230  gap +0.0262
+  disk alone (not judged), e 0: [0.027, 0.065, 0.025]  top 108  gap +0.0056
+  clouds alone (not judged), e 0: [0.063, 0.077, 0.047]  top 93  gap +0.0079
+  edge alone (not judged), e 0: [0.057, 0.135, 0.04]  top 28  gap +0.0106
+  means over 200 draws: said all 0.4575, true all 0.4566; said top 0.9391, true top 0.9299; agreeing share 0.0832, said (1-q) 0.0728; in top 0.0173, said 0.0074
+
+(iii) the odds' own fitting noise: development resampled, everything refitted (f, share, h, a, w, r); truth = the frozen odds by kind
+  e 0.00: [0.01, 0.053, 0.054]  top 232  gap +0.0080
+  e 0.01: [0.045, 0.083, 0.092]  top 232  gap +0.0171
+  e 0.02: [0.112, 0.141, 0.152]  top 232  gap +0.0266
+
+(iv) what the test catches (truth by kind from the frozen odds, e 0.01 left): fail (1) (2) (3), any
+  said = f alone (draft 1, no mixture): [0.057, 0.623, 0.11]  top 274  gap +0.0224
+  said = form A alone: [0.02, 0.0, 0.037]  top 163  gap +0.0054
+  truth's f lower by 0.25 in logit: [0.158, 0.938, 0.19]  top 229  gap +0.0314
+  lower by 0.5: [0.47, 1.0, 0.393]  top 229  gap +0.0484
+  lower by 0.75: [0.81, 1.0, 0.635]  top 229  gap +0.0703
+  lower by 1.0: [0.973, 1.0, 0.852]  top 229  gap +0.0961

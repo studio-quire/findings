@@ -1,0 +1,45 @@
+where the OGLE-sky sets lie (fitting rows): dec, |b|, G, ng medians; share at dec <= -28
+  dev_bulge  n   155 dec  -19.1 (0.00 south)  |b|  3.1  G 15.17  ng   62  said 0.311 found 0.361
+  dev_disk   n    91 dec   -2.4 (0.00 south)  |b|  2.4  G 14.79  ng   72  said 0.406 found 0.308
+  known      n   560 dec   -8.3 (0.00 south)  |b|  2.8  G 17.79  ng   61  said 0.505 found 0.521
+  test       n  1423 dec  -19.9 (0.00 south)  |b|  3.5  G 18.01  ng   57  said 0.454 found 0.448
+all OGLE-sky fitting rows at dec <= -28: n 0 said nan found nan; by set {}
+by OGLE collection: {'BLG': {'n': 1434, 'f': 0.429, 'two': 0.427, 'G': 17.96}, 'GD': {'n': 795, 'f': 0.503, 'two': 0.504, 'G': 17.194}}
+GD rows by G band:
+            n      f    two
+g_mag                      
+(0, 16]   256  0.425  0.371
+(16, 17]  112  0.450  0.464
+(17, 18]  173  0.513  0.497
+(18, 19]  190  0.601  0.658
+(19, 20]   64  0.590  0.672
+GD rows by dec <= -28: {False: {'n': 795, 'f': 0.503, 'two': 0.504}}
+
+edge pool in step3/restg.ids: 420 of 420
+
+chance that any criterion fails (the test's verdict):
+  stated odds exactly right, e 0: (1) 0.001 (2) 0.011 (3) 0.026  any 0.037
+  stated odds exactly right, e 0.01: (1) 0.011 (2) 0.025 (3) 0.045  any 0.076
+  stated odds exactly right, e 0.02: (1) 0.044 (2) 0.059 (3) 0.079  any 0.151
+  by kind on the pools' own p_other, e 0: (1) 0.007 (2) 0.021 (3) 0.034  any 0.061
+  by kind on the pools' own p_other, e 0.01: (1) 0.033 (2) 0.033 (3) 0.068  any 0.119
+  by kind on the pools' own p_other, e 0.02: (1) 0.107 (2) 0.060 (3) 0.115  any 0.224
+  by kind, e 0.01, each pool's f off by N(0, 0.15) in logit (development's sets scatter by about 0.3): (1) 0.049 (2) 0.144 (3) 0.079  any 0.228
+  by kind, e 0.01, each pool's f off by N(0, 0.3) in logit (development's sets scatter by about 0.3): (1) 0.096 (2) 0.289 (3) 0.102  any 0.360
+  by kind, e 0.01, each pool's f off by N(0, 0.45) in logit (development's sets scatter by about 0.3): (1) 0.140 (2) 0.367 (3) 0.146  any 0.416
+
+w as a function of p_other: logit w = [-2.285, -0.364]
+  p 0.55: w(p) 0.086; P(DR4 right | set apart) frozen 0.918, with w(p) 0.849
+  p 0.6: w(p) 0.081; P(DR4 right | set apart) frozen 0.902, with w(p) 0.830
+  p 0.86: w(p) 0.050; P(DR4 right | set apart) frozen 0.691, with w(p) 0.658
+  p 0.97: w(p) 0.028; P(DR4 right | set apart) frozen 0.298, with w(p) 0.396
+  p 0.99: w(p) 0.019; P(DR4 right | set apart) frozen 0.122, with w(p) 0.241
+               size  sum   mean
+p_other                        
+(0.5, 0.6]      238   15  0.063
+(0.6, 0.7]      209   14  0.067
+(0.7, 0.8]      280   19  0.068
+(0.8, 0.9]      522   37  0.071
+(0.9, 0.95]     550   20  0.036
+(0.95, 0.98]    617   16  0.026
+(0.98, 1.001]   602    9  0.015

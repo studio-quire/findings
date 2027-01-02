@@ -1,0 +1,35 @@
+answers 9567; with the four runs 9567; without 0
+run 0 is the table's answer: 9567 of 9567
+rerun_fits_better: 1353 of 9567 answers; of the offered 8 of 1525
+
+runs_same (of 3) by said band; the share at 3 and, up to two, runs_two at 3:
+                 n  same3   two3  same0
+p_two                                  
+[0.0, 0.05)   2606  0.104  0.127  0.547
+[0.05, 0.15)  1528  0.154  0.199  0.442
+[0.15, 0.3)   1081  0.231  0.312  0.355
+[0.3, 0.5)     934  0.384  0.478  0.233
+[0.5, 0.7)     777  0.494  0.595  0.172
+[0.7, 0.9)    1116  0.683  0.815  0.084
+[0.9, 1.01)   1525  0.864  0.954  0.026
+
+offered (said 0.9 or more): 1525; all three reruns at the period 1317, up to two 1455; none at the period 39, none up to two 12
+all answers: all three at the period 3579 of 9567 (0.374); up to two 4244 (0.444)
+
+by G (all answers, then the offered):
+                 n  same3   two3
+g_mag                           
+[0.0, 17.0)    630  0.230  0.275
+[17.0, 18.0)  1942  0.230  0.282
+[18.0, 19.0)  2556  0.344  0.411
+[19.0, 19.5)  1155  0.408  0.496
+[19.5, 30.0)  3284  0.498  0.578
+                n  same3   two3
+g_mag                          
+[0.0, 17.0)    41  0.829  0.927
+[17.0, 18.0)  176  0.807  0.903
+[18.0, 19.0)  317  0.849  0.959
+[19.0, 19.5)  215  0.860  0.977
+[19.5, 30.0)  776  0.885  0.959
+
+step3g/stable-column.parquet written

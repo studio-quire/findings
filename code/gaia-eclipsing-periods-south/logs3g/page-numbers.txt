@@ -1,0 +1,53 @@
+1. THE TEST (frozen odds; the scorer's verdicts in runs/sky/step3g/test-pools.txt)
+  stars 3453, answers 2924, set apart as DR4's own 526, none 3, excused 1
+  pooled: answers 2923; top 828 of 859 found 0.9639 said 0.9578; exactly 0.8347 said 0.7918; G 19.5+ 234 of 370 found 0.6324 said 0.6353
+  pool_disk: answers 1358; top 555 of 566 found 0.9806 said 0.9613; exactly 0.8498 said 0.7917; G 19.5+ 83 of 99 found 0.8384 said 0.7317
+  pool_clouds: answers 1204; top 220 of 233 found 0.9442 said 0.9504; exactly 0.8197 said 0.7872; G 19.5+ 125 of 221 found 0.5656 said 0.6047
+  pool_edge: answers 361; top 53 of 60 found 0.8833 said 0.9543; exactly 0.7500 said 0.8110; G 19.5+ 26 of 50 found 0.5200 said 0.5793
+
+2. THE FRESH TEST (the shape refit's odds; frozen odds beside)
+  stars 3165, answers 2806, set apart as DR4's own 339, none 20, excused 1
+  set apart as DR4's own, P(DR4's period right up to two) said/found: fresh_disk 0.727/0.751 (177); fresh_clouds 0.697/0.611 (72); fresh_bulge 0.656/0.756 (90); all three 0.702/0.723 (339)
+  fresh_disk: answers 1191; top 315 of 319 (0.9875) said 0.9529, at least 0.972; exactly 262 (0.8213) said 0.7875, at least 0.782; log-loss frozen less shape +0.1127 +- 0.0113
+     top at the ratio 96 of 97; off it 219 of 222; over 8 d 22 of 23 (off the ratio 11 of 12); G 19.5+ top 39 of 39; all G 19.5+ answers 58 of 83 found 0.699 said 0.672
+     DR4 wrong: 1107 answers, right up to two 0.514; DR4 right: 84 answers (the odds expected 66)
+  fresh_clouds: answers 660; top 105 of 111 (0.9459) said 0.9518, at least 0.896; exactly 86 (0.7748) said 0.7941, at least 0.700; log-loss frozen less shape +0.0832 +- 0.0155
+     top at the ratio 16 of 16; off it 89 of 95; over 8 d 14 of 16 (off the ratio 11 of 13); G 19.5+ top 49 of 51; all G 19.5+ answers 96 of 182 found 0.527 said 0.539
+     DR4 wrong: 619 answers, right up to two 0.372; DR4 right: 41 answers (the odds expected 34)
+  fresh_bulge: answers 954; top 120 of 122 (0.9836) said 0.9510, at least 0.949; exactly 100 (0.8197) said 0.7569, at least 0.753; log-loss frozen less shape +0.0866 +- 0.0132
+     top at the ratio 22 of 22; off it 98 of 100; over 8 d 3 of 4 (off the ratio 1 of 2); G 19.5+ top 19 of 19; all G 19.5+ answers 36 of 94 found 0.383 said 0.416
+     DR4 wrong: 908 answers, right up to two 0.348; DR4 right: 46 answers (the odds expected 41)
+  all three: answers 2805; top 540 of 552 (0.9783) said 0.9523, at least 0.965; exactly 448 (0.8116) said 0.7821, at least 0.782; log-loss frozen less shape +0.0969 +- 0.0075
+     top at the ratio 134 of 135; off it 406 of 417; over 8 d 39 of 43 (off the ratio 23 of 27); G 19.5+ top 107 of 109; all G 19.5+ answers 190 of 359 found 0.529 said 0.538
+     DR4 wrong: 2634 answers, right up to two 0.423; DR4 right: 171 answers (the odds expected 141)
+  the pools' top over 8 d (frozen odds, as scored): 38 of 47
+  the pools' top under the table's odds (in sample): 976 of 1003; over 8 d 50 of 58 (off the ratio 25 of 28, at it 25 of 30)
+
+3. THE MIDDLE (shape refit), found against said in fixed bands: n said/found
+  fresh_disk     0.00-0.05   254 0.018/0.016 | 0.05-0.15   139 0.093/0.101 | 0.15-0.30   124 0.213/0.121 | 0.30-0.50   101 0.389/0.317 | 0.50-0.70    94 0.595/0.606 | 0.70-0.90   160 0.813/0.850 | 0.90-1.00   319 0.953/0.987
+  fresh_clouds   0.00-0.05   147 0.018/0.020 | 0.05-0.15   110 0.089/0.055 | 0.15-0.30    74 0.225/0.122 | 0.30-0.50    68 0.382/0.265 | 0.50-0.70    61 0.597/0.426 | 0.70-0.90    89 0.808/0.730 | 0.90-1.00   111 0.952/0.946
+  fresh_bulge    0.00-0.05   310 0.016/0.023 | 0.05-0.15   146 0.094/0.103 | 0.15-0.30   115 0.215/0.217 | 0.30-0.50    86 0.401/0.198 | 0.50-0.70    68 0.603/0.706 | 0.70-0.90   107 0.810/0.804 | 0.90-1.00   122 0.951/0.984
+  all three      0.00-0.05   711 0.017/0.020 | 0.05-0.15   395 0.092/0.089 | 0.15-0.30   313 0.216/0.157 | 0.30-0.50   255 0.391/0.263 | 0.50-0.70   223 0.598/0.587 | 0.70-0.90   356 0.811/0.806 | 0.90-1.00   552 0.952/0.978
+  said 0.15-0.5: all 568 said 0.295 found 0.204; fresh_bulge 201 said 0.294 found 0.209 +- 0.029; fresh_clouds 142 said 0.300 found 0.190 +- 0.033; fresh_disk 225 said 0.292 found 0.209 +- 0.027
+
+4. THE SEARCH'S SUPPORT AT HALF AND DOUBLE (half + double over 1e-3; not in the odds): found by said band, no support | support
+  fresh, all three: support on 0.389 of 2805 answers
+    0.00-0.05: no support  489 found 0.016 (said 0.017) | support  222 found 0.027 (said 0.018)
+    0.05-0.15: no support  256 found 0.055 (said 0.092) | support  139 found 0.151 (said 0.093)
+    0.15-0.30: no support  186 found 0.059 (said 0.216) | support  127 found 0.299 (said 0.217)
+    0.30-0.50: no support  159 found 0.176 (said 0.394) | support   96 found 0.406 (said 0.387)
+    0.50-0.70: no support  126 found 0.476 (said 0.593) | support   97 found 0.732 (said 0.604)
+    0.70-0.90: no support  187 found 0.717 (said 0.809) | support  169 found 0.905 (said 0.813)
+    0.90-1.00: no support  310 found 0.971 (said 0.952) | support  242 found 0.988 (said 0.952)
+  pools, in sample: support on 0.376 of 2923 answers
+    0.00-0.05: no support  398 found 0.013 (said 0.019) | support  137 found 0.036 (said 0.019)
+    0.05-0.15: no support  240 found 0.062 (said 0.094) | support   99 found 0.172 (said 0.092)
+    0.15-0.30: no support  170 found 0.171 (said 0.220) | support   86 found 0.430 (said 0.217)
+    0.30-0.50: no support  145 found 0.248 (said 0.393) | support   96 found 0.521 (said 0.391)
+    0.50-0.70: no support  135 found 0.430 (said 0.602) | support   83 found 0.759 (said 0.606)
+    0.70-0.90: no support  181 found 0.740 (said 0.822) | support  150 found 0.880 (said 0.808)
+    0.90-1.00: no support  554 found 0.968 (said 0.957) | support  449 found 0.980 (said 0.957)
+
+5. The shape terms on development alone (design-step3g.md, "The table's odds after the failure"; step3g-after/shape_dev.txt): log sigma1 0.058, off-centre 0.028, impossible 0.011, together 0.090 +- 0.007 in ten-fold log-loss
+
+wrote step3g/tests3g.csv: 6618 rows ({'the test': 3453, 'fresh': 3165})

@@ -1,0 +1,86 @@
+agree3: 146 stars, {'joint': 146}; DR4 right by the truth: 116
+misses' OGLE readings by phase: {'ogle4': 44}
+
+shown: agree3: 116 stars with a truth; answers 44 (44 on stars DR4 had right); set apart as DR4's own period 72; none 0; misses 44, excused by OGLE's own readings 0
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+  none
+
+== criteria, agree3:
+  (1), (3): no answer said 0.9 or more
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n     9  said 0.018 (0.004-0.030)  found 0.000 +- 0.044   
+      fifth 2: n     9  said 0.069 (0.038-0.094)  found 0.000 +- 0.084   
+      fifth 3: n     8  said 0.118 (0.100-0.139)  found 0.000 +- 0.114   
+      fifth 4: n     9  said 0.207 (0.143-0.263)  found 0.000 +- 0.134   
+      fifth 5: n     9  said 0.478 (0.328-0.828)  found 0.000 +- 0.157   FAILS
+  (4): no answer at G 19.5 and fainter
+  -> all together: FAILS
+
+== for the page (design: written before the test): said and found where the target lives
+  Gaia readings 60-100: n 34, said 0.1507, found 0.0000 +- 0.0554   SHORT: the page says the odds there are not borne out
+
+== by kind (shown; the odds can't see a star's kind, only p_other, so the DR4-right answers alone are said far more than they're found and the DR4-wrong ones a little less: what is judged is the mix the target holds)
+  DR4 right (agreeing): n 44, said 0.180, found 0.000; said 0.9 or more 0, found nan; P(right) said 0.138, found 0.000
+
+shown, by at_ratio:
+           n   said  two  said_right  right
+at_ratio                                   
+False     42  0.165  0.0       0.130    0.0
+True       2  0.476  0.0       0.304    0.0
+
+shown, by period_band:
+                  n   said  two  said_right  right
+period_band                                       
+(0.0, 0.5]        4  0.039  0.0       0.030    0.0
+(0.5, 1.0]        2  0.072  0.0       0.057    0.0
+(1.0, 2.0]        3  0.269  0.0       0.228    0.0
+(2.0, 4.0]        4  0.414  0.0       0.310    0.0
+(4.0, 8.0]        8  0.123  0.0       0.084    0.0
+(8.0, 16.0]      16  0.186  0.0       0.143    0.0
+(16.0, 10000.0]   7  0.168  0.0       0.137    0.0
+
+shown, by relation:
+                   n  said  two  said_right  right
+relation                                          
+DR4's (agreeing)  44  0.18  0.0       0.138    0.0
+
+shown, by gband:
+              n  said  two  said_right  right
+gband                                        
+(0.0, 16.0]  44  0.18  0.0       0.138    0.0
+
+shown, by ngband:
+             n   said  two  said_right  right
+ngband                                       
+(40, 60]     3  0.524  0.0       0.392    0.0
+(60, 80]    17  0.156  0.0       0.123    0.0
+(80, 100]   17  0.145  0.0       0.106    0.0
+(100, 150]   7  0.172  0.0       0.145    0.0
+
+shown, by pband:
+              n   said  two  said_right  right
+pband                                         
+(0.5, 0.7]   23  0.174  0.0       0.139    0.0
+(0.7, 0.9]   16  0.203  0.0       0.147    0.0
+(0.9, 0.97]   5  0.128  0.0       0.105    0.0
+
+shown, by plane:
+        n  said  two  said_right  right
+plane                                  
+True   44  0.18  0.0       0.138    0.0
+
+shown, by set:
+         n  said  two  said_right  right
+set                                     
+agree3  44  0.18  0.0       0.138    0.0
+
+shown: set apart as DR4's own period, 72: P(DR4's period right) said 0.771, found 1.000
+              n   said  found
+p_dr4_right                  
+0            15  0.612    1.0
+1            14  0.749    1.0
+2            14  0.804    1.0
+3            14  0.838    1.0
+4            15  0.858    1.0
+shown, agree3: a (DR4's own period back when DR4 is right) 0.621 of 116; w nan of 0; r (agreeing answers up to two) 0.000 of 44

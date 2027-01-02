@@ -1,0 +1,158 @@
+
+g5_s2test: 1496 stars, {'joint': 1496}; DR4 right by the truth: 0
+g5_s2known: 595 stars, {'joint': 595}; DR4 right by the truth: 0
+g5_s2agree: 299 stars, {'joint': 299}; DR4 right by the truth: 299
+misses' OGLE readings by phase: {'ogle4': 1193}
+
+shown: g5_s2test, g5_s2known, g5_s2agree: 2390 stars with a truth; answers 2126 (122 on stars DR4 had right); set apart as DR4's own period 264; none 0; misses 1193, excused by OGLE's own readings 1
+
+excused (OGLE's own readings, 40 or more, prefer the found period by over 50):
+          source_id        set            ogle_id  g_mag  period  known  ratio simple     lead  own_n  p_two
+4268533494617744000 g5_s2known OGLE-GD-ECL-542646 15.558  8.0223 2.6643 3.0111      3 695.6781    133 0.5949
+
+== criteria, pooled:
+  (1) P(up to two), said 0.9 or more: n 350, said 0.9601, found 0.9800 +- 0.0104   raw 0.9800 of 350   holds
+  (3) P(right), same answers (OGLE's): n 350, said 0.7860, found 0.8143 +- 0.0212   raw 0.8143 of 350   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   425  said 0.034 (0.002-0.083)  found 0.047 +- 0.009   
+      fifth 2: n   425  said 0.149 (0.084-0.249)  found 0.125 +- 0.017   
+      fifth 3: n   425  said 0.374 (0.249-0.515)  found 0.353 +- 0.023   
+      fifth 4: n   425  said 0.679 (0.515-0.840)  found 0.699 +- 0.022   
+      fifth 5: n   425  said 0.944 (0.841-0.970)  found 0.972 +- 0.011   
+  (4): no answer at G 19.5 and fainter
+  -> all together: HOLDS
+
+== the same without the excused stars at a simple ratio (they stay out of the count; shown):
+  (1) P(up to two), said 0.9 or more: n 350, said 0.9601, found 0.9800 +- 0.0104   raw 0.9800 of 350   holds
+  (3) P(right), same answers (OGLE's): n 350, said 0.7860, found 0.8143 +- 0.0212   raw 0.8143 of 350   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   426  said 0.035 (0.002-0.084)  found 0.047 +- 0.009   
+      fifth 2: n   425  said 0.150 (0.084-0.249)  found 0.125 +- 0.017   
+      fifth 3: n   425  said 0.374 (0.249-0.515)  found 0.355 +- 0.023   
+      fifth 4: n   425  said 0.679 (0.515-0.840)  found 0.696 +- 0.022   
+      fifth 5: n   425  said 0.944 (0.841-0.970)  found 0.972 +- 0.011   
+  (4): no answer at G 19.5 and fainter
+  -> excused at a simple ratio counted as misses: no shortfall (shown, not judged)
+
+== g5_s2test alone (shown):
+  (1) P(up to two), said 0.9 or more: n 232, said 0.9593, found 0.9871 +- 0.0129   raw 0.9871 of 232   holds
+  (3) P(right), same answers (OGLE's): n 232, said 0.7781, found 0.8103 +- 0.0264   raw 0.8103 of 232   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   287  said 0.035 (0.002-0.082)  found 0.038 +- 0.011   
+      fifth 2: n   286  said 0.147 (0.082-0.249)  found 0.140 +- 0.021   
+      fifth 3: n   287  said 0.375 (0.249-0.515)  found 0.359 +- 0.028   
+      fifth 4: n   286  said 0.677 (0.515-0.839)  found 0.710 +- 0.027   
+      fifth 5: n   287  said 0.942 (0.840-0.970)  found 0.976 +- 0.014   
+  (4): no answer at G 19.5 and fainter
+  -> g5_s2test: no shortfall (shown, not judged)
+
+== g5_s2known alone (shown):
+  (1) P(up to two), said 0.9 or more: n 116, said 0.9618, found 0.9828 +- 0.0177   raw 0.9828 of 116   holds
+  (3) P(right), same answers (OGLE's): n 116, said 0.8059, found 0.8362 +- 0.0359   raw 0.8362 of 116   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n   114  said 0.040 (0.002-0.102)  found 0.088 +- 0.018   
+      fifth 2: n   114  said 0.198 (0.104-0.311)  found 0.149 +- 0.037   
+      fifth 3: n   114  said 0.458 (0.313-0.615)  found 0.544 +- 0.046   
+      fifth 4: n   114  said 0.761 (0.617-0.907)  found 0.798 +- 0.039   
+      fifth 5: n   114  said 0.963 (0.913-0.970)  found 0.982 +- 0.018   
+  (4): no answer at G 19.5 and fainter
+  -> g5_s2known: no shortfall (shown, not judged)
+
+== g5_s2agree alone (shown):
+  (1) P(up to two), said 0.9 or more: n 2, said 0.9482, found 0.0000 +- 0.1567   raw 0.0000 of 2   short
+  (3) P(right), same answers (OGLE's): n 2, said 0.5431, found 0.0000 +- 0.3491   raw 0.0000 of 2   holds
+  (2) P(up to two) by fifths of said odds, ties kept together:
+      fifth 1: n    25  said 0.024 (0.005-0.048)  found 0.000 +- 0.031   
+      fifth 2: n    24  said 0.080 (0.051-0.107)  found 0.000 +- 0.055   
+      fifth 3: n    24  said 0.149 (0.110-0.204)  found 0.083 +- 0.073   
+      fifth 4: n    24  said 0.283 (0.208-0.403)  found 0.000 +- 0.091   short
+      fifth 5: n    25  said 0.579 (0.403-0.952)  found 0.080 +- 0.094   short
+  (4): no answer at G 19.5 and fainter
+  -> g5_s2agree: short somewhere (shown, not judged)
+
+== for the page (design: written before the test): said and found where the target lives
+  Gaia readings 60-100: n 936, said 0.5036, found 0.5043 +- 0.0114   not short
+  said 0.9 or more, not at the ratio: n 60, said 0.9378, found 0.9667 +- 0.0311   not short
+  said 0.9 or more, at the ratio: n 290, said 0.9647, found 0.9828 +- 0.0108   not short
+
+== by kind (shown; the odds can't see a star's kind, only p_other, so the DR4-right answers alone are said far more than they're found and the DR4-wrong ones a little less: what is judged is the mix the target holds)
+  DR4 wrong: n 2003, said 0.449, found 0.464; said 0.9 or more 348, found 0.986; P(right) said 0.354, found 0.362
+  DR4 right (agreeing): n 122, said 0.224, found 0.033; said 0.9 or more 2, found 0.000; P(right) said 0.166, found 0.000
+
+shown, by at_ratio:
+             n   said    two  said_right  right
+at_ratio                                       
+False     1821  0.349  0.349       0.272  0.266
+True       304  0.955  0.977       0.768  0.793
+
+shown, by period_band:
+                   n   said    two  said_right  right
+period_band                                          
+(0.0, 0.5]       203  0.042  0.034       0.030  0.030
+(0.5, 1.0]       256  0.302  0.309       0.238  0.215
+(1.0, 2.0]       390  0.600  0.574       0.469  0.446
+(2.0, 4.0]       550  0.606  0.644       0.483  0.500
+(4.0, 8.0]       427  0.503  0.478       0.392  0.396
+(8.0, 16.0]      217  0.214  0.258       0.166  0.194
+(16.0, 10000.0]   82  0.148  0.110       0.112  0.061
+
+shown, by relation:
+                     n   said    two  said_right  right
+relation                                               
+3/2                328  0.802  0.802       0.648  0.677
+DR4's (agreeing)   122  0.224  0.033       0.166  0.000
+other             1605  0.366  0.383       0.285  0.293
+the rest            70  0.700  0.729       0.548  0.486
+
+shown, by gband:
+                n   said    two  said_right  right
+gband                                             
+(0.0, 16.0]   308  0.357  0.351       0.291  0.273
+(16.0, 17.0]  272  0.373  0.357       0.291  0.257
+(17.0, 18.0]  529  0.411  0.408       0.323  0.323
+(18.0, 19.0]  725  0.484  0.501       0.379  0.393
+(19.0, 19.5]  291  0.503  0.512       0.391  0.399
+
+shown, by ngband:
+                n   said    two  said_right  right
+ngband                                            
+(0, 40]        46  0.298  0.304       0.218  0.239
+(40, 60]     1152  0.376  0.378       0.288  0.284
+(60, 80]      753  0.488  0.493       0.391  0.394
+(80, 100]     128  0.628  0.625       0.512  0.516
+(100, 150]     41  0.709  0.683       0.590  0.561
+(150, 2000]     5  0.632  0.800       0.472  0.400
+
+shown, by pband:
+               n   said    two  said_right  right
+pband                                            
+(0.5, 0.7]   342  0.339  0.360       0.262  0.269
+(0.7, 0.9]   502  0.422  0.438       0.333  0.331
+(0.9, 0.97]  564  0.483  0.486       0.381  0.392
+(0.97, 1.0]  717  0.455  0.441       0.358  0.344
+
+shown, by plane:
+          n   said    two  said_right  right
+plane                                       
+False    48  0.457  0.438       0.356  0.312
+True   2077  0.436  0.439       0.342  0.342
+
+shown, by set:
+               n   said    two  said_right  right
+set                                              
+g5_s2agree   122  0.224  0.033       0.166  0.000
+g5_s2known   570  0.484  0.512       0.390  0.389
+g5_s2test   1433  0.435  0.445       0.339  0.352
+
+shown: set apart as DR4's own period, 264: P(DR4's period right) said 0.709, found 0.670
+              n   said  found
+p_dr4_right                  
+0            53  0.451  0.358
+1            53  0.653  0.566
+2            52  0.763  0.712
+3            53  0.825  0.887
+4            53  0.853  0.830
+shown, g5_s2test: a (DR4's own period back when DR4 is right) nan of 0; w 0.042 of 1496; r (agreeing answers up to two) nan of 0
+shown, g5_s2known: a (DR4's own period back when DR4 is right) nan of 0; w 0.040 of 595; r (agreeing answers up to two) nan of 0
+shown, g5_s2agree: a (DR4's own period back when DR4 is right) 0.592 of 299; w nan of 0; r (agreeing answers up to two) 0.033 of 122
+

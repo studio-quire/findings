@@ -1,0 +1,173 @@
+logit offset of found from f (slope 1), and offset+slope, DR4-wrong answers:
+  disk                           n  1273  offset +0.38 +- 0.09   | offset +0.38 +- 0.09, slope 1.12 +- 0.06
+  clouds                         n  1110  offset -0.54 +- 0.08   | offset -0.57 +- 0.09, slope 1.06 +- 0.06
+  edge                           n   325  offset -0.44 +- 0.15   | offset -0.41 +- 0.15, slope 0.92 +- 0.10
+  edge in plane                  n   161  offset -0.49 +- 0.22   | offset -0.45 +- 0.22, slope 0.90 +- 0.14
+  edge off plane                 n   164  offset -0.40 +- 0.21   | offset -0.38 +- 0.21, slope 0.94 +- 0.14
+  disk, not at ratio             n   786  offset +0.32 +- 0.09   | offset +0.33 +- 0.10, slope 1.06 +- 0.07
+  clouds, not at ratio           n   987  offset -0.55 +- 0.08   | offset -0.57 +- 0.09, slope 1.05 +- 0.07
+  edge, not at ratio             n   294  offset -0.36 +- 0.15   | offset -0.37 +- 0.16, slope 1.03 +- 0.12
+  edge in plane, not at ratio    n   137  offset -0.36 +- 0.22   | offset -0.37 +- 0.23, slope 1.10 +- 0.19
+  edge off plane, not at ratio   n   157  offset -0.37 +- 0.21   | offset -0.37 +- 0.22, slope 0.99 +- 0.16
+
+not at the ratio, DR4-wrong, by set and margin:
+                                n                            said                           found                             gap                    
+set                   pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+margin                                                                                                                                               
+(0.0, 2.0]                    160       105        61       0.092     0.086     0.092       0.081     0.124     0.082       0.011    -0.038     0.010
+(2.0, 5.0]                    185       134        40       0.253     0.205     0.208       0.130     0.224     0.175       0.123    -0.019     0.033
+(5.0, 15.0]                   300       225        84       0.442     0.424     0.423       0.320     0.462     0.310       0.122    -0.038     0.113
+(15.0, 50.0]                  201       202        73       0.726     0.706     0.707       0.632     0.832     0.658       0.094    -0.126     0.049
+(50.0, 200.0]                 122       102        31       0.898     0.871     0.914       0.893     0.833     0.903       0.005     0.038     0.011
+(200.0, 1000000000.0]          19        18         5       0.957     0.960     0.961       1.000     1.000     1.000      -0.043    -0.040    -0.039
+
+not at the ratio, DR4-wrong, by set and period:
+                          n                            said                           found                             gap                    
+set             pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+period                                                                                                                                         
+(0.0, 0.5]               84        73        23       0.039     0.044     0.020       0.000     0.055     0.000       0.039    -0.011     0.020
+(0.5, 1.0]               77       100        27       0.236     0.311     0.211       0.104     0.390     0.074       0.132    -0.079     0.137
+(1.0, 2.0]              108       124        51       0.627     0.626     0.606       0.435     0.637     0.490       0.192    -0.011     0.116
+(2.0, 4.0]              203       189        59       0.683     0.658     0.677       0.606     0.741     0.644       0.077    -0.083     0.033
+(4.0, 8.0]              247       176        69       0.616     0.600     0.522       0.482     0.642     0.449       0.134    -0.042     0.073
+(8.0, 16.0]             167        80        42       0.330     0.339     0.337       0.365     0.412     0.357      -0.035    -0.073    -0.020
+(16.0, 10000.0]         101        44        23       0.322     0.264     0.303       0.297     0.227     0.348       0.025     0.037    -0.045
+
+not at the ratio, DR4-wrong, by set and g_mag:
+                       n                            said                           found                             gap                    
+set          pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+g_mag                                                                                                                                       
+(0.0, 17.0]         74.0       NaN      50.0       0.322       NaN     0.295       0.270       NaN     0.180       0.052       NaN     0.115
+(17.0, 18.0]       152.0     325.0      48.0       0.352     0.433     0.380       0.224     0.458     0.354       0.128    -0.025     0.026
+(18.0, 18.5]       181.0     165.0      45.0       0.424     0.465     0.462       0.343     0.552     0.378       0.081    -0.087     0.084
+(18.5, 19.0]       208.0     120.0      53.0       0.481     0.527     0.481       0.365     0.533     0.528       0.116    -0.006    -0.047
+(19.0, 19.5]       200.0     119.0      56.0       0.581     0.559     0.564       0.525     0.605     0.464       0.056    -0.046     0.100
+(19.5, 21.0]       172.0      57.0      42.0       0.567     0.584     0.555       0.529     0.737     0.524       0.038    -0.153     0.031
+
+not at the ratio, DR4-wrong, by set and ng:
+                      n                            said                           found                             gap                    
+set         pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+ng                                                                                                                                         
+(0, 60]              26       215        63       0.546     0.471     0.462       0.654     0.544     0.413      -0.108    -0.073     0.049
+(60, 70]            256       198        62       0.478     0.412     0.400       0.398     0.525     0.403       0.080    -0.113    -0.003
+(70, 80]            476       107        98       0.461     0.520     0.485       0.363     0.505     0.439       0.098     0.015     0.046
+(80, 100]           171       188        61       0.456     0.497     0.465       0.363     0.527     0.344       0.093    -0.030     0.121
+(100, 2000]          58        78        10       0.586     0.626     0.444       0.586     0.564     0.400       0.000     0.062     0.044
+
+not at the ratio, DR4-wrong, by set and chi:
+                       n                            said                           found                             gap                    
+set          pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+chi                                                                                                                                         
+(0.0, 1.0]            57        45        29       0.437     0.538     0.453       0.474     0.644     0.448      -0.037    -0.106     0.005
+(1.0, 1.5]           482       386       144       0.481     0.481     0.464       0.421     0.549     0.403       0.060    -0.068     0.061
+(1.5, 2.0]           333       241        83       0.495     0.512     0.479       0.396     0.544     0.446       0.099    -0.032     0.033
+(2.0, 3.0]            98        95        32       0.432     0.421     0.396       0.255     0.400     0.312       0.177     0.021     0.084
+(3.0, 100.0]          17        19         6       0.226     0.398     0.304       0.059     0.421     0.167       0.167    -0.023     0.137
+
+not at the ratio, DR4-wrong, by set and depth1:
+                     n                            said                           found                             gap                    
+set        pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+depth1                                                                                                                                    
+(0.0, 0.1]           4         1         5       0.506     0.936     0.299       0.500     1.000     0.600       0.006    -0.064    -0.301
+(0.1, 0.2]          52        21         9       0.443     0.587     0.391       0.462     0.762     0.444      -0.019    -0.175    -0.053
+(0.2, 0.3]         115        92        37       0.442     0.539     0.411       0.400     0.609     0.432       0.042    -0.070    -0.021
+(0.3, 0.5]         355       247        97       0.519     0.491     0.516       0.470     0.559     0.515       0.049    -0.068     0.001
+(0.5, 5.0]         426       407       137       0.463     0.468     0.453       0.343     0.499     0.336       0.120    -0.031     0.117
+
+not at the ratio, DR4-wrong, by set and p_other:
+                       n                            said                           found                             gap                    
+set          pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+p_other                                                                                                                                     
+(0.5, 0.7]           126       129        32       0.485     0.469     0.473       0.476     0.496     0.469       0.009    -0.027     0.004
+(0.7, 0.9]           251       208        63       0.487     0.476     0.445       0.410     0.538     0.365       0.077    -0.062     0.080
+(0.9, 0.97]          262       194        85       0.474     0.475     0.427       0.385     0.479     0.388       0.089    -0.004     0.039
+(0.97, 1.01]         348       255       114       0.460     0.506     0.480       0.356     0.584     0.421       0.104    -0.078     0.059
+
+not at the ratio, DR4-wrong, by set and n (all readings used):
+                      n                            said                           found                             gap                    
+set         pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+n                                                                                                                                          
+(0, 150]             47       140        67       0.683     0.503     0.478       0.681     0.614     0.433       0.002    -0.111     0.045
+(150, 200]          397       328        95       0.479     0.444     0.438       0.413     0.506     0.421       0.066    -0.062     0.017
+(200, 250]          466       163       110       0.433     0.513     0.451       0.324     0.509     0.373       0.109     0.004     0.078
+(250, 300]           24       127        18       0.480     0.492     0.516       0.417     0.528     0.389       0.063    -0.036     0.127
+(300, 5000]          53        28         4       0.605     0.664     0.408       0.585     0.571     0.500       0.020     0.093    -0.092
+
+what the misses are (detail = found freq vs OGLE's), f 0.42-0.76, not at ratio, by set:
+pool_clouds 160 {'other': 154, '3/4': 2, '2/3': 1, '4/1': 1, '3/1': 1, '1/4': 1}
+pool_disk 69 {'other': 66, '3/2': 2, '3/4': 1}
+pool_edge 43 {'other': 37, '3/2': 4, '2/3': 1, '3/1': 1}
+
+misses' OGLE own readings: lead (negative = OGLE's readings prefer OGLE's period), by set, f 0.42-0.76:
+               n  own_n_med  under40  lead_med  lead_q90  lead_max  over0  over20
+set                                                                              
+pool_clouds  160      908.5        0   -2091.8    -393.3    -149.1      0       0
+pool_disk     69      163.0        0    -275.2     -86.4       5.3      1       0
+pool_edge     43      184.0        6    -368.4     -43.1       6.9      1       0
+
+all misses by set: lead distribution
+               n  own_n_med  under40  lead_med  lead_q99  lead_max  over0  over20
+set                                                                              
+pool_clouds  696      913.0        0   -2459.3    -172.8     -52.6      0       0
+pool_disk    454      163.0        0    -300.7       9.4      47.8      6       2
+pool_edge    216      225.5       13    -523.8       3.8       6.9      4       0
+
+misses with lead > 0 (OGLE's own readings lean to the found period; rule needs > 50):
+          source_id       set            ogle_id  g_mag  period   known   ratio    lead  own_n  p_two      f  at_ratio detail
+5313358983108560512 pool_disk OGLE-GD-ECL-118777 18.549  7.6829  1.4761  5.2048 47.7841    227 0.9247 0.9375     False  other
+5967205837671529984 pool_disk OGLE-GD-ECL-469037 18.594  0.4373  0.5601  0.7808 23.2379    129 0.0379 0.0380     False  other
+5938054176651839360 pool_disk OGLE-GD-ECL-469323 17.526  5.4571  0.7303  7.4725 19.9934    112 0.0881 0.1019     False  other
+5943270088011565952 pool_disk OGLE-GD-ECL-452868 17.450  2.2039  2.2026  1.0006 18.2575    142 0.8806 0.8830     False  other
+5939190801141139328 pool_disk OGLE-GD-ECL-460905 17.800  3.7043  5.7616  0.6429 14.1412    138 0.3315 0.3516     False  other
+5942911819023254400 pool_edge OGLE-GD-ECL-436811 15.758 14.1067  1.1615 12.1456  6.8539    118 0.6967 0.7015     False  other
+5981472589475127040 pool_edge OGLE-GD-ECL-393874 16.932  3.9068  8.2479  0.4737  6.0531     45 0.9696 0.9700      True  other
+5950807686894686720 pool_disk OGLE-GD-ECL-475487 17.715  4.4969  2.2416  2.0061  5.2655    104 0.5554 0.6981     False  other
+5848764353526340096 pool_edge OGLE-GD-ECL-336156 16.252  3.0002  6.0513  0.4958  3.8251     88 0.9658 0.9700      True  other
+4656210810517561600 pool_edge OGLE-LMC-ECL-00439 18.869 24.9351 22.5115  1.1077  1.2974    164 0.0785 0.0785     False  other
+
+top group (p_two >= 0.9) misses, all:
+          source_id         set            ogle_id  g_mag    ng  period    known     dr4  ratio detail        lead  own_n  p_two  at_ratio  agreeing   margin       b
+4651911376543822848 pool_clouds OGLE-LMC-ECL-15251 19.075  81.0  9.1329   3.4261  6.8500 2.6657  other -22828.1239   5656 0.9643      True      True  28.6471 32.5738
+4658342317021778432 pool_clouds OGLE-LMC-ECL-11005 18.691  70.0  7.6327   3.4872 11.1083 2.1888  other -22514.9604   5779 0.9164     False     False  65.4300 33.7863
+4687495489745667584 pool_clouds OGLE-SMC-ECL-04157 18.406  90.0 51.7571 155.1805 77.5254 0.3335    1/3 -13295.7619   2346 0.9583      True      True 168.9552 44.6871
+4689268319105319680 pool_clouds OGLE-SMC-ECL-02496 17.282  81.0  7.3095   6.4330 21.9319 1.1362  other -12143.7480   2466 0.9692      True     False   5.4510 45.2070
+4655465655188940800 pool_clouds OGLE-LMC-ECL-02862 17.561  73.0  1.7763   5.2780  5.2786 0.3365  other  -7088.4218    727 0.9540     False      True 162.4843 35.4693
+4651036337001536512 pool_clouds OGLE-LMC-ECL-20240 19.517  73.0 10.8071   1.9650 32.4214 5.4998  other  -2004.1106    890 0.9610      True     False   5.9841 31.5588
+4655269770359590528 pool_clouds OGLE-LMC-ECL-03447 18.495  66.0 13.1727 118.5261 39.5210 0.1111  other  -1527.2024    894 0.9578      True     False   7.4109 35.2788
+4656973974670134912 pool_clouds OGLE-LMC-ECL-24847 18.597  72.0 13.5334  60.8764 20.2953 0.2223  other  -1313.9758    696 0.9014      True     False   3.9403 30.5170
+4659308512727888512 pool_clouds OGLE-LMC-ECL-23583 19.169  83.0  0.1954   2.6794  0.2932 0.0729  other   -535.9380   1081 0.9581      True     False  60.3605 31.2462
+4658481851850555648 pool_clouds OGLE-LMC-ECL-16631 17.109  69.0  2.9291   8.7872  4.3938 0.3333    1/3   -438.6133    743 0.9497      True      True   5.9727 32.6075
+4650969541667244928 pool_clouds OGLE-LMC-ECL-53358 19.267  79.0 10.4498  18.8100  7.8384 0.5555  other   -353.2414    662 0.9468      True     False   4.4564 31.0808
+4661431910225937408 pool_clouds OGLE-LMC-ECL-08371 18.782  78.0  3.3636   5.0457  5.0454 0.6666    2/3   -305.0666    670 0.9478      True      True   4.9381 34.6357
+4661914836332404480 pool_clouds OGLE-LMC-ECL-44282 18.748 133.0  2.3796   8.3292 49.3704 0.2857  other   -176.5897    681 0.9362     False     False  84.1587 35.1756
+5933257733328387072   pool_disk OGLE-GD-ECL-405087 17.131 104.0  8.2954  12.4399 24.8796 0.6668    2/3  -3566.5405    443 0.9472      True      True 119.9635  1.0106
+5932311702326988160   pool_disk OGLE-GD-ECL-416450 18.091  72.0  2.0201   1.5277  6.0602 1.3223  other  -2933.7848    447 0.9627      True     False   3.5683  2.4056
+5864355114836740224   pool_disk OGLE-GD-ECL-289865 18.016 111.0  6.2026  16.0433  4.3517 0.3866  other   -772.1055    216 0.9543     False     False 144.5499  1.6186
+5338478430098444416   pool_disk OGLE-GD-ECL-180859 17.445  88.0 10.9869  11.0053 16.5032 0.9983  other   -375.2714    340 0.9688      True     False  39.2428  0.0447
+5942063412688755712   pool_disk OGLE-GD-ECL-426951 18.385  81.0 12.4315  13.2988 37.2967 0.9348  other   -331.0371    163 0.9239      True     False   5.2796  1.3981
+5935027843935757440   pool_disk OGLE-GD-ECL-404106 17.130  92.0  4.9392  13.2981 13.2983 0.3714  other   -190.9899    160 0.9219     False      True 103.8996  0.4703
+5335011154513169280   pool_disk OGLE-GD-ECL-207568 17.979  91.0  1.6245   4.8734  4.8738 0.3333    1/3   -190.3570    347 0.9342      True      True   2.4876  0.4210
+5355341708617557760   pool_disk OGLE-GD-ECL-150569 19.005 112.0  1.3248   3.7597  0.4143 0.3524  other   -150.6798    226 0.9218     False     False  52.7799  1.8100
+5941521933246503808   pool_disk OGLE-GD-ECL-428278 17.478  72.0  2.6318   4.0719  3.9785 0.6463  other    -98.0131    156 0.9582     False     False 186.0682  0.1423
+6053891368773557376   pool_disk OGLE-GD-ECL-242415 19.677  95.0  3.9983  35.9815  5.9974 0.1111  other    -91.5288    183 0.9591      True     False   3.7581  0.3607
+5313358983108560512   pool_disk OGLE-GD-ECL-118777 18.549  95.0  7.6829   1.4761 10.7546 5.2048  other     47.7841    227 0.9247     False     False  78.9447  0.8347
+4661236197240017792   pool_edge OGLE-LMC-ECL-08320 18.623  66.0  5.2751   2.3258  7.9119 2.2681  other  -5183.2971   1154 0.9686      True     False  10.0689 34.3215
+5328942571875169280   pool_edge OGLE-GD-ECL-098486 16.886  87.0  4.6561   4.2386  0.2839 1.0985  other   -535.1476    121 0.9349     False     False 127.8218  4.3521
+4661237743433170048   pool_edge OGLE-LMC-ECL-08321 17.095  69.0  5.8054  17.4152 17.4148 0.3334    1/3    -61.6806    375 0.9097      True      True   2.0040 34.3262
+5931551699267101952   pool_edge OGLE-GD-ECL-409987 19.614  93.0  3.4865  14.0528  5.2297 0.2481  other     -9.9337     65 0.9689      True     False  27.3431  3.7446
+4661385627669313152   pool_edge OGLE-LMC-ECL-07760 19.000  74.0  1.3800   2.0700  2.0700 0.6667    2/3     -4.4561     50 0.9512      True      True   5.6353 34.6156
+5848764353526340096   pool_edge OGLE-GD-ECL-336156 16.252 140.0  3.0002   6.0513  4.5000 0.4958  other      3.8251     88 0.9658      True     False 196.9372  5.9606
+5981472589475127040   pool_edge OGLE-GD-ECL-393874 16.932  74.0  3.9068   8.2479 11.7200 0.4737  other      6.0531     45 0.9696      True     False   7.1325  0.9013
+
+edge pool: who they are
+         n  g_med  g_min  dec_min  dec_max  b_med    ng     p
+cloud                                                        
+BLG    119  18.36  12.28   -43.48   -20.37   3.40  58.0  0.89
+GD      65  17.75  12.37   -66.49   -40.51   1.74  85.0  0.89
+LMC    133  18.84  15.28   -81.31   -64.98  34.15  75.0  0.87
+SMC     44  18.42  13.21   -79.30   -65.41  43.82  81.5  0.86
+                n   g_med    ng      p  margin_med  at_ratio    chi  depth    per
+set                                                                              
+pool_clouds  1204  18.720  75.0  0.863       9.407     0.107  1.449  0.467  4.068
+pool_disk    1358  18.216  79.0  0.858      14.914     0.361  1.431  0.492  2.720
+pool_edge     361  18.436  73.0  0.881       8.789     0.091  1.427  0.492  3.685

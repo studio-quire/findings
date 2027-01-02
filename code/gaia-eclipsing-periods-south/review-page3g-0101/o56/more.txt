@@ -1,0 +1,39 @@
+crowding 581 all among the 714: True equal to v2 True
+blend_excess 572 all among the 714: True equal to v2 True
+n_asassn 714 all among the 714: True equal to v2 True
+{'south': 8377, 'faint north': 2891, 'no position': 92, 'bright north': 43, 'north, in reach': 6}
+                  n      g0     g1         d0
+part                                         
+bright north     43   5.796  12.47 -19.071135
+north, in reach   6  19.500  19.50 -12.231752
+       g_mag        dec  answer     p_two
+2203    19.5  54.342477   False       NaN
+2641    19.5  42.647426    True  0.670133
+5502    19.5  -5.244464    True  0.177161
+6526    19.5  44.867281    True  0.152819
+8314    19.5 -12.231752   False       NaN
+10833   19.5  66.973553    True  0.967707
+none ng [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 26, 27, 27, 27, 28, 29, 29, 29, 29, 31, 31, 31, 31, 32, 32, 32, 32, 32, 33, 34, 34, 34, 35, 36, 36, 36, 37, 39, 39, 39, 39, 39, 40, 49] answers min ng 29.0 searched under 40 146 under 15 0
+        g_mag     p_two  blend_excess  crowding         set_apart_before
+4546   13.917  0.964300         3.034      94.0  3a: heavy blend, no yes
+5236   13.841  0.959574         1.777      81.0  3a: heavy blend, no yes
+11908  15.068  0.925797         2.530      93.0  3a: heavy blend, no yes
+the 714: answers 600 offered 38 blend_excess>1.5 offered 9
+dev-rows-shape ['dec', 'b', 'sky', 'fit'] 2856
+  dec min -34.872046 fit -34.872046
+dev-rows ['dec', 'b', 'sky', 'fit'] 2856
+  dec min -34.872046 fit -34.872046
+fresh 0 0.05 no 0.016 of 489 said 0.017 | s 0.027 of 222 said 0.018
+fresh 0.05 0.15 no 0.055 of 256 said 0.092 | s 0.151 of 139 said 0.093
+fresh 0.15 0.3 no 0.059 of 186 said 0.216 | s 0.299 of 127 said 0.217
+fresh 0.3 0.5 no 0.176 of 159 said 0.394 | s 0.406 of 96 said 0.387
+fresh 0.5 0.7 no 0.476 of 126 said 0.593 | s 0.732 of 97 said 0.604
+fresh 0.7 0.9 no 0.717 of 187 said 0.809 | s 0.905 of 169 said 0.813
+fresh 0.9 1 no 0.971 of 310 said 0.952 | s 0.988 of 242 said 0.952
+the test 0 0.05 no 0.013 of 398 said 0.019 | s 0.036 of 137 said 0.019
+the test 0.05 0.15 no 0.062 of 240 said 0.094 | s 0.172 of 99 said 0.092
+the test 0.15 0.3 no 0.171 of 170 said 0.220 | s 0.430 of 86 said 0.217
+the test 0.3 0.5 no 0.248 of 145 said 0.393 | s 0.521 of 96 said 0.391
+the test 0.5 0.7 no 0.430 of 135 said 0.602 | s 0.759 of 83 said 0.606
+the test 0.7 0.9 no 0.740 of 181 said 0.822 | s 0.880 of 150 said 0.808
+the test 0.9 1 no 0.968 of 554 said 0.957 | s 0.980 of 449 said 0.957

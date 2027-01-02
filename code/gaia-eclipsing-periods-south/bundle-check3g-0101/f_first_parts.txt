@@ -1,0 +1,22 @@
+
+ 3a 2700 116 {'witness': 2206, 'joint': 494} {'3a: no ASAS-SN answer': 55, '3a: heavy blend, no yes': 47, '3a: joint on under 200 visits': 14}
+south stars/answered 2081 2008 north 735 692
+over .9 2538 {'witness': 2206, 'joint': 332} exp 2481.455479119454 2174.8795276420224 not 79.66500014066696
+G<9 set apart 48 answers <12.5 892 crowd med/>50 5.0 222 >20d 431 >40 145 <1 57 >40&>.9 103 max 99.55921467114996
+2nd eclipse 2604 ecc 1200 one dip 95 witness>20 271 witness>40 68
+epoch err med min 3.4871683252360923 rel P err 3.811527394111314e-06 n_asassn med >=60 1589.0 curves 2761 zero visits 44 mean 1-p_other 0.1858278144730462
+end of 2027 error min {('joint', 0.5): 23.0, ('joint', 0.9): 71.4, ('witness', 0.5): 16.3, ('witness', 0.9): 46.1} all 16.892419638734374 49.06441419282489
+ratios {'own': 207, '2': 136, '1/2': 59, '2/3': 204, '3/2': 8}
+joint cap/under/agree 281 213 308 under&not agree 165 test 180 2360
+
+ 3a-flux 846 598 {'witness': 756, 'joint': 90} {"3a-flux: not ASAS-SN's period": 462, '3a-flux: no ASAS-SN answer': 109, '3a-flux: no answer': 25, '3a-flux: heavy blend, no yes': 2}
+south stars/answered 1444 846 north 0 0
+over .9 846 {'witness': 756, 'joint': 90} exp 803.7309610044956 710.581285454356 not 24.983296930789948
+G<9 set apart 0 answers <12.5 0 crowd med/>50 23.0 190 >20d 75 >40 16 <1 13 >40&>.9 16 max 97.30973616543822
+2nd eclipse 828 ecc 305 one dip 18 witness>20 66 witness>40 13
+epoch err med min 2.644733772439194 rel P err 5.881265339149454e-06 n_asassn med >=60 1540.0 curves 1310 zero visits 131 mean 1-p_other 0.1655278964668301
+end of 2027 error min {('joint', 0.5): 39.9, ('joint', 0.9): 84.2, ('witness', 0.5): 32.3, ('witness', 0.9): 75.5} all 32.667681177874776 76.85601953945199
+ratios {'own': 63, '2': 62, '1/2': 16, '2/3': 51, '3/2': 8}
+joint cap/under/agree 90 0 90 under&not agree 0 test 6 840
+timed brighter?
+all rows pbinary min 0.9003999829292297 p_other min 0.5001000165939331

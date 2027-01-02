@@ -1,0 +1,73 @@
+OGLE's sky, DR4 wrong 2229
+                                              n      f    two  right
+c                                                                   
+3,1/3 family: 2/3,1/3,4/3 of DR4's period   339  0.705  0.985  0.799
+4,1/4                                        22  0.567  0.636  0.591
+inverse: 3/2,3,3/4 of DR4's period           21  0.456  0.476  0.333
+none                                       1847  0.408  0.355  0.274
+off, DR4 wrong 627
+                                             n      f    two  right
+c                                                                  
+3,1/3 family: 2/3,1/3,4/3 of DR4's period  106  0.625  0.943  0.726
+4,1/4                                        4  0.484  0.750  0.750
+inverse: 3/2,3,3/4 of DR4's period           7  0.408  0.429  0.143
+none                                       510  0.314  0.249  0.173
+agreeing (DR4 right) 122
+                                             n      f    two  right
+c                                                                  
+3,1/3 family: 2/3,1/3,4/3 of DR4's period    1  0.319  0.000    0.0
+4,1/4                                        3  0.577  1.000    0.0
+inverse: 3/2,3,3/4 of DR4's period           6  0.132  0.000    0.0
+none                                       112  0.318  0.009    0.0
+family by band of f:
+               n      f    two
+f                            
+(0.0, 0.1]   12  0.074  0.833
+(0.1, 0.3]   30  0.195  0.833
+(0.3, 0.5]   51  0.420  0.961
+(0.5, 0.7]  110  0.611  0.991
+(0.7, 0.9]  138  0.805  0.993
+(0.9, 1.0]  104  0.951  1.000
+no ratio, by band of f:
+               n      f    two
+f                            
+(0.0, 0.1]  577  0.044  0.054
+(0.1, 0.3]  541  0.185  0.131
+(0.3, 0.5]  382  0.398  0.280
+(0.5, 0.7]  348  0.606  0.471
+(0.7, 0.9]  374  0.796  0.767
+(0.9, 1.0]  135  0.939  0.904
+wrong answers at the family: 0.0068; with DR4 periods shuffled: 0.0005
+f with the two flags: log-loss better by 0.0673 +- 0.0060 (B beat A by 0.0150); coefficients [-4.34, 1.02, -0.99, -0.99, -3.37, 0.44, 0.29, -0.04, 4.09, 0.75]
+f 0.9 or more: n 245 said 0.944 found 0.947 ; fifths said/found [(np.float64(0.043), np.float64(0.072)), (np.float64(0.175), np.float64(0.163)), (np.float64(0.415), np.float64(0.384)), (np.float64(0.665), np.float64(0.658)), (np.float64(0.883), np.float64(0.905))]
+z 0.9 or more: n 489 said 0.963 found 0.982 ; fifths said/found [(np.float64(0.031), np.float64(0.054)), (np.float64(0.14), np.float64(0.138)), (np.float64(0.367), np.float64(0.315)), (np.float64(0.68), np.float64(0.702)), (np.float64(0.951), np.float64(0.972))]
+said and found by OGLE's relation to DR4:
+            f      z    two
+k                         
+3/2    0.616  0.810  0.806
+other  0.415  0.367  0.370
+rest   0.604  0.721  0.714
+top group (f>=.9) by relation:
+          n      f    two
+k                       
+3/2     77  0.948  1.000
+other  116  0.939  0.931
+rest     9  0.952  0.889
+  disk: found less said expected from the relation mix alone, f as frozen +0.048; with the flags -0.000   mix {'other': 0.584, '3/2': 0.351, 'rest': 0.065}
+  clouds: found less said expected from the relation mix alone, f as frozen -0.013; with the flags +0.002   mix {'other': 0.846, '3/2': 0.097, 'rest': 0.056}
+  edge: found less said expected from the relation mix alone, f as frozen -0.019; with the flags +0.002   mix {'other': 0.876, '3/2': 0.084, 'rest': 0.04}
+DR4-wrong rows' 3/2 share by dec and G in OGLE's sky, chosen stars:
+                size   mean
+reg d                      
+BLG (-60, -45]     2  0.500
+    (-45, -28]  2954  0.135
+    (-28, -10]  3181  0.135
+    (-10, 40]      2  0.500
+GD  (-90, -60]   524  0.468
+    (-60, -45]  1291  0.294
+    (-45, -28]   395  0.291
+    (-28, -10]   173  0.277
+    (-10, 40]   1070  0.215
+LMC (-90, -60]  1101  0.093
+    (-60, -45]     4  0.500
+SMC (-90, -60]   214  0.070

@@ -1,0 +1,40 @@
+rows 14955 11409 answers 9552 top >=.9 1522 >.9 1522 whole table >.9 4906
+p_two in .895-.905 94 max 0.969977387268554
+apart {"Gaia's own period up to two": 1802, 'no period from the search': 55} | set_apart_before {"3a-flux: not ASAS-SN's period": 462, '3a-flux: no ASAS-SN answer': 109, '3a: no ASAS-SN answer': 55, '3a: heavy blend, no yes': 47, '3a-flux: no answer': 25, '3a: joint on under 200 visits': 14, '3a-flux: heavy blend, no yes': 2}
+before & offered {"3a-flux: not ASAS-SN's period": 20, '3a-flux: no ASAS-SN answer': 11, '3a: no ASAS-SN answer': 4, '3a: heavy blend, no yes': 3}
+south 8377 under G17 671 no g 0
+north 2940 faint 2897 brighter 43 no position 92
+n_gaia median: all 71.0 answers 70.0 quartiles [48.0, 58.0, 85.0, 101.0]
+no period: nz {'count': 55.0, 'mean': 0.0, 'std': 0.0, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 0.0} ng {'count': 55.0, 'mean': 20.618181818181817, 'std': 16.798909696863273, 'min': 0.0, '25%': 0.0, '50%': 29.0, '75%': 34.0, 'max': 49.0} min nz of searched 0.0
+p_binary x p_two: all 3500.6985169323116 top 1412.1959063411803 exact 1160.535649316229 not binaries 326.0780864953995 38.49999463558197
+p_gaia_period_right mean 0.7283431840552397 1802
+top |b|<10 856 >=10 654 none 12 ; southern plane 493 southern off plane 454
+top at ratio 667 over 8d 49 edge 70 n<60 265 near_day 8
+ratio recomputed 670
+empty columns in part 3 ['asassn_period', 'asassn_agrees', 'gaia_says', 'gaia_ratio', 'gaia_corr', 'gaia_rival', 'gaia_inside', 'period_error', 'epoch_bjd_tdb', 'epoch_error', 'epoch_period_corr', 'epoch_other_bjd_tdb', 'epoch_other_error', 'other_phase', 'other_phase_error', 'depth', 'depth_other', 'depths_alike', 'ephemeris', 'gap_asassn', 'gap_both', 'one_dip_a_cycle']
+theirs {False: 6616, True: 2} 2805 2923
+fresh top over 8d 39.0 43 0.9069767441860465 said 0.9475672325581393 | at ratio 16.0 16 | off 23.0 27
+  top on DR4-right stars 1 0.0
+  over 16 d 213 0.20330464464788733 0.18779342723004694  <.5d 262 0.04119207414503817 0.04198473282442748
+pools top over 8d 50.0 58 0.8620689655172413 said 0.9500411551724139 | at ratio 25.0 30 | off 25.0 28
+  top on DR4-right stars 7 0.0
+  over 16 d 204 0.2870508572058824 0.28921568627450983  <.5d 217 0.06491107608294931 0.06451612903225806
+fresh all AUC<.9 0.895 .15-.9 0.818 | <.15 1106 0.044/0.044 (+0.0) | .15-.5 568 0.295/0.204 (-4.9) | .5-.9 579 0.729/0.722 (-0.4) | <.9 2253 0.283/0.259 (-3.4) | by band [np.float64(0.02), np.float64(0.089), np.float64(0.157), np.float64(0.263), np.float64(0.587), np.float64(0.806)]
+fresh_disk AUC<.9 0.907 .15-.9 0.846 | <.15 393 0.045/0.046 (+0.1) | .15-.5 225 0.292/0.209 (-2.8) | .5-.9 254 0.733/0.760 (+1.0) | <.9 872 0.309/0.296 (-1.1) | by band [np.float64(0.016), np.float64(0.101), np.float64(0.121), np.float64(0.317), np.float64(0.606), np.float64(0.85)]
+fresh_clouds AUC<.9 0.879 .15-.9 0.794 | <.15 257 0.048/0.035 (-1.0) | .15-.5 142 0.300/0.190 (-2.9) | .5-.9 150 0.722/0.607 (-3.3) | <.9 549 0.297/0.231 (-4.4) | by band [np.float64(0.02), np.float64(0.055), np.float64(0.122), np.float64(0.265), np.float64(0.426), np.float64(0.73)]
+fresh_bulge AUC<.9 0.893 .15-.9 0.802 | <.15 456 0.041/0.048 (+0.8) | .15-.5 201 0.294/0.209 (-2.7) | .5-.9 175 0.730/0.766 (+1.1) | <.9 832 0.247/0.238 (-0.8) | by band [np.float64(0.023), np.float64(0.103), np.float64(0.217), np.float64(0.198), np.float64(0.706), np.float64(0.804)]
+pool_disk AUC<.9 0.914 .15-.9 0.78 | <.15 333 0.047/0.048 (+0.1) | .15-.5 164 0.302/0.433 (+3.8) | .5-.9 222 0.745/0.842 (+3.5) | <.9 719 0.321/0.381 (+4.7) | by band [np.float64(0.024), np.float64(0.086), np.float64(0.371), np.float64(0.507), np.float64(0.74), np.float64(0.897)]
+pool_clouds AUC<.9 0.85 .15-.9 0.745 | <.15 410 0.048/0.049 (+0.0) | .15-.5 253 0.304/0.245 (-2.1) | .5-.9 253 0.716/0.601 (-4.2) | <.9 916 0.303/0.255 (-4.1) | by band [np.float64(0.02), np.float64(0.094), np.float64(0.189), np.float64(0.302), np.float64(0.478), np.float64(0.703)]
+pool_edge AUC<.9 0.874 .15-.9 0.765 | <.15 131 0.049/0.046 (-0.2) | .15-.5 80 0.302/0.237 (-1.3) | .5-.9 74 0.743/0.649 (-1.9) | <.9 285 0.300/0.256 (-2.1) | by band [np.float64(0.0), np.float64(0.118), np.float64(0.225), np.float64(0.25), np.float64(0.346), np.float64(0.812)]
+             p_dr4_right             ok     
+                    mean size      mean size
+set                                         
+fresh_bulge     0.655766  110  0.618182  110
+fresh_clouds    0.696868   72  0.611111   72
+fresh_disk      0.727258  177  0.751412  177 {'p_dr4_right': 0.7018232006696691, 'ok': 0.6824512534818942}
+narrow sigma1<.005 622 said (first odds) 0.265 found 0.1 {'pool_clouds': 0.238, 'pool_disk': 0.183, 'pool_edge': 0.241}
+sigma1 < .01 1427 said (first odds) 0.374 found 0.275 {'pool_clouds': 0.552, 'pool_disk': 0.418, 'pool_edge': 0.537}
+off half 1349 said (first odds) 0.425 found 0.324 {'pool_clouds': 0.588, 'pool_disk': 0.32, 'pool_edge': 0.571}
+light>1.05 407 said (first odds) 0.384 found 0.241 {'pool_clouds': 0.156, 'pool_disk': 0.125, 'pool_edge': 0.136}
+fresh DR4 wrong two 0.42331055429005315 2634 DR4 right 171 expected by odds n/a
+v2 columns lost for the 714: {'crowding': 581, 'blend_excess': 572, 'n_asassn': 714} in v3 {'crowding': 581, 'blend_excess': 572, 'n_asassn': 714}

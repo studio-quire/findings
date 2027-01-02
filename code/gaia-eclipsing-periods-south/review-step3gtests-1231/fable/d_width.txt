@@ -1,0 +1,78 @@
+1. OGLE's readings a star (file length; -1 = no cached file):
+              count    mean     std   min     5%    25%    50%     max
+set                                                                   
+pool_clouds  1204.0  2068.0  2032.0  77.0  491.0  698.0  908.0  5800.0
+pool_disk    1358.0   225.0   142.0  44.0  104.0  145.0  172.0  1888.0
+pool_edge     361.0   594.0   984.0   0.0   38.0  102.0  241.0  7972.0
+  pool_edge, OGLE readings (-2.0, 60.0]          n    44 said 0.487 found 0.318 gap +0.169 (+3.1 se)
+  pool_edge, OGLE readings (60.0, 120.0]         n    63 said 0.455 found 0.365 gap +0.090 (+2.0 se)
+  pool_edge, OGLE readings (120.0, 200.0]        n    56 said 0.498 found 0.411 gap +0.087 (+1.8 se)
+  pool_edge, OGLE readings (200.0, 400.0]        n    65 said 0.459 found 0.477 gap -0.018 (-0.4 se)
+  pool_edge, OGLE readings (400.0, 100000.0]     n   133 said 0.458 found 0.406 gap +0.052 (+1.6 se)
+  pool_edge top, OGLE readings (-2.0, 120.0]     n    21 said 0.956 found 0.810 gap +0.146 (+3.3 se)
+  pool_edge top, OGLE readings (120.0, 100000.0] n    39 said 0.953 found 0.923 gap +0.030 (+0.9 se)
+  pool_disk, OGLE readings (-2.0, 60.0]          n     3 said 0.672 found 1.000 gap -0.328 (-2.7 se)
+  pool_disk, OGLE readings (60.0, 120.0]         n   152 said 0.530 found 0.539 gap -0.009 (-0.3 se)
+  pool_disk, OGLE readings (120.0, 200.0]        n   630 said 0.604 found 0.638 gap -0.034 (-2.5 se)
+  pool_disk, OGLE readings (200.0, 400.0]        n   395 said 0.718 found 0.749 gap -0.032 (-2.2 se)
+  pool_disk, OGLE readings (400.0, 100000.0]     n   178 said 0.618 found 0.680 gap -0.062 (-2.4 se)
+  pool_disk top, OGLE readings (-2.0, 120.0]     n    37 said 0.963 found 1.000 gap -0.037 (-1.2 se)
+  pool_disk top, OGLE readings (120.0, 100000.0] n   529 said 0.961 found 0.979 gap -0.018 (-2.2 se)
+  edge ('BLG', Interval(-2.0, 120.0, closed='right')) n    24 said 0.409 found 0.333 gap +0.076 (+1.1 se)
+  edge ('BLG', Interval(120.0, 100000.0, closed='right')) n    95 said 0.396 found 0.368 gap +0.027 (+0.7 se)
+  edge ('GD', Interval(-2.0, 120.0, closed='right')) n    31 said 0.609 found 0.452 gap +0.157 (+2.5 se)
+  edge ('GD', Interval(120.0, 100000.0, closed='right')) n    34 said 0.592 found 0.471 gap +0.121 (+2.1 se)
+  edge ('LMC', Interval(-2.0, 120.0, closed='right')) n    43 said 0.362 found 0.233 gap +0.129 (+2.3 se)
+  edge ('LMC', Interval(120.0, 100000.0, closed='right')) n    90 said 0.493 found 0.467 gap +0.026 (+0.7 se)
+  edge ('SMC', Interval(-2.0, 120.0, closed='right')) n     9 said 0.650 found 0.556 gap +0.094 (+0.8 se)
+  edge ('SMC', Interval(120.0, 100000.0, closed='right')) n    35 said 0.473 found 0.429 gap +0.045 (+0.7 se)
+
+2. sigma1 (eclipse width, phase) on DR4-wrong answers not at the ratio: f against found
+                         n                            said                           found                             gap                    
+set            pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+sb                                                                                                                                            
+(0.0, 0.003]           103        87        33       0.248     0.177     0.210       0.039     0.046     0.061       0.209     0.131     0.149
+(0.003, 0.005]         147       122        38       0.304     0.333     0.265       0.109     0.197     0.105       0.195     0.136     0.160
+(0.005, 0.008]         215       142        53       0.364     0.431     0.359       0.270     0.458     0.245       0.094    -0.027     0.114
+(0.008, 0.012]         185       170        72       0.510     0.556     0.470       0.405     0.629     0.431       0.105    -0.073     0.039
+(0.012, 0.02]          213       170        54       0.625     0.637     0.639       0.601     0.765     0.630       0.024    -0.128     0.009
+(0.02, 0.2]            124        95        44       0.740     0.637     0.677       0.863     0.926     0.795      -0.123    -0.289    -0.118
+
+   the same on every answer at the ratio (DR4-wrong):
+                         n                            said                           found                    
+set            pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+sb                                                                                                            
+(0.0, 0.003]           1.0       NaN       2.0       0.958       NaN     0.954       0.000       NaN     1.000
+(0.003, 0.005]         4.0       1.0       2.0       0.945     0.970     0.929       0.750     0.000     0.500
+(0.005, 0.008]         8.0      22.0       1.0       0.969     0.970     0.970       0.750     0.955     1.000
+(0.008, 0.012]        11.0      83.0       5.0       0.960     0.969     0.958       1.000     0.988     1.000
+(0.012, 0.02]         36.0     226.0      12.0       0.959     0.969     0.970       0.972     0.996     0.667
+(0.02, 0.2]           63.0     155.0       9.0       0.968     0.962     0.970       0.984     1.000     1.000
+
+   sigma1 times period (width in days) and sigma1 by set, medians:
+             sigma1  width_d  share_narrow
+set                                       
+pool_clouds  0.0085   0.0458        0.2533
+pool_disk    0.0089   0.0306        0.2659
+pool_edge    0.0093   0.0414        0.2415
+
+   narrow (sigma1 < 0.005) by found period:
+                         n                            said                           found                    
+set            pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge pool_clouds pool_disk pool_edge
+pb                                                                                                            
+(0.0, 1.0]              73        73        25       0.088     0.115     0.087       0.000     0.014     0.000
+(1.0, 2.0]              29        24        10       0.444     0.420     0.205       0.000     0.042     0.000
+(2.0, 4.0]              18        19         4       0.496     0.462     0.463       0.056     0.263     0.000
+(4.0, 8.0]              34        25         8       0.478     0.404     0.483       0.118     0.280     0.250
+(8.0, 10000.0]          96        68        24       0.268     0.275     0.295       0.156     0.206     0.167
+
+3. Do the pools still disagree once the width is in? logit(two) = logit f + pool offsets [+ b log sigma1], DR4-wrong, not at the ratio
+  pool offsets only            log-loss 0.4316  +0.32+-0.09  -0.55+-0.08  -0.36+-0.15
+  pool offsets + log sigma1    log-loss 0.3812  +0.29+-0.10  -0.70+-0.09  -0.60+-0.17  +1.35+-0.10
+  log sigma1 + one level       log-loss 0.3941  -0.30+-0.06  +1.33+-0.10
+  one level                    log-loss 0.4438  -0.19+-0.06
+  nothing (f as frozen)        log-loss 0.4465
+   (columns: disk, clouds, edge[, log sigma1]; or level[, log sigma1])
+
+   was it so on development? (dev-rows.parquet, DR4-wrong fitting rows, if it carries sigma1 and a held-out f)
+   columns: ['period', 'sigma1', 'dr4', 'sky', 'two', 'fit', 'at_ratio', 'f_held'] 2856
